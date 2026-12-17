@@ -1,5 +1,9 @@
 # KCert
 
+> **[中文入门 · 三个最小样例](learn/README.md)**  在已配置的实验环境里，先用 `bash learn/run.sh replay` 看向量加法的优化前后对比，再用 `bash learn/run.sh` 跑完重放、Rocq 证明检查和离线编译。结果写入 `outputs/learn/`，无需 GPU。
+>
+> 本仓库是 [UT-InfraAI/kcert](https://github.com/UT-InfraAI/kcert) 的学习副本。下方保留上游说明。
+
 [![Paper](https://img.shields.io/badge/arXiv-2612.18795-b31b1b.svg)](https://arxiv.org/abs/2612.18795)
 [![License: AGPL-3.0](https://img.shields.io/badge/License-AGPL--3.0-blue.svg)](LICENSE)
 [![Rocq 9.1](https://img.shields.io/badge/Rocq-9.1-orange.svg)](src/)

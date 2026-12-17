@@ -28,3 +28,6 @@ outputs/
 *.egg-info/
 bench/**/kcert/**/recipe.json
 bench/**/kcert/**/optimized.mlir
+
+# Local KCert development toolchain and prior test runs
+/temp/

@@ -5,10 +5,6 @@ name: release-wheels
 on:
   workflow_dispatch:
 
-env:
-  # Required for actions/checkout on SHA-256 Git repositories.
-  GIT_DEFAULT_HASH: sha256
-
 permissions:
   contents: write
 
