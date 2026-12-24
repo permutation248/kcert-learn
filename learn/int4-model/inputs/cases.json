@@ -1,0 +1,84 @@
+{
+  "layout": {
+    "baseline": [
+      0,
+      16,
+      4,
+      20,
+      8,
+      24,
+      12,
+      28
+    ],
+    "sequential": [
+      0,
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      28
+    ]
+  },
+  "exhaustive_byte_pair_checks": 262144,
+  "counterexample": {
+    "weight": "0x10020",
+    "zero": 0,
+    "pair": 0,
+    "correct": [
+      0,
+      2
+    ],
+    "old_spacing": [
+      0,
+      1
+    ]
+  },
+  "gemv": {
+    "rows": [
+      0,
+      1,
+      31,
+      32,
+      33,
+      127,
+      128,
+      129,
+      4095,
+      4096
+    ],
+    "expected_sha256": {
+      "0": "9f1dcbc35c350d6027f98be0f5c8b43b42ca52b7604459c0c42be3aa88913d47",
+      "1": "d245440d5510248eeeffb0046cfcbaab3e9647097d556cc086efc01b7c090897",
+      "31": "0e3098ab398df9b61c3e703df3c67f0851303d7f1910175842c836060d02b2c1",
+      "32": "0e3098ab398df9b61c3e703df3c67f0851303d7f1910175842c836060d02b2c1",
+      "33": "e7146783e09618ef228ded66755743bf8443986b912c62e4253f0facd4d32ba3",
+      "127": "22f010999da2dac158f0511f0603fec588a6597ea061a5dfd5b5a6c6b17f1abd",
+      "128": "e60bc0de9e3e4f388c4d562c889cd9e49d5ba24e7ff9b624ca5b269ebce5339f",
+      "129": "5a2660120f5a5da0e00417567875565bb2906691aa0ca26b651208ff67c4dace",
+      "4095": "622e73f9eee5d018e76e987ecca630ddfd5c5f5100fc66308be496b9f6176ba0",
+      "4096": "83a264f4f9a9502d67214f0c2472d15d807672a38ad23ba6b6387490d1173ce4"
+    }
+  },
+  "dequant": {
+    "rows": [
+      0,
+      1,
+      127,
+      128,
+      129,
+      255,
+      256
+    ],
+    "expected_sha256": {
+      "0": "f600eca824e84a43f0691b267bd620e462c50da165c5b80e17aecb7a924f1fa8",
+      "1": "8f5f9f837de750fa20b6931c0fe9c011900321f683e3ac70284add6e669d81c6",
+      "127": "951eb0d4c57acfc5daac7a4f2b1ef8c6d6bd805fe9cb46c8100164931ea5ca89",
+      "128": "27e217a4fc4e147df017459af998ed33fb30080f26b3f1f312d15468ecd54cbb",
+      "129": "7f1e66322c0f37746f18ce7bac63e0f2d24de932aaa83d7e16ab10776956a650",
+      "255": "daaf6dc3d510018fe3e1d956e8e5dab7c328a55edc6d89aa8b4292c274a8b75c",
+      "256": "d3c542069726d2b52717a6ab5d0eeed07bb920219456410a590f57d6b92eae89"
+    }
+  }
+}

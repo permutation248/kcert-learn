@@ -1,0 +1,11 @@
+--- learn/int4-model/evidence/a/candidates/sequential_old_pack/02-gpu.coalesce_workgroups.mlir
++++ learn/int4-model/evidence/a/candidates/sequential_old_pack/03-loop.unroll_hint.mlir
+@@ -102,7 +102,7 @@
+       %v82 = "arith.andi"(%v78, %v80) : (i32, i32) -> (i32)
+       %v81 = "arith.addf"(%v77, %v79) : (f32, f32) -> (f32)
+       "scf.yield"(%v81, %v82) : (f32, i32) -> ()
+-      }) : (index, index, index, f32, i32) -> (f32, i32)
++      }) {loop_annotation = #llvm.loop_annotation<unroll = <count = 32 : i32>>} : (index, index, index, f32, i32) -> (f32, i32)
+       %v85 = "arith.cmpi"(%v84, %v65) <{predicate = 0 : i64}> : (i32, i32) -> (i1)
+       %v58 = "scf.if"(%v85) ({
+       ^bb0():

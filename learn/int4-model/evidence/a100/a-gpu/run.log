@@ -1,0 +1,7 @@
+GPU NVIDIA A100-PCIE-40GB CUDA_VISIBLE_DEVICES=7
+PASS original 11 cases median_us=37.248000502586365
+PASS sequential_serial 11 cases median_us=None
+PASS sequential_old_pack 11 cases median_us=40.832001715898514
+PASS sequential_scalar 11 cases median_us=25.34399926662445
+PASS sequential_scalar_group4 11 cases median_us=26.623999699950218
+learn/int4-model/evidence/a-gpu/candidates/native.json

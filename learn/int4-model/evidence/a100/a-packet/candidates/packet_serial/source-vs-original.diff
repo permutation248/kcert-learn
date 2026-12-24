@@ -1,0 +1,51 @@
+--- <experiment-root>/bench/quant/awq_gemv/kcert/a100/full_4096x4096/source.mlir
++++ learn/int4-model/evidence/a-packet/candidates/packet_serial/source.mlir
+@@ -10,7 +10,7 @@
+     %two = arith.constant 2 : index
+     %four = arith.constant 4 : index
+     %eight = arith.constant 8 : index
+-    %sixteen = arith.constant 16 : index
++    %pair_stride = arith.constant 8 : index
+     %columns = arith.constant 4096 : index
+     %matrix_columns = arith.constant 4096 : index
+     %packed_columns = arith.constant 512 : index
+@@ -26,9 +26,9 @@
+         %lane = arith.remui %column, %eight : index
+         %parity = arith.remui %lane, %two : index
+         %half_lane = arith.divui %lane, %two : index
+-        %high_shift = arith.muli %parity, %sixteen : index
+-        %low_shift = arith.muli %half_lane, %four : index
+-        %shift_index = arith.addi %high_shift, %low_shift : index
++        %high_shift = arith.muli %parity, %four : index
++        %low_shift = arith.muli %half_lane, %pair_stride : index
++        %shift_index = arith.muli %high_shift, %four : index
+         %shift = arith.index_castui %shift_index : index to i32
+         %sum = scf.for %row = %zero to %rows step %one iter_args(%acc = %initial) -> (f32) {
+           %group = arith.divui %row, %group_size : index
+@@ -41,8 +41,24 @@
+           %activation_index = arith.addi %activation_base, %row : index
+           %packed_weight = memref.load %qweight[%weight_index] : memref<2097152xi32>
+           %packed_zero = memref.load %qzeros[%zero_index] : memref<16384xi32>
+-          %shifted_weight = arith.shrui %packed_weight, %shift : i32
+-          %shifted_zero = arith.shrui %packed_zero, %shift : i32
++          %packet_shift = arith.index_castui %low_shift : index to i32
++          %packet_255 = arith.constant 255 : i32
++          %packet_240 = arith.constant 240 : i32
++          %packet_12 = arith.constant 12 : i32
++          %raw_byte_weight = arith.shrui %packed_weight, %packet_shift : i32
++          %byte_weight = arith.andi %raw_byte_weight, %packet_255 : i32
++          %lo_weight = arith.andi %byte_weight, %mask : i32
++          %hi_weight = arith.andi %byte_weight, %packet_240 : i32
++          %high_at16_weight = arith.shli %hi_weight, %packet_12 : i32
++          %packet_weight = arith.ori %lo_weight, %high_at16_weight : i32
++          %shifted_weight = arith.shrui %packet_weight, %shift : i32
++          %raw_byte_zero = arith.shrui %packed_zero, %packet_shift : i32
++          %byte_zero = arith.andi %raw_byte_zero, %packet_255 : i32
++          %lo_zero = arith.andi %byte_zero, %mask : i32
++          %hi_zero = arith.andi %byte_zero, %packet_240 : i32
++          %high_at16_zero = arith.shli %hi_zero, %packet_12 : i32
++          %packet_zero = arith.ori %lo_zero, %high_at16_zero : i32
++          %shifted_zero = arith.shrui %packet_zero, %shift : i32
+           %weight = arith.andi %shifted_weight, %mask : i32
+           %zero_point = arith.andi %shifted_zero, %mask : i32
+           %difference = arith.subi %weight, %zero_point : i32

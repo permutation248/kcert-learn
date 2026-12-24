@@ -1,0 +1,80 @@
+--- learn/int4-model/evidence/a-packet/candidates/packet_scalar_schedule/01-parallel-half-dot-fp16.mlir
++++ learn/int4-model/evidence/a-packet/candidates/packet_scalar_schedule/02-gpu.coalesce_workgroups.mlir
+@@ -1,13 +1,16 @@
+ "builtin.module"() ({
+   "gpu.module"() <{sym_name = "device"}> ({
+     "gpu.func"() <{arg_attrs = [{}, {}, {}, {}, {llvm.noalias}, {}, {}], function_type = (memref<2097152xi32>, memref<16384xi32>, memref<131072xf16>, memref<4096xf16>, memref<4096xf16>, index, index) -> ()}> ({
+-    ^bb0(%v0: memref<2097152xi32>, %v1: memref<16384xi32>, %v2: memref<131072xf16>, %v3: memref<4096xf16>, %v4: memref<4096xf16>, %v5: index, %v6: index, %v76: memref<32xf32, 3>, %v77: memref<32xi32, 3>):
++    ^bb0(%v0: memref<2097152xi32>, %v1: memref<16384xi32>, %v2: memref<131072xf16>, %v3: memref<4096xf16>, %v4: memref<4096xf16>, %v5: index, %v6: index, %v76: memref<256xf32, 3>, %v77: memref<256xi32, 3>):
+       %__kcert_upper_5 = "arith.constant"() <{value = 4097 : index}> : () -> index
+       %__kcert_in_range_5 = "arith.cmpi"(%v5, %__kcert_upper_5) <{predicate = 6 : i64}> : (index, index) -> i1
+       "llvm.intr.assume"(%__kcert_in_range_5) <{op_bundle_sizes = array<i32>}> : (i1) -> ()
+       %__kcert_upper_6 = "arith.constant"() <{value = 2 : index}> : () -> index
+       %__kcert_in_range_6 = "arith.cmpi"(%v6, %__kcert_upper_6) <{predicate = 6 : i64}> : (index, index) -> i1
+       "llvm.intr.assume"(%__kcert_in_range_6) <{op_bundle_sizes = array<i32>}> : (i1) -> ()
++      %v110 = "arith.constant"() <{value = 8 : index}> : () -> (index)
++      %v111 = "gpu.thread_id"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v112 = "arith.remui"(%v111, %v110) : (index, index) -> (index)
+       %v7 = "arith.constant"() <{value = 0 : index}> : () -> (index)
+       %v8 = "arith.constant"() <{value = 1 : index}> : () -> (index)
+       %v9 = "arith.constant"() <{value = 2 : index}> : () -> (index)
+@@ -24,7 +27,9 @@
+       %v20 = "gpu.block_id"() <{dimension = #gpu<dim y>}> : () -> (index)
+       %v21 = "arith.muli"(%v20, %v17) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
+       %v22 = "arith.muli"(%v20, %v13) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
+-      %v23 = "gpu.block_id"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v113 = "gpu.block_id"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v114 = "arith.muli"(%v113, %v110) : (index, index) -> (index)
++      %v23 = "arith.addi"(%v114, %v112) : (index, index) -> (index)
+       %v24 = "arith.divui"(%v23, %v11) : (index, index) -> (index)
+       %v25 = "arith.remui"(%v23, %v11) : (index, index) -> (index)
+       %v26 = "arith.remui"(%v25, %v9) : (index, index) -> (index)
+@@ -33,8 +38,8 @@
+       %v29 = "arith.muli"(%v27, %v12) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
+       %v30 = "arith.muli"(%v28, %v10) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
+       %v31 = "arith.index_castui"(%v30) : (index) -> (i32)
+-      %v78 = "gpu.thread_id"() <{dimension = #gpu<dim x>}> : () -> (index)
+-      %v79 = "gpu.block_dim"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v78 = "arith.divui"(%v111, %v110) : (index, index) -> (index)
++      %v79 = "arith.constant"() <{value = 32 : index}> : () -> (index)
+       %v80 = "arith.constant"() <{value = 1 : i1}> : () -> (i1)
+       %v81 = "arith.constant"() <{value = 1 : i32}> : () -> (i32)
+       %v83 = "arith.constant"() <{value = 0xC1000000 : f32}> : () -> (f32)
+@@ -88,8 +93,12 @@
+       "scf.yield"(%v72, %v88) : (f32, i1) -> ()
+       }) : (index, index, index, f32, i1) -> (f32, i1)
+       %v91 = "arith.extui"(%v90) : (i1) -> (i32)
+-      "memref.store"(%v89, %v76, %v78) : (f32, memref<32xf32, 3>, index) -> ()
+-      "memref.store"(%v91, %v77, %v78) : (i32, memref<32xi32, 3>, index) -> ()
++      %v115 = "arith.muli"(%v78, %v110) : (index, index) -> (index)
++      %v116 = "arith.addi"(%v115, %v112) : (index, index) -> (index)
++      "memref.store"(%v89, %v76, %v116) : (f32, memref<256xf32, 3>, index) -> ()
++      %v117 = "arith.muli"(%v78, %v110) : (index, index) -> (index)
++      %v118 = "arith.addi"(%v117, %v112) : (index, index) -> (index)
++      "memref.store"(%v91, %v77, %v118) : (i32, memref<256xi32, 3>, index) -> ()
+       "gpu.barrier"() : () -> ()
+       %v102 = "arith.cmpi"(%v78, %v7) <{predicate = 0 : i64}> : (index, index) -> (i1)
+       %v103 = "arith.cmpi"(%v20, %v6) <{predicate = 6 : i64}> : (index, index) -> (i1)
+@@ -100,8 +109,12 @@
+       ^bb0():
+       %v99, %v100 = "scf.for"(%v7, %v109, %v8, %v19, %v81) ({
+       ^bb0(%v92: index, %v93: f32, %v94: i32):
+-      %v95 = "memref.load"(%v76, %v92) : (memref<32xf32, 3>, index) -> (f32)
+-      %v96 = "memref.load"(%v77, %v92) : (memref<32xi32, 3>, index) -> (i32)
++      %v119 = "arith.muli"(%v92, %v110) : (index, index) -> (index)
++      %v120 = "arith.addi"(%v119, %v112) : (index, index) -> (index)
++      %v95 = "memref.load"(%v76, %v120) : (memref<256xf32, 3>, index) -> (f32)
++      %v121 = "arith.muli"(%v92, %v110) : (index, index) -> (index)
++      %v122 = "arith.addi"(%v121, %v112) : (index, index) -> (index)
++      %v96 = "memref.load"(%v77, %v122) : (memref<256xi32, 3>, index) -> (i32)
+       %v98 = "arith.andi"(%v94, %v96) : (i32, i32) -> (i32)
+       %v97 = "arith.addf"(%v93, %v95) : (f32, f32) -> (f32)
+       "scf.yield"(%v97, %v98) : (f32, i32) -> ()
+@@ -167,6 +180,6 @@
+       "scf.yield"() : () -> ()
+       }) : (i1) -> ()
+       "gpu.return"() : () -> ()
+-    }) {sym_name = "awq_gemv", workgroup_attributions = 2 : i64, known_grid_size = array<i32: 4096, 1, 1>, known_block_size = array<i32: 32, 1, 1>, gpu.kernel} : () -> ()
++    }) {sym_name = "awq_gemv", workgroup_attributions = 2 : i64, known_grid_size = array<i32: 512, 1, 1>, known_block_size = array<i32: 256, 1, 1>, gpu.kernel} : () -> ()
+   }) : () -> ()
+ }) {gpu.container_module} : () -> ()

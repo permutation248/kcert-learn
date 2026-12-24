@@ -1,0 +1,48 @@
+E0 0bd0ccf5835838f6f04f8c3910929a891544b020 source_core=<kcert-root>/temp/venv/lib/python3.12/site-packages/kcert/_bin/source_core sha256=106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114
+ADMIT original
+ACCEPT original 1 parallel-half-dot-fp16 835.8 ms
+ACCEPT original 2 gpu.coalesce_workgroups 124.8 ms
+ACCEPT original 3 loop.unroll_hint 153.6 ms
+ACCEPT original 4 gpu.coarsen_participants 260.7 ms
+ACCEPT original 5 loop.fuse_current_readonly_flat_members 528.8 ms
+ACCEPT original 6 integer.pack_int4_decode 788.2 ms
+ACCEPT original 7 loop.tile_ordered 1013.2 ms
+ACCEPT original 8 loop.unroll_hint 1068.1 ms
+ACCEPT original 9 gpu.coalesce_workgroups 4666.0 ms
+REPLAY original matched generation=9
+BUILD original grid=(64, 1, 1) block=(1024, 1, 1) CUBIN=awq_gemv.cubin
+ADMIT sequential_serial
+REPLAY sequential_serial matched generation=0
+BUILD sequential_serial grid=(1, 1, 1) block=(1, 1, 1) CUBIN=awq_gemv.cubin
+ADMIT sequential_old_pack
+ACCEPT sequential_old_pack 1 parallel-half-dot-fp16 800.2 ms
+ACCEPT sequential_old_pack 2 gpu.coalesce_workgroups 114.9 ms
+ACCEPT sequential_old_pack 3 loop.unroll_hint 148.9 ms
+ACCEPT sequential_old_pack 4 gpu.coarsen_participants 233.5 ms
+ACCEPT sequential_old_pack 5 loop.fuse_current_readonly_flat_members 393.1 ms
+REJECT sequential_old_pack 6 integer.pack_int4_decode site=[1, 0, 9, 0, 0, 31] premise_missing: unproved-premise
+REPLAY sequential_old_pack matched generation=5
+BUILD sequential_old_pack grid=(512, 1, 1) block=(128, 1, 1) CUBIN=awq_gemv.cubin
+ADMIT sequential_scalar
+ACCEPT sequential_scalar 1 parallel-half-dot-fp16 17.1 ms
+ACCEPT sequential_scalar 2 gpu.coalesce_workgroups 30.6 ms
+ACCEPT sequential_scalar 3 loop.unroll_hint 42.1 ms
+ACCEPT sequential_scalar 4 gpu.coarsen_participants 73.2 ms
+ACCEPT sequential_scalar 5 loop.fuse_current_readonly_flat_members 82.7 ms
+ACCEPT sequential_scalar 7 loop.tile_ordered 493.1 ms
+ACCEPT sequential_scalar 8 loop.unroll_hint 597.7 ms
+ACCEPT sequential_scalar 9 gpu.coalesce_workgroups 676.5 ms
+REPLAY sequential_scalar matched generation=8
+BUILD sequential_scalar grid=(64, 1, 1) block=(1024, 1, 1) CUBIN=awq_gemv.cubin
+ADMIT sequential_scalar_group4
+ACCEPT sequential_scalar_group4 1 parallel-half-dot-fp16 15.9 ms
+ACCEPT sequential_scalar_group4 2 gpu.coalesce_workgroups 28.0 ms
+ACCEPT sequential_scalar_group4 3 loop.unroll_hint 33.8 ms
+ACCEPT sequential_scalar_group4 4 gpu.coarsen_participants 55.0 ms
+ACCEPT sequential_scalar_group4 5 loop.fuse_current_readonly_flat_members 80.5 ms
+ACCEPT sequential_scalar_group4 7 loop.tile_ordered 116.8 ms
+ACCEPT sequential_scalar_group4 8 loop.unroll_hint 161.7 ms
+ACCEPT sequential_scalar_group4 9 gpu.coalesce_workgroups 3003.3 ms
+REPLAY sequential_scalar_group4 matched generation=8
+BUILD sequential_scalar_group4 grid=(128, 1, 1) block=(512, 1, 1) CUBIN=awq_gemv.cubin
+E0 report learn/int4-model/evidence/a/candidates/result.json

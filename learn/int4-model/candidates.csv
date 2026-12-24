@@ -1,0 +1,15 @@
+candidate_id,stage,operator,candidate,pass_requests,accepted,rejected,replay,gpu_cases_passed,cuda_event_median_us,trace,gpu_result
+1,旧库 A,awq_gemv,original,9,9,0,matched,11,37.248,evidence/a100/a/candidates/result.json,evidence/a100/a-gpu/candidates/native.json
+2,旧库 A,awq_gemv,sequential_serial,0,0,0,matched,11,,evidence/a100/a/candidates/result.json,evidence/a100/a-gpu/candidates/native.json
+3,旧库 A,awq_gemv,sequential_old_pack,6,5,1,matched,11,40.832,evidence/a100/a/candidates/result.json,evidence/a100/a-gpu/candidates/native.json
+4,旧库 A,awq_gemv,sequential_scalar,8,8,0,matched,11,25.344,evidence/a100/a/candidates/result.json,evidence/a100/a-gpu/candidates/native.json
+5,旧库 A,awq_gemv,sequential_scalar_group4,8,8,0,matched,11,26.624,evidence/a100/a/candidates/result.json,evidence/a100/a-gpu/candidates/native.json
+6,旧库 B,awq_dequantize,sequential-scalar,1,1,0,matched,7,,evidence/a100/b/candidates/result.json,evidence/a100/b/candidates/result.json
+7,旧库 B,awq_dequantize,sequential-pair-probe,5,1,4,matched,7,,evidence/a100/b/candidates/result.json,evidence/a100/b/candidates/result.json
+8,旧库 B,awq_dequantize,legacy-pair-control,5,1,4,matched,7,,evidence/a100/b/candidates/result.json,evidence/a100/b/candidates/result.json
+9,显式重排 B,awq_dequantize,proof-packet,1,1,0,matched,7,,evidence/a100/b-packet/candidates/result.json,evidence/a100/b-packet/candidates/result.json
+10,显式重排迁移 A,awq_gemv,packet_serial,0,0,0,matched,11,,evidence/a100/a-packet/candidates/result.json,evidence/a100/a-packet-gpu/candidates/native.json
+11,显式重排迁移 A,awq_gemv,packet_scalar_schedule,8,8,0,matched,11,26.496,evidence/a100/a-packet/candidates/result.json,evidence/a100/a-packet-gpu/candidates/native.json
+12,GPU 映射后复核 B,awq_dequantize,sequential-grouped-pair,5,1,4,matched,7,,evidence/a100/b-grouped/candidates/result.json,evidence/a100/b-grouped/candidates/result.json
+13,GPU 映射后复核 B,awq_dequantize,legacy-grouped-pair,5,1,4,matched,7,,evidence/a100/b-grouped/candidates/result.json,evidence/a100/b-grouped/candidates/result.json
+14,GPU 映射后复核重排 B,awq_dequantize,packet-grouped-pair,5,1,4,matched,7,,evidence/a100/b-packet-grouped/candidates/result.json,evidence/a100/b-packet-grouped/candidates/result.json

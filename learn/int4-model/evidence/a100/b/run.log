@@ -1,0 +1,37 @@
+ACCEPT sequential-scalar loop.output-group at=[21] integers=[4, 64]
+BUILD sequential-scalar replay matched, half2=0; 3 modeled cases passed
+REJECT sequential-pair-probe integer.pack_int4_decode at=[21, 81] premise_missing: unproved-premise
+REJECT sequential-pair-probe integer.pack_int4_decode at=[21, 59] premise_missing: unproved-premise
+REJECT sequential-pair-probe integer.pack_int4_decode at=[21, 37] premise_missing: unproved-premise
+REJECT sequential-pair-probe integer.pack_int4_decode at=[21, 15] premise_missing: unproved-premise
+ACCEPT sequential-pair-probe loop.output-group at=[21] integers=[4, 64]
+BUILD sequential-pair-probe replay matched, half2=0; 3 modeled cases passed
+REJECT legacy-pair-control integer.pack_int4_decode at=[21, 81] premise_missing: unproved-premise
+REJECT legacy-pair-control integer.pack_int4_decode at=[21, 59] premise_missing: unproved-premise
+REJECT legacy-pair-control integer.pack_int4_decode at=[21, 37] premise_missing: unproved-premise
+REJECT legacy-pair-control integer.pack_int4_decode at=[21, 15] premise_missing: unproved-premise
+ACCEPT legacy-pair-control loop.output-group at=[21] integers=[4, 64]
+BUILD legacy-pair-control replay matched, half2=0; 3 modeled cases passed
+GPU NVIDIA A100-PCIE-40GB visible=7
+PASS GPU sequential-scalar rows=0 all 2048 slots + guards
+PASS GPU sequential-scalar rows=1 all 2048 slots + guards
+PASS GPU sequential-scalar rows=127 all 2048 slots + guards
+PASS GPU sequential-scalar rows=128 all 2048 slots + guards
+PASS GPU sequential-scalar rows=129 all 2048 slots + guards
+PASS GPU sequential-scalar rows=255 all 2048 slots + guards
+PASS GPU sequential-scalar rows=256 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=0 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=1 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=127 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=128 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=129 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=255 all 2048 slots + guards
+PASS GPU sequential-pair-probe rows=256 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=0 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=1 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=127 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=128 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=129 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=255 all 2048 slots + guards
+PASS GPU legacy-pair-control rows=256 all 2048 slots + guards
+PASS B sequential dequantization with exact output policy

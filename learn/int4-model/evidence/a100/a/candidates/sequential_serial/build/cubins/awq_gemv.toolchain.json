@@ -1,0 +1,29 @@
+{
+  "schema": "kcert.stage-toolchain/v1",
+  "target": "a100@v0",
+  "pins_sha256": "52bbf10e6661ce2e6e969dc235c9caee92da697b02786c5796927cb8d33854f8",
+  "policy": "recorded",
+  "tools": {
+    "mlir_opt": {
+      "path": "<kcert-root>/temp/deps/usr/lib/llvm-22/bin/mlir-opt",
+      "source": "env:KCERT_MLIR_OPT",
+      "version": "22.1.8",
+      "sha256": "9c6e35ed9121b0c1941d67e5c59524b53fcdf5a14ad2d38d5664d6024bb26841",
+      "status": "untested"
+    },
+    "ptxas": {
+      "path": "<kcert-root>/temp/venv/lib/python3.12/site-packages/nvidia/cuda_nvcc/bin/ptxas",
+      "source": "env:KCERT_PTXAS",
+      "version": "12.3.107",
+      "sha256": "90ef5911210def91b755acdd0ee0a9cfc1bdbda78ae0dba99b7660962d460bd8",
+      "status": "tested"
+    },
+    "libdevice": {
+      "path": "<kcert-root>/temp/venv/lib/python3.12/site-packages/nvidia/cuda_nvcc/nvvm/libdevice/libdevice.10.bc",
+      "source": "ptxas-toolkit",
+      "version": "12.3.107",
+      "sha256": "8c593e48547f85458b6bfbed93a2e6b05484644ccc6b429bb0d8424e06a68b6c",
+      "status": "tested"
+    }
+  }
+}

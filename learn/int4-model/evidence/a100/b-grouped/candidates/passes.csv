@@ -1,0 +1,11 @@
+candidate,pass_name,version,site,parameters,accepted,code,reason,check_ms,ir_before,ir_after,diff,recipe
+sequential-grouped-pair,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,188.986,sequential-grouped-pair/01-before.mlir,sequential-grouped-pair/01-after.mlir,sequential-grouped-pair/01.diff,sequential-grouped-pair/01-recipe.json
+sequential-grouped-pair,integer.pack_int4_decode,1,"[28, 81]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,73.617,sequential-grouped-pair/02-before.mlir,,,
+sequential-grouped-pair,integer.pack_int4_decode,1,"[28, 59]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,95.618,sequential-grouped-pair/03-before.mlir,,,
+sequential-grouped-pair,integer.pack_int4_decode,1,"[28, 37]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,71.529,sequential-grouped-pair/04-before.mlir,,,
+sequential-grouped-pair,integer.pack_int4_decode,1,"[28, 15]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,88.464,sequential-grouped-pair/05-before.mlir,,,
+legacy-grouped-pair,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,193.599,legacy-grouped-pair/06-before.mlir,legacy-grouped-pair/06-after.mlir,legacy-grouped-pair/06.diff,legacy-grouped-pair/06-recipe.json
+legacy-grouped-pair,integer.pack_int4_decode,1,"[28, 81]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,77.041,legacy-grouped-pair/07-before.mlir,,,
+legacy-grouped-pair,integer.pack_int4_decode,1,"[28, 59]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,90.751,legacy-grouped-pair/08-before.mlir,,,
+legacy-grouped-pair,integer.pack_int4_decode,1,"[28, 37]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,77.469,legacy-grouped-pair/09-before.mlir,,,
+legacy-grouped-pair,integer.pack_int4_decode,1,"[28, 15]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,82.68,legacy-grouped-pair/10-before.mlir,,,

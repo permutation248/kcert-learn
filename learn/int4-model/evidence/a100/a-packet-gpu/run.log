@@ -1,0 +1,4 @@
+GPU NVIDIA A100-PCIE-40GB CUDA_VISIBLE_DEVICES=7
+PASS packet_serial 11 cases median_us=None
+PASS packet_scalar_schedule 11 cases median_us=26.496000587940216
+learn/int4-model/evidence/a-packet-gpu/candidates/native.json

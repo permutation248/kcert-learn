@@ -1,0 +1,458 @@
+{
+  "target": "a100@v0",
+  "policy": "exact",
+  "source_core": "<kcert-root>/temp/venv/lib/python3.12/site-packages/kcert/_bin/source_core",
+  "source_core_sha256": "106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114",
+  "baseline_commit": "0bd0ccf5835838f6f04f8c3910929a891544b020",
+  "candidates": {
+    "sequential-scalar": {
+      "legacy_layout": false,
+      "pair_rewrites": 0,
+      "modeled": [
+        0,
+        1,
+        129
+      ],
+      "replay_matched": true,
+      "half2_sites": 0,
+      "status": "built",
+      "cubin_sha256": "33063a0611fbecb35bf31fc0bccafd688817261d95328cfcf0490f6c9baabf72"
+    },
+    "sequential-pair-probe": {
+      "legacy_layout": false,
+      "pair_rewrites": 0,
+      "modeled": [
+        0,
+        1,
+        129
+      ],
+      "replay_matched": true,
+      "half2_sites": 0,
+      "status": "built",
+      "cubin_sha256": "33063a0611fbecb35bf31fc0bccafd688817261d95328cfcf0490f6c9baabf72"
+    },
+    "legacy-pair-control": {
+      "legacy_layout": true,
+      "pair_rewrites": 0,
+      "modeled": [
+        0,
+        1,
+        129
+      ],
+      "replay_matched": true,
+      "half2_sites": 0,
+      "status": "built",
+      "cubin_sha256": "f34a73e353e56af4101be05c986fa0af1bf39fcf6be47600a9ef33731e201bbc"
+    }
+  },
+  "attempts": [
+    {
+      "candidate": "sequential-scalar",
+      "pass_name": "loop.output-group",
+      "version": 1,
+      "site": [
+        21
+      ],
+      "parameters": {
+        "integers": [
+          4,
+          64
+        ],
+        "policy": "exact"
+      },
+      "ir_before": "sequential-scalar/01-before.mlir",
+      "accepted": true,
+      "ir_after": "sequential-scalar/01-after.mlir",
+      "diff": "sequential-scalar/01.diff",
+      "recipe": "sequential-scalar/01-recipe.json",
+      "check_ms": 155.7
+    },
+    {
+      "candidate": "sequential-pair-probe",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        81
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "sequential-pair-probe/02-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          81
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 54.466
+    },
+    {
+      "candidate": "sequential-pair-probe",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        59
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "sequential-pair-probe/03-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          59
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 27.915
+    },
+    {
+      "candidate": "sequential-pair-probe",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        37
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "sequential-pair-probe/04-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          37
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 32.58
+    },
+    {
+      "candidate": "sequential-pair-probe",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        15
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "sequential-pair-probe/05-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          15
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 28.173
+    },
+    {
+      "candidate": "sequential-pair-probe",
+      "pass_name": "loop.output-group",
+      "version": 1,
+      "site": [
+        21
+      ],
+      "parameters": {
+        "integers": [
+          4,
+          64
+        ],
+        "policy": "exact"
+      },
+      "ir_before": "sequential-pair-probe/06-before.mlir",
+      "accepted": true,
+      "ir_after": "sequential-pair-probe/06-after.mlir",
+      "diff": "sequential-pair-probe/06.diff",
+      "recipe": "sequential-pair-probe/06-recipe.json",
+      "check_ms": 51.467
+    },
+    {
+      "candidate": "legacy-pair-control",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        81
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "legacy-pair-control/07-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          81
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 30.055
+    },
+    {
+      "candidate": "legacy-pair-control",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        59
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "legacy-pair-control/08-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          59
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 31.687
+    },
+    {
+      "candidate": "legacy-pair-control",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        37
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "legacy-pair-control/09-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          37
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 33.85
+    },
+    {
+      "candidate": "legacy-pair-control",
+      "pass_name": "integer.pack_int4_decode",
+      "version": 1,
+      "site": [
+        21,
+        15
+      ],
+      "parameters": {
+        "integers": [],
+        "policy": "exact"
+      },
+      "ir_before": "legacy-pair-control/10-before.mlir",
+      "accepted": false,
+      "code": "premise_missing",
+      "reason": "unproved-premise",
+      "diagnostic": {
+        "code": "premise_missing",
+        "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+        "stage": "awq_dequantize",
+        "family": "integer.pack_int4_decode",
+        "site": [
+          21,
+          15
+        ],
+        "reason": "unproved-premise"
+      },
+      "check_ms": 31.115
+    },
+    {
+      "candidate": "legacy-pair-control",
+      "pass_name": "loop.output-group",
+      "version": 1,
+      "site": [
+        21
+      ],
+      "parameters": {
+        "integers": [
+          4,
+          64
+        ],
+        "policy": "exact"
+      },
+      "ir_before": "legacy-pair-control/11-before.mlir",
+      "accepted": true,
+      "ir_after": "legacy-pair-control/11-after.mlir",
+      "diff": "legacy-pair-control/11.diff",
+      "recipe": "legacy-pair-control/11-recipe.json",
+      "check_ms": 167.105
+    }
+  ],
+  "native": {
+    "sequential-scalar": [
+      {
+        "rows": 0,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 1,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 127,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 128,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 129,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 255,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 256,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      }
+    ],
+    "sequential-pair-probe": [
+      {
+        "rows": 0,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 1,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 127,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 128,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 129,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 255,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 256,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      }
+    ],
+    "legacy-pair-control": [
+      {
+        "rows": 0,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 1,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 127,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 128,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 129,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 255,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 256,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      }
+    ]
+  }
+}

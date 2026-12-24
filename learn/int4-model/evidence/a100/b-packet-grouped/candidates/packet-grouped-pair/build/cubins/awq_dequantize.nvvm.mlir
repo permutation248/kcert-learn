@@ -1,0 +1,247 @@
+module attributes {gpu.container_module} {
+  gpu.module @device [#nvvm.target<O = 3, chip = "sm_80", features = "+ptx80">] {
+    llvm.func @awq_dequantize(%arg0: !llvm.ptr, %arg1: !llvm.ptr, %arg2: !llvm.ptr, %arg3: !llvm.ptr {llvm.noalias}, %arg4: i64) attributes {gpu.kernel, gpu.known_block_size = array<i32: 64, 1, 1>, gpu.known_grid_size = array<i32: 4, 1, 1>, nvvm.kernel, nvvm.maxntid = array<i32: 64, 1, 1>} {
+      %0 = llvm.mlir.poison : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)>
+      %1 = llvm.insertvalue %arg3, %0[0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %2 = llvm.insertvalue %arg3, %1[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %3 = llvm.mlir.constant(0 : index) : i64
+      %4 = llvm.insertvalue %3, %2[2] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %5 = llvm.mlir.constant(2048 : index) : i64
+      %6 = llvm.insertvalue %5, %4[3, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %7 = llvm.mlir.constant(1 : index) : i64
+      %8 = llvm.insertvalue %7, %6[4, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %9 = llvm.mlir.poison : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)>
+      %10 = llvm.insertvalue %arg2, %9[0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %11 = llvm.insertvalue %arg2, %10[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %12 = llvm.mlir.constant(0 : index) : i64
+      %13 = llvm.insertvalue %12, %11[2] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %14 = llvm.mlir.constant(16 : index) : i64
+      %15 = llvm.insertvalue %14, %13[3, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %16 = llvm.mlir.constant(1 : index) : i64
+      %17 = llvm.insertvalue %16, %15[4, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %18 = llvm.mlir.poison : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)>
+      %19 = llvm.insertvalue %arg1, %18[0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %20 = llvm.insertvalue %arg1, %19[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %21 = llvm.mlir.constant(0 : index) : i64
+      %22 = llvm.insertvalue %21, %20[2] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %23 = llvm.mlir.constant(2 : index) : i64
+      %24 = llvm.insertvalue %23, %22[3, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %25 = llvm.mlir.constant(1 : index) : i64
+      %26 = llvm.insertvalue %25, %24[4, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %27 = llvm.mlir.poison : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)>
+      %28 = llvm.insertvalue %arg0, %27[0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %29 = llvm.insertvalue %arg0, %28[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %30 = llvm.mlir.constant(0 : index) : i64
+      %31 = llvm.insertvalue %30, %29[2] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %32 = llvm.mlir.constant(256 : index) : i64
+      %33 = llvm.insertvalue %32, %31[3, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %34 = llvm.mlir.constant(1 : index) : i64
+      %35 = llvm.insertvalue %34, %33[4, 0] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %36 = llvm.mlir.constant(240 : i32) : i32
+      %37 = llvm.mlir.constant(255 : i32) : i32
+      %38 = llvm.mlir.constant(7 : index) : i64
+      %39 = llvm.mlir.constant(24 : i32) : i32
+      %40 = llvm.mlir.constant(6 : index) : i64
+      %41 = llvm.mlir.constant(5 : index) : i64
+      %42 = llvm.mlir.constant(16 : i32) : i32
+      %43 = llvm.mlir.constant(4 : index) : i64
+      %44 = llvm.mlir.constant(12 : i32) : i32
+      %45 = llvm.mlir.constant(3 : index) : i64
+      %46 = llvm.mlir.constant(8 : i32) : i32
+      %47 = llvm.mlir.constant(2 : index) : i64
+      %48 = llvm.mlir.constant(15 : i32) : i32
+      %49 = llvm.mlir.constant(128 : index) : i64
+      %50 = llvm.mlir.constant(8 : index) : i64
+      %51 = llvm.mlir.constant(1 : index) : i64
+      %52 = llvm.mlir.constant(257 : index) : i64
+      %53 = llvm.icmp "ult" %arg4, %52 : i64
+      llvm.intr.assume %53 : i1
+      %54 = nvvm.read.ptx.sreg.ctaid.x range <i32, 0, 4> : i32
+      %55 = llvm.sext %54 : i32 to i64
+      %56 = nvvm.read.ptx.sreg.tid.x range <i32, 0, 64> : i32
+      %57 = llvm.sext %56 : i32 to i64
+      %58 = nvvm.read.ptx.sreg.ntid.x range <i32, 1, 65> : i32
+      %59 = llvm.sext %58 : i32 to i64
+      %60 = nvvm.read.ptx.sreg.nctaid.x range <i32, 1, 5> : i32
+      %61 = llvm.sext %60 : i32 to i64
+      %62 = llvm.mul %55, %59 : i64
+      %63 = llvm.add %62, %57 : i64
+      %64 = llvm.mul %61, %59 : i64
+      llvm.br ^bb1(%63 : i64)
+    ^bb1(%65: i64):  // 2 preds: ^bb0, ^bb2
+      %66 = llvm.icmp "slt" %65, %arg4 : i64
+      llvm.cond_br %66, ^bb2, ^bb3
+    ^bb2:  // pred: ^bb1
+      %67 = llvm.udiv %65, %49 : i64
+      %68 = llvm.mul %67, %50 : i64
+      %69 = llvm.mul %65, %50 : i64
+      %70 = llvm.extractvalue %35[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %71 = llvm.getelementptr inbounds|nuw %70[%65] : (!llvm.ptr, i64) -> !llvm.ptr, i32
+      %72 = llvm.load %71 : !llvm.ptr -> i32
+      %73 = llvm.extractvalue %26[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %74 = llvm.getelementptr inbounds|nuw %73[%67] : (!llvm.ptr, i64) -> !llvm.ptr, i32
+      %75 = llvm.load %74 : !llvm.ptr -> i32
+      %76 = llvm.and %72, %37 : i32
+      %77 = llvm.and %76, %48 : i32
+      %78 = llvm.and %76, %36 : i32
+      %79 = llvm.shl %78, %44 : i32
+      %80 = llvm.or %77, %79 : i32
+      %81 = llvm.and %75, %37 : i32
+      %82 = llvm.and %81, %48 : i32
+      %83 = llvm.and %81, %36 : i32
+      %84 = llvm.shl %83, %44 : i32
+      %85 = llvm.or %82, %84 : i32
+      %86 = llvm.lshr %72, %46 : i32
+      %87 = llvm.and %86, %37 : i32
+      %88 = llvm.and %87, %48 : i32
+      %89 = llvm.and %87, %36 : i32
+      %90 = llvm.shl %89, %44 : i32
+      %91 = llvm.or %88, %90 : i32
+      %92 = llvm.lshr %75, %46 : i32
+      %93 = llvm.and %92, %37 : i32
+      %94 = llvm.and %93, %48 : i32
+      %95 = llvm.and %93, %36 : i32
+      %96 = llvm.shl %95, %44 : i32
+      %97 = llvm.or %94, %96 : i32
+      %98 = llvm.lshr %72, %42 : i32
+      %99 = llvm.and %98, %37 : i32
+      %100 = llvm.and %99, %48 : i32
+      %101 = llvm.and %99, %36 : i32
+      %102 = llvm.shl %101, %44 : i32
+      %103 = llvm.or %100, %102 : i32
+      %104 = llvm.lshr %75, %42 : i32
+      %105 = llvm.and %104, %37 : i32
+      %106 = llvm.and %105, %48 : i32
+      %107 = llvm.and %105, %36 : i32
+      %108 = llvm.shl %107, %44 : i32
+      %109 = llvm.or %106, %108 : i32
+      %110 = llvm.lshr %72, %39 : i32
+      %111 = llvm.and %110, %37 : i32
+      %112 = llvm.and %111, %48 : i32
+      %113 = llvm.and %111, %36 : i32
+      %114 = llvm.shl %113, %44 : i32
+      %115 = llvm.or %112, %114 : i32
+      %116 = llvm.lshr %75, %39 : i32
+      %117 = llvm.and %116, %37 : i32
+      %118 = llvm.and %117, %48 : i32
+      %119 = llvm.and %117, %36 : i32
+      %120 = llvm.shl %119, %44 : i32
+      %121 = llvm.or %118, %120 : i32
+      %122 = llvm.and %80, %48 : i32
+      %123 = llvm.and %85, %48 : i32
+      %124 = llvm.sub %122, %123 : i32
+      %125 = llvm.lshr %80, %42 : i32
+      %126 = llvm.lshr %85, %42 : i32
+      %127 = llvm.and %125, %48 : i32
+      %128 = llvm.and %126, %48 : i32
+      %129 = llvm.sub %127, %128 : i32
+      %130 = llvm.sitofp %124 : i32 to f16
+      %131 = llvm.sitofp %129 : i32 to f16
+      %132 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %133 = llvm.getelementptr inbounds|nuw %132[%68] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %134 = llvm.load %133 : !llvm.ptr -> f16
+      %135 = llvm.fmul %130, %134 : f16
+      %136 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %137 = llvm.getelementptr inbounds|nuw %136[%69] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %135, %137 : f16, !llvm.ptr
+      %138 = llvm.add %68, %51 : i64
+      %139 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %140 = llvm.getelementptr inbounds|nuw %139[%138] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %141 = llvm.load %140 : !llvm.ptr -> f16
+      %142 = llvm.fmul %131, %141 : f16
+      %143 = llvm.add %69, %51 : i64
+      %144 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %145 = llvm.getelementptr inbounds|nuw %144[%143] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %142, %145 : f16, !llvm.ptr
+      %146 = llvm.and %91, %48 : i32
+      %147 = llvm.and %97, %48 : i32
+      %148 = llvm.sub %146, %147 : i32
+      %149 = llvm.lshr %91, %42 : i32
+      %150 = llvm.lshr %97, %42 : i32
+      %151 = llvm.and %149, %48 : i32
+      %152 = llvm.and %150, %48 : i32
+      %153 = llvm.sub %151, %152 : i32
+      %154 = llvm.sitofp %148 : i32 to f16
+      %155 = llvm.sitofp %153 : i32 to f16
+      %156 = llvm.add %68, %47 : i64
+      %157 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %158 = llvm.getelementptr inbounds|nuw %157[%156] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %159 = llvm.load %158 : !llvm.ptr -> f16
+      %160 = llvm.fmul %154, %159 : f16
+      %161 = llvm.add %69, %47 : i64
+      %162 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %163 = llvm.getelementptr inbounds|nuw %162[%161] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %160, %163 : f16, !llvm.ptr
+      %164 = llvm.add %68, %45 : i64
+      %165 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %166 = llvm.getelementptr inbounds|nuw %165[%164] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %167 = llvm.load %166 : !llvm.ptr -> f16
+      %168 = llvm.fmul %155, %167 : f16
+      %169 = llvm.add %69, %45 : i64
+      %170 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %171 = llvm.getelementptr inbounds|nuw %170[%169] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %168, %171 : f16, !llvm.ptr
+      %172 = llvm.and %103, %48 : i32
+      %173 = llvm.and %109, %48 : i32
+      %174 = llvm.sub %172, %173 : i32
+      %175 = llvm.lshr %103, %42 : i32
+      %176 = llvm.lshr %109, %42 : i32
+      %177 = llvm.and %175, %48 : i32
+      %178 = llvm.and %176, %48 : i32
+      %179 = llvm.sub %177, %178 : i32
+      %180 = llvm.sitofp %174 : i32 to f16
+      %181 = llvm.sitofp %179 : i32 to f16
+      %182 = llvm.add %68, %43 : i64
+      %183 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %184 = llvm.getelementptr inbounds|nuw %183[%182] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %185 = llvm.load %184 : !llvm.ptr -> f16
+      %186 = llvm.fmul %180, %185 : f16
+      %187 = llvm.add %69, %43 : i64
+      %188 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %189 = llvm.getelementptr inbounds|nuw %188[%187] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %186, %189 : f16, !llvm.ptr
+      %190 = llvm.add %68, %41 : i64
+      %191 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %192 = llvm.getelementptr inbounds|nuw %191[%190] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %193 = llvm.load %192 : !llvm.ptr -> f16
+      %194 = llvm.fmul %181, %193 : f16
+      %195 = llvm.add %69, %41 : i64
+      %196 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %197 = llvm.getelementptr inbounds|nuw %196[%195] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %194, %197 : f16, !llvm.ptr
+      %198 = llvm.and %115, %48 : i32
+      %199 = llvm.and %121, %48 : i32
+      %200 = llvm.sub %198, %199 : i32
+      %201 = llvm.lshr %115, %42 : i32
+      %202 = llvm.lshr %121, %42 : i32
+      %203 = llvm.and %201, %48 : i32
+      %204 = llvm.and %202, %48 : i32
+      %205 = llvm.sub %203, %204 : i32
+      %206 = llvm.sitofp %200 : i32 to f16
+      %207 = llvm.sitofp %205 : i32 to f16
+      %208 = llvm.add %68, %40 : i64
+      %209 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %210 = llvm.getelementptr inbounds|nuw %209[%208] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %211 = llvm.load %210 : !llvm.ptr -> f16
+      %212 = llvm.fmul %206, %211 : f16
+      %213 = llvm.add %69, %40 : i64
+      %214 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %215 = llvm.getelementptr inbounds|nuw %214[%213] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %212, %215 : f16, !llvm.ptr
+      %216 = llvm.add %68, %38 : i64
+      %217 = llvm.extractvalue %17[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %218 = llvm.getelementptr inbounds|nuw %217[%216] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      %219 = llvm.load %218 : !llvm.ptr -> f16
+      %220 = llvm.fmul %207, %219 : f16
+      %221 = llvm.add %69, %38 : i64
+      %222 = llvm.extractvalue %8[1] : !llvm.struct<(ptr, ptr, i64, array<1 x i64>, array<1 x i64>)> 
+      %223 = llvm.getelementptr inbounds|nuw %222[%221] : (!llvm.ptr, i64) -> !llvm.ptr, f16
+      llvm.store %220, %223 : f16, !llvm.ptr
+      %224 = llvm.add %65, %64 : i64
+      llvm.br ^bb1(%224 : i64)
+    ^bb3:  // pred: ^bb1
+      llvm.return
+    }
+  }
+}
+

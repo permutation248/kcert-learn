@@ -1,0 +1,16 @@
+E0 0bd0ccf5835838f6f04f8c3910929a891544b020 source_core=<kcert-root>/temp/venv/lib/python3.12/site-packages/kcert/_bin/source_core sha256=106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114
+ADMIT packet_serial
+REPLAY packet_serial matched generation=0
+BUILD packet_serial grid=(1, 1, 1) block=(1, 1, 1) CUBIN=awq_gemv.cubin
+ADMIT packet_scalar_schedule
+ACCEPT packet_scalar_schedule 1 parallel-half-dot-fp16 822.5 ms
+ACCEPT packet_scalar_schedule 2 gpu.coalesce_workgroups 163.7 ms
+ACCEPT packet_scalar_schedule 3 loop.unroll_hint 184.8 ms
+ACCEPT packet_scalar_schedule 4 gpu.coarsen_participants 268.9 ms
+ACCEPT packet_scalar_schedule 5 loop.fuse_current_readonly_flat_members 471.3 ms
+ACCEPT packet_scalar_schedule 7 loop.tile_ordered 562.7 ms
+ACCEPT packet_scalar_schedule 8 loop.unroll_hint 647.1 ms
+ACCEPT packet_scalar_schedule 9 gpu.coalesce_workgroups 751.6 ms
+REPLAY packet_scalar_schedule matched generation=8
+BUILD packet_scalar_schedule grid=(64, 1, 1) block=(1024, 1, 1) CUBIN=awq_gemv.cubin
+E0 report learn/int4-model/evidence/a-packet/candidates/result.json

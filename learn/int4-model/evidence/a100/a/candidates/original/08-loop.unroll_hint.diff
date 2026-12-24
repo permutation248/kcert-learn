@@ -1,0 +1,11 @@
+--- learn/int4-model/evidence/a/candidates/original/07-loop.tile_ordered.mlir
++++ learn/int4-model/evidence/a/candidates/original/08-loop.unroll_hint.mlir
+@@ -286,7 +286,7 @@
+       %v276 = "arith.addf"(%v253, %v275) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
+       %v390 = "arith.addf"(%v367, %v389) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
+       "scf.yield"(%v276, %v292, %v390, %v406) : (f32, i1, f32, i1) -> ()
+-      }) : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
++      }) {loop_annotation = #llvm.loop_annotation<unroll = <count = 16 : i32>>} : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
+       "scf.yield"(%v477, %v478, %v479, %v480) : (f32, i1, f32, i1) -> ()
+       }) : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
+       %v481, %v482, %v483, %v484 = "scf.for"(%v455, %v5, %v152, %v473, %v474, %v475, %v476) ({

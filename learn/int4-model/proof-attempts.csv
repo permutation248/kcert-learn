@@ -1,0 +1,4 @@
+author_order,run_order,name,source,log,result,sha256,notes
+1,2,位片初稿,evidence/proof-attempts/01-draft.v,evidence/a100/proof-draft01/proof.log,rejected,6c66d1c991033aede534849231ef115437b530cd8459fd8bd68aa17157c8a0e6,L90: unresolved outer shift by 4 versus division by 16
+2,1,位片修订稿,AdjacentInt4.v,evidence/a100/proof-01/proof.log,passed,b2487ff2770e27e99a52fd2c979974f9fd61a666846597e680c65bea9cde88bd,Explicit outer shift rewrite; added adjacent columns layout lemma
+3,3,反量化组合证明,AdjacentDequant.v,evidence/a100/proof-dequant/proof.log,passed,f97cb842110280a46e5f61fd02c9b193dc610058ff7412708c4fca5e9a1327fe,Keep the same FP16 scale per lane after a proven packet

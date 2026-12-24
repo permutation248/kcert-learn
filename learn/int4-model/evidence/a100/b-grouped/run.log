@@ -1,0 +1,28 @@
+ACCEPT sequential-grouped-pair loop.output-group at=[21] integers=[4, 64]
+REJECT sequential-grouped-pair integer.pack_int4_decode at=[28, 81] premise_missing: unproved-premise
+REJECT sequential-grouped-pair integer.pack_int4_decode at=[28, 59] premise_missing: unproved-premise
+REJECT sequential-grouped-pair integer.pack_int4_decode at=[28, 37] premise_missing: unproved-premise
+REJECT sequential-grouped-pair integer.pack_int4_decode at=[28, 15] premise_missing: unproved-premise
+BUILD sequential-grouped-pair replay matched, half2=0; 3 modeled cases passed
+ACCEPT legacy-grouped-pair loop.output-group at=[21] integers=[4, 64]
+REJECT legacy-grouped-pair integer.pack_int4_decode at=[28, 81] premise_missing: unproved-premise
+REJECT legacy-grouped-pair integer.pack_int4_decode at=[28, 59] premise_missing: unproved-premise
+REJECT legacy-grouped-pair integer.pack_int4_decode at=[28, 37] premise_missing: unproved-premise
+REJECT legacy-grouped-pair integer.pack_int4_decode at=[28, 15] premise_missing: unproved-premise
+BUILD legacy-grouped-pair replay matched, half2=0; 3 modeled cases passed
+GPU NVIDIA A100-PCIE-40GB visible=7
+PASS GPU sequential-grouped-pair rows=0 all 2048 slots + guards
+PASS GPU sequential-grouped-pair rows=1 all 2048 slots + guards
+PASS GPU sequential-grouped-pair rows=127 all 2048 slots + guards
+PASS GPU sequential-grouped-pair rows=128 all 2048 slots + guards
+PASS GPU sequential-grouped-pair rows=129 all 2048 slots + guards
+PASS GPU sequential-grouped-pair rows=255 all 2048 slots + guards
+PASS GPU sequential-grouped-pair rows=256 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=0 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=1 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=127 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=128 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=129 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=255 all 2048 slots + guards
+PASS GPU legacy-grouped-pair rows=256 all 2048 slots + guards
+PASS B sequential-grouped-pair, legacy-grouped-pair dequantization with exact output policy

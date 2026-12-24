@@ -1,0 +1,13 @@
+The Rocq Prover, version 9.1.1
+compiled with OCaml 4.14.1
+File "learn/int4-model/evidence/proof-draft01/AdjacentInt4.v", line 90, characters 2-13:
+Error: In environment
+word, pair : Z
+Pair : 0 <= pair < 4
+Unable to unify
+ "(word / 2 ^ (8 * pair)) mod 16 +
+  Z.shiftr (word / 2 ^ (8 * pair)) 4 mod 16 * 65536"
+with
+ "(word / 2 ^ (8 * pair)) mod 16 +
+  (word / 2 ^ (8 * pair) / 16) mod 16 * 65536".
+

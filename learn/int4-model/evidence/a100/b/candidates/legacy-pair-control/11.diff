@@ -1,0 +1,26 @@
+--- 11-before.mlir
++++ 11-after.mlir
+@@ -26,7 +26,14 @@
+       %v23 = "arith.constant"() <{value = 12 : i32}> : () -> (i32)
+       %v24 = "arith.constant"() <{value = 7 : index}> : () -> (index)
+       %v25 = "arith.constant"() <{value = 28 : i32}> : () -> (i32)
+-      "scf.for"(%v5, %v4, %v6) ({
++      %v112 = "gpu.block_id"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v113 = "gpu.thread_id"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v114 = "gpu.block_dim"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v115 = "gpu.grid_dim"() <{dimension = #gpu<dim x>}> : () -> (index)
++      %v116 = "arith.muli"(%v112, %v114) : (index, index) -> (index)
++      %v117 = "arith.addi"(%v116, %v113) : (index, index) -> (index)
++      %v118 = "arith.muli"(%v115, %v114) : (index, index) -> (index)
++      "scf.for"(%v117, %v4, %v118) ({
+       ^bb0(%v26: index):
+       %v27 = "arith.divui"(%v26, %v8) : (index, index) -> (index)
+       %v28 = "arith.muli"(%v27, %v7) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
+@@ -124,6 +131,6 @@
+       "scf.yield"() : () -> ()
+       }) : (index, index, index) -> ()
+       "gpu.return"() : () -> ()
+-    }) {sym_name = "awq_dequantize", workgroup_attributions = 0 : i64, gpu.kernel} : () -> ()
++    }) {sym_name = "awq_dequantize", workgroup_attributions = 0 : i64, known_grid_size = array<i32: 4, 1, 1>, known_block_size = array<i32: 64, 1, 1>, gpu.kernel} : () -> ()
+   }) : () -> ()
+ }) {gpu.container_module} : () -> ()

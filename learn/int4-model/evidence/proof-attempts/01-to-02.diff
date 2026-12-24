@@ -1,0 +1,82 @@
+--- 01-draft.v
++++ 02-explicit-rewrites.v
+@@ -86,7 +86,7 @@
+   rewrite low_of_byte, high_of_byte.
+   unfold int4_nibble.
+   rewrite <- (Z.shiftr_shiftr word (8 * pair) 4) by lia.
+-  rewrite Z.shiftr_div_pow2 by lia.
++  rewrite (Z.shiftr_div_pow2 (Z.shiftr word (8 * pair)) 4) by lia.
+   reflexivity.
+ Qed.
+ 
+@@ -100,18 +100,16 @@
+   pose proof (Z.mod_pos_bound (Z.shiftr word (8 * pair)) 16 ltac:(lia)) as Low.
+   pose proof (Z.mod_pos_bound (Z.shiftr word (8 * pair + 4)) 16 ltac:(lia)) as High.
+   unfold int4_nibble in *.
+-  rewrite Z.shiftr_0_r, Z.shiftr_div_pow2 by lia.
+-  change (((Z.shiftr word (8 * pair) mod 16 +
+-             Z.shiftr word (8 * pair + 4) mod 16 * 65536) mod 16 =
+-             Z.shiftr word (8 * pair) mod 16) /\
+-          ((Z.shiftr word (8 * pair) mod 16 +
+-             Z.shiftr word (8 * pair + 4) mod 16 * 65536) / 65536 mod 16 =
+-             Z.shiftr word (8 * pair + 4) mod 16)).
+   split.
+-  - replace (Z.shiftr word (8 * pair + 4) mod 16 * 65536) with
++  - rewrite Z.shiftr_0_r.
++    replace (Z.shiftr word (8 * pair + 4) mod 16 * 65536) with
+       ((Z.shiftr word (8 * pair + 4) mod 16 * 4096) * 16) by ring.
+     rewrite Z.mod_add by lia. apply Z.mod_small. exact Low.
+-  - rewrite Z.div_add by lia.
++  - rewrite (Z.shiftr_div_pow2 _ 16) by lia.
++    change ((Z.shiftr word (8 * pair) mod 16 +
++             Z.shiftr word (8 * pair + 4) mod 16 * 65536) / 65536 mod 16 =
++             Z.shiftr word (8 * pair + 4) mod 16).
++    rewrite Z.div_add by lia.
+     rewrite (Z.div_small (Z.shiftr word (8 * pair) mod 16) 65536) by lia.
+     rewrite Z.add_0_l. apply Z.mod_small. exact High.
+ Qed.
+@@ -143,7 +141,8 @@
+                    (int4_source_signed_half iw word zero (8 * pair + 4))).
+ Proof.
+   intro Pair.
+-  rewrite int4_native_pair_matches_source_conversions.
++  rewrite (int4_native_pair_matches_source_conversions iw
++    (adjacent_packet word pair) (adjacent_packet zero pair) 0).
+   change (Some (half2_pack
+     (int4_source_signed_half iw (adjacent_packet word pair) (adjacent_packet zero pair) 0)
+     (int4_source_signed_half iw (adjacent_packet word pair) (adjacent_packet zero pair) 16)) =
+@@ -156,6 +155,28 @@
+   reflexivity.
+ Qed.
+ 
++(** Pair number within an output row. Both columns select the same i32
++    word for any base address (weight or zero point). *)
++Theorem adjacent_pair_layout (base pair : Z) :
++  base + (2 * pair) / 8 = base + pair / 4 /\
++  base + (2 * pair + 1) / 8 = base + pair / 4 /\
++  4 * ((2 * pair) mod 8) = 8 * (pair mod 4) /\
++  4 * ((2 * pair + 1) mod 8) = 8 * (pair mod 4) + 4.
++Proof.
++  pose proof (Z.div_mod pair 4 ltac:(lia)).
++  pose proof (Z.mod_pos_bound pair 4 ltac:(lia)).
++  assert (Even : (2 * pair) mod 8 = 2 * (pair mod 4))
++    by (symmetry; apply Z.mod_unique with (q := pair / 4); lia).
++  assert (Odd : (2 * pair + 1) mod 8 = 2 * (pair mod 4) + 1)
++    by (symmetry; apply Z.mod_unique with (q := pair / 4); lia).
++  pose proof (Z.div_mod (2 * pair) 8 ltac:(lia)) as EvenDiv.
++  pose proof (Z.div_mod (2 * pair + 1) 8 ltac:(lia)) as OddDiv.
++  rewrite Even in EvenDiv.
++  rewrite Odd in OddDiv.
++  rewrite Even, Odd.
++  repeat split; lia.
++Qed.
++
+ Definition int4_pair_at (word zero offset gap : Z) : Z * Z :=
+   (int4_nibble word offset - int4_nibble zero offset,
+    int4_nibble word (offset + gap) - int4_nibble zero (offset + gap)).
+@@ -171,4 +192,5 @@
+ Print Assumptions adjacent_packet_w32.
+ Print Assumptions int4_native_pair_matches_source_conversions.
+ Print Assumptions adjacent_native_pair_exact.
++Print Assumptions adjacent_pair_layout.
+ Print Assumptions wrong_gap_counterexample.

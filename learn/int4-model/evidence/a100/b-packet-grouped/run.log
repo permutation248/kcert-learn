@@ -1,0 +1,15 @@
+ACCEPT packet-grouped-pair loop.output-group at=[21] integers=[4, 64]
+REJECT packet-grouped-pair integer.pack_int4_decode at=[28, 132] premise_missing: unproved-premise
+REJECT packet-grouped-pair integer.pack_int4_decode at=[28, 110] premise_missing: unproved-premise
+REJECT packet-grouped-pair integer.pack_int4_decode at=[28, 88] premise_missing: unproved-premise
+REJECT packet-grouped-pair integer.pack_int4_decode at=[28, 66] premise_missing: unproved-premise
+BUILD packet-grouped-pair replay matched, half2=0; 3 modeled cases passed
+GPU NVIDIA A100-PCIE-40GB visible=7
+PASS GPU packet-grouped-pair rows=0 all 2048 slots + guards
+PASS GPU packet-grouped-pair rows=1 all 2048 slots + guards
+PASS GPU packet-grouped-pair rows=127 all 2048 slots + guards
+PASS GPU packet-grouped-pair rows=128 all 2048 slots + guards
+PASS GPU packet-grouped-pair rows=129 all 2048 slots + guards
+PASS GPU packet-grouped-pair rows=255 all 2048 slots + guards
+PASS GPU packet-grouped-pair rows=256 all 2048 slots + guards
+PASS B packet-grouped-pair dequantization with exact output policy

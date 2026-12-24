@@ -1,0 +1,11 @@
+ACCEPT proof-packet loop.output-group at=[21] integers=[4, 64]
+BUILD proof-packet replay matched, half2=0; 3 modeled cases passed
+GPU NVIDIA A100-PCIE-40GB visible=7
+PASS GPU proof-packet rows=0 all 2048 slots + guards
+PASS GPU proof-packet rows=1 all 2048 slots + guards
+PASS GPU proof-packet rows=127 all 2048 slots + guards
+PASS GPU proof-packet rows=128 all 2048 slots + guards
+PASS GPU proof-packet rows=129 all 2048 slots + guards
+PASS GPU proof-packet rows=255 all 2048 slots + guards
+PASS GPU proof-packet rows=256 all 2048 slots + guards
+PASS B proof-packet dequantization with exact output policy

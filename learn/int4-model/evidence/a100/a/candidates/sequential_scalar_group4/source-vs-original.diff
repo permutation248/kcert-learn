@@ -1,0 +1,22 @@
+--- <experiment-root>/bench/quant/awq_gemv/kcert/a100/full_4096x4096/source.mlir
++++ learn/int4-model/evidence/a/candidates/sequential_scalar_group4/source.mlir
+@@ -10,7 +10,7 @@
+     %two = arith.constant 2 : index
+     %four = arith.constant 4 : index
+     %eight = arith.constant 8 : index
+-    %sixteen = arith.constant 16 : index
++    %pair_stride = arith.constant 8 : index
+     %columns = arith.constant 4096 : index
+     %matrix_columns = arith.constant 4096 : index
+     %packed_columns = arith.constant 512 : index
+@@ -26,8 +26,8 @@
+         %lane = arith.remui %column, %eight : index
+         %parity = arith.remui %lane, %two : index
+         %half_lane = arith.divui %lane, %two : index
+-        %high_shift = arith.muli %parity, %sixteen : index
+-        %low_shift = arith.muli %half_lane, %four : index
++        %high_shift = arith.muli %parity, %four : index
++        %low_shift = arith.muli %half_lane, %pair_stride : index
+         %shift_index = arith.addi %high_shift, %low_shift : index
+         %shift = arith.index_castui %shift_index : index to i32
+         %sum = scf.for %row = %zero to %rows step %one iter_args(%acc = %initial) -> (f32) {

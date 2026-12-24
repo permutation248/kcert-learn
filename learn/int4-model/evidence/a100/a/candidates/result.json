@@ -1,0 +1,1368 @@
+{
+  "repository_commit": "0bd0ccf5835838f6f04f8c3910929a891544b020",
+  "repository_provenance": "<experiment-root>/evidence/baseline.txt",
+  "initial_git_status": [],
+  "source_core": "<kcert-root>/temp/venv/lib/python3.12/site-packages/kcert/_bin/source_core",
+  "source_core_sha256": "106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114",
+  "target": "a100@v0",
+  "allowed_policies": [
+    "exact",
+    "fp16-rounded-dot/v1"
+  ],
+  "search_method": "Fixed Codex-authored schedule proposals; execute each once; stop at first refusal",
+  "native_timing": "Not measured by this probe",
+  "candidates": {
+    "original": {
+      "iteration": 1,
+      "hypothesis": "Control: the repository's original layout should accept the published schedule.",
+      "source_sha256": "8676784a0acfd7befd494f9996b11a661653405ea845608861942ec56a99914a",
+      "proposal": [
+        {
+          "step": 1,
+          "name": "parallel-half-dot-fp16",
+          "at": [
+            13,
+            2,
+            8
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 2,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 3,
+          "name": "loop.unroll_hint",
+          "at": [
+            51,
+            0,
+            0
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 4,
+          "name": "gpu.coarsen_participants",
+          "at": [],
+          "integers": [
+            2
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 5,
+          "name": "loop.fuse_current_readonly_flat_members",
+          "at": [],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 6,
+          "name": "integer.pack_int4_decode",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            31
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 7,
+          "name": "loop.tile_ordered",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "integers": [
+            16,
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 8,
+          "name": "loop.unroll_hint",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "integers": [
+            16
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 9,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        }
+      ],
+      "admission": {
+        "status": "accepted"
+      },
+      "steps": [
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 1,
+          "pass_name": "parallel-half-dot-fp16",
+          "version": 1,
+          "site": [
+            13,
+            2,
+            8
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/00-admitted.mlir",
+          "check_ms": 835.8188099227846,
+          "accepted": true,
+          "ir_after": "original/01-parallel-half-dot-fp16.mlir",
+          "ir_diff": "original/01-parallel-half-dot-fp16.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 2,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              8
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/01-parallel-half-dot-fp16.mlir",
+          "check_ms": 124.79379586875439,
+          "accepted": true,
+          "ir_after": "original/02-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "original/02-gpu.coalesce_workgroups.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 3,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            51,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/02-gpu.coalesce_workgroups.mlir",
+          "check_ms": 153.6063957028091,
+          "accepted": true,
+          "ir_after": "original/03-loop.unroll_hint.mlir",
+          "ir_diff": "original/03-loop.unroll_hint.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 4,
+          "pass_name": "gpu.coarsen_participants",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              2
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/03-loop.unroll_hint.mlir",
+          "check_ms": 260.6708430685103,
+          "accepted": true,
+          "ir_after": "original/04-gpu.coarsen_participants.mlir",
+          "ir_diff": "original/04-gpu.coarsen_participants.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 5,
+          "pass_name": "loop.fuse_current_readonly_flat_members",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/04-gpu.coarsen_participants.mlir",
+          "check_ms": 528.7540811114013,
+          "accepted": true,
+          "ir_after": "original/05-loop.fuse_current_readonly_flat_members.mlir",
+          "ir_diff": "original/05-loop.fuse_current_readonly_flat_members.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 6,
+          "pass_name": "integer.pack_int4_decode",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            31
+          ],
+          "parameters": {
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/05-loop.fuse_current_readonly_flat_members.mlir",
+          "check_ms": 788.1638687103987,
+          "accepted": true,
+          "ir_after": "original/06-integer.pack_int4_decode.mlir",
+          "ir_diff": "original/06-integer.pack_int4_decode.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 7,
+          "pass_name": "loop.tile_ordered",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              16,
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/06-integer.pack_int4_decode.mlir",
+          "check_ms": 1013.2394060492516,
+          "accepted": true,
+          "ir_after": "original/07-loop.tile_ordered.mlir",
+          "ir_diff": "original/07-loop.tile_ordered.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 8,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              16
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/07-loop.tile_ordered.mlir",
+          "check_ms": 1068.1399600580335,
+          "accepted": true,
+          "ir_after": "original/08-loop.unroll_hint.mlir",
+          "ir_diff": "original/08-loop.unroll_hint.diff",
+          "recipe": "original/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "original",
+          "step": 9,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              8
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "original/08-loop.unroll_hint.mlir",
+          "check_ms": 4666.011246852577,
+          "accepted": true,
+          "ir_after": "original/09-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "original/09-gpu.coalesce_workgroups.diff",
+          "recipe": "original/recipe.json"
+        }
+      ],
+      "first_rejection": null,
+      "replay": {
+        "status": "matched",
+        "candidate": "bf7770262da89c3321b2746dad9b07063bb0cc41f2cd33bd952f4c4a79a3d49e",
+        "emission_sha256": "49d57b2efa82096634a2f380f5424a2633262284a7385b0e887521742ee560f4"
+      },
+      "build": {
+        "status": "compiled",
+        "cubin": "original/build/cubins/awq_gemv.cubin",
+        "cubin_sha256": "32178ed1d9ff5f8ed43716e4b1d6f40a1c5fcdc951a2ff35f78aa729e2ffe1cb",
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          1024,
+          1,
+          1
+        ],
+        "manifest": "original/build/manifest.json"
+      },
+      "accepted_generation": 9,
+      "final_ir": "original/09-gpu.coalesce_workgroups.mlir"
+    },
+    "sequential_serial": {
+      "iteration": 2,
+      "hypothesis": "Isolate source admission for the new, sequential scalar layout.",
+      "source_sha256": "7f0ccec32ec86ea6d021fa41c1fb64f5eb59c47c1d5528d28bd25e42d03a5a81",
+      "proposal": [],
+      "admission": {
+        "status": "accepted"
+      },
+      "steps": [],
+      "first_rejection": null,
+      "replay": {
+        "status": "matched",
+        "candidate": "eb3cf322873fb9baf4d5594fcd2a2d5ac4d23f300b7204e3edf622339159a460",
+        "emission_sha256": "7ec33a6a4e7b53a8d3c0faf96df1bd8aa9e01d37ba6b24d2c4552f4cd5bdb8dc"
+      },
+      "build": {
+        "status": "compiled",
+        "cubin": "sequential_serial/build/cubins/awq_gemv.cubin",
+        "cubin_sha256": "0cd05c04f889ff52c9f8f3f274cd81316a72128df3410abbe77c3b111e8a3ae0",
+        "grid": [
+          1,
+          1,
+          1
+        ],
+        "block": [
+          1,
+          1,
+          1
+        ],
+        "manifest": "sequential_serial/build/manifest.json"
+      },
+      "accepted_generation": 0,
+      "final_ir": "sequential_serial/00-admitted.mlir"
+    },
+    "sequential_old_pack": {
+      "iteration": 3,
+      "hypothesis": "Apply the unchanged existing schedule to locate the first layout-dependent rejection.",
+      "source_sha256": "7f0ccec32ec86ea6d021fa41c1fb64f5eb59c47c1d5528d28bd25e42d03a5a81",
+      "proposal": [
+        {
+          "step": 1,
+          "name": "parallel-half-dot-fp16",
+          "at": [
+            13,
+            2,
+            8
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 2,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 3,
+          "name": "loop.unroll_hint",
+          "at": [
+            51,
+            0,
+            0
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 4,
+          "name": "gpu.coarsen_participants",
+          "at": [],
+          "integers": [
+            2
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 5,
+          "name": "loop.fuse_current_readonly_flat_members",
+          "at": [],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 6,
+          "name": "integer.pack_int4_decode",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            31
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 7,
+          "name": "loop.tile_ordered",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "integers": [
+            16,
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 8,
+          "name": "loop.unroll_hint",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "integers": [
+            16
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 9,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        }
+      ],
+      "admission": {
+        "status": "accepted"
+      },
+      "steps": [
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_old_pack",
+          "step": 1,
+          "pass_name": "parallel-half-dot-fp16",
+          "version": 1,
+          "site": [
+            13,
+            2,
+            8
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_old_pack/00-admitted.mlir",
+          "check_ms": 800.2014341764152,
+          "accepted": true,
+          "ir_after": "sequential_old_pack/01-parallel-half-dot-fp16.mlir",
+          "ir_diff": "sequential_old_pack/01-parallel-half-dot-fp16.diff",
+          "recipe": "sequential_old_pack/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_old_pack",
+          "step": 2,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              8
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_old_pack/01-parallel-half-dot-fp16.mlir",
+          "check_ms": 114.94868900626898,
+          "accepted": true,
+          "ir_after": "sequential_old_pack/02-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "sequential_old_pack/02-gpu.coalesce_workgroups.diff",
+          "recipe": "sequential_old_pack/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_old_pack",
+          "step": 3,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            51,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_old_pack/02-gpu.coalesce_workgroups.mlir",
+          "check_ms": 148.9337352104485,
+          "accepted": true,
+          "ir_after": "sequential_old_pack/03-loop.unroll_hint.mlir",
+          "ir_diff": "sequential_old_pack/03-loop.unroll_hint.diff",
+          "recipe": "sequential_old_pack/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_old_pack",
+          "step": 4,
+          "pass_name": "gpu.coarsen_participants",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              2
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_old_pack/03-loop.unroll_hint.mlir",
+          "check_ms": 233.5391822271049,
+          "accepted": true,
+          "ir_after": "sequential_old_pack/04-gpu.coarsen_participants.mlir",
+          "ir_diff": "sequential_old_pack/04-gpu.coarsen_participants.diff",
+          "recipe": "sequential_old_pack/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_old_pack",
+          "step": 5,
+          "pass_name": "loop.fuse_current_readonly_flat_members",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_old_pack/04-gpu.coarsen_participants.mlir",
+          "check_ms": 393.1075087748468,
+          "accepted": true,
+          "ir_after": "sequential_old_pack/05-loop.fuse_current_readonly_flat_members.mlir",
+          "ir_diff": "sequential_old_pack/05-loop.fuse_current_readonly_flat_members.diff",
+          "recipe": "sequential_old_pack/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_old_pack",
+          "step": 6,
+          "pass_name": "integer.pack_int4_decode",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            31
+          ],
+          "parameters": {
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_old_pack/05-loop.fuse_current_readonly_flat_members.mlir",
+          "accepted": false,
+          "code": "premise_missing",
+          "reason": "unproved-premise",
+          "diagnostic": {
+            "code": "premise_missing",
+            "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+            "stage": "awq_gemv",
+            "family": "integer.pack_int4_decode",
+            "site": [
+              1,
+              0,
+              9,
+              0,
+              0,
+              31
+            ],
+            "reason": "unproved-premise"
+          },
+          "check_ms": 156.31651738658547,
+          "unchanged_on_rejection": true,
+          "recipe": "sequential_old_pack/recipe.json"
+        }
+      ],
+      "first_rejection": {
+        "stage": "E0",
+        "operator": "awq_gemv",
+        "candidate": "sequential_old_pack",
+        "step": 6,
+        "pass_name": "integer.pack_int4_decode",
+        "version": 1,
+        "site": [
+          1,
+          0,
+          9,
+          0,
+          0,
+          31
+        ],
+        "parameters": {
+          "policy": "fp16-rounded-dot/v1"
+        },
+        "ir_before": "sequential_old_pack/05-loop.fuse_current_readonly_flat_members.mlir",
+        "accepted": false,
+        "code": "premise_missing",
+        "reason": "unproved-premise",
+        "diagnostic": {
+          "code": "premise_missing",
+          "detail": "Pass 'integer.pack_int4_decode' refused: unproved-premise",
+          "stage": "awq_gemv",
+          "family": "integer.pack_int4_decode",
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            31
+          ],
+          "reason": "unproved-premise"
+        },
+        "check_ms": 156.31651738658547,
+        "unchanged_on_rejection": true,
+        "recipe": "sequential_old_pack/recipe.json"
+      },
+      "replay": {
+        "status": "matched",
+        "candidate": "c20f1221c22311565cf2cd554a79797d5a3358fa524079c24163fc4f6bef179b",
+        "emission_sha256": "3891f8ce1e9a6f4f0f5c1fccda54572cc88805f24df18b2093d7435ff782009c"
+      },
+      "build": {
+        "status": "compiled",
+        "cubin": "sequential_old_pack/build/cubins/awq_gemv.cubin",
+        "cubin_sha256": "799b9de9fe69281b4440161ba26e2fa639bc5affe325bf0382800db8714f12e3",
+        "grid": [
+          512,
+          1,
+          1
+        ],
+        "block": [
+          128,
+          1,
+          1
+        ],
+        "manifest": "sequential_old_pack/build/manifest.json"
+      },
+      "accepted_generation": 5,
+      "final_ir": "sequential_old_pack/05-loop.fuse_current_readonly_flat_members.mlir"
+    },
+    "sequential_scalar": {
+      "iteration": 4,
+      "hypothesis": "Keep scalar decoding and test whether the remaining original pass sites still apply.",
+      "source_sha256": "7f0ccec32ec86ea6d021fa41c1fb64f5eb59c47c1d5528d28bd25e42d03a5a81",
+      "proposal": [
+        {
+          "step": 1,
+          "name": "parallel-half-dot-fp16",
+          "at": [
+            13,
+            2,
+            8
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 2,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 3,
+          "name": "loop.unroll_hint",
+          "at": [
+            51,
+            0,
+            0
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 4,
+          "name": "gpu.coarsen_participants",
+          "at": [],
+          "integers": [
+            2
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 5,
+          "name": "loop.fuse_current_readonly_flat_members",
+          "at": [],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 7,
+          "name": "loop.tile_ordered",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "integers": [
+            16,
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 8,
+          "name": "loop.unroll_hint",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "integers": [
+            16
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 9,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        }
+      ],
+      "admission": {
+        "status": "accepted"
+      },
+      "steps": [
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 1,
+          "pass_name": "parallel-half-dot-fp16",
+          "version": 1,
+          "site": [
+            13,
+            2,
+            8
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/00-admitted.mlir",
+          "check_ms": 17.0563580468297,
+          "accepted": true,
+          "ir_after": "sequential_scalar/01-parallel-half-dot-fp16.mlir",
+          "ir_diff": "sequential_scalar/01-parallel-half-dot-fp16.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 2,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              8
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/01-parallel-half-dot-fp16.mlir",
+          "check_ms": 30.631267931312323,
+          "accepted": true,
+          "ir_after": "sequential_scalar/02-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "sequential_scalar/02-gpu.coalesce_workgroups.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 3,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            51,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/02-gpu.coalesce_workgroups.mlir",
+          "check_ms": 42.08551673218608,
+          "accepted": true,
+          "ir_after": "sequential_scalar/03-loop.unroll_hint.mlir",
+          "ir_diff": "sequential_scalar/03-loop.unroll_hint.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 4,
+          "pass_name": "gpu.coarsen_participants",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              2
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/03-loop.unroll_hint.mlir",
+          "check_ms": 73.23612505570054,
+          "accepted": true,
+          "ir_after": "sequential_scalar/04-gpu.coarsen_participants.mlir",
+          "ir_diff": "sequential_scalar/04-gpu.coarsen_participants.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 5,
+          "pass_name": "loop.fuse_current_readonly_flat_members",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/04-gpu.coarsen_participants.mlir",
+          "check_ms": 82.67643116414547,
+          "accepted": true,
+          "ir_after": "sequential_scalar/05-loop.fuse_current_readonly_flat_members.mlir",
+          "ir_diff": "sequential_scalar/05-loop.fuse_current_readonly_flat_members.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 7,
+          "pass_name": "loop.tile_ordered",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              16,
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/05-loop.fuse_current_readonly_flat_members.mlir",
+          "check_ms": 493.1341903284192,
+          "accepted": true,
+          "ir_after": "sequential_scalar/07-loop.tile_ordered.mlir",
+          "ir_diff": "sequential_scalar/07-loop.tile_ordered.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 8,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              16
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/07-loop.tile_ordered.mlir",
+          "check_ms": 597.6636782288551,
+          "accepted": true,
+          "ir_after": "sequential_scalar/08-loop.unroll_hint.mlir",
+          "ir_diff": "sequential_scalar/08-loop.unroll_hint.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar",
+          "step": 9,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              8
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar/08-loop.unroll_hint.mlir",
+          "check_ms": 676.5010729432106,
+          "accepted": true,
+          "ir_after": "sequential_scalar/09-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "sequential_scalar/09-gpu.coalesce_workgroups.diff",
+          "recipe": "sequential_scalar/recipe.json"
+        }
+      ],
+      "first_rejection": null,
+      "replay": {
+        "status": "matched",
+        "candidate": "b09505fa5c35ed20cb658136f5b0553657858d3ef113e70703a67d65582d58bc",
+        "emission_sha256": "a573d778293070dd5617adea911fc886c9c967e578ae6160a430825217a98278"
+      },
+      "build": {
+        "status": "compiled",
+        "cubin": "sequential_scalar/build/cubins/awq_gemv.cubin",
+        "cubin_sha256": "369cc1fb471520f03dba741cd77440a55a591343123011a8b66a26b977a2f046",
+        "grid": [
+          64,
+          1,
+          1
+        ],
+        "block": [
+          1024,
+          1,
+          1
+        ],
+        "manifest": "sequential_scalar/build/manifest.json"
+      },
+      "accepted_generation": 8,
+      "final_ir": "sequential_scalar/09-gpu.coalesce_workgroups.mlir"
+    },
+    "sequential_scalar_group4": {
+      "iteration": 5,
+      "hypothesis": "Keep scalar decoding and try the smaller final workgroup coalescing factor.",
+      "source_sha256": "7f0ccec32ec86ea6d021fa41c1fb64f5eb59c47c1d5528d28bd25e42d03a5a81",
+      "proposal": [
+        {
+          "step": 1,
+          "name": "parallel-half-dot-fp16",
+          "at": [
+            13,
+            2,
+            8
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 2,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            8
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 3,
+          "name": "loop.unroll_hint",
+          "at": [
+            51,
+            0,
+            0
+          ],
+          "integers": [
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 4,
+          "name": "gpu.coarsen_participants",
+          "at": [],
+          "integers": [
+            2
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 5,
+          "name": "loop.fuse_current_readonly_flat_members",
+          "at": [],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 7,
+          "name": "loop.tile_ordered",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "integers": [
+            16,
+            32
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 8,
+          "name": "loop.unroll_hint",
+          "at": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "integers": [
+            16
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        },
+        {
+          "step": 9,
+          "name": "gpu.coalesce_workgroups",
+          "at": [],
+          "integers": [
+            4
+          ],
+          "policy": "fp16-rounded-dot/v1"
+        }
+      ],
+      "admission": {
+        "status": "accepted"
+      },
+      "steps": [
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 1,
+          "pass_name": "parallel-half-dot-fp16",
+          "version": 1,
+          "site": [
+            13,
+            2,
+            8
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/00-admitted.mlir",
+          "check_ms": 15.889171045273542,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/01-parallel-half-dot-fp16.mlir",
+          "ir_diff": "sequential_scalar_group4/01-parallel-half-dot-fp16.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 2,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              8
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/01-parallel-half-dot-fp16.mlir",
+          "check_ms": 28.03289284929633,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/02-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "sequential_scalar_group4/02-gpu.coalesce_workgroups.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 3,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            51,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/02-gpu.coalesce_workgroups.mlir",
+          "check_ms": 33.84424606338143,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/03-loop.unroll_hint.mlir",
+          "ir_diff": "sequential_scalar_group4/03-loop.unroll_hint.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 4,
+          "pass_name": "gpu.coarsen_participants",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              2
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/03-loop.unroll_hint.mlir",
+          "check_ms": 54.96424902230501,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/04-gpu.coarsen_participants.mlir",
+          "ir_diff": "sequential_scalar_group4/04-gpu.coarsen_participants.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 5,
+          "pass_name": "loop.fuse_current_readonly_flat_members",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/04-gpu.coarsen_participants.mlir",
+          "check_ms": 80.54319815710187,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.mlir",
+          "ir_diff": "sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 7,
+          "pass_name": "loop.tile_ordered",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              16,
+              32
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.mlir",
+          "check_ms": 116.80562933906913,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/07-loop.tile_ordered.mlir",
+          "ir_diff": "sequential_scalar_group4/07-loop.tile_ordered.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 8,
+          "pass_name": "loop.unroll_hint",
+          "version": 1,
+          "site": [
+            1,
+            0,
+            9,
+            0,
+            0,
+            7,
+            0
+          ],
+          "parameters": {
+            "integers": [
+              16
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/07-loop.tile_ordered.mlir",
+          "check_ms": 161.69569175690413,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/08-loop.unroll_hint.mlir",
+          "ir_diff": "sequential_scalar_group4/08-loop.unroll_hint.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        },
+        {
+          "stage": "E0",
+          "operator": "awq_gemv",
+          "candidate": "sequential_scalar_group4",
+          "step": 9,
+          "pass_name": "gpu.coalesce_workgroups",
+          "version": 1,
+          "site": [],
+          "parameters": {
+            "integers": [
+              4
+            ],
+            "policy": "fp16-rounded-dot/v1"
+          },
+          "ir_before": "sequential_scalar_group4/08-loop.unroll_hint.mlir",
+          "check_ms": 3003.2663783058524,
+          "accepted": true,
+          "ir_after": "sequential_scalar_group4/09-gpu.coalesce_workgroups.mlir",
+          "ir_diff": "sequential_scalar_group4/09-gpu.coalesce_workgroups.diff",
+          "recipe": "sequential_scalar_group4/recipe.json"
+        }
+      ],
+      "first_rejection": null,
+      "replay": {
+        "status": "matched",
+        "candidate": "65d9e20da3b865f4c7d9d0f4ce92b777e12e82e518150097fe24dd3a7f4a828a",
+        "emission_sha256": "4d7cb727b42741e89d502ce181e00d9c08bc89e47a7369585880a1a474d05325"
+      },
+      "build": {
+        "status": "compiled",
+        "cubin": "sequential_scalar_group4/build/cubins/awq_gemv.cubin",
+        "cubin_sha256": "defe946d738e1f9552875725757843887e10f649a8b8eefc8a96abc899dba0fe",
+        "grid": [
+          128,
+          1,
+          1
+        ],
+        "block": [
+          512,
+          1,
+          1
+        ],
+        "manifest": "sequential_scalar_group4/build/manifest.json"
+      },
+      "accepted_generation": 8,
+      "final_ir": "sequential_scalar_group4/09-gpu.coalesce_workgroups.mlir"
+    }
+  }
+}

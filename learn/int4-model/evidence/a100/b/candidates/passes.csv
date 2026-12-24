@@ -1,0 +1,12 @@
+candidate,pass_name,version,site,parameters,accepted,code,reason,check_ms,ir_before,ir_after,diff,recipe
+sequential-scalar,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,155.7,sequential-scalar/01-before.mlir,sequential-scalar/01-after.mlir,sequential-scalar/01.diff,sequential-scalar/01-recipe.json
+sequential-pair-probe,integer.pack_int4_decode,1,"[21, 81]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,54.466,sequential-pair-probe/02-before.mlir,,,
+sequential-pair-probe,integer.pack_int4_decode,1,"[21, 59]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,27.915,sequential-pair-probe/03-before.mlir,,,
+sequential-pair-probe,integer.pack_int4_decode,1,"[21, 37]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,32.58,sequential-pair-probe/04-before.mlir,,,
+sequential-pair-probe,integer.pack_int4_decode,1,"[21, 15]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,28.173,sequential-pair-probe/05-before.mlir,,,
+sequential-pair-probe,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,51.467,sequential-pair-probe/06-before.mlir,sequential-pair-probe/06-after.mlir,sequential-pair-probe/06.diff,sequential-pair-probe/06-recipe.json
+legacy-pair-control,integer.pack_int4_decode,1,"[21, 81]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,30.055,legacy-pair-control/07-before.mlir,,,
+legacy-pair-control,integer.pack_int4_decode,1,"[21, 59]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,31.687,legacy-pair-control/08-before.mlir,,,
+legacy-pair-control,integer.pack_int4_decode,1,"[21, 37]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,33.85,legacy-pair-control/09-before.mlir,,,
+legacy-pair-control,integer.pack_int4_decode,1,"[21, 15]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,31.115,legacy-pair-control/10-before.mlir,,,
+legacy-pair-control,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,167.105,legacy-pair-control/11-before.mlir,legacy-pair-control/11-after.mlir,legacy-pair-control/11.diff,legacy-pair-control/11-recipe.json

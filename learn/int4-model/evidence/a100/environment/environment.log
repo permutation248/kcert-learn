@@ -1,0 +1,26 @@
+UTC  2026-12-24T05:11:03Z
+0bd0ccf5835838f6f04f8c3910929a891544b020
+Python 3.12.3
+KCert package 0.1.0
+NumPy 1.26.4
+Ubuntu LLVM version 22.1.8
+  Optimized build.
+ptxas: NVIDIA (R) Ptx optimizing assembler
+Copyright (c) 2005-2023 NVIDIA Corporation
+Built on Wed_Nov_22_10:13:51_PST_2023
+Cuda compilation tools, release 12.3, V12.3.107
+Build cuda_12.3.r12.3/compiler.33567101_0
+106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114  <kcert-root>/temp/venv/lib/python3.12/site-packages/kcert/_bin/source_core
+9c6e35ed9121b0c1941d67e5c59524b53fcdf5a14ad2d38d5664d6024bb26841  <kcert-root>/temp/deps/usr/lib/llvm-22/bin/mlir-opt
+57df6e6e9a23e5575d8a12a878025695a7c12029c17b252de7c8aae24e007a37  <kcert-root>/temp/deps/usr/lib/llvm-22/bin/llc
+90ef5911210def91b755acdd0ee0a9cfc1bdbda78ae0dba99b7660962d460bd8  <kcert-root>/temp/venv/lib/python3.12/site-packages/nvidia/cuda_nvcc/bin/ptxas
+748f129bbe712c03e09e5e1ed4ecba0a5f9e5c2acd268fa41ea42637e0f36d3d  <kcert-root>/temp/venv/lib/python3.12/site-packages/nvidia/cu13/bin/cuobjdump
+index, name, driver_version, memory.used [MiB], utilization.gpu [%]
+0, NVIDIA A100-PCIE-40GB, 580.126.20, 10909 MiB, 12 %
+1, NVIDIA A100-PCIE-40GB, 580.126.20, 40299 MiB, 100 %
+2, NVIDIA A100-PCIE-40GB, 580.126.20, 10909 MiB, 100 %
+3, NVIDIA A100-PCIE-40GB, 580.126.20, 9591 MiB, 78 %
+4, NVIDIA A100-PCIE-40GB, 580.126.20, 17769 MiB, 47 %
+5, NVIDIA A100-PCIE-40GB, 580.126.20, 10909 MiB, 100 %
+6, NVIDIA A100-PCIE-40GB, 580.126.20, 10911 MiB, 100 %
+7, NVIDIA A100-PCIE-40GB, 580.126.20, 29137 MiB, 39 %

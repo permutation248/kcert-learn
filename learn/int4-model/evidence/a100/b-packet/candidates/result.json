@@ -1,0 +1,84 @@
+{
+  "target": "a100@v0",
+  "policy": "exact",
+  "source_core": "<kcert-root>/temp/venv/lib/python3.12/site-packages/kcert/_bin/source_core",
+  "source_core_sha256": "106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114",
+  "baseline_commit": "0bd0ccf5835838f6f04f8c3910929a891544b020",
+  "candidates": {
+    "proof-packet": {
+      "legacy_layout": false,
+      "pair_rewrites": 0,
+      "modeled": [
+        0,
+        1,
+        129
+      ],
+      "replay_matched": true,
+      "half2_sites": 0,
+      "status": "built",
+      "cubin_sha256": "0a79034989797ea882031c691172571af8b38af7dfa192bc1fef2c0df3e53425"
+    }
+  },
+  "attempts": [
+    {
+      "candidate": "proof-packet",
+      "pass_name": "loop.output-group",
+      "version": 1,
+      "site": [
+        21
+      ],
+      "parameters": {
+        "integers": [
+          4,
+          64
+        ],
+        "policy": "exact"
+      },
+      "ir_before": "proof-packet/01-before.mlir",
+      "accepted": true,
+      "ir_after": "proof-packet/01-after.mlir",
+      "diff": "proof-packet/01.diff",
+      "recipe": "proof-packet/01-recipe.json",
+      "check_ms": 223.394
+    }
+  ],
+  "native": {
+    "proof-packet": [
+      {
+        "rows": 0,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 1,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 127,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 128,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 129,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 255,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      },
+      {
+        "rows": 256,
+        "fp16_slots": 2048,
+        "guard_bytes": 512
+      }
+    ]
+  }
+}

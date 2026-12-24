@@ -1,0 +1,11 @@
+--- learn/int4-model/evidence/a-packet/candidates/packet_scalar_schedule/02-gpu.coalesce_workgroups.mlir
++++ learn/int4-model/evidence/a-packet/candidates/packet_scalar_schedule/03-loop.unroll_hint.mlir
+@@ -118,7 +118,7 @@
+       %v98 = "arith.andi"(%v94, %v96) : (i32, i32) -> (i32)
+       %v97 = "arith.addf"(%v93, %v95) : (f32, f32) -> (f32)
+       "scf.yield"(%v97, %v98) : (f32, i32) -> ()
+-      }) : (index, index, index, f32, i32) -> (f32, i32)
++      }) {loop_annotation = #llvm.loop_annotation<unroll = <count = 32 : i32>>} : (index, index, index, f32, i32) -> (f32, i32)
+       %v101 = "arith.cmpi"(%v100, %v81) <{predicate = 0 : i64}> : (i32, i32) -> (i1)
+       %v74 = "scf.if"(%v101) ({
+       ^bb0():

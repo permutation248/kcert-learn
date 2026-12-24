@@ -1,0 +1,2521 @@
+{
+  "version": 1,
+  "repository": "permutation248/kcert-learn",
+  "ref": "main",
+  "report": "docs/experiments/int4-model/index.html",
+  "artifacts": [
+    {
+      "path": "docs/experiments/int4-model/index.html",
+      "section": "report",
+      "category": "报告与索引",
+      "purpose": "可独立打开的 HTML 报告和文件查询",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/docs/experiments/int4-model/index.html"
+    },
+    {
+      "path": "learn/int4-model/README.md",
+      "section": "report",
+      "category": "报告与索引",
+      "purpose": "GitHub 可读的实验入口",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/README.md"
+    },
+    {
+      "path": "learn/int4-model/REPORT.md",
+      "section": "report",
+      "category": "报告与索引",
+      "purpose": "实验结论、证明过程、计时与复现",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/REPORT.md"
+    },
+    {
+      "path": "learn/int4-model/artifacts.json",
+      "section": "report",
+      "category": "报告与索引",
+      "purpose": "文件、用途和 GitHub 链接清单",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/artifacts.json"
+    },
+    {
+      "path": "learn/int4-model/generate.log",
+      "section": "report",
+      "category": "报告与索引",
+      "purpose": "执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/generate.log"
+    },
+    {
+      "path": "learn/int4-model/rebuild_index.py",
+      "section": "report",
+      "category": "报告与索引",
+      "purpose": "扫描实验文件并更新 GitHub 索引、清单和 HTML",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/rebuild_index.py"
+    },
+    {
+      "path": "learn/int4-model/AdjacentDequant.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "组合证明。保持逐列 scale 时的 FP16 反量化等价",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/AdjacentDequant.v"
+    },
+    {
+      "path": "learn/int4-model/AdjacentInt4.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "主证明。验证两路位片、32 位表示与旧 half2 定理的组合",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/AdjacentInt4.v"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-01/AdjacentInt4.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "证明与修订 · Rocq 源码",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-01/AdjacentInt4.v"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-dequant/AdjacentDequant.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "证明与修订 · Rocq 源码",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-dequant/AdjacentDequant.v"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-draft01/AdjacentInt4.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "证明与修订 · Rocq 源码",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-draft01/AdjacentInt4.v"
+    },
+    {
+      "path": "learn/int4-model/evidence/proof-attempts/00-prompt.txt",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "证明与修订 · 文本记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/proof-attempts/00-prompt.txt"
+    },
+    {
+      "path": "learn/int4-model/evidence/proof-attempts/01-draft.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "首次生成的证明。Rocq 在第 90 行拒绝",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/proof-attempts/01-draft.v"
+    },
+    {
+      "path": "learn/int4-model/evidence/proof-attempts/01-to-02.diff",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "位片证明初稿到修订稿的逐行差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/proof-attempts/01-to-02.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/proof-attempts/02-explicit-rewrites.v",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "指出外层右移匹配位置的修订稿",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/proof-attempts/02-explicit-rewrites.v"
+    },
+    {
+      "path": "learn/int4-model/evidence/proof-attempts/README.md",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "两版证明、错误原因与修订统计",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/proof-attempts/README.md"
+    },
+    {
+      "path": "learn/int4-model/evidence/proof-attempts/proofs.csv",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "证明与修订 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/proof-attempts/proofs.csv"
+    },
+    {
+      "path": "learn/int4-model/proof-attempts.csv",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "证明的编写顺序、执行顺序、结果与日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/proof-attempts.csv"
+    },
+    {
+      "path": "learn/int4-model/proofs.csv",
+      "section": "proof",
+      "category": "Rocq 证明与修订",
+      "purpose": "12 项模型新写证明与 3 项 KCert 直接复用定理",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/proofs.csv"
+    },
+    {
+      "path": "learn/int4-model/inputs/cases.json",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "反例、确定性测试输入、边界与结果摘要",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/cases.json"
+    },
+    {
+      "path": "learn/int4-model/inputs/controls/dequant/contract.json",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "参考输入 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/controls/dequant/contract.json"
+    },
+    {
+      "path": "learn/int4-model/inputs/controls/dequant/source.diff",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "参考输入 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/controls/dequant/source.diff"
+    },
+    {
+      "path": "learn/int4-model/inputs/controls/dequant/source.mlir",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "旧间距布局的反量化对照 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/controls/dequant/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/inputs/dequant/contract.json",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "参考输入 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/dequant/contract.json"
+    },
+    {
+      "path": "learn/int4-model/inputs/dequant/source.diff",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "参考输入 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/dequant/source.diff"
+    },
+    {
+      "path": "learn/int4-model/inputs/dequant/source.mlir",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "256 × 8 顺序 INT4 独立反量化参考 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/dequant/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/inputs/gemv/contract.json",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "参考输入 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/gemv/contract.json"
+    },
+    {
+      "path": "learn/int4-model/inputs/gemv/source.diff",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "参考输入 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/gemv/source.diff"
+    },
+    {
+      "path": "learn/int4-model/inputs/gemv/source.mlir",
+      "section": "input",
+      "category": "参考输入与契约",
+      "purpose": "4096 × 4096 顺序 INT4 GEMV 参考 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/inputs/gemv/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/kcert_int4_case.py",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "生成顺序打包的 GEMV、反量化参考与数值用例",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/kcert_int4_case.py"
+    },
+    {
+      "path": "learn/int4-model/native_a.py",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "在 A100 上逐位验算 GEMV 并记录 CUDA Event 计时",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/native_a.py"
+    },
+    {
+      "path": "learn/int4-model/packet_a.py",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "把同一显式位重排移入 GEMV 的标量解码",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/packet_a.py"
+    },
+    {
+      "path": "learn/int4-model/packet_b.py",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "在独立反量化 MLIR 中生成显式重排",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/packet_b.py"
+    },
+    {
+      "path": "learn/int4-model/probe_a.py",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "提交 GEMV 调度、记录拒绝、重放并编译",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/probe_a.py"
+    },
+    {
+      "path": "learn/int4-model/probe_b.py",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "反量化旧规则对照、重放、解释执行与实卡检查",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/probe_b.py"
+    },
+    {
+      "path": "learn/int4-model/run.sh",
+      "section": "runtime",
+      "category": "生成、搜索与实卡脚本",
+      "purpose": "实验入口。配置工具并分阶段运行",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/run.sh"
+    },
+    {
+      "path": "learn/int4-model/candidates.csv",
+      "section": "search",
+      "category": "候选与验证汇总",
+      "purpose": "全部 14 个调度提案、重放状态与实卡结果",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/candidates.csv"
+    },
+    {
+      "path": "learn/int4-model/passes.csv",
+      "section": "search",
+      "category": "候选与验证汇总",
+      "purpose": "66 个实际 Pass 请求与前后 IR、诊断、差异和重放",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-gpu/candidates/native.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 基线实卡 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-gpu/candidates/native.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-gpu/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 基线实卡 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-gpu/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet-gpu/candidates/native.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 移植实卡 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet-gpu/candidates/native.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet-gpu/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 移植实卡 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet-gpu/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/01-parallel-half-dot-fp16.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/01-parallel-half-dot-fp16.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/01-parallel-half-dot-fp16.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/01-parallel-half-dot-fp16.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/02-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/02-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/02-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/02-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/03-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/03-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/03-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/03-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/04-gpu.coarsen_participants.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/04-gpu.coarsen_participants.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/04-gpu.coarsen_participants.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/04-gpu.coarsen_participants.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/05-loop.fuse_current_readonly_flat_members.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/05-loop.fuse_current_readonly_flat_members.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/05-loop.fuse_current_readonly_flat_members.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/05-loop.fuse_current_readonly_flat_members.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/07-loop.tile_ordered.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/07-loop.tile_ordered.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/07-loop.tile_ordered.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/07-loop.tile_ordered.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/08-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/08-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/08-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/08-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/09-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/09-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/09-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/09-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_scalar_schedule/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/packet_serial/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/passes.csv",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/proposals.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/proposals.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/candidates/result.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/candidates/result.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/input/gemv/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/input/gemv/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/input/gemv/source.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/input/gemv/source.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/input/gemv/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/input/gemv/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a-packet/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 显式重排移植 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a-packet/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/01-parallel-half-dot-fp16.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/01-parallel-half-dot-fp16.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/01-parallel-half-dot-fp16.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/01-parallel-half-dot-fp16.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/02-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/02-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/02-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/02-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/03-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/03-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/03-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/03-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/04-gpu.coarsen_participants.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/04-gpu.coarsen_participants.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/04-gpu.coarsen_participants.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/04-gpu.coarsen_participants.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/05-loop.fuse_current_readonly_flat_members.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/05-loop.fuse_current_readonly_flat_members.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/05-loop.fuse_current_readonly_flat_members.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/05-loop.fuse_current_readonly_flat_members.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/06-integer.pack_int4_decode.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/06-integer.pack_int4_decode.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/06-integer.pack_int4_decode.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/06-integer.pack_int4_decode.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/07-loop.tile_ordered.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/07-loop.tile_ordered.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/07-loop.tile_ordered.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/07-loop.tile_ordered.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/08-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/08-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/08-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/08-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/09-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/09-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/09-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/09-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/original/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/original/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/passes.csv",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/proposals.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/proposals.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/result.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/result.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/01-parallel-half-dot-fp16.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/01-parallel-half-dot-fp16.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/01-parallel-half-dot-fp16.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/01-parallel-half-dot-fp16.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/02-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/02-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/02-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/02-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/03-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/03-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/03-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/03-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/04-gpu.coarsen_participants.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/04-gpu.coarsen_participants.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/04-gpu.coarsen_participants.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/04-gpu.coarsen_participants.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/05-loop.fuse_current_readonly_flat_members.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/05-loop.fuse_current_readonly_flat_members.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/05-loop.fuse_current_readonly_flat_members.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/05-loop.fuse_current_readonly_flat_members.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_old_pack/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/01-parallel-half-dot-fp16.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/01-parallel-half-dot-fp16.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/01-parallel-half-dot-fp16.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/01-parallel-half-dot-fp16.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/02-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/02-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/02-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/02-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/03-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/03-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/03-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/03-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/04-gpu.coarsen_participants.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/04-gpu.coarsen_participants.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/04-gpu.coarsen_participants.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/04-gpu.coarsen_participants.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/05-loop.fuse_current_readonly_flat_members.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/05-loop.fuse_current_readonly_flat_members.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/05-loop.fuse_current_readonly_flat_members.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/05-loop.fuse_current_readonly_flat_members.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/07-loop.tile_ordered.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/07-loop.tile_ordered.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/07-loop.tile_ordered.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/07-loop.tile_ordered.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/08-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/08-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/08-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/08-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/09-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/09-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/09-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/09-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/01-parallel-half-dot-fp16.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/01-parallel-half-dot-fp16.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/01-parallel-half-dot-fp16.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/01-parallel-half-dot-fp16.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/02-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/02-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/02-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/02-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/03-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/03-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/03-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/03-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/04-gpu.coarsen_participants.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/04-gpu.coarsen_participants.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/04-gpu.coarsen_participants.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/04-gpu.coarsen_participants.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/05-loop.fuse_current_readonly_flat_members.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/07-loop.tile_ordered.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/07-loop.tile_ordered.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/07-loop.tile_ordered.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/07-loop.tile_ordered.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/08-loop.unroll_hint.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/08-loop.unroll_hint.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/08-loop.unroll_hint.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/08-loop.unroll_hint.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/09-gpu.coalesce_workgroups.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/09-gpu.coalesce_workgroups.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/09-gpu.coalesce_workgroups.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/09-gpu.coalesce_workgroups.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_scalar_group4/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/00-admitted.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/00-admitted.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/awq_gemv.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/awq_gemv.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/cubins/awq_gemv.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/proposal.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/proposal.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/source-vs-original.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/source-vs-original.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/candidates/sequential_serial/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/candidates/sequential_serial/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/a/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "GEMV 旧库对照 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/a/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/06.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/07-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/07-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/08-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/08-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/09-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/09-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/10-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/10-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/legacy-grouped-pair/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/passes.csv",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/result.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/result.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/01.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/02-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/02-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/03-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/03-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/04-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/04-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/05-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/05-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/candidates/sequential-grouped-pair/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-grouped/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化 GPU 映射后复核 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-grouped/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/01.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/02-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/02-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/03-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/03-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/04-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/04-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/05-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/05-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/packet-grouped-pair/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/passes.csv",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/candidates/result.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/candidates/result.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet-grouped/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "显式重排 GPU 映射后复核 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet-grouped/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/passes.csv",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/01.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/proof-packet/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/candidates/result.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/candidates/result.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/input/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/input/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/input/source.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/input/source.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/input/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/input/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b-packet/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化显式重排 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b-packet/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/07-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/07-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/08-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/08-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/09-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/09-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/10-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/10-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/11.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/legacy-pair-control/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/passes.csv",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 结构化记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/passes.csv"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/result.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/result.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/02-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/02-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/03-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/03-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/04-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/04-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/05-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/05-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/06.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-pair-probe/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01-after.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01-after.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01-before.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01-before.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01-recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01-recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01.diff",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 差异",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/01.diff"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/awq_dequantize.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/awq_dequantize.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.asm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.asm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.nvvm.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.nvvm.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.ptx",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 目标 PTX",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.ptx"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.toolchain.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/cubins/awq_dequantize.toolchain.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/manifest.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/build/manifest.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/optimized.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/optimized.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/recipe.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 优化重放记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/recipe.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/candidates/sequential-scalar/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/candidates/sequential-scalar/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/b/run.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "反量化旧库对照 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/b/run.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/baseline.txt",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 文本记录",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/baseline.txt"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/environment/environment.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "A100 与编译工具环境 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/environment/environment.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/cases.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/cases.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/controls/dequant/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/controls/dequant/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/controls/dequant/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/controls/dequant/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/dequant/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/dequant/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/dequant/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/dequant/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/gemv/contract.json",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 检查或重放数据",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/gemv/contract.json"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/inputs/gemv/source.mlir",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "实验 · 编译 IR",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/inputs/gemv/source.mlir"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-01/dependencies.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "Rocq 位片修订稿 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-01/dependencies.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-01/proof.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "Rocq 位片修订稿 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-01/proof.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-dequant/proof.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "Rocq FP16 组合证明 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-dequant/proof.log"
+    },
+    {
+      "path": "learn/int4-model/evidence/a100/proof-draft01/proof.log",
+      "section": "evidence",
+      "category": "运行证据与编译产物",
+      "purpose": "Rocq 位片初稿 · 执行日志",
+      "github_url": "https://github.com/permutation248/kcert-learn/blob/main/learn/int4-model/evidence/a100/proof-draft01/proof.log"
+    }
+  ]
+}

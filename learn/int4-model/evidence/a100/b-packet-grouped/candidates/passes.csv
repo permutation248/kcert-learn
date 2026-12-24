@@ -1,0 +1,6 @@
+candidate,pass_name,version,site,parameters,accepted,code,reason,check_ms,ir_before,ir_after,diff,recipe
+packet-grouped-pair,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,211.621,packet-grouped-pair/01-before.mlir,packet-grouped-pair/01-after.mlir,packet-grouped-pair/01.diff,packet-grouped-pair/01-recipe.json
+packet-grouped-pair,integer.pack_int4_decode,1,"[28, 132]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,95.332,packet-grouped-pair/02-before.mlir,,,
+packet-grouped-pair,integer.pack_int4_decode,1,"[28, 110]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,96.565,packet-grouped-pair/03-before.mlir,,,
+packet-grouped-pair,integer.pack_int4_decode,1,"[28, 88]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,90.436,packet-grouped-pair/04-before.mlir,,,
+packet-grouped-pair,integer.pack_int4_decode,1,"[28, 66]","{'integers': [], 'policy': 'exact'}",False,premise_missing,unproved-premise,86.24,packet-grouped-pair/05-before.mlir,,,

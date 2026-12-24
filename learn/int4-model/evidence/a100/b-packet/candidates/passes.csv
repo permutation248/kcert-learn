@@ -1,0 +1,2 @@
+candidate,pass_name,version,site,parameters,accepted,code,reason,check_ms,ir_before,ir_after,diff,recipe
+proof-packet,loop.output-group,1,[21],"{'integers': [4, 64], 'policy': 'exact'}",True,,,223.394,proof-packet/01-before.mlir,proof-packet/01-after.mlir,proof-packet/01.diff,proof-packet/01-recipe.json

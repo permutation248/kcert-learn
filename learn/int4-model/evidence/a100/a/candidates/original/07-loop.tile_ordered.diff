@@ -1,0 +1,103 @@
+--- learn/int4-model/evidence/a/candidates/original/06-integer.pack_int4_decode.mlir
++++ learn/int4-model/evidence/a/candidates/original/07-loop.tile_ordered.mlir
+@@ -206,7 +206,90 @@
+       %v219 = "arith.andi"(%v217, %v218) : (i1, i1) -> (i1)
+       "scf.if"(%v219) ({
+       ^bb0():
+-      %v206, %v207, %v208, %v209 = "scf.for"(%v151, %v5, %v152, %v136, %v153, %v179, %v196) ({
++      %v206, %v207, %v208, %v209 = "scf.for"(%v151, %v152, %v152, %v136, %v153, %v179, %v196) ({
++      ^bb0(%v459: index, %v465: f32, %v466: i1, %v467: f32, %v468: i1):
++      %v449 = "arith.constant"() <{value = 0 : index}> : () -> (index)
++      %v450 = "arith.constant"() <{value = 1 : index}> : () -> (index)
++      %v451 = "arith.constant"() <{value = 16 : index}> : () -> (index)
++      %v452 = "arith.constant"() <{value = 512 : index}> : () -> (index)
++      %v453 = "arith.divui"(%v5, %v452) : (index, index) -> (index)
++      %v462 = "arith.muli"(%v453, %v452) : (index, index) -> (index)
++      %v455 = "arith.addi"(%v151, %v462) : (index, index) -> (index)
++      %v473, %v474, %v475, %v476 = "scf.for"(%v449, %v453, %v450, %v465, %v466, %v467, %v468) ({
++      ^bb0(%v460: index, %v469: f32, %v470: i1, %v471: f32, %v472: i1):
++      %v477, %v478, %v479, %v480 = "scf.for"(%v449, %v451, %v450, %v469, %v470, %v471, %v472) ({
++      ^bb0(%v461: index, %v202: f32, %v203: i1, %v204: f32, %v205: i1):
++      %v456 = "arith.muli"(%v460, %v452) : (index, index) -> (index)
++      %v457 = "arith.addi"(%v151, %v456) : (index, index) -> (index)
++      %v458 = "arith.muli"(%v461, %v152) : (index, index) -> (index)
++      %v201 = "arith.addi"(%v457, %v458) : (index, index) -> (index)
++      %v328, %v329, %v330, %v331, %v332, %v333, %v314, %v315, %v316, %v227, %v228, %v229, %v230, %v231, %v232, %v233, %v234, %v235, %v236, %v237, %v238, %v239, %v240, %v241, %v242, %v317, %v318, %v243, %v244, %v245, %v246, %v247, %v248, %v249, %v250, %v251, %v282, %v283, %v284, %v285, %v287, %v288, %v313, %v252, %v253, %v286, %v442, %v443, %v444, %v445, %v446, %v447, %v428, %v429, %v430, %v341, %v342, %v343, %v344, %v345, %v346, %v347, %v348, %v349, %v350, %v351, %v352, %v353, %v354, %v355, %v356, %v431, %v432, %v357, %v358, %v359, %v360, %v361, %v362, %v363, %v364, %v365, %v396, %v397, %v398, %v399, %v401, %v402, %v427, %v366, %v367, %v400 = "scf.if"(%v114) ({
++      ^bb0():
++      "scf.yield"(%v115, %v116, %v117, %v118, %v119, %v120, %v121, %v122, %v123, %v124, %v125, %v126, %v127, %v128, %v129, %v130, %v131, %v132, %v133, %v134, %v135, %v136, %v137, %v138, %v139, %v140, %v141, %v142, %v143, %v144, %v145, %v146, %v147, %v148, %v149, %v150, %v151, %v152, %v153, %v154, %v155, %v156, %v157, %v201, %v202, %v203, %v158, %v159, %v160, %v161, %v162, %v163, %v164, %v165, %v166, %v167, %v168, %v169, %v170, %v171, %v172, %v173, %v174, %v175, %v176, %v177, %v178, %v179, %v180, %v181, %v182, %v183, %v184, %v185, %v186, %v187, %v188, %v189, %v190, %v191, %v192, %v193, %v194, %v195, %v196, %v197, %v198, %v199, %v200, %v201, %v204, %v205) : (index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, f32, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, index, index, i1, i32, f32, f32, index, index, f32, i1, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, f32, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, index, index, i1, i32, f32, f32, index, index, f32, i1) -> ()
++      }, {
++      ^bb0():
++      "scf.yield"(%v115, %v116, %v117, %v118, %v119, %v120, %v121, %v122, %v123, %v124, %v125, %v126, %v127, %v128, %v129, %v130, %v131, %v132, %v133, %v134, %v135, %v136, %v137, %v138, %v139, %v140, %v141, %v142, %v143, %v144, %v145, %v146, %v147, %v148, %v149, %v150, %v151, %v152, %v153, %v154, %v155, %v156, %v157, %v201, %v202, %v203, %v158, %v159, %v160, %v161, %v162, %v163, %v164, %v165, %v166, %v167, %v168, %v169, %v170, %v171, %v172, %v173, %v174, %v175, %v176, %v177, %v178, %v179, %v180, %v181, %v182, %v183, %v184, %v185, %v186, %v187, %v188, %v189, %v190, %v191, %v192, %v193, %v194, %v195, %v196, %v197, %v198, %v199, %v200, %v201, %v204, %v205) : (index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, f32, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, index, index, i1, i32, f32, f32, index, index, f32, i1, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, f32, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, index, index, i1, i32, f32, f32, index, index, f32, i1) -> ()
++      }) : (i1) -> (index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, f32, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, index, index, i1, i32, f32, f32, index, index, f32, i1, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, f32, index, index, index, index, index, index, index, index, index, index, index, index, index, i32, index, index, i1, i32, f32, f32, index, index, f32, i1)
++      %v254 = "arith.divui"(%v252, %v236) : (index, index) -> (index)
++      %v368 = "arith.divui"(%v366, %v350) : (index, index) -> (index)
++      %v255 = "arith.muli"(%v252, %v235) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v369 = "arith.muli"(%v366, %v349) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v256 = "arith.addi"(%v255, %v244) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v370 = "arith.addi"(%v369, %v358) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v257 = "arith.muli"(%v254, %v235) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v371 = "arith.muli"(%v368, %v349) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v258 = "arith.addi"(%v257, %v244) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v372 = "arith.addi"(%v371, %v358) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v259 = "arith.muli"(%v254, %v234) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v373 = "arith.muli"(%v368, %v348) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v260 = "arith.addi"(%v259, %v243) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v374 = "arith.addi"(%v373, %v357) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v261 = "arith.addi"(%v241, %v252) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v375 = "arith.addi"(%v355, %v366) <{overflowFlags = #arith.overflow<none>}> : (index, index) -> (index)
++      %v262 = "memref.load"(%v0, %v256) : (memref<2097152xi32>, index) -> (i32)
++      %v376 = "memref.load"(%v0, %v370) : (memref<2097152xi32>, index) -> (i32)
++      %v263 = "memref.load"(%v1, %v258) : (memref<16384xi32>, index) -> (i32)
++      %v377 = "memref.load"(%v1, %v372) : (memref<16384xi32>, index) -> (i32)
++      %v264 = "arith.shrui"(%v262, %v251) : (i32, i32) -> (i32)
++      %v378 = "arith.shrui"(%v376, %v365) : (i32, i32) -> (i32)
++      %v265 = "arith.shrui"(%v263, %v251) : (i32, i32) -> (i32)
++      %v379 = "arith.shrui"(%v377, %v365) : (i32, i32) -> (i32)
++      %v266 = "arith.andi"(%v264, %v238) : (i32, i32) -> (i32)
++      %v380 = "arith.andi"(%v378, %v352) : (i32, i32) -> (i32)
++      %v267 = "arith.andi"(%v265, %v238) : (i32, i32) -> (i32)
++      %v381 = "arith.andi"(%v379, %v352) : (i32, i32) -> (i32)
++      %v268 = "arith.subi"(%v266, %v267) <{overflowFlags = #arith.overflow<none>}> : (i32, i32) -> (i32)
++      %v382 = "arith.subi"(%v380, %v381) <{overflowFlags = #arith.overflow<none>}> : (i32, i32) -> (i32)
++      %khalf485_int4 = llvm.inline_asm "{ .reg .b32 a, b, d; shr.u32 a, $2, $4; and.b32 a, a, 0x000f000f; or.b32 a, a, 0x64006400; shr.u32 b, $3, $4; and.b32 b, b, 0x000f000f; or.b32 b, b, 0xe400e400; add.rn.f16x2 d, a, b; mov.b32 {$0, $1}, d; }", "=h,=h,r,r,r" %v262, %v263, %v251 : (i32, i32, i32) -> !llvm.struct<(f16, f16)>
++      %v269 = llvm.extractvalue %khalf485_int4[0] : !llvm.struct<(f16, f16)>
++      %v383 = llvm.extractvalue %khalf485_int4[1] : !llvm.struct<(f16, f16)>
++      %v270 = "memref.load"(%v2, %v260) : (memref<131072xf16>, index) -> (f16)
++      %v384 = "memref.load"(%v2, %v374) : (memref<131072xf16>, index) -> (f16)
++      %v271 = "arith.mulf"(%v269, %v270) <{fastmath = #arith.fastmath<none>}> : (f16, f16) -> (f16)
++      %v385 = "arith.mulf"(%v383, %v384) <{fastmath = #arith.fastmath<none>}> : (f16, f16) -> (f16)
++      %v272 = "memref.load"(%v3, %v261) : (memref<4096xf16>, index) -> (f16)
++      %v386 = "memref.load"(%v3, %v375) : (memref<4096xf16>, index) -> (f16)
++      %v273 = "arith.extf"(%v271) : (f16) -> (f32)
++      %v387 = "arith.extf"(%v385) : (f16) -> (f32)
++      %v274 = "arith.extf"(%v272) : (f16) -> (f32)
++      %v388 = "arith.extf"(%v386) : (f16) -> (f32)
++      %v275 = "arith.mulf"(%v274, %v273) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
++      %v389 = "arith.mulf"(%v388, %v387) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
++      %v289 = "arith.cmpf"(%v287, %v275) <{predicate = 5 : i64}> : (f32, f32) -> (i1)
++      %v403 = "arith.cmpf"(%v401, %v389) <{predicate = 5 : i64}> : (f32, f32) -> (i1)
++      %v290 = "arith.cmpf"(%v275, %v288) <{predicate = 5 : i64}> : (f32, f32) -> (i1)
++      %v404 = "arith.cmpf"(%v389, %v402) <{predicate = 5 : i64}> : (f32, f32) -> (i1)
++      %v291 = "arith.andi"(%v289, %v290) : (i1, i1) -> (i1)
++      %v405 = "arith.andi"(%v403, %v404) : (i1, i1) -> (i1)
++      %v292 = "arith.andi"(%v286, %v291) : (i1, i1) -> (i1)
++      %v406 = "arith.andi"(%v400, %v405) : (i1, i1) -> (i1)
++      %v276 = "arith.addf"(%v253, %v275) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
++      %v390 = "arith.addf"(%v367, %v389) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
++      "scf.yield"(%v276, %v292, %v390, %v406) : (f32, i1, f32, i1) -> ()
++      }) : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
++      "scf.yield"(%v477, %v478, %v479, %v480) : (f32, i1, f32, i1) -> ()
++      }) : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
++      %v481, %v482, %v483, %v484 = "scf.for"(%v455, %v5, %v152, %v473, %v474, %v475, %v476) ({
+       ^bb0(%v201: index, %v202: f32, %v203: i1, %v204: f32, %v205: i1):
+       %v328, %v329, %v330, %v331, %v332, %v333, %v314, %v315, %v316, %v227, %v228, %v229, %v230, %v231, %v232, %v233, %v234, %v235, %v236, %v237, %v238, %v239, %v240, %v241, %v242, %v317, %v318, %v243, %v244, %v245, %v246, %v247, %v248, %v249, %v250, %v251, %v282, %v283, %v284, %v285, %v287, %v288, %v313, %v252, %v253, %v286, %v442, %v443, %v444, %v445, %v446, %v447, %v428, %v429, %v430, %v341, %v342, %v343, %v344, %v345, %v346, %v347, %v348, %v349, %v350, %v351, %v352, %v353, %v354, %v355, %v356, %v431, %v432, %v357, %v358, %v359, %v360, %v361, %v362, %v363, %v364, %v365, %v396, %v397, %v398, %v399, %v401, %v402, %v427, %v366, %v367, %v400 = "scf.if"(%v114) ({
+       ^bb0():
+@@ -271,6 +354,8 @@
+       %v276 = "arith.addf"(%v253, %v275) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
+       %v390 = "arith.addf"(%v367, %v389) <{fastmath = #arith.fastmath<none>}> : (f32, f32) -> (f32)
+       "scf.yield"(%v276, %v292, %v390, %v406) : (f32, i1, f32, i1) -> ()
++      }) : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
++      "scf.yield"(%v481, %v482, %v483, %v484) : (f32, i1, f32, i1) -> ()
+       }) : (index, index, index, f32, i1, f32, i1) -> (f32, i1, f32, i1)
+       "scf.if"(%v107) ({
+       ^bb0():
