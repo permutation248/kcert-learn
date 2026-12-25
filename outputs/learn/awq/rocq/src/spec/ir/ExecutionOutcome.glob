@@ -1,0 +1,86 @@
+DIGEST 625ad4838e47e0ab61991b7dfc32c604
+FKcert.Spec.ir.ExecutionOutcome
+R193:206 Stdlib.Strings.String <> <> lib
+ind 220:236 <> execution_outcome
+constr 256:263 <> Returned
+constr 281:291 <> Unsupported
+constr 315:323 <> Exhausted
+constr 329:337 <> Undefined
+constr 361:367 <> Blocked
+binder 239:239 <> A:1
+R274:274 Kcert.Spec.ir.ExecutionOutcome <> A:1 var
+binder 266:270 <> value:4
+R303:308 Stdlib.Strings.String <> string ind
+binder 294:299 <> reason:5
+R349:354 Stdlib.Strings.String <> string ind
+binder 340:345 <> reason:6
+R379:384 Stdlib.Strings.String <> string ind
+binder 370:375 <> reason:7
+scheme 220:236 <> execution_outcome_rect
+scheme 220:236 <> execution_outcome_ind
+scheme 220:236 <> execution_outcome_rec
+scheme 220:236 <> execution_outcome_sind
+R399:406 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R399:406 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R429:439 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R429:439 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R463:471 Kcert.Spec.ir.ExecutionOutcome <> Exhausted constr
+R463:471 Kcert.Spec.ir.ExecutionOutcome <> Exhausted constr
+R488:496 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R488:496 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R520:526 Kcert.Spec.ir.ExecutionOutcome <> Blocked constr
+R520:526 Kcert.Spec.ir.ExecutionOutcome <> Blocked constr
+def 552:565 <> bind_execution
+binder 568:568 <> A:8
+binder 570:570 <> B:9
+R578:594 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R596:596 Kcert.Spec.ir.ExecutionOutcome <> A:8 var
+binder 574:574 <> o:10
+R609:612 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R608:608 Kcert.Spec.ir.ExecutionOutcome <> A:8 var
+R613:629 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R631:631 Kcert.Spec.ir.ExecutionOutcome <> B:9 var
+binder 604:604 <> f:11
+R636:652 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R654:654 Kcert.Spec.ir.ExecutionOutcome <> B:9 var
+R667:667 Kcert.Spec.ir.ExecutionOutcome <> o:10 var
+R678:685 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R692:692 Kcert.Spec.ir.ExecutionOutcome <> f:11 var
+R700:710 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R717:727 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R735:743 Kcert.Spec.ir.ExecutionOutcome <> Exhausted constr
+R748:756 Kcert.Spec.ir.ExecutionOutcome <> Exhausted constr
+R762:770 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R777:785 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R793:799 Kcert.Spec.ir.ExecutionOutcome <> Blocked constr
+R806:812 Kcert.Spec.ir.ExecutionOutcome <> Blocked constr
+prf 830:855 <> bind_execution_associative
+binder 866:866 <> A:13
+binder 868:868 <> B:14
+binder 870:870 <> C:15
+R877:893 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R895:895 Kcert.Spec.ir.ExecutionOutcome <> A:13 var
+binder 873:873 <> o:16
+R908:911 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R907:907 Kcert.Spec.ir.ExecutionOutcome <> A:13 var
+R912:928 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R930:930 Kcert.Spec.ir.ExecutionOutcome <> B:14 var
+binder 903:903 <> f:17
+R939:942 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R938:938 Kcert.Spec.ir.ExecutionOutcome <> B:14 var
+R943:959 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R961:961 Kcert.Spec.ir.ExecutionOutcome <> C:15 var
+binder 934:934 <> g:18
+R1004:1010 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R967:980 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R1003:1003 Kcert.Spec.ir.ExecutionOutcome <> g:18 var
+R983:996 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R1000:1000 Kcert.Spec.ir.ExecutionOutcome <> f:17 var
+R998:998 Kcert.Spec.ir.ExecutionOutcome <> o:16 var
+R1011:1024 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 1033:1033 <> v:19
+R1038:1051 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R1059:1059 Kcert.Spec.ir.ExecutionOutcome <> g:18 var
+R1054:1054 Kcert.Spec.ir.ExecutionOutcome <> f:17 var
+R1056:1056 Kcert.Spec.ir.ExecutionOutcome <> v:19 var
+R1026:1026 Kcert.Spec.ir.ExecutionOutcome <> o:16 var

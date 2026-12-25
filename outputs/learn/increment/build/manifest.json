@@ -1,0 +1,125 @@
+{
+  "argument_metadata": "contract-facts",
+  "buffers": [
+    {
+      "elem": "i32",
+      "extent": 4,
+      "kind": "public",
+      "name": "arg0",
+      "param": 0
+    },
+    {
+      "elem": "i32",
+      "extent": 4,
+      "kind": "public",
+      "name": "arg1",
+      "param": 1
+    }
+  ],
+  "candidate_identity": "e1466dfa13ada6eb2c6f7bf549328e376c6d37685df986fe3aedf3631de64eb2",
+  "compiler_sha256": "106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114",
+  "contract": {
+    "buffers": [
+      {
+        "alignment": 4,
+        "argument": 0,
+        "readable": true,
+        "writable": false
+      },
+      {
+        "alignment": 4,
+        "argument": 1,
+        "readable": false,
+        "writable": true
+      }
+    ],
+    "scalars": [
+      {
+        "argument": 2,
+        "lower": 0,
+        "upper": 4
+      }
+    ],
+    "separations": [
+      [
+        0,
+        1
+      ]
+    ],
+    "values": []
+  },
+  "pins_sha256": "52bbf10e6661ce2e6e969dc235c9caee92da697b02786c5796927cb8d33854f8",
+  "problem_identity": "a6d34edec400421370c7b675a2783d9a",
+  "public_params": [
+    {
+      "elem": "i32",
+      "extent": 4,
+      "kind": "memref",
+      "name": "arg0",
+      "param": 0
+    },
+    {
+      "elem": "i32",
+      "extent": 4,
+      "kind": "memref",
+      "name": "arg1",
+      "param": 1
+    },
+    {
+      "kind": "index",
+      "name": "arg2",
+      "param": 2
+    }
+  ],
+  "schema": "kcert.build-receipt/v1",
+  "schema_version": 1,
+  "stages": [
+    {
+      "args": [
+        {
+          "buf": 0,
+          "kind": "buffer"
+        },
+        {
+          "buf": 1,
+          "kind": "buffer"
+        },
+        {
+          "index_kind": "arg",
+          "kind": "index",
+          "param": 2
+        }
+      ],
+      "argument_abi": [
+        "pointer",
+        "pointer",
+        "index64"
+      ],
+      "artifact": "/data/home/wupeihan/projects/kcert/outputs/learn/increment/build/increment.mlir",
+      "cached": false,
+      "emission_assurance": {
+        "label": "general"
+      },
+      "id": "increment",
+      "kind": "stage_launch",
+      "launch": {
+        "block": [
+          8,
+          1,
+          1
+        ],
+        "dynamic_smem": 0,
+        "grid": [
+          2,
+          1,
+          1
+        ]
+      },
+      "policy": "exact",
+      "stage_identity": "dcfc2e8800c8e995bcdc57bb25a0ee06",
+      "state": "lowered",
+      "symbol": "increment"
+    }
+  ],
+  "target": "a100@v0"
+}

@@ -1,0 +1,28 @@
+DIGEST e348e495754c93d737bbe9c7a6e746fb
+FKcert.Spec.ir.FloatingMode
+R95:109 Flocq.IEEE754.BinarySingleNaN <> <> lib
+ind 123:139 <> floating_rounding
+constr 144:154 <> NearestEven
+constr 158:167 <> TowardZero
+constr 171:184 <> TowardNegative
+constr 190:203 <> TowardPositive
+constr 207:217 <> NearestAway
+scheme 123:139 <> floating_rounding_rect
+scheme 123:139 <> floating_rounding_ind
+scheme 123:139 <> floating_rounding_rec
+scheme 123:139 <> floating_rounding_sind
+def 231:251 <> floating_compute_mode
+R258:274 Kcert.Spec.ir.FloatingMode <> floating_rounding ind
+binder 254:254 <> m:3
+R279:298 Flocq.IEEE754.BinarySingleNaN <> mode ind
+R311:311 Kcert.Spec.ir.FloatingMode <> m:3 var
+R322:332 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R337:343 Flocq.IEEE754.BinarySingleNaN <> mode_NE constr
+R347:356 Kcert.Spec.ir.FloatingMode <> TowardZero constr
+R361:367 Flocq.IEEE754.BinarySingleNaN <> mode_ZR constr
+R371:384 Kcert.Spec.ir.FloatingMode <> TowardNegative constr
+R389:395 Flocq.IEEE754.BinarySingleNaN <> mode_DN constr
+R401:414 Kcert.Spec.ir.FloatingMode <> TowardPositive constr
+R419:425 Flocq.IEEE754.BinarySingleNaN <> mode_UP constr
+R429:439 Kcert.Spec.ir.FloatingMode <> NearestAway constr
+R444:450 Flocq.IEEE754.BinarySingleNaN <> mode_NA constr

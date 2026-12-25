@@ -1,0 +1,22 @@
+Ubuntu LLVM version 22.1.8
+  Optimized build.
+{
+  "example": "increment",
+  "target": "a100@v0",
+  "counts": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "generation": 3,
+  "candidate_identity": "e1466dfa13ada6eb2c6f7bf549328e376c6d37685df986fe3aedf3631de64eb2",
+  "emission_sha256": "91ae50295468a1098e43fab430a7b614c713804efeda01a50baa5db8ca0471d0",
+  "launch_stages": 1,
+  "native": false,
+  "output": "/data/home/wupeihan/projects/kcert/outputs/learn/increment"
+}
+64bit elf: type=2, abi=7, sm=80, toolkit=123, flags = 0x500550
+increment increment/build/cubins/increment.cubin size 3432 sha256 fe4b4214eb9c9b393b9e0b6d03bba9051681c55e3d4c1e6ced1e2d04334e32f2
+PASS  checked increment for n=0..4, replayed 3 passes and compiled offline

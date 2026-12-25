@@ -1,0 +1,122 @@
+DIGEST 4afdd4ee7514d77f0e92f74b4c195799
+FChecks
+R106:115 Stdlib.Lists.List <> <> lib
+R117:135 Stdlib.Sorting.Permutation <> <> lib
+R137:149 Stdlib.ZArith.ZArith <> <> lib
+R151:153 Stdlib.micromega.Lia <> <> lib
+R190:207 Kcert.Spec.ir.AccumulationBudget <> <> lib
+R209:220 Kcert.Spec.ir.FloatingBits <> <> lib
+R222:244 Kcert.Spec.ir.FloatingNumericalBudget <> <> lib
+R286:302 Kcert.Spec.problem.NumericalProfiles <> <> lib
+R340:364 Kcert.Analyses.base.RoundedReductionTree <> <> lib
+R366:395 Kcert.Analyses.base.StridedReductionPartition <> <> lib
+R399:433 Kcert.Analyses.execution.StridedReductionIteration <> <> lib
+R443:455 Stdlib.Lists.List ListNotations <> mod
+prf 576:587 <> awq_coverage
+R602:604 Corelib.Init.Datatypes <> nat ind
+binder 598:598 <> n:1
+R622:627 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R609:612 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R608:608 Checks <> n:1 var
+R641:665 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R670:670 Checks <> n:1 var
+binder 632:636 <> lanes:2
+R713:716 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R677:687 Stdlib.Sorting.Permutation <> Permutation ind
+R700:705 Stdlib.Lists.List <> concat def
+R707:711 Checks <> lanes:2 var
+R690:692 Corelib.Lists.ListDef <> seq def
+R696:696 Checks <> n:1 var
+R737:742 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R717:721 Stdlib.Lists.List <> NoDup ind
+R724:729 Stdlib.Lists.List <> concat def
+R731:735 Checks <> lanes:2 var
+binder 750:750 <> t:3
+R765:772 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R755:757 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R754:754 Checks <> t:3 var
+R807:809 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R773:795 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R801:801 Checks <> t:3 var
+R803:803 Checks <> n:1 var
+R810:812 Corelib.Lists.ListDef <> nth def
+R822:823 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R816:820 Checks <> lanes:2 var
+R814:814 Checks <> t:3 var
+R884:917 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices_complete thm
+R884:917 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices_complete thm
+R948:979 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices_unique thm
+R948:979 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices_unique thm
+R1007:1045 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_are_source_lane thm
+R1007:1045 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_are_source_lane thm
+prf 1237:1247 <> awq_striped
+R1262:1265 Corelib.Init.Datatypes <> list ind
+R1267:1267 Corelib.Numbers.BinNums <> Z ind
+binder 1259:1260 <> xs:4
+binder 1270:1270 <> k:5
+binder 1272:1272 <> v:6
+R1355:1360 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1277:1298 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree ind
+R1312:1317 Stdlib.Lists.List <> concat def
+R1320:1342 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R1347:1348 Checks <> xs:4 var
+R1352:1352 Checks <> k:5 var
+R1354:1354 Checks <> v:6 var
+R1376:1381 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1370:1372 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1361:1366 Corelib.Init.Datatypes <> length def
+R1368:1369 Checks <> xs:4 var
+R1373:1373 Corelib.Init.Datatypes <> S constr
+R1375:1375 Checks <> k:5 var
+R1416:1423 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1382:1386 Stdlib.ZArith.BinInt Z abs def
+R1390:1392 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1389:1389 Checks <> v:6 var
+R1393:1411 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R1413:1414 Checks <> xs:4 var
+R1424:1448 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1451:1456 Corelib.Init.Datatypes <> length def
+R1458:1459 Checks <> xs:4 var
+R1476:1495 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R1497:1498 Checks <> xs:4 var
+R1535:1579 Kcert.Analyses.base.RoundedReductionTree <> fp32_reordered_tree_within_fp16_source_budget thm
+R1535:1579 Kcert.Analyses.base.RoundedReductionTree <> fp32_reordered_tree_within_fp16_source_budget thm
+R1602:1633 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_complete thm
+R1602:1633 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_complete thm
+def 1749:1766 <> finite_with_budget
+R1781:1797 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget def
+R1799:1805 Kcert.Spec.problem.NumericalProfiles <> DotFP16 constr
+R1818:1820 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1813:1813 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1815:1815 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1822:1822 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+binder 1776:1776 <> b:7
+R1843:1846 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1833:1835 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1832:1832 Checks <> b:7 var
+R1891:1896 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1884:1886 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1847:1868 Kcert.Spec.ir.FloatingNumericalBudget <> floating_budget_equivb def
+R1870:1877 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1879:1879 Checks <> b:7 var
+R1887:1890 Corelib.Init.Datatypes <> true constr
+R1934:1936 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1897:1918 Kcert.Spec.ir.FloatingNumericalBudget <> floating_budget_equivb def
+R1920:1927 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1937:1941 Corelib.Init.Datatypes <> false constr
+prf 2069:2091 <> infinity_is_never_close
+R2106:2106 Corelib.Numbers.BinNums <> Z ind
+binder 2102:2102 <> b:8
+R2156:2158 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2111:2132 Kcert.Spec.ir.FloatingNumericalBudget <> floating_budget_equivb def
+R2134:2141 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2143:2143 Checks <> b:8 var
+R2159:2163 Corelib.Init.Datatypes <> false constr
+R2191:2212 Kcert.Spec.ir.FloatingNumericalBudget <> floating_budget_equivb def
+R2228:2232 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R2228:2232 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R2286:2297 Checks <> awq_coverage thm
+R2318:2328 Checks <> awq_striped thm
+R2349:2372 Kcert.Spec.problem.NumericalProfiles <> finite_dot_result_budget thm
+R2393:2410 Checks <> finite_with_budget ex
+R2431:2453 Checks <> infinity_is_never_close thm

@@ -1,0 +1,62 @@
+DIGEST f379193d9ccfe54f8624d8ef3c8e9422
+FPacked
+R110:122 Stdlib.ZArith.ZArith <> <> lib
+R159:170 Kcert.Spec.ir.FloatingMode <> <> lib
+R172:186 Kcert.Spec.ir.FloatingCompute <> <> lib
+R227:241 Kcert.Spec.target.PackedHalfLanes <> <> lib
+R286:305 Kcert.Analyses.vector.PackedHalfArithmetic <> <> lib
+R348:363 Kcert.Analyses.int4.PackedInt4Decode <> <> lib
+R365:384 Kcert.Analyses.int4.PackedInt4SourceBits <> <> lib
+R402:410 AwqLayout <> <> lib
+prf 442:460 <> awq_two_conversions
+binder 471:472 <> iw:1
+binder 474:474 <> p:2
+binder 476:479 <> word:3
+binder 481:484 <> zero:4
+R498:502 AwqLayout <> shift def
+R509:509 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R510:510 Packed <> p:2 var
+binder 493:493 <> s:5
+R625:629 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R518:529 Kcert.Spec.target.PackedHalfLanes <> half2_binary def
+R531:541 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R543:552 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R555:572 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R574:578 Corelib.Init.Datatypes <> false constr
+R580:583 Packed <> word:3 var
+R585:585 Packed <> s:5 var
+R594:611 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R613:616 Corelib.Init.Datatypes <> true constr
+R618:621 Packed <> zero:4 var
+R623:623 Packed <> s:5 var
+R630:633 Corelib.Init.Datatypes <> Some constr
+R636:645 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R648:670 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half def
+R672:673 Packed <> iw:1 var
+R675:678 Packed <> word:3 var
+R680:683 Packed <> zero:4 var
+R685:685 Packed <> s:5 var
+R708:730 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half def
+R732:733 Packed <> iw:1 var
+R735:738 Packed <> word:3 var
+R740:743 Packed <> zero:4 var
+R746:750 AwqLayout <> shift def
+R759:759 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R757:757 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R758:758 Packed <> p:2 var
+R813:824 AwqLayout <> pair_indices thm
+R813:824 AwqLayout <> pair_indices thm
+R884:886 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R868:872 AwqLayout <> shift def
+R881:881 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R879:879 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R888:888 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R884:886 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R868:872 AwqLayout <> shift def
+R881:881 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R879:879 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R888:888 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R950:992 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_native_pair_matches_source_conversions thm
+R950:992 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_native_pair_matches_source_conversions thm
+R1018:1060 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_native_pair_matches_source_conversions thm
+R1081:1099 Packed <> awq_two_conversions thm

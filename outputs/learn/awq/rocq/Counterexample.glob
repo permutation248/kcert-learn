@@ -1,0 +1,389 @@
+DIGEST 88885fa3159a0e1f0e01cb5ddb03bb26
+FCounterexample
+R479:491 Stdlib.ZArith.ZArith <> <> lib
+R493:502 Stdlib.Lists.List <> <> lib
+R504:512 Stdlib.Bool.Bool <> <> lib
+R522:534 Stdlib.Lists.List ListNotations <> mod
+def 569:573 <> unit1
+R577:577 Corelib.Numbers.BinNums <> Z ind
+R583:585 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+def 759:768 <> round_even
+R777:777 Corelib.Numbers.BinNums <> Z ind
+binder 771:771 <> p:1
+binder 773:773 <> x:2
+R782:782 Corelib.Numbers.BinNums <> Z ind
+R798:802 Stdlib.ZArith.BinInt Z abs def
+R804:804 Counterexample <> x:2 var
+binder 793:793 <> a:3
+R824:827 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R854:854 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R828:832 Stdlib.ZArith.BinInt Z max def
+R849:851 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R845:847 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R837:842 Stdlib.ZArith.BinInt Z log2 def
+R844:844 Counterexample <> a:3 var
+R852:852 Counterexample <> p:1 var
+binder 815:818 <> step:4
+R871:873 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R870:870 Counterexample <> a:3 var
+R874:877 Counterexample <> step:4 var
+binder 865:865 <> q:5
+R898:901 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R912:912 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R903:907 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R902:902 Counterexample <> a:3 var
+R908:911 Counterexample <> step:4 var
+binder 888:892 <> twice:6
+R929:929 Corelib.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R943:948 Corelib.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R975:975 Corelib.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R934:937 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R930:933 Counterexample <> step:4 var
+R938:942 Counterexample <> twice:6 var
+R949:949 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R963:967 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R955:958 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R950:954 Counterexample <> twice:6 var
+R959:962 Counterexample <> step:4 var
+R968:972 Stdlib.ZArith.BinInt Z odd def
+R974:974 Counterexample <> q:5 var
+binder 923:924 <> up:7
+R1017:1019 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R989:992 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1016:1016 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R982:986 Stdlib.ZArith.BinInt Z sgn def
+R988:988 Counterexample <> x:2 var
+R996:997 Counterexample <> up:7 var
+R1015:1015 Counterexample <> q:5 var
+R1005:1007 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1004:1004 Counterexample <> q:5 var
+R1020:1023 Counterexample <> step:4 var
+ind 1037:1047 <> half_result
+constr 1052:1058 <> HFinite
+constr 1074:1080 <> HPosInf
+constr 1084:1090 <> HNegInf
+R1069:1069 Corelib.Numbers.BinNums <> Z ind
+binder 1061:1065 <> units:10
+scheme 1037:1047 <> half_result_rect
+scheme 1037:1047 <> half_result_ind
+scheme 1037:1047 <> half_result_rec
+scheme 1037:1047 <> half_result_sind
+def 1104:1110 <> store16
+R1117:1117 Corelib.Numbers.BinNums <> Z ind
+binder 1113:1113 <> x:11
+R1122:1132 Counterexample <> half_result ind
+R1148:1157 Counterexample <> round_even def
+R1162:1162 Counterexample <> x:11 var
+binder 1143:1143 <> y:12
+R1179:1182 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1172:1176 Stdlib.ZArith.BinInt Z abs def
+R1178:1178 Counterexample <> y:12 var
+R1189:1191 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1184:1186 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1192:1196 Counterexample <> unit1 def
+R1224:1227 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1223:1223 Counterexample <> y:12 var
+R1248:1254 Counterexample <> HPosInf constr
+R1235:1241 Counterexample <> HNegInf constr
+R1203:1209 Counterexample <> HFinite constr
+R1211:1211 Counterexample <> y:12 var
+def 1416:1422 <> is_half
+R1429:1429 Corelib.Numbers.BinNums <> Z ind
+binder 1425:1425 <> x:13
+R1434:1437 Corelib.Init.Datatypes <> bool ind
+R1444:1444 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1470:1475 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1496:1496 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1452:1456 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1445:1449 Stdlib.ZArith.BinInt Z abs def
+R1451:1451 Counterexample <> x:13 var
+R1462:1464 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1465:1469 Counterexample <> unit1 def
+R1491:1494 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1476:1485 Counterexample <> round_even def
+R1490:1490 Counterexample <> x:13 var
+R1495:1495 Counterexample <> x:13 var
+def 1510:1518 <> inputs_ok
+R1529:1529 Corelib.Numbers.BinNums <> Z ind
+binder 1521:1525 <> scale:14
+R1538:1541 Corelib.Init.Datatypes <> list ind
+R1543:1543 Corelib.Numbers.BinNums <> Z ind
+binder 1533:1534 <> xs:15
+R1548:1551 Corelib.Init.Datatypes <> bool ind
+R1571:1574 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1558:1564 Counterexample <> is_half def
+R1566:1570 Counterexample <> scale:14 var
+R1575:1581 Stdlib.Lists.List <> forallb def
+R1636:1637 Counterexample <> xs:15 var
+binder 1588:1588 <> x:16
+R1602:1606 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1633:1633 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1593:1599 Counterexample <> is_half def
+R1601:1601 Counterexample <> x:16 var
+R1628:1631 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1607:1607 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1617:1622 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1609:1611 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1608:1608 Counterexample <> x:16 var
+R1612:1616 Counterexample <> scale:14 var
+R1623:1627 Counterexample <> unit1 def
+def 1651:1655 <> terms
+R1666:1666 Corelib.Numbers.BinNums <> Z ind
+binder 1658:1662 <> scale:17
+R1675:1678 Corelib.Init.Datatypes <> list ind
+R1680:1680 Corelib.Numbers.BinNums <> Z ind
+binder 1670:1671 <> xs:18
+R1685:1688 Corelib.Init.Datatypes <> list ind
+R1690:1690 Corelib.Numbers.BinNums <> Z ind
+R1697:1699 Corelib.Lists.ListDef <> map def
+R1746:1747 Counterexample <> xs:18 var
+binder 1706:1706 <> x:19
+R1711:1720 Counterexample <> round_even def
+R1735:1737 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R1727:1729 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1726:1726 Counterexample <> x:19 var
+R1730:1734 Counterexample <> scale:17 var
+R1738:1742 Counterexample <> unit1 def
+def 1762:1768 <> ordered
+R1776:1779 Corelib.Init.Datatypes <> list ind
+R1781:1781 Corelib.Numbers.BinNums <> Z ind
+binder 1771:1772 <> ts:20
+R1786:1786 Corelib.Numbers.BinNums <> Z ind
+R1793:1801 Stdlib.Lists.List <> fold_left def
+R1842:1843 Counterexample <> ts:20 var
+binder 1808:1810 <> acc:21
+binder 1812:1812 <> t:22
+R1817:1826 Counterexample <> round_even def
+R1835:1837 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1832:1834 Counterexample <> acc:21 var
+R1838:1838 Counterexample <> t:22 var
+def 1859:1865 <> partial
+R1873:1876 Corelib.Init.Datatypes <> list ind
+R1878:1878 Corelib.Numbers.BinNums <> Z ind
+binder 1868:1869 <> ts:23
+R1889:1891 Corelib.Init.Datatypes <> nat ind
+binder 1882:1885 <> lane:24
+R1896:1896 Corelib.Numbers.BinNums <> Z ind
+R1914:1919 Stdlib.Lists.List <> filter def
+R1964:1966 Corelib.Lists.ListDef <> seq def
+R1971:1976 Corelib.Init.Datatypes <> length def
+R1978:1979 Counterexample <> ts:23 var
+binder 1926:1926 <> i:25
+R1931:1937 Stdlib.Arith.PeanoNat Nat eqb def
+R1940:1949 Stdlib.Arith.PeanoNat Nat modulo def
+R1951:1951 Counterexample <> i:25 var
+R1957:1960 Counterexample <> lane:24 var
+binder 1907:1909 <> ids:26
+R1988:1994 Counterexample <> ordered def
+R1997:1999 Corelib.Lists.ListDef <> map def
+R2023:2025 Counterexample <> ids:26 var
+binder 2006:2006 <> i:27
+R2011:2013 Corelib.Lists.ListDef <> nth def
+R2017:2018 Counterexample <> ts:23 var
+R2015:2015 Counterexample <> i:27 var
+def 2040:2048 <> reordered
+R2056:2059 Corelib.Init.Datatypes <> list ind
+R2061:2061 Corelib.Numbers.BinNums <> Z ind
+binder 2051:2052 <> ts:28
+R2066:2066 Corelib.Numbers.BinNums <> Z ind
+R2073:2079 Counterexample <> ordered def
+R2082:2084 Corelib.Lists.ListDef <> map def
+R2100:2102 Corelib.Lists.ListDef <> seq def
+R2087:2093 Counterexample <> partial def
+R2095:2096 Counterexample <> ts:28 var
+def 2123:2139 <> can_use_fast_path
+R2147:2150 Corelib.Init.Datatypes <> list ind
+R2152:2152 Corelib.Numbers.BinNums <> Z ind
+binder 2142:2143 <> ts:29
+R2157:2160 Corelib.Init.Datatypes <> bool ind
+R2167:2173 Stdlib.Lists.List <> forallb def
+R2208:2209 Counterexample <> ts:29 var
+binder 2180:2180 <> t:30
+R2192:2196 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R2185:2189 Stdlib.ZArith.BinInt Z abs def
+R2191:2191 Counterexample <> t:30 var
+R2198:2200 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2201:2205 Counterexample <> unit1 def
+def 2223:2229 <> guarded
+R2237:2240 Corelib.Init.Datatypes <> list ind
+R2242:2242 Corelib.Numbers.BinNums <> Z ind
+binder 2232:2233 <> ts:31
+R2247:2257 Counterexample <> half_result ind
+R2264:2270 Counterexample <> store16 def
+R2276:2292 Counterexample <> can_use_fast_path def
+R2294:2295 Counterexample <> ts:31 var
+R2320:2326 Counterexample <> ordered def
+R2328:2329 Counterexample <> ts:31 var
+R2302:2310 Counterexample <> reordered def
+R2312:2313 Counterexample <> ts:31 var
+def 2419:2424 <> within
+R2436:2436 Corelib.Numbers.BinNums <> Z ind
+binder 2427:2432 <> budget:32
+R2446:2456 Counterexample <> half_result ind
+binder 2440:2440 <> a:33
+binder 2442:2442 <> b:34
+R2461:2464 Corelib.Init.Datatypes <> bool ind
+R2480:2480 Counterexample <> b:34 var
+R2477:2477 Counterexample <> a:33 var
+R2491:2497 Counterexample <> HFinite constr
+R2502:2508 Counterexample <> HFinite constr
+R2528:2532 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R2515:2519 Stdlib.ZArith.BinInt Z abs def
+R2523:2525 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2533:2538 Counterexample <> budget:32 var
+R2544:2550 Counterexample <> HPosInf constr
+R2553:2559 Counterexample <> HPosInf constr
+R2563:2569 Counterexample <> HNegInf constr
+R2572:2578 Counterexample <> HNegInf constr
+R2583:2586 Corelib.Init.Datatypes <> true constr
+R2583:2586 Corelib.Init.Datatypes <> true constr
+R2600:2604 Corelib.Init.Datatypes <> false constr
+def 2714:2720 <> scale_a
+R2729:2731 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2732:2736 Counterexample <> unit1 def
+def 2750:2751 <> xa
+R2785:2788 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2756:2756 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2769:2770 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2784:2784 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2761:2763 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2764:2768 Counterexample <> unit1 def
+R2776:2778 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2779:2783 Counterexample <> unit1 def
+R2800:2820 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R2789:2794 Corelib.Lists.ListDef <> repeat def
+R2821:2821 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2839:2840 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2861:2861 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R2832:2834 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R2824:2826 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2827:2831 Counterexample <> unit1 def
+R2854:2856 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R2846:2848 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2849:2853 Counterexample <> unit1 def
+def 2875:2876 <> ta
+R2881:2885 Counterexample <> terms def
+R2887:2893 Counterexample <> scale_a def
+R2895:2896 Counterexample <> xa def
+prf 2908:2923 <> overflow_witness
+R2956:2961 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2949:2951 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2929:2937 Counterexample <> inputs_ok def
+R2939:2945 Counterexample <> scale_a def
+R2947:2948 Counterexample <> xa def
+R2952:2955 Corelib.Init.Datatypes <> true constr
+R2988:2991 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2972:2974 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2962:2968 Counterexample <> ordered def
+R2970:2971 Counterexample <> ta def
+R2980:2982 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2983:2987 Counterexample <> unit1 def
+R3020:3025 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3004:3006 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2992:3000 Counterexample <> reordered def
+R3002:3003 Counterexample <> ta def
+R3012:3014 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3015:3019 Counterexample <> unit1 def
+R3072:3077 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3046:3048 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3026:3032 Counterexample <> store16 def
+R3035:3041 Counterexample <> ordered def
+R3043:3044 Counterexample <> ta def
+R3049:3055 Counterexample <> HFinite constr
+R3063:3065 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3066:3070 Counterexample <> unit1 def
+R3110:3115 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3100:3102 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3078:3084 Counterexample <> store16 def
+R3087:3095 Counterexample <> reordered def
+R3097:3098 Counterexample <> ta def
+R3103:3109 Counterexample <> HPosInf constr
+R3144:3147 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3136:3138 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3116:3132 Counterexample <> can_use_fast_path def
+R3134:3135 Counterexample <> ta def
+R3139:3143 Corelib.Init.Datatypes <> false constr
+R3158:3160 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3148:3154 Counterexample <> guarded def
+R3156:3157 Counterexample <> ta def
+R3161:3167 Counterexample <> store16 def
+R3170:3176 Counterexample <> ordered def
+R3178:3179 Counterexample <> ta def
+prf 3243:3268 <> no_budget_repairs_overflow
+R3288:3288 Corelib.Numbers.BinNums <> Z ind
+binder 3279:3284 <> budget:37
+R3354:3356 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3293:3298 Counterexample <> within def
+R3300:3305 Counterexample <> budget:37 var
+R3308:3314 Counterexample <> store16 def
+R3317:3323 Counterexample <> ordered def
+R3325:3326 Counterexample <> ta def
+R3331:3337 Counterexample <> store16 def
+R3340:3348 Counterexample <> reordered def
+R3350:3351 Counterexample <> ta def
+R3357:3361 Corelib.Init.Datatypes <> false constr
+def 3589:3595 <> scale_b
+R3605:3607 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R3600:3604 Counterexample <> unit1 def
+def 3625:3626 <> xb
+R3660:3663 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R3631:3631 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3644:3645 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3659:3659 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3636:3638 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3639:3643 Counterexample <> unit1 def
+R3651:3653 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3654:3658 Counterexample <> unit1 def
+R3675:3678 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R3664:3669 Corelib.Lists.ListDef <> repeat def
+R3679:3679 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3692:3692 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3685:3687 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R3680:3684 Counterexample <> unit1 def
+def 3706:3707 <> tb
+R3712:3716 Counterexample <> terms def
+R3718:3724 Counterexample <> scale_b def
+R3726:3727 Counterexample <> xb def
+prf 3739:3752 <> finite_witness
+R3785:3788 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3778:3780 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3758:3766 Counterexample <> inputs_ok def
+R3768:3774 Counterexample <> scale_b def
+R3776:3777 Counterexample <> xb def
+R3781:3784 Corelib.Init.Datatypes <> true constr
+R3816:3821 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3809:3811 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3789:3805 Counterexample <> can_use_fast_path def
+R3807:3808 Counterexample <> tb def
+R3812:3815 Corelib.Init.Datatypes <> true constr
+R3854:3857 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3842:3844 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3822:3828 Counterexample <> store16 def
+R3831:3837 Counterexample <> ordered def
+R3839:3840 Counterexample <> tb def
+R3845:3851 Counterexample <> HFinite constr
+R3880:3885 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3868:3870 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3858:3864 Counterexample <> guarded def
+R3866:3867 Counterexample <> tb def
+R3871:3877 Counterexample <> HFinite constr
+R3938:3943 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3930:3932 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3886:3891 Counterexample <> within def
+R3896:3902 Counterexample <> store16 def
+R3905:3911 Counterexample <> ordered def
+R3913:3914 Counterexample <> tb def
+R3919:3925 Counterexample <> guarded def
+R3927:3928 Counterexample <> tb def
+R3933:3937 Corelib.Init.Datatypes <> false constr
+R3988:3990 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3944:3949 Counterexample <> within def
+R3954:3960 Counterexample <> store16 def
+R3963:3969 Counterexample <> ordered def
+R3971:3972 Counterexample <> tb def
+R3977:3983 Counterexample <> guarded def
+R3985:3986 Counterexample <> tb def
+R3991:3994 Corelib.Init.Datatypes <> true constr
+R4067:4082 Counterexample <> overflow_witness thm
+R4103:4128 Counterexample <> no_budget_repairs_overflow thm
+R4149:4162 Counterexample <> finite_witness thm

@@ -1,0 +1,48 @@
+DIGEST 804018ec73405f1f1e2464a44da8aea2
+FKcert.Spec.ir.RuntimeBinding
+R264:269 Kcert.Spec.ir.Scalar <> <> lib
+R306:318 Kcert.Spec.ir.FloatingValue <> <> lib
+R360:365 Kcert.Spec.machine.Memref <> <> lib
+ind 378:389 <> runtime_type
+constr 394:403 <> ScalarType
+constr 426:435 <> MemrefType
+constr 467:478 <> FloatingType
+constr 511:528 <> FloatingMemrefType
+R411:421 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 406:407 <> ty:3
+R443:460 Kcert.Spec.machine.Memref <> memref_constraints rec
+binder 438:439 <> ty:4
+R490:504 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 481:486 <> format:5
+R540:554 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 531:536 <> format:6
+R563:580 Kcert.Spec.machine.Memref <> memref_constraints rec
+binder 558:559 <> ty:7
+scheme 378:389 <> runtime_type_rect
+scheme 378:389 <> runtime_type_ind
+scheme 378:389 <> runtime_type_rec
+scheme 378:389 <> runtime_type_sind
+ind 594:608 <> runtime_binding
+constr 613:625 <> ScalarBinding
+constr 652:664 <> MemrefBinding
+constr 697:711 <> FloatingBinding
+constr 742:762 <> FloatingMemrefBinding
+R636:647 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 628:632 <> value:10
+R674:690 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 667:670 <> view:11
+R722:735 Kcert.Spec.ir.FloatingValue <> floating_value ind
+binder 714:718 <> value:12
+R774:788 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 765:770 <> format:13
+R799:815 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 792:795 <> view:14
+scheme 594:608 <> runtime_binding_rect
+scheme 594:608 <> runtime_binding_ind
+scheme 594:608 <> runtime_binding_rec
+scheme 594:608 <> runtime_binding_sind
+def 830:848 <> runtime_environment
+R856:859 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R853:855 Corelib.Init.Datatypes <> nat ind
+R860:865 Corelib.Init.Datatypes <> option ind
+R867:881 Kcert.Spec.ir.RuntimeBinding <> runtime_binding ind

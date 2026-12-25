@@ -1,0 +1,332 @@
+DIGEST 2f9a67099ffad638c20a8f9b3b0ddc29
+FFlocq.Calc.Operations
+R783:788 Stdlib.ZArith.ZArith <> <> lib
+R790:794 Stdlib.Reals.Reals <> <> lib
+R796:798 Stdlib.micromega.Lia <> <> lib
+R817:820 Flocq.Core.Zaux <> <> lib
+R822:825 Flocq.Core.Raux <> <> lib
+R827:830 Flocq.Core.Defs <> <> lib
+R832:841 Flocq.Core.Float_prop <> <> lib
+sec 908:916 <> Float_ops
+var 929:932 Float_ops beta
+R936:940 Flocq.Core.Zaux <> radix rec
+abbrev 953:956 <> bpow
+R964:967 Flocq.Core.Raux <> bpow def
+R969:972 Flocq.Calc.Operations <> Float_ops.beta var
+R989:993 Flocq.Core.Defs <> Float constr
+R989:993 Flocq.Core.Defs <> Float constr
+def 1015:1020 <> Falign
+R1031:1035 Flocq.Core.Defs <> float rec
+R1037:1040 Flocq.Calc.Operations <> Float_ops.beta var
+binder 1023:1024 <> f1:3
+binder 1026:1027 <> f2:4
+R1070:1071 Flocq.Calc.Operations <> f1:3 var
+R1054:1058 Flocq.Core.Defs <> Float constr
+R1100:1101 Flocq.Calc.Operations <> f2:4 var
+R1084:1088 Flocq.Core.Defs <> Float constr
+R1111:1118 Stdlib.ZArith.Zbool <> Zle_bool abbrev
+R1181:1181 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1212:1213 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1216:1217 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1220:1220 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1185:1187 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1188:1193 Stdlib.ZArith.Zpow_def <> Zpower abbrev
+R1195:1198 Flocq.Calc.Operations <> Float_ops.beta var
+R1203:1205 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1133:1133 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1136:1137 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1168:1169 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1172:1172 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1141:1143 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1144:1149 Stdlib.ZArith.Zpow_def <> Zpower abbrev
+R1151:1154 Flocq.Calc.Operations <> Float_ops.beta var
+R1159:1161 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 1232:1242 <> Falign_spec
+R1263:1267 Flocq.Core.Defs <> float rec
+R1269:1272 Flocq.Calc.Operations <> Float_ops.beta var
+binder 1255:1256 <> f1:7
+binder 1258:1259 <> f2:8
+R1297:1302 Flocq.Calc.Operations <> Falign def
+R1307:1308 Flocq.Calc.Operations <> f2:8 var
+R1304:1305 Flocq.Calc.Operations <> f1:7 var
+R1282:1282 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1285:1286 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1289:1290 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1292:1292 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R1346:1349 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1321:1323 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1315:1317 Flocq.Core.Defs <> F2R def
+R1319:1320 Flocq.Calc.Operations <> f1:7 var
+R1325:1327 Flocq.Core.Defs <> F2R def
+R1329:1332 Flocq.Calc.Operations <> Float_ops.beta var
+R1335:1339 Flocq.Core.Defs <> Float constr
+R1356:1358 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1350:1352 Flocq.Core.Defs <> F2R def
+R1354:1355 Flocq.Calc.Operations <> f2:8 var
+R1360:1362 Flocq.Core.Defs <> F2R def
+R1364:1367 Flocq.Calc.Operations <> Float_ops.beta var
+R1370:1374 Flocq.Core.Defs <> Float constr
+R1397:1402 Flocq.Calc.Operations <> Falign def
+R1443:1451 Stdlib.ZArith.Zbool <> Zle_cases thm
+R1443:1451 Stdlib.ZArith.Zbool <> Zle_cases thm
+R1467:1474 Stdlib.ZArith.Zbool <> Zle_bool abbrev
+R1467:1474 Stdlib.ZArith.Zbool <> Zle_bool abbrev
+R1529:1542 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1529:1542 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1529:1542 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1529:1542 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1556:1569 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1556:1569 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1556:1569 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1556:1569 Flocq.Core.Float_prop <> F2R_change_exp thm
+R1578:1587 Corelib.Init.Logic <> refl_equal abbrev
+R1578:1587 Corelib.Init.Logic <> refl_equal abbrev
+prf 1609:1623 <> Falign_spec_exp
+R1643:1647 Flocq.Core.Defs <> float rec
+R1649:1652 Flocq.Calc.Operations <> Float_ops.beta var
+binder 1635:1636 <> f1:9
+binder 1638:1639 <> f2:10
+R1675:1677 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1657:1659 Corelib.Init.Datatypes <> snd def
+R1662:1667 Flocq.Calc.Operations <> Falign def
+R1672:1673 Flocq.Calc.Operations <> f2:10 var
+R1669:1670 Flocq.Calc.Operations <> f1:9 var
+R1678:1682 Stdlib.ZArith.BinInt Z min def
+R1685:1688 Flocq.Core.Defs <> Fexp proj
+R1690:1691 Flocq.Calc.Operations <> f1:9 var
+R1695:1698 Flocq.Core.Defs <> Fexp proj
+R1700:1701 Flocq.Calc.Operations <> f2:10 var
+R1743:1748 Flocq.Calc.Operations <> Falign def
+R1770:1778 Stdlib.ZArith.Zbool <> Zle_cases thm
+R1793:1800 Stdlib.ZArith.Zbool <> Zle_bool abbrev
+R1770:1778 Stdlib.ZArith.Zbool <> Zle_cases thm
+R1793:1800 Stdlib.ZArith.Zbool <> Zle_bool abbrev
+R1827:1835 Stdlib.ZArith.Zmin <> Zmin_spec thm
+R1827:1835 Stdlib.ZArith.Zmin <> Zmin_spec thm
+R1873:1881 Stdlib.ZArith.Zmin <> Zmin_spec thm
+R1873:1881 Stdlib.ZArith.Zmin <> Zmin_spec thm
+def 1930:1933 <> Fopp
+R1941:1945 Flocq.Core.Defs <> float rec
+R1947:1950 Flocq.Calc.Operations <> Float_ops.beta var
+binder 1936:1937 <> f1:11
+R1955:1959 Flocq.Core.Defs <> float rec
+R1961:1964 Flocq.Calc.Operations <> Float_ops.beta var
+R1993:1994 Flocq.Calc.Operations <> f1:11 var
+R1977:1981 Flocq.Core.Defs <> Float constr
+R2001:2005 Flocq.Core.Defs <> Float constr
+R2008:2008 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+prf 2028:2034 <> F2R_opp
+R2052:2056 Flocq.Core.Defs <> float rec
+R2058:2061 Flocq.Calc.Operations <> Float_ops.beta var
+binder 2047:2048 <> f1:13
+R2080:2082 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2067:2069 Flocq.Core.Defs <> F2R def
+R2072:2075 Flocq.Calc.Operations <> Fopp def
+R2077:2078 Flocq.Calc.Operations <> f1:13 var
+R2083:2083 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R2084:2086 Flocq.Core.Defs <> F2R def
+R2088:2089 Flocq.Calc.Operations <> f1:13 var
+R2117:2124 Flocq.Core.Float_prop <> F2R_Zopp thm
+R2117:2124 Flocq.Core.Float_prop <> F2R_Zopp thm
+def 2144:2147 <> Fabs
+R2155:2159 Flocq.Core.Defs <> float rec
+R2161:2164 Flocq.Calc.Operations <> Float_ops.beta var
+binder 2150:2151 <> f1:14
+R2169:2173 Flocq.Core.Defs <> float rec
+R2175:2178 Flocq.Calc.Operations <> Float_ops.beta var
+R2207:2208 Flocq.Calc.Operations <> f1:14 var
+R2191:2195 Flocq.Core.Defs <> Float constr
+R2215:2219 Flocq.Core.Defs <> Float constr
+R2222:2226 Stdlib.ZArith.BinInt Z abs def
+prf 2247:2253 <> F2R_abs
+R2271:2275 Flocq.Core.Defs <> float rec
+R2277:2280 Flocq.Calc.Operations <> Float_ops.beta var
+binder 2266:2267 <> f1:16
+R2299:2301 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2286:2288 Flocq.Core.Defs <> F2R def
+R2291:2294 Flocq.Calc.Operations <> Fabs def
+R2296:2297 Flocq.Calc.Operations <> f1:16 var
+R2302:2305 Stdlib.Reals.Rbasic_fun <> Rabs def
+R2308:2310 Flocq.Core.Defs <> F2R def
+R2312:2313 Flocq.Calc.Operations <> f1:16 var
+R2342:2349 Flocq.Core.Float_prop <> F2R_Zabs thm
+R2342:2349 Flocq.Core.Float_prop <> F2R_Zabs thm
+def 2369:2373 <> Fplus
+R2384:2388 Flocq.Core.Defs <> float rec
+R2390:2393 Flocq.Calc.Operations <> Float_ops.beta var
+binder 2376:2377 <> f1:17
+binder 2379:2380 <> f2:18
+R2398:2402 Flocq.Core.Defs <> float rec
+R2404:2407 Flocq.Calc.Operations <> Float_ops.beta var
+R2434:2439 Flocq.Calc.Operations <> Falign def
+R2444:2445 Flocq.Calc.Operations <> f2:18 var
+R2441:2442 Flocq.Calc.Operations <> f1:17 var
+R2419:2419 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2422:2423 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2426:2427 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2429:2429 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2452:2456 Flocq.Core.Defs <> Float constr
+R2461:2463 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 2480:2487 <> F2R_plus
+R2508:2512 Flocq.Core.Defs <> float rec
+R2514:2517 Flocq.Calc.Operations <> Float_ops.beta var
+binder 2500:2501 <> f1:19
+binder 2503:2504 <> f2:20
+R2539:2541 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2522:2524 Flocq.Core.Defs <> F2R def
+R2527:2531 Flocq.Calc.Operations <> Fplus def
+R2536:2537 Flocq.Calc.Operations <> f2:20 var
+R2533:2534 Flocq.Calc.Operations <> f1:19 var
+R2549:2551 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R2543:2545 Flocq.Core.Defs <> F2R def
+R2547:2548 Flocq.Calc.Operations <> f1:19 var
+R2552:2554 Flocq.Core.Defs <> F2R def
+R2556:2557 Flocq.Calc.Operations <> f2:20 var
+R2591:2595 Flocq.Calc.Operations <> Fplus def
+R2610:2620 Flocq.Calc.Operations <> Falign_spec thm
+R2610:2620 Flocq.Calc.Operations <> Falign_spec thm
+R2640:2645 Flocq.Calc.Operations <> Falign def
+R2640:2645 Flocq.Calc.Operations <> Falign def
+R2712:2714 Flocq.Core.Defs <> F2R def
+R2732:2739 Stdlib.Reals.RIneq <> plus_IZR thm
+R2732:2739 Stdlib.Reals.RIneq <> plus_IZR thm
+R2732:2739 Stdlib.Reals.RIneq <> plus_IZR thm
+R2748:2765 Stdlib.Reals.RIneq <> Rmult_plus_distr_r thm
+R2748:2765 Stdlib.Reals.RIneq <> Rmult_plus_distr_r thm
+prf 2782:2795 <> Fplus_same_exp
+binder 2808:2809 <> m1:21
+binder 2811:2812 <> m2:22
+binder 2814:2814 <> e:23
+R2850:2852 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2819:2823 Flocq.Calc.Operations <> Fplus def
+R2839:2843 Flocq.Core.Defs <> Float constr
+R2848:2848 Flocq.Calc.Operations <> e:23 var
+R2845:2846 Flocq.Calc.Operations <> m2:22 var
+R2826:2830 Flocq.Core.Defs <> Float constr
+R2835:2835 Flocq.Calc.Operations <> e:23 var
+R2832:2833 Flocq.Calc.Operations <> m1:21 var
+R2853:2857 Flocq.Core.Defs <> Float constr
+R2869:2869 Flocq.Calc.Operations <> e:23 var
+R2862:2864 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2860:2861 Flocq.Calc.Operations <> m1:21 var
+R2865:2866 Flocq.Calc.Operations <> m2:22 var
+R2902:2906 Flocq.Calc.Operations <> Fplus def
+R2928:2940 Stdlib.ZArith.Zbool <> Zle_bool_refl abbrev
+R2943:2953 Stdlib.ZArith.BinInt <> Zminus_diag abbrev
+R2956:2964 Stdlib.ZArith.BinInt <> Zmult_1_r abbrev
+R2928:2940 Stdlib.ZArith.Zbool <> Zle_bool_refl abbrev
+R2928:2940 Stdlib.ZArith.Zbool <> Zle_bool_refl abbrev
+R2943:2953 Stdlib.ZArith.BinInt <> Zminus_diag abbrev
+R2943:2953 Stdlib.ZArith.BinInt <> Zminus_diag abbrev
+R2956:2964 Stdlib.ZArith.BinInt <> Zmult_1_r abbrev
+R2956:2964 Stdlib.ZArith.BinInt <> Zmult_1_r abbrev
+prf 2981:2990 <> Fexp_Fplus
+R3011:3015 Flocq.Core.Defs <> float rec
+R3017:3020 Flocq.Calc.Operations <> Float_ops.beta var
+binder 3003:3004 <> f1:24
+binder 3006:3007 <> f2:25
+R3043:3045 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3025:3028 Flocq.Core.Defs <> Fexp proj
+R3031:3035 Flocq.Calc.Operations <> Fplus def
+R3040:3041 Flocq.Calc.Operations <> f2:25 var
+R3037:3038 Flocq.Calc.Operations <> f1:24 var
+R3046:3050 Stdlib.ZArith.BinInt Z min def
+R3053:3056 Flocq.Core.Defs <> Fexp proj
+R3058:3059 Flocq.Calc.Operations <> f1:24 var
+R3063:3066 Flocq.Core.Defs <> Fexp proj
+R3068:3069 Flocq.Calc.Operations <> f2:25 var
+R3101:3105 Flocq.Calc.Operations <> Fplus def
+R3119:3133 Flocq.Calc.Operations <> Falign_spec_exp thm
+R3119:3133 Flocq.Calc.Operations <> Falign_spec_exp thm
+R3119:3133 Flocq.Calc.Operations <> Falign_spec_exp thm
+R3150:3155 Flocq.Calc.Operations <> Falign def
+R3150:3155 Flocq.Calc.Operations <> Falign def
+def 3195:3200 <> Fminus
+R3211:3215 Flocq.Core.Defs <> float rec
+R3217:3220 Flocq.Calc.Operations <> Float_ops.beta var
+binder 3203:3204 <> f1:26
+binder 3206:3207 <> f2:27
+R3228:3232 Flocq.Calc.Operations <> Fplus def
+R3238:3241 Flocq.Calc.Operations <> Fopp def
+R3243:3244 Flocq.Calc.Operations <> f2:27 var
+R3234:3235 Flocq.Calc.Operations <> f1:26 var
+prf 3257:3265 <> F2R_minus
+R3286:3290 Flocq.Core.Defs <> float rec
+R3292:3295 Flocq.Calc.Operations <> Float_ops.beta var
+binder 3278:3279 <> f1:28
+binder 3281:3282 <> f2:29
+R3318:3320 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3300:3302 Flocq.Core.Defs <> F2R def
+R3305:3310 Flocq.Calc.Operations <> Fminus def
+R3315:3316 Flocq.Calc.Operations <> f2:29 var
+R3312:3313 Flocq.Calc.Operations <> f1:28 var
+R3328:3330 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R3322:3324 Flocq.Core.Defs <> F2R def
+R3326:3327 Flocq.Calc.Operations <> f1:28 var
+R3331:3333 Flocq.Core.Defs <> F2R def
+R3335:3336 Flocq.Calc.Operations <> f2:29 var
+R3370:3375 Flocq.Calc.Operations <> Fminus def
+R3386:3393 Flocq.Calc.Operations <> F2R_plus thm
+R3396:3402 Flocq.Calc.Operations <> F2R_opp thm
+R3386:3393 Flocq.Calc.Operations <> F2R_plus thm
+R3386:3393 Flocq.Calc.Operations <> F2R_plus thm
+R3396:3402 Flocq.Calc.Operations <> F2R_opp thm
+R3396:3402 Flocq.Calc.Operations <> F2R_opp thm
+prf 3425:3439 <> Fminus_same_exp
+binder 3452:3453 <> m1:30
+binder 3455:3456 <> m2:31
+binder 3458:3458 <> e:32
+R3495:3497 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3463:3468 Flocq.Calc.Operations <> Fminus def
+R3484:3488 Flocq.Core.Defs <> Float constr
+R3493:3493 Flocq.Calc.Operations <> e:32 var
+R3490:3491 Flocq.Calc.Operations <> m2:31 var
+R3471:3475 Flocq.Core.Defs <> Float constr
+R3480:3480 Flocq.Calc.Operations <> e:32 var
+R3477:3478 Flocq.Calc.Operations <> m1:30 var
+R3498:3502 Flocq.Core.Defs <> Float constr
+R3514:3514 Flocq.Calc.Operations <> e:32 var
+R3507:3509 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3505:3506 Flocq.Calc.Operations <> m1:30 var
+R3510:3511 Flocq.Calc.Operations <> m2:31 var
+R3547:3552 Flocq.Calc.Operations <> Fminus def
+R3561:3574 Flocq.Calc.Operations <> Fplus_same_exp thm
+R3561:3574 Flocq.Calc.Operations <> Fplus_same_exp thm
+def 3594:3598 <> Fmult
+R3609:3613 Flocq.Core.Defs <> float rec
+R3615:3618 Flocq.Calc.Operations <> Float_ops.beta var
+binder 3601:3602 <> f1:33
+binder 3604:3605 <> f2:34
+R3623:3627 Flocq.Core.Defs <> float rec
+R3629:3632 Flocq.Calc.Operations <> Float_ops.beta var
+R3661:3662 Flocq.Calc.Operations <> f1:33 var
+R3645:3649 Flocq.Core.Defs <> Float constr
+R3691:3692 Flocq.Calc.Operations <> f2:34 var
+R3675:3679 Flocq.Core.Defs <> Float constr
+R3699:3703 Flocq.Core.Defs <> Float constr
+R3718:3720 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3708:3710 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+prf 3735:3742 <> F2R_mult
+R3763:3767 Flocq.Core.Defs <> float rec
+R3769:3772 Flocq.Calc.Operations <> Float_ops.beta var
+binder 3755:3756 <> f1:37
+binder 3758:3759 <> f2:38
+R3794:3796 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3777:3779 Flocq.Core.Defs <> F2R def
+R3782:3786 Flocq.Calc.Operations <> Fmult def
+R3791:3792 Flocq.Calc.Operations <> f2:38 var
+R3788:3789 Flocq.Calc.Operations <> f1:37 var
+R3804:3806 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R3798:3800 Flocq.Core.Defs <> F2R def
+R3802:3803 Flocq.Calc.Operations <> f1:37 var
+R3807:3809 Flocq.Core.Defs <> F2R def
+R3811:3812 Flocq.Calc.Operations <> f2:38 var
+R3858:3862 Flocq.Calc.Operations <> Fmult def
+R3865:3867 Flocq.Core.Defs <> F2R def
+R3885:3892 Stdlib.Reals.RIneq <> mult_IZR thm
+R3895:3903 Flocq.Core.Raux <> bpow_plus thm
+R3885:3892 Stdlib.Reals.RIneq <> mult_IZR thm
+R3885:3892 Stdlib.Reals.RIneq <> mult_IZR thm
+R3895:3903 Flocq.Core.Raux <> bpow_plus thm
+R3895:3903 Flocq.Core.Raux <> bpow_plus thm
+R3922:3930 Flocq.Calc.Operations Float_ops <> sec

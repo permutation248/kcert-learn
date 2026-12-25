@@ -1,0 +1,20 @@
+checking for coqc... /data/home/wupeihan/projects/kcert/temp/rocq/bin/coqc
+checking Coq version... 9.1.1
+checking for ocamllex... /data/home/wupeihan/projects/kcert/temp/rocq-bootstrap/root/usr/bin/ocamllex
+checking for ocamlc... /data/home/wupeihan/projects/kcert/temp/rocq-bootstrap/root/usr/bin/ocamlc
+checking for coqdoc... /data/home/wupeihan/projects/kcert/temp/rocq/bin/coqdoc
+checking for g++... g++
+checking whether the C++ compiler works... yes
+checking for C++ compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether the compiler supports GNU C++... yes
+checking whether g++ accepts -g... yes
+checking for g++ option to enable C++11 features... none needed
+configure: building remake...
+/usr/bin/ld: /data/home/wupeihan/projects/kcert/temp/tmp/ccRsJ65R.o: in function `main':
+remake.cpp:(.text.startup+0xedd): warning: the use of `tempnam' is dangerous, better use `mkstemp'
+configure: creating ./config.status
+config.status: creating Remakefile
+config.status: creating src/Version.v

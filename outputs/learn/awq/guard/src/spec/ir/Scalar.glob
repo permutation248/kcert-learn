@@ -1,0 +1,433 @@
+DIGEST 4ceed50ea522ac2616276a1347f18e42
+FKcert.Spec.ir.Scalar
+R212:224 Stdlib.ZArith.ZArith <> <> lib
+R226:234 Stdlib.Bool.Bool <> <> lib
+R236:238 Stdlib.micromega.Lia <> <> lib
+ind 272:284 <> integer_width
+constr 289:290 <> W1
+constr 294:295 <> W8
+constr 299:301 <> W16
+constr 305:307 <> W32
+constr 311:313 <> W64
+scheme 272:284 <> integer_width_rect
+scheme 272:284 <> integer_width_ind
+scheme 272:284 <> integer_width_rec
+scheme 272:284 <> integer_width_sind
+ind 326:336 <> index_width
+constr 341:347 <> Index32
+constr 351:357 <> Index64
+scheme 326:336 <> index_width_rect
+scheme 326:336 <> index_width_ind
+scheme 326:336 <> index_width_rec
+scheme 326:336 <> index_width_sind
+ind 370:380 <> scalar_type
+constr 385:391 <> Integer
+constr 419:423 <> Index
+R402:414 Kcert.Spec.ir.Scalar <> integer_width ind
+binder 394:398 <> width:7
+scheme 370:380 <> scalar_type_rect
+scheme 370:380 <> scalar_type_ind
+scheme 370:380 <> scalar_type_rec
+scheme 370:380 <> scalar_type_sind
+def 438:449 <> integer_bits
+R456:468 Kcert.Spec.ir.Scalar <> integer_width ind
+binder 452:452 <> w:8
+R473:475 Corelib.Init.Datatypes <> nat ind
+R488:488 Kcert.Spec.ir.Scalar <> w:8 var
+R495:496 Kcert.Spec.ir.Scalar <> W1 constr
+R505:506 Kcert.Spec.ir.Scalar <> W8 constr
+R515:517 Kcert.Spec.ir.Scalar <> W16 constr
+R527:529 Kcert.Spec.ir.Scalar <> W32 constr
+R539:541 Kcert.Spec.ir.Scalar <> W64 constr
+def 566:575 <> index_bits
+R582:592 Kcert.Spec.ir.Scalar <> index_width ind
+binder 578:578 <> w:10
+R597:599 Corelib.Init.Datatypes <> nat ind
+R612:612 Kcert.Spec.ir.Scalar <> w:10 var
+R619:625 Kcert.Spec.ir.Scalar <> Index32 constr
+R635:641 Kcert.Spec.ir.Scalar <> Index64 constr
+def 666:676 <> scalar_bits
+R684:694 Kcert.Spec.ir.Scalar <> index_width ind
+binder 679:680 <> iw:12
+R702:712 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 698:698 <> t:13
+R717:719 Corelib.Init.Datatypes <> nat ind
+R732:732 Kcert.Spec.ir.Scalar <> t:13 var
+R739:745 Kcert.Spec.ir.Scalar <> Integer constr
+R752:763 Kcert.Spec.ir.Scalar <> integer_bits def
+R769:773 Kcert.Spec.ir.Scalar <> Index constr
+R778:787 Kcert.Spec.ir.Scalar <> index_bits def
+R789:790 Kcert.Spec.ir.Scalar <> iw:12 var
+def 809:825 <> integer_width_eqb
+R834:846 Kcert.Spec.ir.Scalar <> integer_width ind
+binder 828:828 <> a:15
+binder 830:830 <> b:16
+R851:854 Corelib.Init.Datatypes <> bool ind
+R870:870 Kcert.Spec.ir.Scalar <> b:16 var
+R867:867 Kcert.Spec.ir.Scalar <> a:15 var
+R881:882 Kcert.Spec.ir.Scalar <> W1 constr
+R885:886 Kcert.Spec.ir.Scalar <> W1 constr
+R890:891 Kcert.Spec.ir.Scalar <> W8 constr
+R894:895 Kcert.Spec.ir.Scalar <> W8 constr
+R899:901 Kcert.Spec.ir.Scalar <> W16 constr
+R904:906 Kcert.Spec.ir.Scalar <> W16 constr
+R910:912 Kcert.Spec.ir.Scalar <> W32 constr
+R915:917 Kcert.Spec.ir.Scalar <> W32 constr
+R921:923 Kcert.Spec.ir.Scalar <> W64 constr
+R926:928 Kcert.Spec.ir.Scalar <> W64 constr
+R933:936 Corelib.Init.Datatypes <> true constr
+R933:936 Corelib.Init.Datatypes <> true constr
+R933:936 Corelib.Init.Datatypes <> true constr
+R933:936 Corelib.Init.Datatypes <> true constr
+R933:936 Corelib.Init.Datatypes <> true constr
+R950:954 Corelib.Init.Datatypes <> false constr
+def 975:989 <> scalar_type_eqb
+R998:1008 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 992:992 <> a:19
+binder 994:994 <> b:20
+R1013:1016 Corelib.Init.Datatypes <> bool ind
+R1032:1032 Kcert.Spec.ir.Scalar <> b:20 var
+R1029:1029 Kcert.Spec.ir.Scalar <> a:19 var
+R1043:1049 Kcert.Spec.ir.Scalar <> Integer constr
+R1054:1060 Kcert.Spec.ir.Scalar <> Integer constr
+R1067:1083 Kcert.Spec.ir.Scalar <> integer_width_eqb def
+R1093:1097 Kcert.Spec.ir.Scalar <> Index constr
+R1100:1104 Kcert.Spec.ir.Scalar <> Index constr
+R1109:1112 Corelib.Init.Datatypes <> true constr
+R1126:1130 Corelib.Init.Datatypes <> false constr
+prf 1146:1165 <> scalar_type_eqb_spec
+binder 1176:1176 <> a:23
+binder 1178:1178 <> b:24
+R1209:1213 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1202:1204 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1183:1197 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R1199:1199 Kcert.Spec.ir.Scalar <> a:23 var
+R1201:1201 Kcert.Spec.ir.Scalar <> b:24 var
+R1205:1208 Corelib.Init.Datatypes <> true constr
+R1215:1217 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1214:1214 Kcert.Spec.ir.Scalar <> a:23 var
+R1218:1218 Kcert.Spec.ir.Scalar <> b:24 var
+def 1353:1366 <> scalar_modulus
+R1374:1384 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1369:1370 <> iw:25
+R1392:1402 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1388:1388 <> t:26
+R1407:1407 Corelib.Numbers.BinNums <> Z ind
+R1415:1417 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1418:1425 Stdlib.ZArith.BinInt Z of_nat def
+R1428:1438 Kcert.Spec.ir.Scalar <> scalar_bits def
+R1440:1441 Kcert.Spec.ir.Scalar <> iw:25 var
+R1443:1443 Kcert.Spec.ir.Scalar <> t:26 var
+def 1459:1469 <> scalar_half
+R1477:1487 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1472:1473 <> iw:27
+R1495:1505 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1491:1491 <> t:28
+R1510:1510 Corelib.Numbers.BinNums <> Z ind
+R1518:1520 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1521:1528 Stdlib.ZArith.BinInt Z of_nat def
+R1547:1549 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R1531:1541 Kcert.Spec.ir.Scalar <> scalar_bits def
+R1543:1544 Kcert.Spec.ir.Scalar <> iw:27 var
+R1546:1546 Kcert.Spec.ir.Scalar <> t:28 var
+def 1566:1579 <> normalize_bits
+R1587:1597 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1582:1583 <> iw:29
+R1605:1615 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1601:1601 <> t:30
+R1623:1623 Corelib.Numbers.BinNums <> Z ind
+binder 1619:1619 <> z:31
+R1628:1628 Corelib.Numbers.BinNums <> Z ind
+R1636:1640 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1635:1635 Kcert.Spec.ir.Scalar <> z:31 var
+R1641:1654 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R1656:1657 Kcert.Spec.ir.Scalar <> iw:29 var
+R1659:1659 Kcert.Spec.ir.Scalar <> t:30 var
+def 1674:1684 <> signed_bits
+R1692:1702 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1687:1688 <> iw:32
+R1710:1720 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1706:1706 <> t:33
+R1728:1728 Corelib.Numbers.BinNums <> Z ind
+binder 1724:1724 <> z:34
+R1733:1733 Corelib.Numbers.BinNums <> Z ind
+R1749:1762 Kcert.Spec.ir.Scalar <> normalize_bits def
+R1764:1765 Kcert.Spec.ir.Scalar <> iw:32 var
+R1767:1767 Kcert.Spec.ir.Scalar <> t:33 var
+R1769:1769 Kcert.Spec.ir.Scalar <> z:34 var
+binder 1744:1744 <> u:35
+R1780:1784 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>=?'_x not
+R1779:1779 Kcert.Spec.ir.Scalar <> u:35 var
+R1785:1795 Kcert.Spec.ir.Scalar <> scalar_half def
+R1797:1798 Kcert.Spec.ir.Scalar <> iw:32 var
+R1800:1800 Kcert.Spec.ir.Scalar <> t:33 var
+R1836:1836 Kcert.Spec.ir.Scalar <> u:35 var
+R1808:1810 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1807:1807 Kcert.Spec.ir.Scalar <> u:35 var
+R1811:1824 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R1826:1827 Kcert.Spec.ir.Scalar <> iw:32 var
+R1829:1829 Kcert.Spec.ir.Scalar <> t:33 var
+ind 1850:1861 <> scalar_value
+constr 1870:1873 <> Bits
+constr 1908:1913 <> Poison
+R1880:1890 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1876:1876 <> t:38
+R1901:1901 Corelib.Numbers.BinNums <> Z ind
+binder 1894:1897 <> bits:39
+R1920:1930 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1916:1916 <> t:40
+scheme 1850:1861 <> scalar_value_rect
+scheme 1850:1861 <> scalar_value_ind
+scheme 1850:1861 <> scalar_value_rec
+scheme 1850:1861 <> scalar_value_sind
+def 1946:1955 <> value_type
+R1962:1973 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 1958:1958 <> v:41
+R1978:1988 Kcert.Spec.ir.Scalar <> scalar_type ind
+R2001:2001 Kcert.Spec.ir.Scalar <> v:41 var
+R2008:2011 Kcert.Spec.ir.Scalar <> Bits constr
+R2019:2024 Kcert.Spec.ir.Scalar <> Poison constr
+def 2050:2066 <> value_well_formed
+R2074:2084 Kcert.Spec.ir.Scalar <> index_width ind
+binder 2069:2070 <> iw:43
+R2092:2103 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 2088:2088 <> v:44
+R2124:2124 Kcert.Spec.ir.Scalar <> v:44 var
+R2135:2138 Kcert.Spec.ir.Scalar <> Bits constr
+R2148:2151 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2153:2155 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2156:2169 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R2171:2172 Kcert.Spec.ir.Scalar <> iw:43 var
+R2180:2185 Kcert.Spec.ir.Scalar <> Poison constr
+R2192:2195 Corelib.Init.Logic <> True ind
+def 2216:2224 <> value_wfb
+R2232:2242 Kcert.Spec.ir.Scalar <> index_width ind
+binder 2227:2228 <> iw:46
+R2250:2261 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 2246:2246 <> v:47
+R2266:2269 Corelib.Init.Datatypes <> bool ind
+R2282:2282 Kcert.Spec.ir.Scalar <> v:47 var
+R2293:2296 Kcert.Spec.ir.Scalar <> Bits constr
+R2305:2305 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2313:2318 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2343:2343 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2307:2311 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R2320:2323 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R2324:2337 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R2339:2340 Kcert.Spec.ir.Scalar <> iw:46 var
+R2349:2354 Kcert.Spec.ir.Scalar <> Poison constr
+R2361:2364 Corelib.Init.Datatypes <> true constr
+def 2385:2393 <> make_bits
+R2401:2411 Kcert.Spec.ir.Scalar <> index_width ind
+binder 2396:2397 <> iw:49
+R2419:2429 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 2415:2415 <> t:50
+R2437:2437 Corelib.Numbers.BinNums <> Z ind
+binder 2433:2433 <> z:51
+R2442:2453 Kcert.Spec.ir.Scalar <> scalar_value ind
+R2460:2463 Kcert.Spec.ir.Scalar <> Bits constr
+R2465:2465 Kcert.Spec.ir.Scalar <> t:50 var
+R2468:2481 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2483:2484 Kcert.Spec.ir.Scalar <> iw:49 var
+R2486:2486 Kcert.Spec.ir.Scalar <> t:50 var
+R2488:2488 Kcert.Spec.ir.Scalar <> z:51 var
+prf 2499:2518 <> scalar_bits_positive
+binder 2529:2530 <> iw:52
+binder 2532:2532 <> t:53
+R2537:2539 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2540:2550 Kcert.Spec.ir.Scalar <> scalar_bits def
+R2552:2553 Kcert.Spec.ir.Scalar <> iw:52 var
+R2555:2555 Kcert.Spec.ir.Scalar <> t:53 var
+prf 2637:2659 <> scalar_modulus_positive
+binder 2670:2671 <> iw:54
+binder 2673:2673 <> t:55
+R2677:2679 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2680:2693 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R2695:2696 Kcert.Spec.ir.Scalar <> iw:54 var
+R2698:2698 Kcert.Spec.ir.Scalar <> t:55 var
+R2725:2738 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R2749:2764 Stdlib.ZArith.BinInt Z pow_pos_nonneg thm
+R2749:2764 Stdlib.ZArith.BinInt Z pow_pos_nonneg thm
+prf 2784:2803 <> normalize_bits_range
+binder 2814:2815 <> iw:56
+binder 2817:2817 <> t:57
+binder 2819:2819 <> z:58
+R2825:2828 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2850:2852 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2829:2842 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2844:2845 Kcert.Spec.ir.Scalar <> iw:56 var
+R2847:2847 Kcert.Spec.ir.Scalar <> t:57 var
+R2849:2849 Kcert.Spec.ir.Scalar <> z:58 var
+R2829:2842 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2844:2845 Kcert.Spec.ir.Scalar <> iw:56 var
+R2847:2847 Kcert.Spec.ir.Scalar <> t:57 var
+R2849:2849 Kcert.Spec.ir.Scalar <> z:58 var
+R2853:2866 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R2868:2869 Kcert.Spec.ir.Scalar <> iw:56 var
+R2871:2871 Kcert.Spec.ir.Scalar <> t:57 var
+R2898:2911 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2920:2934 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R2920:2934 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R2945:2967 Kcert.Spec.ir.Scalar <> scalar_modulus_positive thm
+R2945:2967 Kcert.Spec.ir.Scalar <> scalar_modulus_positive thm
+prf 2982:3001 <> normalize_bits_small
+binder 3012:3013 <> iw:59
+binder 3015:3015 <> t:60
+binder 3017:3017 <> z:61
+R3050:3053 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3023:3026 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3028:3030 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3027:3027 Kcert.Spec.ir.Scalar <> z:61 var
+R3027:3027 Kcert.Spec.ir.Scalar <> z:61 var
+R3031:3044 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3046:3047 Kcert.Spec.ir.Scalar <> iw:59 var
+R3049:3049 Kcert.Spec.ir.Scalar <> t:60 var
+R3075:3077 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3054:3067 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3069:3070 Kcert.Spec.ir.Scalar <> iw:59 var
+R3072:3072 Kcert.Spec.ir.Scalar <> t:60 var
+R3074:3074 Kcert.Spec.ir.Scalar <> z:61 var
+R3078:3078 Kcert.Spec.ir.Scalar <> z:61 var
+R3102:3112 Stdlib.ZArith.BinInt Z mod_small thm
+R3102:3112 Stdlib.ZArith.BinInt Z mod_small thm
+prf 3139:3163 <> normalize_bits_idempotent
+binder 3174:3175 <> iw:62
+binder 3177:3177 <> t:63
+binder 3179:3179 <> z:64
+R3227:3229 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3184:3197 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3199:3200 Kcert.Spec.ir.Scalar <> iw:62 var
+R3202:3202 Kcert.Spec.ir.Scalar <> t:63 var
+R3205:3218 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3220:3221 Kcert.Spec.ir.Scalar <> iw:62 var
+R3223:3223 Kcert.Spec.ir.Scalar <> t:63 var
+R3225:3225 Kcert.Spec.ir.Scalar <> z:64 var
+R3230:3243 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3245:3246 Kcert.Spec.ir.Scalar <> iw:62 var
+R3248:3248 Kcert.Spec.ir.Scalar <> t:63 var
+R3250:3250 Kcert.Spec.ir.Scalar <> z:64 var
+R3276:3295 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R3276:3295 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R3304:3323 Kcert.Spec.ir.Scalar <> normalize_bits_range thm
+R3304:3323 Kcert.Spec.ir.Scalar <> normalize_bits_range thm
+prf 3338:3355 <> normalize_bits_add
+binder 3366:3367 <> iw:65
+binder 3369:3369 <> t:66
+binder 3371:3371 <> x:67
+binder 3373:3373 <> y:68
+R3425:3427 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3378:3391 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3393:3394 Kcert.Spec.ir.Scalar <> iw:65 var
+R3396:3396 Kcert.Spec.ir.Scalar <> t:66 var
+R3420:3422 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3399:3412 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3414:3415 Kcert.Spec.ir.Scalar <> iw:65 var
+R3417:3417 Kcert.Spec.ir.Scalar <> t:66 var
+R3419:3419 Kcert.Spec.ir.Scalar <> x:67 var
+R3423:3423 Kcert.Spec.ir.Scalar <> y:68 var
+R3428:3441 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3443:3444 Kcert.Spec.ir.Scalar <> iw:65 var
+R3446:3446 Kcert.Spec.ir.Scalar <> t:66 var
+R3450:3452 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3449:3449 Kcert.Spec.ir.Scalar <> x:67 var
+R3453:3453 Kcert.Spec.ir.Scalar <> y:68 var
+R3479:3492 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3501:3517 Stdlib.ZArith.Zdiv <> Zplus_mod_idemp_l thm
+R3501:3517 Stdlib.ZArith.Zdiv <> Zplus_mod_idemp_l thm
+prf 3532:3552 <> signed_bits_same_bits
+binder 3563:3564 <> iw:69
+binder 3566:3566 <> t:70
+binder 3568:3568 <> z:71
+R3613:3615 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3573:3586 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3588:3589 Kcert.Spec.ir.Scalar <> iw:69 var
+R3591:3591 Kcert.Spec.ir.Scalar <> t:70 var
+R3594:3604 Kcert.Spec.ir.Scalar <> signed_bits def
+R3606:3607 Kcert.Spec.ir.Scalar <> iw:69 var
+R3609:3609 Kcert.Spec.ir.Scalar <> t:70 var
+R3611:3611 Kcert.Spec.ir.Scalar <> z:71 var
+R3616:3629 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3631:3632 Kcert.Spec.ir.Scalar <> iw:69 var
+R3634:3634 Kcert.Spec.ir.Scalar <> t:70 var
+R3636:3636 Kcert.Spec.ir.Scalar <> z:71 var
+R3663:3673 Kcert.Spec.ir.Scalar <> signed_bits def
+R3709:3713 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>=?'_x not
+R3688:3701 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3714:3724 Kcert.Spec.ir.Scalar <> scalar_half def
+R3709:3713 Stdlib.ZArith.BinInt <> ::Z_scope:x_'>=?'_x not
+R3688:3701 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3714:3724 Kcert.Spec.ir.Scalar <> scalar_half def
+R3744:3757 Kcert.Spec.ir.Scalar <> normalize_bits def
+R3798:3800 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3774:3778 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3779:3792 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3801:3814 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3859:3861 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3835:3839 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3840:3853 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3862:3862 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3865:3868 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3869:3882 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3798:3800 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3774:3778 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3779:3792 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3801:3814 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3859:3861 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3835:3839 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3840:3853 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3862:3862 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3865:3868 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3869:3882 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R3911:3925 Stdlib.ZArith.Zdiv <> Z_mod_plus_full thm
+R3911:3925 Stdlib.ZArith.Zdiv <> Z_mod_plus_full thm
+R3911:3925 Stdlib.ZArith.Zdiv <> Z_mod_plus_full thm
+R3934:3942 Stdlib.ZArith.BinInt Z mod_mod thm
+R3934:3942 Stdlib.ZArith.BinInt Z mod_mod thm
+R3961:3983 Kcert.Spec.ir.Scalar <> scalar_modulus_positive thm
+R3961:3983 Kcert.Spec.ir.Scalar <> scalar_modulus_positive thm
+R4007:4031 Kcert.Spec.ir.Scalar <> normalize_bits_idempotent thm
+R4007:4031 Kcert.Spec.ir.Scalar <> normalize_bits_idempotent thm
+prf 4046:4066 <> make_bits_well_formed
+binder 4077:4078 <> iw:72
+binder 4080:4080 <> t:73
+binder 4082:4082 <> z:74
+R4087:4103 Kcert.Spec.ir.Scalar <> value_well_formed def
+R4105:4106 Kcert.Spec.ir.Scalar <> iw:72 var
+R4109:4117 Kcert.Spec.ir.Scalar <> make_bits def
+R4119:4120 Kcert.Spec.ir.Scalar <> iw:72 var
+R4122:4122 Kcert.Spec.ir.Scalar <> t:73 var
+R4124:4124 Kcert.Spec.ir.Scalar <> z:74 var
+R4149:4168 Kcert.Spec.ir.Scalar <> normalize_bits_range thm
+R4149:4168 Kcert.Spec.ir.Scalar <> normalize_bits_range thm
+prf 4183:4196 <> make_bits_type
+binder 4207:4208 <> iw:75
+binder 4210:4210 <> t:76
+binder 4212:4212 <> z:77
+R4244:4246 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4215:4224 Kcert.Spec.ir.Scalar <> value_type def
+R4227:4235 Kcert.Spec.ir.Scalar <> make_bits def
+R4237:4238 Kcert.Spec.ir.Scalar <> iw:75 var
+R4240:4240 Kcert.Spec.ir.Scalar <> t:76 var
+R4242:4242 Kcert.Spec.ir.Scalar <> z:77 var
+R4247:4247 Kcert.Spec.ir.Scalar <> t:76 var
+prf 4282:4295 <> value_wfb_spec
+binder 4306:4307 <> iw:78
+binder 4309:4309 <> v:79
+R4335:4339 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R4328:4330 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4314:4322 Kcert.Spec.ir.Scalar <> value_wfb def
+R4324:4325 Kcert.Spec.ir.Scalar <> iw:78 var
+R4327:4327 Kcert.Spec.ir.Scalar <> v:79 var
+R4331:4334 Corelib.Init.Datatypes <> true constr
+R4340:4356 Kcert.Spec.ir.Scalar <> value_well_formed def
+R4358:4359 Kcert.Spec.ir.Scalar <> iw:78 var
+R4361:4361 Kcert.Spec.ir.Scalar <> v:79 var
+R4409:4426 Stdlib.Bool.Bool <> andb_true_iff thm
+R4429:4436 Stdlib.ZArith.BinInt Z leb_le thm
+R4439:4446 Stdlib.ZArith.BinInt Z ltb_lt thm
+R4409:4426 Stdlib.Bool.Bool <> andb_true_iff thm
+R4409:4426 Stdlib.Bool.Bool <> andb_true_iff thm
+R4429:4436 Stdlib.ZArith.BinInt Z leb_le thm
+R4429:4436 Stdlib.ZArith.BinInt Z leb_le thm
+R4439:4446 Stdlib.ZArith.BinInt Z ltb_lt thm
+R4439:4446 Stdlib.ZArith.BinInt Z ltb_lt thm

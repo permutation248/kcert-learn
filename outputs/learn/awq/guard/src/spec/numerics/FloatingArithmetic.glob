@@ -1,0 +1,1014 @@
+DIGEST 819ecff7215de4ca09d9b541e49aef04
+FKcert.Spec.numerics.FloatingArithmetic
+R100:112 Stdlib.ZArith.ZArith <> <> lib
+R114:122 Stdlib.Bool.Bool <> <> lib
+R124:134 Stdlib.Reals.Reals <> <> lib
+R168:171 Flocq.Core.Core <> <> lib
+R208:213 Flocq.IEEE754.Binary <> <> lib
+R215:229 Flocq.IEEE754.BinarySingleNaN <> <> lib
+R266:277 Kcert.Spec.ir.FloatingBits <> <> lib
+R314:325 Kcert.Spec.ir.FloatingMode <> <> lib
+R368:378 Kcert.Spec.numerics.FlocqBridge <> <> lib
+def 413:429 <> floating_rounding
+R434:463 Kcert.Spec.ir.FloatingMode <> floating_rounding ind
+def 477:490 <> reference_mode
+R497:513 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 493:493 <> m:1
+R518:537 Flocq.IEEE754.BinarySingleNaN <> mode ind
+R550:550 Kcert.Spec.numerics.FloatingArithmetic <> m:1 var
+R561:571 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R576:582 Flocq.IEEE754.BinarySingleNaN <> mode_NE constr
+R586:595 Kcert.Spec.ir.FloatingMode <> TowardZero constr
+R600:606 Flocq.IEEE754.BinarySingleNaN <> mode_ZR constr
+R610:623 Kcert.Spec.ir.FloatingMode <> TowardNegative constr
+R628:634 Flocq.IEEE754.BinarySingleNaN <> mode_DN constr
+R640:653 Kcert.Spec.ir.FloatingMode <> TowardPositive constr
+R658:664 Flocq.IEEE754.BinarySingleNaN <> mode_UP constr
+R668:678 Kcert.Spec.ir.FloatingMode <> NearestAway constr
+R683:689 Flocq.IEEE754.BinarySingleNaN <> mode_NA constr
+ind 708:732 <> floating_binary_operation
+constr 737:747 <> FloatingAdd
+constr 751:766 <> FloatingMultiply
+constr 770:783 <> FloatingDivide
+constr 787:802 <> FloatingSubtract
+scheme 708:732 <> floating_binary_operation_rect
+scheme 708:732 <> floating_binary_operation_ind
+scheme 708:732 <> floating_binary_operation_rec
+scheme 708:732 <> floating_binary_operation_sind
+def 817:832 <> reference_binary
+R839:853 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 835:835 <> f:5
+R861:877 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 857:857 <> m:6
+R888:912 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_operation ind
+binder 883:884 <> op:7
+R922:936 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R938:938 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+binder 916:916 <> x:8
+binder 918:918 <> y:9
+R943:957 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R959:959 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R972:973 Kcert.Spec.numerics.FloatingArithmetic <> op:7 var
+R984:994 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R999:1010 Flocq.IEEE754.Binary <> Bplus def
+R1099:1111 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R1113:1113 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1117:1130 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R1132:1132 Kcert.Spec.numerics.FloatingArithmetic <> m:6 var
+R1135:1135 Kcert.Spec.numerics.FloatingArithmetic <> x:8 var
+R1137:1137 Kcert.Spec.numerics.FloatingArithmetic <> y:9 var
+R1056:1082 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R1084:1084 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1017:1044 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R1046:1046 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1143:1158 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R1163:1174 Flocq.IEEE754.Binary <> Bmult def
+R1263:1275 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R1277:1277 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1281:1294 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R1296:1296 Kcert.Spec.numerics.FloatingArithmetic <> m:6 var
+R1299:1299 Kcert.Spec.numerics.FloatingArithmetic <> x:8 var
+R1301:1301 Kcert.Spec.numerics.FloatingArithmetic <> y:9 var
+R1220:1246 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R1248:1248 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1181:1208 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R1210:1210 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1307:1320 Kcert.Spec.numerics.FloatingArithmetic <> FloatingDivide constr
+R1325:1335 Flocq.IEEE754.Binary <> Bdiv def
+R1424:1436 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R1438:1438 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1442:1455 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R1457:1457 Kcert.Spec.numerics.FloatingArithmetic <> m:6 var
+R1460:1460 Kcert.Spec.numerics.FloatingArithmetic <> x:8 var
+R1462:1462 Kcert.Spec.numerics.FloatingArithmetic <> y:9 var
+R1381:1407 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R1409:1409 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1342:1369 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R1371:1371 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1468:1483 Kcert.Spec.numerics.FloatingArithmetic <> FloatingSubtract constr
+R1488:1500 Flocq.IEEE754.Binary <> Bminus def
+R1589:1601 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R1603:1603 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1607:1620 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R1622:1622 Kcert.Spec.numerics.FloatingArithmetic <> m:6 var
+R1625:1625 Kcert.Spec.numerics.FloatingArithmetic <> x:8 var
+R1627:1627 Kcert.Spec.numerics.FloatingArithmetic <> y:9 var
+R1546:1572 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R1574:1574 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+R1507:1534 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R1536:1536 Kcert.Spec.numerics.FloatingArithmetic <> f:5 var
+def 1647:1659 <> reference_fma
+R1666:1680 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 1662:1662 <> f:11
+R1688:1704 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 1684:1684 <> m:12
+R1718:1732 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R1734:1734 Kcert.Spec.numerics.FloatingArithmetic <> f:11 var
+binder 1710:1710 <> x:13
+binder 1712:1712 <> y:14
+binder 1714:1714 <> z:15
+R1739:1753 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R1755:1755 Kcert.Spec.numerics.FloatingArithmetic <> f:11 var
+R1762:1772 Flocq.IEEE754.Binary <> Bfma def
+R1861:1873 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R1875:1875 Kcert.Spec.numerics.FloatingArithmetic <> f:11 var
+R1879:1892 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R1894:1894 Kcert.Spec.numerics.FloatingArithmetic <> m:12 var
+R1897:1897 Kcert.Spec.numerics.FloatingArithmetic <> x:13 var
+R1899:1899 Kcert.Spec.numerics.FloatingArithmetic <> y:14 var
+R1901:1901 Kcert.Spec.numerics.FloatingArithmetic <> z:15 var
+R1812:1838 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R1840:1840 Kcert.Spec.numerics.FloatingArithmetic <> f:11 var
+R1779:1806 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R1808:1808 Kcert.Spec.numerics.FloatingArithmetic <> f:11 var
+def 1916:1930 <> floating_binary
+R1937:1951 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 1933:1933 <> f:16
+R1959:1975 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 1955:1955 <> m:17
+R1986:2010 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_operation ind
+binder 1981:1982 <> op:18
+R2020:2020 Corelib.Numbers.BinNums <> Z ind
+binder 2014:2014 <> x:19
+binder 2016:2016 <> y:20
+R2025:2030 Corelib.Init.Datatypes <> option ind
+R2032:2032 Corelib.Numbers.BinNums <> Z ind
+R2065:2068 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2042:2060 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2062:2062 Kcert.Spec.numerics.FloatingArithmetic <> f:16 var
+R2064:2064 Kcert.Spec.numerics.FloatingArithmetic <> x:19 var
+R2069:2087 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2089:2089 Kcert.Spec.numerics.FloatingArithmetic <> f:16 var
+R2091:2091 Kcert.Spec.numerics.FloatingArithmetic <> y:20 var
+R2220:2223 Corelib.Init.Datatypes <> None constr
+R2102:2105 Corelib.Init.Datatypes <> Some constr
+R2108:2124 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R2126:2126 Kcert.Spec.numerics.FloatingArithmetic <> f:16 var
+R2135:2150 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R2152:2152 Kcert.Spec.numerics.FloatingArithmetic <> f:16 var
+R2154:2154 Kcert.Spec.numerics.FloatingArithmetic <> m:17 var
+R2156:2157 Kcert.Spec.numerics.FloatingArithmetic <> op:18 var
+R2160:2178 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2180:2180 Kcert.Spec.numerics.FloatingArithmetic <> f:16 var
+R2182:2182 Kcert.Spec.numerics.FloatingArithmetic <> x:19 var
+R2186:2204 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2206:2206 Kcert.Spec.numerics.FloatingArithmetic <> f:16 var
+R2208:2208 Kcert.Spec.numerics.FloatingArithmetic <> y:20 var
+def 2237:2248 <> floating_fma
+R2255:2269 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 2251:2251 <> f:21
+R2277:2293 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 2273:2273 <> m:22
+R2307:2307 Corelib.Numbers.BinNums <> Z ind
+binder 2299:2299 <> x:23
+binder 2301:2301 <> y:24
+binder 2303:2303 <> z:25
+R2312:2317 Corelib.Init.Datatypes <> option ind
+R2319:2319 Corelib.Numbers.BinNums <> Z ind
+R2379:2382 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2352:2355 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2329:2347 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2349:2349 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2351:2351 Kcert.Spec.numerics.FloatingArithmetic <> x:23 var
+R2356:2374 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2376:2376 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2378:2378 Kcert.Spec.numerics.FloatingArithmetic <> y:24 var
+R2383:2401 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2403:2403 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2405:2405 Kcert.Spec.numerics.FloatingArithmetic <> z:25 var
+R2554:2557 Corelib.Init.Datatypes <> None constr
+R2416:2419 Corelib.Init.Datatypes <> Some constr
+R2422:2438 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R2440:2440 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2449:2461 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R2463:2463 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2465:2465 Kcert.Spec.numerics.FloatingArithmetic <> m:22 var
+R2468:2486 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2488:2488 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2490:2490 Kcert.Spec.numerics.FloatingArithmetic <> x:23 var
+R2494:2512 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2514:2514 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2516:2516 Kcert.Spec.numerics.FloatingArithmetic <> y:24 var
+R2520:2538 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2540:2540 Kcert.Spec.numerics.FloatingArithmetic <> f:21 var
+R2542:2542 Kcert.Spec.numerics.FloatingArithmetic <> z:25 var
+prf 2569:2588 <> floating_binary_spec
+binder 2599:2599 <> f:26
+binder 2601:2601 <> m:27
+binder 2603:2604 <> op:28
+binder 2606:2606 <> x:29
+binder 2608:2608 <> y:30
+binder 2610:2610 <> r:31
+R2650:2656 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R2641:2643 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2615:2629 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R2631:2631 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2633:2633 Kcert.Spec.numerics.FloatingArithmetic <> m:27 var
+R2635:2636 Kcert.Spec.numerics.FloatingArithmetic <> op:28 var
+R2638:2638 Kcert.Spec.numerics.FloatingArithmetic <> x:29 var
+R2640:2640 Kcert.Spec.numerics.FloatingArithmetic <> y:30 var
+R2644:2647 Corelib.Init.Datatypes <> Some constr
+R2649:2649 Kcert.Spec.numerics.FloatingArithmetic <> r:31 var
+R2679:2682 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2657:2674 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2676:2676 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2678:2678 Kcert.Spec.numerics.FloatingArithmetic <> x:29 var
+R2705:2710 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2683:2700 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2702:2702 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2704:2704 Kcert.Spec.numerics.FloatingArithmetic <> y:30 var
+R2712:2714 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2711:2711 Kcert.Spec.numerics.FloatingArithmetic <> r:31 var
+R2715:2731 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R2733:2733 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2736:2751 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R2753:2753 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2755:2755 Kcert.Spec.numerics.FloatingArithmetic <> m:27 var
+R2757:2758 Kcert.Spec.numerics.FloatingArithmetic <> op:28 var
+R2761:2779 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2781:2781 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2783:2783 Kcert.Spec.numerics.FloatingArithmetic <> x:29 var
+R2787:2805 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2807:2807 Kcert.Spec.numerics.FloatingArithmetic <> f:26 var
+R2809:2809 Kcert.Spec.numerics.FloatingArithmetic <> y:30 var
+R2838:2852 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R2890:2893 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2867:2885 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2894:2912 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2890:2893 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2867:2885 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2894:2912 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R2938:2955 Stdlib.Bool.Bool <> andb_true_iff thm
+R2959:2982 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2938:2955 Stdlib.Bool.Bool <> andb_true_iff thm
+R2938:2955 Stdlib.Bool.Bool <> andb_true_iff thm
+R2959:2982 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2959:2982 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2959:2982 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2959:2982 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3138:3161 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3138:3161 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3176:3199 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3176:3199 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+prf 3260:3276 <> floating_fma_spec
+binder 3287:3287 <> f:32
+binder 3289:3289 <> m:33
+binder 3291:3291 <> x:34
+binder 3293:3293 <> y:35
+binder 3295:3295 <> z:36
+binder 3297:3297 <> r:37
+R3333:3339 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3324:3326 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3302:3313 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R3315:3315 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3317:3317 Kcert.Spec.numerics.FloatingArithmetic <> m:33 var
+R3319:3319 Kcert.Spec.numerics.FloatingArithmetic <> x:34 var
+R3321:3321 Kcert.Spec.numerics.FloatingArithmetic <> y:35 var
+R3323:3323 Kcert.Spec.numerics.FloatingArithmetic <> z:36 var
+R3327:3330 Corelib.Init.Datatypes <> Some constr
+R3332:3332 Kcert.Spec.numerics.FloatingArithmetic <> r:37 var
+R3362:3365 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3340:3357 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R3359:3359 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3361:3361 Kcert.Spec.numerics.FloatingArithmetic <> x:34 var
+R3388:3391 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3366:3383 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R3385:3385 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3387:3387 Kcert.Spec.numerics.FloatingArithmetic <> y:35 var
+R3414:3419 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3392:3409 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R3411:3411 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3413:3413 Kcert.Spec.numerics.FloatingArithmetic <> z:36 var
+R3421:3423 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3420:3420 Kcert.Spec.numerics.FloatingArithmetic <> r:37 var
+R3424:3440 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R3442:3442 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3445:3457 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R3459:3459 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3461:3461 Kcert.Spec.numerics.FloatingArithmetic <> m:33 var
+R3464:3482 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R3484:3484 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3486:3486 Kcert.Spec.numerics.FloatingArithmetic <> x:34 var
+R3494:3512 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R3514:3514 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3516:3516 Kcert.Spec.numerics.FloatingArithmetic <> y:35 var
+R3520:3538 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R3540:3540 Kcert.Spec.numerics.FloatingArithmetic <> f:32 var
+R3542:3542 Kcert.Spec.numerics.FloatingArithmetic <> z:36 var
+R3571:3582 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R3647:3650 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3620:3623 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3597:3615 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3624:3642 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3651:3669 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3647:3650 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3620:3623 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3597:3615 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3624:3642 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3651:3669 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3696:3713 Stdlib.Bool.Bool <> andb_true_iff thm
+R3717:3740 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3696:3713 Stdlib.Bool.Bool <> andb_true_iff thm
+R3696:3713 Stdlib.Bool.Bool <> andb_true_iff thm
+R3696:3713 Stdlib.Bool.Bool <> andb_true_iff thm
+R3696:3713 Stdlib.Bool.Bool <> andb_true_iff thm
+R3717:3740 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3717:3740 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3717:3740 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3717:3740 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3717:3740 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3905:3928 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3905:3928 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3943:3966 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3943:3966 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3985:4008 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R3985:4008 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+prf 4069:4089 <> floating_binary_total
+binder 4100:4100 <> f:38
+binder 4102:4102 <> m:39
+binder 4104:4105 <> op:40
+binder 4107:4107 <> x:41
+binder 4109:4109 <> y:42
+R4136:4139 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4114:4131 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4133:4133 Kcert.Spec.numerics.FloatingArithmetic <> f:38 var
+R4135:4135 Kcert.Spec.numerics.FloatingArithmetic <> x:41 var
+R4162:4167 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4140:4157 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4159:4159 Kcert.Spec.numerics.FloatingArithmetic <> f:38 var
+R4161:4161 Kcert.Spec.numerics.FloatingArithmetic <> y:42 var
+R4168:4174 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4176:4177 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4175:4175 <> r:43
+R4204:4206 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4178:4192 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R4194:4194 Kcert.Spec.numerics.FloatingArithmetic <> f:38 var
+R4196:4196 Kcert.Spec.numerics.FloatingArithmetic <> m:39 var
+R4198:4199 Kcert.Spec.numerics.FloatingArithmetic <> op:40 var
+R4201:4201 Kcert.Spec.numerics.FloatingArithmetic <> x:41 var
+R4203:4203 Kcert.Spec.numerics.FloatingArithmetic <> y:42 var
+R4207:4210 Corelib.Init.Datatypes <> Some constr
+R4212:4212 Kcert.Spec.numerics.FloatingArithmetic <> r:43 var
+R4264:4283 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_spec thm
+R4264:4283 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_spec thm
+prf 4352:4369 <> floating_fma_total
+binder 4380:4380 <> f:44
+binder 4382:4382 <> m:45
+binder 4384:4384 <> x:46
+binder 4386:4386 <> y:47
+binder 4388:4388 <> z:48
+R4415:4418 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4393:4410 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4412:4412 Kcert.Spec.numerics.FloatingArithmetic <> f:44 var
+R4414:4414 Kcert.Spec.numerics.FloatingArithmetic <> x:46 var
+R4441:4444 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4419:4436 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4438:4438 Kcert.Spec.numerics.FloatingArithmetic <> f:44 var
+R4440:4440 Kcert.Spec.numerics.FloatingArithmetic <> y:47 var
+R4467:4472 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4445:4462 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4464:4464 Kcert.Spec.numerics.FloatingArithmetic <> f:44 var
+R4466:4466 Kcert.Spec.numerics.FloatingArithmetic <> z:48 var
+R4473:4479 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4481:4482 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4480:4480 <> r:49
+R4505:4507 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4483:4494 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R4496:4496 Kcert.Spec.numerics.FloatingArithmetic <> f:44 var
+R4498:4498 Kcert.Spec.numerics.FloatingArithmetic <> m:45 var
+R4500:4500 Kcert.Spec.numerics.FloatingArithmetic <> x:46 var
+R4502:4502 Kcert.Spec.numerics.FloatingArithmetic <> y:47 var
+R4504:4504 Kcert.Spec.numerics.FloatingArithmetic <> z:48 var
+R4508:4511 Corelib.Init.Datatypes <> Some constr
+R4513:4513 Kcert.Spec.numerics.FloatingArithmetic <> r:49 var
+R4567:4583 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma_spec thm
+R4567:4583 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma_spec thm
+prf 4672:4692 <> floating_binary_valid
+binder 4703:4703 <> f:50
+binder 4705:4705 <> m:51
+binder 4707:4708 <> op:52
+binder 4710:4710 <> x:53
+binder 4712:4712 <> y:54
+binder 4714:4714 <> r:55
+R4754:4757 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4745:4747 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4719:4733 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R4735:4735 Kcert.Spec.numerics.FloatingArithmetic <> f:50 var
+R4737:4737 Kcert.Spec.numerics.FloatingArithmetic <> m:51 var
+R4739:4740 Kcert.Spec.numerics.FloatingArithmetic <> op:52 var
+R4742:4742 Kcert.Spec.numerics.FloatingArithmetic <> x:53 var
+R4744:4744 Kcert.Spec.numerics.FloatingArithmetic <> y:54 var
+R4748:4751 Corelib.Init.Datatypes <> Some constr
+R4753:4753 Kcert.Spec.numerics.FloatingArithmetic <> r:55 var
+R4758:4775 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4777:4777 Kcert.Spec.numerics.FloatingArithmetic <> f:50 var
+R4779:4779 Kcert.Spec.numerics.FloatingArithmetic <> r:55 var
+R4803:4822 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_spec thm
+R4803:4822 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_spec thm
+R4850:4869 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+R4850:4869 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+prf 4885:4902 <> floating_fma_valid
+binder 4913:4913 <> f:56
+binder 4915:4915 <> m:57
+binder 4917:4917 <> x:58
+binder 4919:4919 <> y:59
+binder 4921:4921 <> z:60
+binder 4923:4923 <> r:61
+R4959:4962 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4950:4952 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4928:4939 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R4941:4941 Kcert.Spec.numerics.FloatingArithmetic <> f:56 var
+R4943:4943 Kcert.Spec.numerics.FloatingArithmetic <> m:57 var
+R4945:4945 Kcert.Spec.numerics.FloatingArithmetic <> x:58 var
+R4947:4947 Kcert.Spec.numerics.FloatingArithmetic <> y:59 var
+R4949:4949 Kcert.Spec.numerics.FloatingArithmetic <> z:60 var
+R4953:4956 Corelib.Init.Datatypes <> Some constr
+R4958:4958 Kcert.Spec.numerics.FloatingArithmetic <> r:61 var
+R4963:4980 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4982:4982 Kcert.Spec.numerics.FloatingArithmetic <> f:56 var
+R4984:4984 Kcert.Spec.numerics.FloatingArithmetic <> r:61 var
+R5008:5024 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma_spec thm
+R5008:5024 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma_spec thm
+R5056:5075 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+R5056:5075 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+prf 5091:5113 <> floating_binary_decoded
+binder 5124:5124 <> f:62
+binder 5126:5126 <> m:63
+binder 5128:5129 <> op:64
+binder 5131:5131 <> x:65
+binder 5133:5133 <> y:66
+binder 5135:5135 <> r:67
+R5175:5180 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5166:5168 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5140:5154 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R5156:5156 Kcert.Spec.numerics.FloatingArithmetic <> f:62 var
+R5158:5158 Kcert.Spec.numerics.FloatingArithmetic <> m:63 var
+R5160:5161 Kcert.Spec.numerics.FloatingArithmetic <> op:64 var
+R5163:5163 Kcert.Spec.numerics.FloatingArithmetic <> x:65 var
+R5165:5165 Kcert.Spec.numerics.FloatingArithmetic <> y:66 var
+R5169:5172 Corelib.Init.Datatypes <> Some constr
+R5174:5174 Kcert.Spec.numerics.FloatingArithmetic <> r:67 var
+R5204:5206 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5181:5199 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5201:5201 Kcert.Spec.numerics.FloatingArithmetic <> f:62 var
+R5203:5203 Kcert.Spec.numerics.FloatingArithmetic <> r:67 var
+R5207:5222 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R5224:5224 Kcert.Spec.numerics.FloatingArithmetic <> f:62 var
+R5226:5226 Kcert.Spec.numerics.FloatingArithmetic <> m:63 var
+R5228:5229 Kcert.Spec.numerics.FloatingArithmetic <> op:64 var
+R5232:5250 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5252:5252 Kcert.Spec.numerics.FloatingArithmetic <> f:62 var
+R5254:5254 Kcert.Spec.numerics.FloatingArithmetic <> x:65 var
+R5258:5276 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5278:5278 Kcert.Spec.numerics.FloatingArithmetic <> f:62 var
+R5280:5280 Kcert.Spec.numerics.FloatingArithmetic <> y:66 var
+R5305:5324 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_spec thm
+R5305:5324 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary_spec thm
+R5352:5376 Kcert.Spec.numerics.FlocqBridge <> reference_value_roundtrip thm
+R5352:5376 Kcert.Spec.numerics.FlocqBridge <> reference_value_roundtrip thm
+prf 5392:5411 <> floating_fma_decoded
+binder 5422:5422 <> f:68
+binder 5424:5424 <> m:69
+binder 5426:5426 <> x:70
+binder 5428:5428 <> y:71
+binder 5430:5430 <> z:72
+binder 5432:5432 <> r:73
+R5468:5473 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5459:5461 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5437:5448 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R5450:5450 Kcert.Spec.numerics.FloatingArithmetic <> f:68 var
+R5452:5452 Kcert.Spec.numerics.FloatingArithmetic <> m:69 var
+R5454:5454 Kcert.Spec.numerics.FloatingArithmetic <> x:70 var
+R5456:5456 Kcert.Spec.numerics.FloatingArithmetic <> y:71 var
+R5458:5458 Kcert.Spec.numerics.FloatingArithmetic <> z:72 var
+R5462:5465 Corelib.Init.Datatypes <> Some constr
+R5467:5467 Kcert.Spec.numerics.FloatingArithmetic <> r:73 var
+R5497:5499 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5474:5492 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5494:5494 Kcert.Spec.numerics.FloatingArithmetic <> f:68 var
+R5496:5496 Kcert.Spec.numerics.FloatingArithmetic <> r:73 var
+R5500:5512 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R5514:5514 Kcert.Spec.numerics.FloatingArithmetic <> f:68 var
+R5516:5516 Kcert.Spec.numerics.FloatingArithmetic <> m:69 var
+R5519:5537 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5539:5539 Kcert.Spec.numerics.FloatingArithmetic <> f:68 var
+R5541:5541 Kcert.Spec.numerics.FloatingArithmetic <> x:70 var
+R5549:5567 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5569:5569 Kcert.Spec.numerics.FloatingArithmetic <> f:68 var
+R5571:5571 Kcert.Spec.numerics.FloatingArithmetic <> y:71 var
+R5575:5593 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R5595:5595 Kcert.Spec.numerics.FloatingArithmetic <> f:68 var
+R5597:5597 Kcert.Spec.numerics.FloatingArithmetic <> z:72 var
+R5622:5638 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma_spec thm
+R5622:5638 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma_spec thm
+R5670:5694 Kcert.Spec.numerics.FlocqBridge <> reference_value_roundtrip thm
+R5670:5694 Kcert.Spec.numerics.FlocqBridge <> reference_value_roundtrip thm
+def 5714:5727 <> reference_real
+R5734:5748 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 5730:5730 <> f:74
+R5756:5770 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R5772:5772 Kcert.Spec.numerics.FloatingArithmetic <> f:74 var
+binder 5752:5752 <> v:75
+R5777:5777 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R5782:5791 Flocq.IEEE754.Binary <> B2R def
+R5797:5797 Kcert.Spec.numerics.FloatingArithmetic <> v:75 var
+def 5811:5826 <> reference_finite
+R5833:5847 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 5829:5829 <> f:76
+R5855:5869 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R5871:5871 Kcert.Spec.numerics.FloatingArithmetic <> f:76 var
+binder 5851:5851 <> v:77
+R5876:5879 Corelib.Init.Datatypes <> bool ind
+R5884:5899 Flocq.IEEE754.Binary <> is_finite def
+R5905:5905 Kcert.Spec.numerics.FloatingArithmetic <> v:77 var
+def 5919:5933 <> reference_round
+R5940:5954 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 5936:5936 <> f:78
+R5962:5978 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 5958:5958 <> m:79
+R5986:5986 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5982:5982 <> r:80
+R5991:5991 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R5998:6002 Flocq.Core.Generic_fmt <> round def
+R6103:6103 Kcert.Spec.numerics.FloatingArithmetic <> r:80 var
+R6072:6081 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R6084:6097 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R6099:6099 Kcert.Spec.numerics.FloatingArithmetic <> m:79 var
+R6012:6025 Corelib.Floats.SpecFloat <> fexp def
+R6052:6065 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R6067:6067 Kcert.Spec.numerics.FloatingArithmetic <> f:78 var
+R6028:6046 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R6048:6048 Kcert.Spec.numerics.FloatingArithmetic <> f:78 var
+R6004:6009 Flocq.Core.Zaux <> radix2 def
+def 6117:6140 <> reference_below_overflow
+R6147:6161 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 6143:6143 <> f:81
+R6169:6185 Kcert.Spec.numerics.FloatingArithmetic <> floating_rounding def
+binder 6165:6165 <> m:82
+R6193:6193 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6189:6189 <> r:83
+R6198:6201 Corelib.Init.Datatypes <> bool ind
+R6208:6215 Flocq.Core.Raux <> Rlt_bool def
+R6218:6221 Stdlib.Reals.Rbasic_fun <> Rabs def
+R6224:6238 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R6240:6240 Kcert.Spec.numerics.FloatingArithmetic <> f:81 var
+R6242:6242 Kcert.Spec.numerics.FloatingArithmetic <> m:82 var
+R6244:6244 Kcert.Spec.numerics.FloatingArithmetic <> r:83 var
+R6249:6252 Flocq.Core.Raux <> bpow def
+R6262:6275 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R6277:6277 Kcert.Spec.numerics.FloatingArithmetic <> f:81 var
+R6254:6259 Flocq.Core.Zaux <> radix2 def
+prf 6291:6310 <> reference_add_finite
+binder 6321:6321 <> f:84
+binder 6323:6323 <> m:85
+binder 6325:6325 <> x:86
+binder 6327:6327 <> y:87
+R6359:6362 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6352:6354 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6332:6347 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R6349:6349 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6351:6351 Kcert.Spec.numerics.FloatingArithmetic <> x:86 var
+R6355:6358 Corelib.Init.Datatypes <> true constr
+R6390:6395 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6383:6385 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6363:6378 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R6380:6380 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6382:6382 Kcert.Spec.numerics.FloatingArithmetic <> y:87 var
+R6386:6389 Corelib.Init.Datatypes <> true constr
+R6475:6480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6468:6470 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6396:6419 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R6421:6421 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6423:6423 Kcert.Spec.numerics.FloatingArithmetic <> m:85 var
+R6444:6446 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R6426:6439 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6441:6441 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6443:6443 Kcert.Spec.numerics.FloatingArithmetic <> x:86 var
+R6447:6460 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6462:6462 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6464:6464 Kcert.Spec.numerics.FloatingArithmetic <> y:87 var
+R6471:6474 Corelib.Init.Datatypes <> true constr
+R6606:6611 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6536:6542 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6481:6494 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6496:6496 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6499:6514 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R6516:6516 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6518:6518 Kcert.Spec.numerics.FloatingArithmetic <> m:85 var
+R6520:6530 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R6532:6532 Kcert.Spec.numerics.FloatingArithmetic <> x:86 var
+R6534:6534 Kcert.Spec.numerics.FloatingArithmetic <> y:87 var
+R6543:6557 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R6559:6559 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6561:6561 Kcert.Spec.numerics.FloatingArithmetic <> m:85 var
+R6582:6584 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R6564:6577 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6579:6579 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6581:6581 Kcert.Spec.numerics.FloatingArithmetic <> x:86 var
+R6585:6598 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6600:6600 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6602:6602 Kcert.Spec.numerics.FloatingArithmetic <> y:87 var
+R6669:6671 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6612:6627 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R6629:6629 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6632:6647 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R6649:6649 Kcert.Spec.numerics.FloatingArithmetic <> f:84 var
+R6651:6651 Kcert.Spec.numerics.FloatingArithmetic <> m:85 var
+R6653:6663 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R6665:6665 Kcert.Spec.numerics.FloatingArithmetic <> x:86 var
+R6667:6667 Kcert.Spec.numerics.FloatingArithmetic <> y:87 var
+R6672:6675 Corelib.Init.Datatypes <> true constr
+R6726:6745 Flocq.IEEE754.Binary <> Bplus_correct thm
+R6832:6844 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R6850:6863 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R6785:6811 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R6752:6779 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R6726:6745 Flocq.IEEE754.Binary <> Bplus_correct thm
+R6832:6844 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R6850:6863 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R6785:6811 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R6752:6779 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R6967:6969 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6895:6918 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R6943:6945 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R6925:6938 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6946:6959 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6970:6973 Corelib.Init.Datatypes <> true constr
+R6967:6969 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6895:6918 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R6943:6945 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R6925:6938 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6946:6959 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R6970:6973 Corelib.Init.Datatypes <> true constr
+R6992:7015 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R7018:7032 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R7035:7048 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+prf 7143:7167 <> reference_multiply_finite
+binder 7178:7178 <> f:88
+binder 7180:7180 <> m:89
+binder 7182:7182 <> x:90
+binder 7184:7184 <> y:91
+R7216:7219 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7209:7211 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7189:7204 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R7206:7206 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7208:7208 Kcert.Spec.numerics.FloatingArithmetic <> x:90 var
+R7212:7215 Corelib.Init.Datatypes <> true constr
+R7247:7252 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7240:7242 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7220:7235 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R7237:7237 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7239:7239 Kcert.Spec.numerics.FloatingArithmetic <> y:91 var
+R7243:7246 Corelib.Init.Datatypes <> true constr
+R7332:7337 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7325:7327 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7253:7276 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R7278:7278 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7280:7280 Kcert.Spec.numerics.FloatingArithmetic <> m:89 var
+R7301:7303 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R7283:7296 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R7298:7298 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7300:7300 Kcert.Spec.numerics.FloatingArithmetic <> x:90 var
+R7304:7317 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R7319:7319 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7321:7321 Kcert.Spec.numerics.FloatingArithmetic <> y:91 var
+R7328:7331 Corelib.Init.Datatypes <> true constr
+R7468:7473 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7398:7404 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7338:7351 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R7353:7353 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7356:7371 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R7373:7373 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7375:7375 Kcert.Spec.numerics.FloatingArithmetic <> m:89 var
+R7377:7392 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R7394:7394 Kcert.Spec.numerics.FloatingArithmetic <> x:90 var
+R7396:7396 Kcert.Spec.numerics.FloatingArithmetic <> y:91 var
+R7405:7419 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R7421:7421 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7423:7423 Kcert.Spec.numerics.FloatingArithmetic <> m:89 var
+R7444:7446 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R7426:7439 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R7441:7441 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7443:7443 Kcert.Spec.numerics.FloatingArithmetic <> x:90 var
+R7447:7460 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R7462:7462 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7464:7464 Kcert.Spec.numerics.FloatingArithmetic <> y:91 var
+R7536:7538 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7474:7489 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R7491:7491 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7494:7509 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R7511:7511 Kcert.Spec.numerics.FloatingArithmetic <> f:88 var
+R7513:7513 Kcert.Spec.numerics.FloatingArithmetic <> m:89 var
+R7515:7530 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R7532:7532 Kcert.Spec.numerics.FloatingArithmetic <> x:90 var
+R7534:7534 Kcert.Spec.numerics.FloatingArithmetic <> y:91 var
+R7539:7542 Corelib.Init.Datatypes <> true constr
+R7593:7612 Flocq.IEEE754.Binary <> Bmult_correct thm
+R7699:7711 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R7717:7730 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R7652:7678 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R7619:7646 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R7593:7612 Flocq.IEEE754.Binary <> Bmult_correct thm
+R7699:7711 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R7717:7730 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R7652:7678 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R7619:7646 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R7755:7778 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R7781:7795 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R7798:7811 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R7906:7921 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R7936:7951 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+prf 8005:8024 <> reference_fma_finite
+binder 8035:8035 <> f:92
+binder 8037:8037 <> m:93
+binder 8039:8039 <> x:94
+binder 8041:8041 <> y:95
+binder 8043:8043 <> z:96
+R8075:8078 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8068:8070 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8048:8063 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R8065:8065 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8067:8067 Kcert.Spec.numerics.FloatingArithmetic <> x:94 var
+R8071:8074 Corelib.Init.Datatypes <> true constr
+R8106:8109 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8099:8101 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8079:8094 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R8096:8096 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8098:8098 Kcert.Spec.numerics.FloatingArithmetic <> y:95 var
+R8102:8105 Corelib.Init.Datatypes <> true constr
+R8137:8142 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8130:8132 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8110:8125 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R8127:8127 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8129:8129 Kcert.Spec.numerics.FloatingArithmetic <> z:96 var
+R8133:8136 Corelib.Init.Datatypes <> true constr
+R8243:8248 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8236:8238 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8143:8166 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R8168:8168 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8170:8170 Kcert.Spec.numerics.FloatingArithmetic <> m:93 var
+R8212:8214 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R8191:8193 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R8173:8186 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8188:8188 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8190:8190 Kcert.Spec.numerics.FloatingArithmetic <> x:94 var
+R8194:8207 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8209:8209 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8211:8211 Kcert.Spec.numerics.FloatingArithmetic <> y:95 var
+R8215:8228 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8230:8230 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8232:8232 Kcert.Spec.numerics.FloatingArithmetic <> z:96 var
+R8239:8242 Corelib.Init.Datatypes <> true constr
+R8382:8387 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8291:8297 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8249:8262 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8264:8264 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8267:8279 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R8281:8281 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8283:8283 Kcert.Spec.numerics.FloatingArithmetic <> m:93 var
+R8285:8285 Kcert.Spec.numerics.FloatingArithmetic <> x:94 var
+R8287:8287 Kcert.Spec.numerics.FloatingArithmetic <> y:95 var
+R8289:8289 Kcert.Spec.numerics.FloatingArithmetic <> z:96 var
+R8298:8312 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R8314:8314 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8316:8316 Kcert.Spec.numerics.FloatingArithmetic <> m:93 var
+R8358:8360 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R8337:8339 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R8319:8332 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8334:8334 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8336:8336 Kcert.Spec.numerics.FloatingArithmetic <> x:94 var
+R8340:8353 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8355:8355 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8357:8357 Kcert.Spec.numerics.FloatingArithmetic <> y:95 var
+R8361:8374 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8376:8376 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8378:8378 Kcert.Spec.numerics.FloatingArithmetic <> z:96 var
+R8432:8434 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8388:8403 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R8405:8405 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8408:8420 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R8422:8422 Kcert.Spec.numerics.FloatingArithmetic <> f:92 var
+R8424:8424 Kcert.Spec.numerics.FloatingArithmetic <> m:93 var
+R8426:8426 Kcert.Spec.numerics.FloatingArithmetic <> x:94 var
+R8428:8428 Kcert.Spec.numerics.FloatingArithmetic <> y:95 var
+R8430:8430 Kcert.Spec.numerics.FloatingArithmetic <> z:96 var
+R8435:8438 Corelib.Init.Datatypes <> true constr
+R8494:8512 Flocq.IEEE754.Binary <> Bfma_correct thm
+R8601:8613 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R8619:8632 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R8552:8578 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R8519:8546 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R8494:8512 Flocq.IEEE754.Binary <> Bfma_correct thm
+R8601:8613 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R8619:8632 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R8552:8578 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R8519:8546 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R8668:8691 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R8694:8708 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R8711:8724 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+prf 8834:8855 <> reference_add_overflow
+binder 8866:8866 <> f:97
+binder 8868:8868 <> m:98
+binder 8870:8870 <> x:99
+binder 8872:8872 <> y:100
+R8904:8907 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8897:8899 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8877:8892 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R8894:8894 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R8896:8896 Kcert.Spec.numerics.FloatingArithmetic <> x:99 var
+R8900:8903 Corelib.Init.Datatypes <> true constr
+R8935:8940 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8928:8930 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8908:8923 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R8925:8925 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R8927:8927 Kcert.Spec.numerics.FloatingArithmetic <> y:100 var
+R8931:8934 Corelib.Init.Datatypes <> true constr
+R9021:9026 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9013:9015 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8941:8964 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R8966:8966 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R8968:8968 Kcert.Spec.numerics.FloatingArithmetic <> m:98 var
+R8989:8991 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R8971:8984 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R8986:8986 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R8988:8988 Kcert.Spec.numerics.FloatingArithmetic <> x:99 var
+R8992:9005 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R9007:9007 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R9009:9009 Kcert.Spec.numerics.FloatingArithmetic <> y:100 var
+R9016:9020 Corelib.Init.Datatypes <> false constr
+R9081:9087 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9027:9037 Flocq.IEEE754.Binary <> B2FF def
+R9044:9059 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R9061:9061 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R9063:9063 Kcert.Spec.numerics.FloatingArithmetic <> m:98 var
+R9065:9075 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R9077:9077 Kcert.Spec.numerics.FloatingArithmetic <> x:99 var
+R9079:9079 Kcert.Spec.numerics.FloatingArithmetic <> y:100 var
+R9088:9109 Flocq.IEEE754.Binary <> binary_overflow def
+R9155:9168 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R9170:9170 Kcert.Spec.numerics.FloatingArithmetic <> m:98 var
+R9174:9185 Flocq.IEEE754.Binary <> Bsign def
+R9191:9191 Kcert.Spec.numerics.FloatingArithmetic <> x:99 var
+R9136:9149 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R9151:9151 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R9112:9130 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R9132:9132 Kcert.Spec.numerics.FloatingArithmetic <> f:97 var
+R9243:9262 Flocq.IEEE754.Binary <> Bplus_correct thm
+R9349:9361 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R9367:9380 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R9302:9328 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R9269:9296 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R9243:9262 Flocq.IEEE754.Binary <> Bplus_correct thm
+R9349:9361 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R9367:9380 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R9302:9328 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R9269:9296 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R9411:9434 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R9437:9451 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R9454:9467 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R9502:9506 Corelib.Init.Logic <> proj1 thm
+R9502:9506 Corelib.Init.Logic <> proj1 thm
+prf 9525:9551 <> reference_multiply_overflow
+binder 9562:9562 <> f:101
+binder 9564:9564 <> m:102
+binder 9566:9566 <> x:103
+binder 9568:9568 <> y:104
+R9600:9603 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9593:9595 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9573:9588 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R9590:9590 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9592:9592 Kcert.Spec.numerics.FloatingArithmetic <> x:103 var
+R9596:9599 Corelib.Init.Datatypes <> true constr
+R9631:9636 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9624:9626 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9604:9619 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R9621:9621 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9623:9623 Kcert.Spec.numerics.FloatingArithmetic <> y:104 var
+R9627:9630 Corelib.Init.Datatypes <> true constr
+R9717:9722 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9709:9711 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9637:9660 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R9662:9662 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9664:9664 Kcert.Spec.numerics.FloatingArithmetic <> m:102 var
+R9685:9687 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9667:9680 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R9682:9682 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9684:9684 Kcert.Spec.numerics.FloatingArithmetic <> x:103 var
+R9688:9701 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R9703:9703 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9705:9705 Kcert.Spec.numerics.FloatingArithmetic <> y:104 var
+R9712:9716 Corelib.Init.Datatypes <> false constr
+R9782:9788 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9723:9733 Flocq.IEEE754.Binary <> B2FF def
+R9740:9755 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R9757:9757 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9759:9759 Kcert.Spec.numerics.FloatingArithmetic <> m:102 var
+R9761:9776 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R9778:9778 Kcert.Spec.numerics.FloatingArithmetic <> x:103 var
+R9780:9780 Kcert.Spec.numerics.FloatingArithmetic <> y:104 var
+R9789:9810 Flocq.IEEE754.Binary <> binary_overflow def
+R9856:9869 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R9871:9871 Kcert.Spec.numerics.FloatingArithmetic <> m:102 var
+R9881:9884 Corelib.Init.Datatypes <> xorb def
+R9908:9919 Flocq.IEEE754.Binary <> Bsign def
+R9925:9925 Kcert.Spec.numerics.FloatingArithmetic <> y:104 var
+R9887:9898 Flocq.IEEE754.Binary <> Bsign def
+R9904:9904 Kcert.Spec.numerics.FloatingArithmetic <> x:103 var
+R9837:9850 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R9852:9852 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9813:9831 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R9833:9833 Kcert.Spec.numerics.FloatingArithmetic <> f:101 var
+R9976:9995 Flocq.IEEE754.Binary <> Bmult_correct thm
+R10082:10094 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R10100:10113 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R10035:10061 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R10002:10029 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R9976:9995 Flocq.IEEE754.Binary <> Bmult_correct thm
+R10082:10094 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R10100:10113 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R10035:10061 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R10002:10029 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R10138:10161 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R10164:10178 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R10181:10194 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+prf 10242:10263 <> reference_fma_overflow
+binder 10274:10274 <> f:105
+binder 10276:10276 <> m:106
+binder 10278:10278 <> x:107
+binder 10280:10280 <> y:108
+binder 10282:10282 <> z:109
+R10314:10317 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10307:10309 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10287:10302 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R10304:10304 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10306:10306 Kcert.Spec.numerics.FloatingArithmetic <> x:107 var
+R10310:10313 Corelib.Init.Datatypes <> true constr
+R10345:10348 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10338:10340 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10318:10333 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R10335:10335 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10337:10337 Kcert.Spec.numerics.FloatingArithmetic <> y:108 var
+R10341:10344 Corelib.Init.Datatypes <> true constr
+R10376:10381 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10369:10371 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10349:10364 Kcert.Spec.numerics.FloatingArithmetic <> reference_finite def
+R10366:10366 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10368:10368 Kcert.Spec.numerics.FloatingArithmetic <> z:109 var
+R10372:10375 Corelib.Init.Datatypes <> true constr
+R10483:10488 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10475:10477 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10382:10405 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R10407:10407 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10409:10409 Kcert.Spec.numerics.FloatingArithmetic <> m:106 var
+R10451:10453 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R10430:10432 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R10412:10425 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R10427:10427 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10429:10429 Kcert.Spec.numerics.FloatingArithmetic <> x:107 var
+R10433:10446 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R10448:10448 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10450:10450 Kcert.Spec.numerics.FloatingArithmetic <> y:108 var
+R10454:10467 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R10469:10469 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10471:10471 Kcert.Spec.numerics.FloatingArithmetic <> z:109 var
+R10478:10482 Corelib.Init.Datatypes <> false constr
+R10530:10536 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10489:10499 Flocq.IEEE754.Binary <> B2FF def
+R10506:10518 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R10520:10520 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10522:10522 Kcert.Spec.numerics.FloatingArithmetic <> m:106 var
+R10524:10524 Kcert.Spec.numerics.FloatingArithmetic <> x:107 var
+R10526:10526 Kcert.Spec.numerics.FloatingArithmetic <> y:108 var
+R10528:10528 Kcert.Spec.numerics.FloatingArithmetic <> z:109 var
+R10537:10558 Flocq.IEEE754.Binary <> binary_overflow def
+R10604:10617 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R10619:10619 Kcert.Spec.numerics.FloatingArithmetic <> m:106 var
+R10629:10636 Flocq.Core.Raux <> Rlt_bool def
+R10678:10680 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R10657:10659 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R10639:10652 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R10654:10654 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10656:10656 Kcert.Spec.numerics.FloatingArithmetic <> x:107 var
+R10660:10673 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R10675:10675 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10677:10677 Kcert.Spec.numerics.FloatingArithmetic <> y:108 var
+R10681:10694 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def
+R10696:10696 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10698:10698 Kcert.Spec.numerics.FloatingArithmetic <> z:109 var
+R10585:10598 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R10600:10600 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10561:10579 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R10581:10581 Kcert.Spec.numerics.FloatingArithmetic <> f:105 var
+R10762:10780 Flocq.IEEE754.Binary <> Bfma_correct thm
+R10869:10881 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R10887:10900 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R10820:10846 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R10787:10814 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R10762:10780 Flocq.IEEE754.Binary <> Bfma_correct thm
+R10869:10881 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R10887:10900 Kcert.Spec.numerics.FloatingArithmetic <> reference_mode def
+R10820:10846 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R10787:10814 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R10936:10959 Kcert.Spec.numerics.FloatingArithmetic <> reference_below_overflow def
+R10962:10976 Kcert.Spec.numerics.FloatingArithmetic <> reference_round def
+R10979:10992 Kcert.Spec.numerics.FloatingArithmetic <> reference_real def

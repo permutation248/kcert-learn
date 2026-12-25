@@ -1,0 +1,554 @@
+DIGEST 4b36dbfe1a9a40a0f53475b65ab8d4a2
+FKcert.Spec.numerics.FloatingComputeBridge
+R109:121 Stdlib.ZArith.ZArith <> <> lib
+R123:131 Stdlib.Bool.Bool <> <> lib
+R133:148 Stdlib.Floats.SpecFloat <> <> lib
+R185:199 Flocq.IEEE754.BinarySingleNaN <> <> lib
+R201:206 Flocq.IEEE754.Binary <> <> lib
+R208:211 Flocq.IEEE754.Bits <> <> lib
+R248:262 Kcert.Spec.ir.FloatingCompute <> <> lib
+R305:315 Kcert.Spec.numerics.FlocqBridge <> <> lib
+R317:334 Kcert.Spec.numerics.FloatingArithmetic <> <> lib
+prf 364:387 <> compute_decode_reference
+binder 398:398 <> f:1
+binder 400:402 <> raw:2
+R436:438 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R407:429 Kcert.Spec.ir.FloatingCompute <> floating_compute_decode def
+R431:431 Kcert.Spec.numerics.FloatingComputeBridge <> f:1 var
+R433:435 Kcert.Spec.numerics.FloatingComputeBridge <> raw:2 var
+R439:449 Flocq.IEEE754.Binary <> B2SF def
+R456:474 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R476:476 Kcert.Spec.numerics.FloatingComputeBridge <> f:1 var
+R478:480 Kcert.Spec.numerics.FloatingComputeBridge <> raw:2 var
+R505:527 Kcert.Spec.ir.FloatingCompute <> floating_compute_decode def
+R529:547 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R549:573 Flocq.IEEE754.Bits <> binary_float_of_bits def
+R583:598 Flocq.IEEE754.Binary <> B2SF_FF2B thm
+R583:598 Flocq.IEEE754.Binary <> B2SF_FF2B thm
+R583:598 Flocq.IEEE754.Binary <> B2SF_FF2B thm
+prf 624:661 <> compute_encode_reference_bsn_unchecked
+binder 672:672 <> f:3
+R683:710 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R737:750 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R752:752 Kcert.Spec.numerics.FloatingComputeBridge <> f:3 var
+R713:731 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R733:733 Kcert.Spec.numerics.FloatingComputeBridge <> f:3 var
+binder 675:679 <> value:4
+R823:827 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R759:791 Kcert.Spec.ir.FloatingCompute <> floating_compute_encode_unchecked def
+R793:793 Kcert.Spec.numerics.FloatingComputeBridge <> f:3 var
+R796:815 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R817:821 Kcert.Spec.numerics.FloatingComputeBridge <> value:4 var
+R828:844 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R846:846 Kcert.Spec.numerics.FloatingComputeBridge <> f:3 var
+R849:860 Flocq.IEEE754.Binary <> BSN2B def
+R867:879 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R881:881 Kcert.Spec.numerics.FloatingComputeBridge <> f:3 var
+R884:888 Kcert.Spec.numerics.FloatingComputeBridge <> value:4 var
+prf 1002:1029 <> compute_encode_reference_bsn
+binder 1040:1040 <> f:5
+R1051:1078 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R1105:1118 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R1120:1120 Kcert.Spec.numerics.FloatingComputeBridge <> f:5 var
+R1081:1099 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R1101:1101 Kcert.Spec.numerics.FloatingComputeBridge <> f:5 var
+binder 1043:1047 <> value:6
+R1181:1185 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1127:1149 Kcert.Spec.ir.FloatingCompute <> floating_compute_encode def
+R1151:1151 Kcert.Spec.numerics.FloatingComputeBridge <> f:5 var
+R1154:1173 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R1175:1179 Kcert.Spec.numerics.FloatingComputeBridge <> value:6 var
+R1186:1202 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R1204:1204 Kcert.Spec.numerics.FloatingComputeBridge <> f:5 var
+R1207:1218 Flocq.IEEE754.Binary <> BSN2B def
+R1225:1237 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R1239:1239 Kcert.Spec.numerics.FloatingComputeBridge <> f:5 var
+R1242:1246 Kcert.Spec.numerics.FloatingComputeBridge <> value:6 var
+R1273:1295 Kcert.Spec.ir.FloatingCompute <> floating_compute_encode def
+R1305:1342 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn_unchecked thm
+R1305:1342 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn_unchecked thm
+R1305:1342 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn_unchecked thm
+R1353:1363 Stdlib.ZArith.BinInt Z mod_small thm
+R1371:1390 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+R1353:1363 Stdlib.ZArith.BinInt Z mod_small thm
+R1371:1390 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+prf 1404:1430 <> compute_normalize_reference
+binder 1441:1441 <> f:7
+binder 1443:1446 <> mode:8
+binder 1448:1455 <> mantissa:9
+binder 1457:1464 <> exponent:10
+binder 1466:1469 <> sign:11
+R1530:1532 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1474:1499 Kcert.Spec.ir.FloatingCompute <> floating_compute_normalize def
+R1501:1501 Kcert.Spec.numerics.FloatingComputeBridge <> f:7 var
+R1503:1506 Kcert.Spec.numerics.FloatingComputeBridge <> mode:8 var
+R1508:1515 Kcert.Spec.numerics.FloatingComputeBridge <> mantissa:9 var
+R1517:1524 Kcert.Spec.numerics.FloatingComputeBridge <> exponent:10 var
+R1526:1529 Kcert.Spec.numerics.FloatingComputeBridge <> sign:11 var
+R1533:1552 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R1555:1586 Flocq.IEEE754.BinarySingleNaN <> binary_normalize def
+R1657:1660 Kcert.Spec.numerics.FloatingComputeBridge <> mode:8 var
+R1662:1669 Kcert.Spec.numerics.FloatingComputeBridge <> mantissa:9 var
+R1671:1678 Kcert.Spec.numerics.FloatingComputeBridge <> exponent:10 var
+R1680:1683 Kcert.Spec.numerics.FloatingComputeBridge <> sign:11 var
+R1626:1652 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R1654:1654 Kcert.Spec.numerics.FloatingComputeBridge <> f:7 var
+R1593:1620 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R1622:1622 Kcert.Spec.numerics.FloatingComputeBridge <> f:7 var
+R1710:1735 Kcert.Spec.ir.FloatingCompute <> floating_compute_normalize def
+R1737:1768 Flocq.IEEE754.BinarySingleNaN <> binary_normalize def
+R1817:1841 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R1817:1841 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R1817:1841 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R1817:1841 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R1817:1841 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+prf 1867:1887 <> compute_add_reference
+binder 1898:1898 <> f:12
+binder 1900:1903 <> mode:13
+R1912:1939 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R1966:1979 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R1981:1981 Kcert.Spec.numerics.FloatingComputeBridge <> f:12 var
+R1942:1960 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R1962:1962 Kcert.Spec.numerics.FloatingComputeBridge <> f:12 var
+binder 1906:1906 <> x:14
+binder 1908:1908 <> y:15
+R2065:2069 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1988:2007 Kcert.Spec.ir.FloatingCompute <> floating_compute_add def
+R2009:2009 Kcert.Spec.numerics.FloatingComputeBridge <> f:12 var
+R2011:2014 Kcert.Spec.numerics.FloatingComputeBridge <> mode:13 var
+R2017:2036 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R2038:2038 Kcert.Spec.numerics.FloatingComputeBridge <> x:14 var
+R2042:2061 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R2063:2063 Kcert.Spec.numerics.FloatingComputeBridge <> y:15 var
+R2070:2089 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R2093:2113 Flocq.IEEE754.BinarySingleNaN <> Bplus def
+R2120:2147 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R2149:2149 Kcert.Spec.numerics.FloatingComputeBridge <> f:12 var
+R2153:2179 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R2181:2181 Kcert.Spec.numerics.FloatingComputeBridge <> f:12 var
+R2184:2187 Kcert.Spec.numerics.FloatingComputeBridge <> mode:13 var
+R2189:2189 Kcert.Spec.numerics.FloatingComputeBridge <> x:14 var
+R2191:2191 Kcert.Spec.numerics.FloatingComputeBridge <> y:15 var
+R2241:2266 Kcert.Spec.ir.FloatingCompute <> floating_compute_normalize def
+R2268:2299 Flocq.IEEE754.BinarySingleNaN <> binary_normalize def
+R2358:2365 Stdlib.Bool.Bool <> eqb def
+R2358:2365 Stdlib.Bool.Bool <> eqb def
+R2387:2394 Stdlib.Bool.Bool <> eqb def
+R2387:2394 Stdlib.Bool.Bool <> eqb def
+R2387:2394 Stdlib.Bool.Bool <> eqb def
+R2471:2497 Kcert.Spec.numerics.FloatingComputeBridge <> compute_normalize_reference thm
+R2471:2497 Kcert.Spec.numerics.FloatingComputeBridge <> compute_normalize_reference thm
+prf 2511:2536 <> compute_multiply_reference
+binder 2547:2547 <> f:16
+binder 2549:2552 <> mode:17
+R2561:2588 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R2615:2628 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R2630:2630 Kcert.Spec.numerics.FloatingComputeBridge <> f:16 var
+R2591:2609 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R2611:2611 Kcert.Spec.numerics.FloatingComputeBridge <> f:16 var
+binder 2555:2555 <> x:18
+binder 2557:2557 <> y:19
+R2719:2723 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2637:2661 Kcert.Spec.ir.FloatingCompute <> floating_compute_multiply def
+R2663:2663 Kcert.Spec.numerics.FloatingComputeBridge <> f:16 var
+R2665:2668 Kcert.Spec.numerics.FloatingComputeBridge <> mode:17 var
+R2671:2690 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R2692:2692 Kcert.Spec.numerics.FloatingComputeBridge <> x:18 var
+R2696:2715 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R2717:2717 Kcert.Spec.numerics.FloatingComputeBridge <> y:19 var
+R2724:2743 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R2747:2767 Flocq.IEEE754.BinarySingleNaN <> Bmult def
+R2774:2801 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R2803:2803 Kcert.Spec.numerics.FloatingComputeBridge <> f:16 var
+R2807:2833 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R2835:2835 Kcert.Spec.numerics.FloatingComputeBridge <> f:16 var
+R2838:2841 Kcert.Spec.numerics.FloatingComputeBridge <> mode:17 var
+R2843:2843 Kcert.Spec.numerics.FloatingComputeBridge <> x:18 var
+R2845:2845 Kcert.Spec.numerics.FloatingComputeBridge <> y:19 var
+R2895:2914 Flocq.IEEE754.BinarySingleNaN <> SF2B def
+R2944:2968 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R2944:2968 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R2944:2968 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+prf 2994:3017 <> compute_divide_reference
+binder 3028:3028 <> f:20
+binder 3030:3033 <> mode:21
+R3042:3069 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R3096:3109 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R3111:3111 Kcert.Spec.numerics.FloatingComputeBridge <> f:20 var
+R3072:3090 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R3092:3092 Kcert.Spec.numerics.FloatingComputeBridge <> f:20 var
+binder 3036:3036 <> x:22
+binder 3038:3038 <> y:23
+R3198:3202 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3118:3140 Kcert.Spec.ir.FloatingCompute <> floating_compute_divide def
+R3142:3142 Kcert.Spec.numerics.FloatingComputeBridge <> f:20 var
+R3144:3147 Kcert.Spec.numerics.FloatingComputeBridge <> mode:21 var
+R3150:3169 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R3171:3171 Kcert.Spec.numerics.FloatingComputeBridge <> x:22 var
+R3175:3194 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R3196:3196 Kcert.Spec.numerics.FloatingComputeBridge <> y:23 var
+R3203:3222 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R3226:3245 Flocq.IEEE754.BinarySingleNaN <> Bdiv def
+R3252:3279 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R3281:3281 Kcert.Spec.numerics.FloatingComputeBridge <> f:20 var
+R3285:3311 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R3313:3313 Kcert.Spec.numerics.FloatingComputeBridge <> f:20 var
+R3316:3319 Kcert.Spec.numerics.FloatingComputeBridge <> mode:21 var
+R3321:3321 Kcert.Spec.numerics.FloatingComputeBridge <> x:22 var
+R3323:3323 Kcert.Spec.numerics.FloatingComputeBridge <> y:23 var
+R3373:3392 Flocq.IEEE754.BinarySingleNaN <> SF2B def
+R3422:3446 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R3422:3446 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+R3422:3446 Flocq.IEEE754.BinarySingleNaN <> B2SF_SF2B thm
+prf 3653:3678 <> compute_opposite_reference
+binder 3689:3689 <> f:24
+R3696:3723 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R3750:3763 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R3765:3765 Kcert.Spec.numerics.FloatingComputeBridge <> f:24 var
+R3726:3744 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R3746:3746 Kcert.Spec.numerics.FloatingComputeBridge <> f:24 var
+binder 3692:3692 <> y:25
+R3812:3812 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3772:3786 Corelib.Floats.SpecFloat <> SFopp def
+R3789:3808 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R3810:3810 Kcert.Spec.numerics.FloatingComputeBridge <> y:25 var
+R3813:3832 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R3835:3854 Flocq.IEEE754.BinarySingleNaN <> Bopp def
+R3856:3856 Kcert.Spec.numerics.FloatingComputeBridge <> y:25 var
+prf 3922:3950 <> reference_minus_plus_opposite
+binder 3961:3961 <> f:26
+binder 3963:3966 <> mode:27
+R3975:4002 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R4029:4042 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R4044:4044 Kcert.Spec.numerics.FloatingComputeBridge <> f:26 var
+R4005:4023 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R4025:4025 Kcert.Spec.numerics.FloatingComputeBridge <> f:26 var
+binder 3969:3969 <> x:28
+binder 3971:3971 <> y:29
+R4152:4155 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4052:4073 Flocq.IEEE754.BinarySingleNaN <> Bminus def
+R4080:4107 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R4109:4109 Kcert.Spec.numerics.FloatingComputeBridge <> f:26 var
+R4113:4139 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R4141:4141 Kcert.Spec.numerics.FloatingComputeBridge <> f:26 var
+R4144:4147 Kcert.Spec.numerics.FloatingComputeBridge <> mode:27 var
+R4149:4149 Kcert.Spec.numerics.FloatingComputeBridge <> x:28 var
+R4151:4151 Kcert.Spec.numerics.FloatingComputeBridge <> y:29 var
+R4157:4177 Flocq.IEEE754.BinarySingleNaN <> Bplus def
+R4184:4211 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R4213:4213 Kcert.Spec.numerics.FloatingComputeBridge <> f:26 var
+R4217:4243 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R4245:4245 Kcert.Spec.numerics.FloatingComputeBridge <> f:26 var
+R4248:4251 Kcert.Spec.numerics.FloatingComputeBridge <> mode:27 var
+R4253:4253 Kcert.Spec.numerics.FloatingComputeBridge <> x:28 var
+R4256:4275 Flocq.IEEE754.BinarySingleNaN <> Bopp def
+R4277:4277 Kcert.Spec.numerics.FloatingComputeBridge <> y:29 var
+prf 4370:4395 <> compute_subtract_reference
+binder 4406:4406 <> f:30
+binder 4408:4411 <> mode:31
+R4420:4447 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R4474:4487 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R4489:4489 Kcert.Spec.numerics.FloatingComputeBridge <> f:30 var
+R4450:4468 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R4470:4470 Kcert.Spec.numerics.FloatingComputeBridge <> f:30 var
+binder 4414:4414 <> x:32
+binder 4416:4416 <> y:33
+R4578:4582 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4496:4520 Kcert.Spec.ir.FloatingCompute <> floating_compute_subtract def
+R4522:4522 Kcert.Spec.numerics.FloatingComputeBridge <> f:30 var
+R4524:4527 Kcert.Spec.numerics.FloatingComputeBridge <> mode:31 var
+R4530:4549 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R4551:4551 Kcert.Spec.numerics.FloatingComputeBridge <> x:32 var
+R4555:4574 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R4576:4576 Kcert.Spec.numerics.FloatingComputeBridge <> y:33 var
+R4583:4602 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R4606:4627 Flocq.IEEE754.BinarySingleNaN <> Bminus def
+R4634:4661 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R4663:4663 Kcert.Spec.numerics.FloatingComputeBridge <> f:30 var
+R4667:4693 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R4695:4695 Kcert.Spec.numerics.FloatingComputeBridge <> f:30 var
+R4698:4701 Kcert.Spec.numerics.FloatingComputeBridge <> mode:31 var
+R4703:4703 Kcert.Spec.numerics.FloatingComputeBridge <> x:32 var
+R4705:4705 Kcert.Spec.numerics.FloatingComputeBridge <> y:33 var
+R4743:4767 Kcert.Spec.ir.FloatingCompute <> floating_compute_subtract def
+R4780:4805 Kcert.Spec.numerics.FloatingComputeBridge <> compute_opposite_reference thm
+R4807:4835 Kcert.Spec.numerics.FloatingComputeBridge <> reference_minus_plus_opposite thm
+R4843:4863 Kcert.Spec.numerics.FloatingComputeBridge <> compute_add_reference thm
+R4780:4805 Kcert.Spec.numerics.FloatingComputeBridge <> compute_opposite_reference thm
+R4780:4805 Kcert.Spec.numerics.FloatingComputeBridge <> compute_opposite_reference thm
+R4807:4835 Kcert.Spec.numerics.FloatingComputeBridge <> reference_minus_plus_opposite thm
+R4807:4835 Kcert.Spec.numerics.FloatingComputeBridge <> reference_minus_plus_opposite thm
+R4843:4863 Kcert.Spec.numerics.FloatingComputeBridge <> compute_add_reference thm
+prf 4877:4899 <> compute_fused_reference
+binder 4910:4910 <> f:34
+binder 4912:4915 <> mode:35
+R4926:4953 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R4980:4993 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R4995:4995 Kcert.Spec.numerics.FloatingComputeBridge <> f:34 var
+R4956:4974 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R4976:4976 Kcert.Spec.numerics.FloatingComputeBridge <> f:34 var
+binder 4918:4918 <> x:36
+binder 4920:4920 <> y:37
+binder 4922:4922 <> z:38
+R5106:5110 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5002:5023 Kcert.Spec.ir.FloatingCompute <> floating_compute_fused def
+R5025:5025 Kcert.Spec.numerics.FloatingComputeBridge <> f:34 var
+R5027:5030 Kcert.Spec.numerics.FloatingComputeBridge <> mode:35 var
+R5033:5052 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R5054:5054 Kcert.Spec.numerics.FloatingComputeBridge <> x:36 var
+R5058:5077 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R5079:5079 Kcert.Spec.numerics.FloatingComputeBridge <> y:37 var
+R5083:5102 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R5104:5104 Kcert.Spec.numerics.FloatingComputeBridge <> z:38 var
+R5111:5130 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R5134:5153 Flocq.IEEE754.BinarySingleNaN <> Bfma def
+R5160:5187 Kcert.Spec.numerics.FlocqBridge <> reference_precision_positive thm
+R5189:5189 Kcert.Spec.numerics.FloatingComputeBridge <> f:34 var
+R5193:5219 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R5221:5221 Kcert.Spec.numerics.FloatingComputeBridge <> f:34 var
+R5224:5227 Kcert.Spec.numerics.FloatingComputeBridge <> mode:35 var
+R5229:5229 Kcert.Spec.numerics.FloatingComputeBridge <> x:36 var
+R5231:5231 Kcert.Spec.numerics.FloatingComputeBridge <> y:37 var
+R5233:5233 Kcert.Spec.numerics.FloatingComputeBridge <> z:38 var
+R5287:5312 Kcert.Spec.ir.FloatingCompute <> floating_compute_normalize def
+R5314:5345 Flocq.IEEE754.BinarySingleNaN <> binary_normalize def
+R5404:5411 Stdlib.Bool.Bool <> eqb def
+R5404:5411 Stdlib.Bool.Bool <> eqb def
+R5433:5440 Stdlib.Bool.Bool <> eqb def
+R5433:5440 Stdlib.Bool.Bool <> eqb def
+R5433:5440 Stdlib.Bool.Bool <> eqb def
+R5433:5440 Stdlib.Bool.Bool <> eqb def
+R5548:5563 Flocq.Calc.Operations <> Fplus def
+R5548:5563 Flocq.Calc.Operations <> Fplus def
+R5585:5600 Flocq.Calc.Operations <> Fplus def
+R5585:5600 Flocq.Calc.Operations <> Fplus def
+R5625:5649 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma_zero def
+R5651:5671 Kcert.Spec.ir.FloatingCompute <> floating_compute_sign def
+R5673:5698 Flocq.IEEE754.BinarySingleNaN <> Bfma_szero def
+R5700:5720 Flocq.IEEE754.BinarySingleNaN <> Bsign def
+R5737:5763 Kcert.Spec.numerics.FloatingComputeBridge <> compute_normalize_reference thm
+R5737:5763 Kcert.Spec.numerics.FloatingComputeBridge <> compute_normalize_reference thm
+R5737:5763 Kcert.Spec.numerics.FloatingComputeBridge <> compute_normalize_reference thm
+prf 5777:5800 <> compute_reference_binary
+binder 5811:5811 <> f:39
+binder 5813:5820 <> rounding:40
+binder 5822:5830 <> operation:41
+R5839:5853 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R5855:5855 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+binder 5833:5833 <> x:42
+binder 5835:5835 <> y:43
+R6405:6409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5861:5883 Kcert.Spec.ir.FloatingCompute <> floating_compute_encode def
+R5885:5885 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R5894:5902 Kcert.Spec.numerics.FloatingComputeBridge <> operation:41 var
+R5913:5923 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R5928:5947 Kcert.Spec.ir.FloatingCompute <> floating_compute_add def
+R5949:5949 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R5952:5972 Kcert.Spec.ir.FloatingMode <> floating_compute_mode def
+R5974:5981 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:40 var
+R5985:5995 Flocq.IEEE754.Binary <> B2SF def
+R6001:6001 Kcert.Spec.numerics.FloatingComputeBridge <> x:42 var
+R6005:6015 Flocq.IEEE754.Binary <> B2SF def
+R6021:6021 Kcert.Spec.numerics.FloatingComputeBridge <> y:43 var
+R6030:6045 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R6050:6074 Kcert.Spec.ir.FloatingCompute <> floating_compute_multiply def
+R6076:6076 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R6079:6099 Kcert.Spec.ir.FloatingMode <> floating_compute_mode def
+R6101:6108 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:40 var
+R6112:6122 Flocq.IEEE754.Binary <> B2SF def
+R6128:6128 Kcert.Spec.numerics.FloatingComputeBridge <> x:42 var
+R6132:6142 Flocq.IEEE754.Binary <> B2SF def
+R6148:6148 Kcert.Spec.numerics.FloatingComputeBridge <> y:43 var
+R6157:6170 Kcert.Spec.numerics.FloatingArithmetic <> FloatingDivide constr
+R6175:6197 Kcert.Spec.ir.FloatingCompute <> floating_compute_divide def
+R6199:6199 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R6202:6222 Kcert.Spec.ir.FloatingMode <> floating_compute_mode def
+R6224:6231 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:40 var
+R6235:6245 Flocq.IEEE754.Binary <> B2SF def
+R6251:6251 Kcert.Spec.numerics.FloatingComputeBridge <> x:42 var
+R6255:6265 Flocq.IEEE754.Binary <> B2SF def
+R6271:6271 Kcert.Spec.numerics.FloatingComputeBridge <> y:43 var
+R6280:6295 Kcert.Spec.numerics.FloatingArithmetic <> FloatingSubtract constr
+R6300:6324 Kcert.Spec.ir.FloatingCompute <> floating_compute_subtract def
+R6326:6326 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R6329:6349 Kcert.Spec.ir.FloatingMode <> floating_compute_mode def
+R6351:6358 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:40 var
+R6362:6372 Flocq.IEEE754.Binary <> B2SF def
+R6378:6378 Kcert.Spec.numerics.FloatingComputeBridge <> x:42 var
+R6382:6392 Flocq.IEEE754.Binary <> B2SF def
+R6398:6398 Kcert.Spec.numerics.FloatingComputeBridge <> y:43 var
+R6410:6426 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R6428:6428 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R6431:6446 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R6448:6448 Kcert.Spec.numerics.FloatingComputeBridge <> f:39 var
+R6450:6457 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:40 var
+R6459:6467 Kcert.Spec.numerics.FloatingComputeBridge <> operation:41 var
+R6469:6469 Kcert.Spec.numerics.FloatingComputeBridge <> x:42 var
+R6471:6471 Kcert.Spec.numerics.FloatingComputeBridge <> y:43 var
+R6503:6519 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R6547:6562 Kcert.Spec.numerics.FloatingArithmetic <> reference_binary def
+R6564:6575 Flocq.IEEE754.Binary <> Bplus def
+R6577:6588 Flocq.IEEE754.Binary <> Bmult def
+R6590:6600 Flocq.IEEE754.Binary <> Bdiv def
+R6602:6614 Flocq.IEEE754.Binary <> Bminus def
+R6503:6519 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R6503:6519 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R6503:6519 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R6503:6519 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R6629:6649 Kcert.Spec.numerics.FloatingComputeBridge <> compute_add_reference thm
+R6657:6684 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6629:6649 Kcert.Spec.numerics.FloatingComputeBridge <> compute_add_reference thm
+R6629:6649 Kcert.Spec.numerics.FloatingComputeBridge <> compute_add_reference thm
+R6657:6684 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6699:6724 Kcert.Spec.numerics.FloatingComputeBridge <> compute_multiply_reference thm
+R6732:6759 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6699:6724 Kcert.Spec.numerics.FloatingComputeBridge <> compute_multiply_reference thm
+R6699:6724 Kcert.Spec.numerics.FloatingComputeBridge <> compute_multiply_reference thm
+R6732:6759 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6774:6797 Kcert.Spec.numerics.FloatingComputeBridge <> compute_divide_reference thm
+R6805:6832 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6774:6797 Kcert.Spec.numerics.FloatingComputeBridge <> compute_divide_reference thm
+R6774:6797 Kcert.Spec.numerics.FloatingComputeBridge <> compute_divide_reference thm
+R6805:6832 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6847:6872 Kcert.Spec.numerics.FloatingComputeBridge <> compute_subtract_reference thm
+R6880:6907 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R6847:6872 Kcert.Spec.numerics.FloatingComputeBridge <> compute_subtract_reference thm
+R6847:6872 Kcert.Spec.numerics.FloatingComputeBridge <> compute_subtract_reference thm
+R6880:6907 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+prf 6921:6941 <> compute_reference_fma
+binder 6952:6952 <> f:45
+binder 6954:6961 <> rounding:46
+R6972:6986 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R6988:6988 Kcert.Spec.numerics.FloatingComputeBridge <> f:45 var
+binder 6964:6964 <> x:47
+binder 6966:6966 <> y:48
+binder 6968:6968 <> z:49
+R7143:7145 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6994:7016 Kcert.Spec.ir.FloatingCompute <> floating_compute_encode def
+R7018:7018 Kcert.Spec.numerics.FloatingComputeBridge <> f:45 var
+R7021:7042 Kcert.Spec.ir.FloatingCompute <> floating_compute_fused def
+R7044:7044 Kcert.Spec.numerics.FloatingComputeBridge <> f:45 var
+R7047:7067 Kcert.Spec.ir.FloatingMode <> floating_compute_mode def
+R7069:7076 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:46 var
+R7084:7094 Flocq.IEEE754.Binary <> B2SF def
+R7100:7100 Kcert.Spec.numerics.FloatingComputeBridge <> x:47 var
+R7104:7114 Flocq.IEEE754.Binary <> B2SF def
+R7120:7120 Kcert.Spec.numerics.FloatingComputeBridge <> y:48 var
+R7124:7134 Flocq.IEEE754.Binary <> B2SF def
+R7140:7140 Kcert.Spec.numerics.FloatingComputeBridge <> z:49 var
+R7146:7162 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R7164:7164 Kcert.Spec.numerics.FloatingComputeBridge <> f:45 var
+R7167:7179 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R7181:7181 Kcert.Spec.numerics.FloatingComputeBridge <> f:45 var
+R7183:7190 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:46 var
+R7192:7192 Kcert.Spec.numerics.FloatingComputeBridge <> x:47 var
+R7194:7194 Kcert.Spec.numerics.FloatingComputeBridge <> y:48 var
+R7196:7196 Kcert.Spec.numerics.FloatingComputeBridge <> z:49 var
+R7228:7244 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R7253:7265 Kcert.Spec.numerics.FloatingArithmetic <> reference_fma def
+R7267:7277 Flocq.IEEE754.Binary <> Bfma def
+R7228:7244 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R7228:7244 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R7228:7244 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R7228:7244 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R7228:7244 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R7290:7312 Kcert.Spec.numerics.FloatingComputeBridge <> compute_fused_reference thm
+R7320:7347 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+R7290:7312 Kcert.Spec.numerics.FloatingComputeBridge <> compute_fused_reference thm
+R7290:7312 Kcert.Spec.numerics.FloatingComputeBridge <> compute_fused_reference thm
+R7320:7347 Kcert.Spec.numerics.FloatingComputeBridge <> compute_encode_reference_bsn thm
+prf 7363:7395 <> floating_compute_binary_reference
+binder 7406:7406 <> f:50
+binder 7408:7415 <> rounding:51
+binder 7417:7425 <> operation:52
+binder 7427:7427 <> x:53
+binder 7429:7429 <> y:54
+R7635:7639 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7434:7456 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R7458:7458 Kcert.Spec.numerics.FloatingComputeBridge <> f:50 var
+R7460:7467 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:51 var
+R7476:7484 Kcert.Spec.numerics.FloatingComputeBridge <> operation:52 var
+R7491:7501 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R7506:7515 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R7519:7534 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R7539:7553 Kcert.Spec.ir.FloatingCompute <> ComputeMultiply constr
+R7557:7570 Kcert.Spec.numerics.FloatingArithmetic <> FloatingDivide constr
+R7575:7587 Kcert.Spec.ir.FloatingCompute <> ComputeDivide constr
+R7591:7606 Kcert.Spec.numerics.FloatingArithmetic <> FloatingSubtract constr
+R7611:7625 Kcert.Spec.ir.FloatingCompute <> ComputeSubtract constr
+R7632:7632 Kcert.Spec.numerics.FloatingComputeBridge <> x:53 var
+R7634:7634 Kcert.Spec.numerics.FloatingComputeBridge <> y:54 var
+R7640:7654 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R7656:7656 Kcert.Spec.numerics.FloatingComputeBridge <> f:50 var
+R7658:7665 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:51 var
+R7667:7675 Kcert.Spec.numerics.FloatingComputeBridge <> operation:52 var
+R7677:7677 Kcert.Spec.numerics.FloatingComputeBridge <> x:53 var
+R7679:7679 Kcert.Spec.numerics.FloatingComputeBridge <> y:54 var
+R7705:7727 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R7729:7743 Kcert.Spec.numerics.FloatingArithmetic <> floating_binary def
+R7781:7784 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7758:7776 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7785:7803 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7781:7784 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7758:7776 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7785:7803 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7838:7861 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R7838:7861 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R7838:7861 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R7838:7861 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R7838:7861 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R7902:7925 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R7938:7948 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R7902:7925 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R7938:7948 Kcert.Spec.numerics.FloatingArithmetic <> FloatingAdd constr
+R7963:7986 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R7999:8014 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R7963:7986 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R7999:8014 Kcert.Spec.numerics.FloatingArithmetic <> FloatingMultiply constr
+R8029:8052 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R8065:8078 Kcert.Spec.numerics.FloatingArithmetic <> FloatingDivide constr
+R8029:8052 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R8065:8078 Kcert.Spec.numerics.FloatingArithmetic <> FloatingDivide constr
+R8093:8116 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R8129:8144 Kcert.Spec.numerics.FloatingArithmetic <> FloatingSubtract constr
+R8093:8116 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_binary thm
+R8129:8144 Kcert.Spec.numerics.FloatingArithmetic <> FloatingSubtract constr
+prf 8161:8190 <> floating_compute_fma_reference
+binder 8201:8201 <> f:56
+binder 8203:8210 <> rounding:57
+binder 8212:8212 <> x:58
+binder 8214:8214 <> y:59
+binder 8216:8216 <> z:60
+R8258:8260 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8221:8240 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma def
+R8242:8242 Kcert.Spec.numerics.FloatingComputeBridge <> f:56 var
+R8244:8251 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:57 var
+R8253:8253 Kcert.Spec.numerics.FloatingComputeBridge <> x:58 var
+R8255:8255 Kcert.Spec.numerics.FloatingComputeBridge <> y:59 var
+R8257:8257 Kcert.Spec.numerics.FloatingComputeBridge <> z:60 var
+R8261:8272 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R8274:8274 Kcert.Spec.numerics.FloatingComputeBridge <> f:56 var
+R8276:8283 Kcert.Spec.numerics.FloatingComputeBridge <> rounding:57 var
+R8285:8285 Kcert.Spec.numerics.FloatingComputeBridge <> x:58 var
+R8287:8287 Kcert.Spec.numerics.FloatingComputeBridge <> y:59 var
+R8289:8289 Kcert.Spec.numerics.FloatingComputeBridge <> z:60 var
+R8315:8334 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma def
+R8336:8347 Kcert.Spec.numerics.FloatingArithmetic <> floating_fma def
+R8412:8415 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R8385:8388 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R8362:8380 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8389:8407 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8416:8434 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8412:8415 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R8385:8388 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R8362:8380 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8389:8407 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8416:8434 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8469:8492 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R8508:8528 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_fma thm
+R8469:8492 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R8469:8492 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R8469:8492 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R8469:8492 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R8469:8492 Kcert.Spec.numerics.FloatingComputeBridge <> compute_decode_reference thm
+R8508:8528 Kcert.Spec.numerics.FloatingComputeBridge <> compute_reference_fma thm

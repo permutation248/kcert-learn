@@ -1,0 +1,663 @@
+DIGEST 2d5a57072d94d54ee62c1b23a6c22ba0
+FKcert.Spec.machine.TypedMemref
+R107:120 Stdlib.Strings.String <> <> lib
+R122:131 Stdlib.Lists.List <> <> lib
+R133:145 Stdlib.ZArith.ZArith <> <> lib
+R147:155 Stdlib.Bool.Bool <> <> lib
+R192:197 Kcert.Spec.ir.Scalar <> <> lib
+R199:214 Kcert.Spec.ir.ExecutionOutcome <> <> lib
+R256:267 Kcert.Spec.machine.ByteEncoding <> <> lib
+R269:278 Kcert.Spec.machine.ByteMemory <> <> lib
+R280:285 Kcert.Spec.machine.Memref <> <> lib
+R287:298 Kcert.Spec.machine.TypedStorage <> <> lib
+R300:310 Kcert.Spec.machine.TypedMemory <> <> lib
+R312:323 Kcert.Spec.machine.AccessEvents <> <> lib
+rec 359:381 <> typed_memref_descriptor
+proj 390:404 <> typed_view_kind
+proj 424:440 <> typed_view_layout
+R408:419 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+R444:460 Kcert.Spec.machine.Memref <> memref_descriptor rec
+def 476:491 <> typed_view_valid
+R498:520 Kcert.Spec.machine.TypedMemref <> typed_memref_descriptor rec
+binder 494:494 <> d:4
+R569:571 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R535:546 Kcert.Spec.machine.Memref <> view_element proj
+R549:565 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R567:567 Kcert.Spec.machine.TypedMemref <> d:4 var
+R572:593 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R596:610 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R612:612 Kcert.Spec.machine.TypedMemref <> d:4 var
+def 627:642 <> typed_view_check
+R649:671 Kcert.Spec.machine.TypedMemref <> typed_memref_descriptor rec
+binder 645:645 <> d:5
+R676:679 Corelib.Init.Datatypes <> bool ind
+R686:696 Kcert.Spec.machine.Memref <> storage_eqb def
+R699:710 Kcert.Spec.machine.Memref <> view_element proj
+R713:729 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R731:731 Kcert.Spec.machine.TypedMemref <> d:5 var
+R736:757 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R760:774 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R776:776 Kcert.Spec.machine.TypedMemref <> d:5 var
+prf 787:807 <> typed_view_check_spec
+binder 818:818 <> d:6
+R846:850 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R839:841 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R821:836 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R838:838 Kcert.Spec.machine.TypedMemref <> d:6 var
+R842:845 Corelib.Init.Datatypes <> true constr
+R851:866 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R868:868 Kcert.Spec.machine.TypedMemref <> d:6 var
+R909:924 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R927:942 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+R1033:1044 Kcert.Spec.machine.Memref <> view_element proj
+def 1125:1146 <> eval_typed_memref_load
+binder 1148:1149 <> iw:7
+binder 1151:1153 <> cfg:8
+binder 1155:1157 <> ctx:9
+binder 1159:1159 <> m:10
+R1166:1188 Kcert.Spec.machine.TypedMemref <> typed_memref_descriptor rec
+binder 1162:1162 <> d:11
+binder 1191:1194 <> args:12
+R1204:1219 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R1221:1221 Kcert.Spec.machine.TypedMemref <> d:11 var
+R1364:1374 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R1232:1245 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R1313:1334 Kcert.Spec.machine.TypedMemory <> storage_from_container def
+R1337:1351 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R1353:1353 Kcert.Spec.machine.TypedMemref <> d:11 var
+R1248:1263 Kcert.Spec.machine.Memref <> eval_memref_load def
+R1265:1266 Kcert.Spec.machine.TypedMemref <> iw:7 var
+R1268:1270 Kcert.Spec.machine.TypedMemref <> cfg:8 var
+R1272:1274 Kcert.Spec.machine.TypedMemref <> ctx:9 var
+R1276:1276 Kcert.Spec.machine.TypedMemref <> m:10 var
+R1279:1295 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R1297:1297 Kcert.Spec.machine.TypedMemref <> d:11 var
+R1300:1303 Kcert.Spec.machine.TypedMemref <> args:12 var
+def 1421:1443 <> eval_typed_memref_store
+binder 1445:1446 <> iw:13
+binder 1448:1450 <> cfg:14
+binder 1452:1454 <> ctx:15
+binder 1456:1456 <> m:16
+R1463:1485 Kcert.Spec.machine.TypedMemref <> typed_memref_descriptor rec
+binder 1459:1459 <> d:17
+binder 1488:1491 <> args:18
+binder 1493:1493 <> v:19
+R1584:1587 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1521:1524 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1503:1518 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R1520:1520 Kcert.Spec.machine.TypedMemref <> d:17 var
+R1525:1540 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R1543:1560 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R1562:1562 Kcert.Spec.machine.TypedMemref <> v:19 var
+R1566:1580 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R1582:1582 Kcert.Spec.machine.TypedMemref <> d:17 var
+R1588:1607 Kcert.Spec.machine.TypedStorage <> typed_storage_validb def
+R1609:1609 Kcert.Spec.machine.TypedMemref <> v:19 var
+R1707:1717 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R1620:1636 Kcert.Spec.machine.Memref <> eval_memref_store def
+R1638:1639 Kcert.Spec.machine.TypedMemref <> iw:13 var
+R1641:1643 Kcert.Spec.machine.TypedMemref <> cfg:14 var
+R1645:1647 Kcert.Spec.machine.TypedMemref <> ctx:15 var
+R1649:1649 Kcert.Spec.machine.TypedMemref <> m:16 var
+R1652:1668 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R1670:1670 Kcert.Spec.machine.TypedMemref <> d:17 var
+R1673:1676 Kcert.Spec.machine.TypedMemref <> args:18 var
+R1679:1695 Kcert.Spec.machine.TypedMemory <> storage_container def
+R1697:1697 Kcert.Spec.machine.TypedMemref <> v:19 var
+prf 1765:1785 <> memref_load_container
+binder 1796:1797 <> iw:20
+binder 1799:1801 <> cfg:21
+binder 1803:1805 <> ctx:22
+binder 1807:1807 <> m:23
+binder 1809:1809 <> d:24
+binder 1811:1814 <> args:25
+binder 1816:1820 <> value:26
+R1878:1883 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1861:1863 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1825:1840 Kcert.Spec.machine.Memref <> eval_memref_load def
+R1842:1843 Kcert.Spec.machine.TypedMemref <> iw:20 var
+R1845:1847 Kcert.Spec.machine.TypedMemref <> cfg:21 var
+R1849:1851 Kcert.Spec.machine.TypedMemref <> ctx:22 var
+R1853:1853 Kcert.Spec.machine.TypedMemref <> m:23 var
+R1855:1855 Kcert.Spec.machine.TypedMemref <> d:24 var
+R1857:1860 Kcert.Spec.machine.TypedMemref <> args:25 var
+R1864:1871 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R1873:1877 Kcert.Spec.machine.TypedMemref <> value:26 var
+R1884:1890 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1894:1895 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 1891:1893 <> raw:27
+R1944:1947 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1901:1903 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1896:1900 Kcert.Spec.machine.TypedMemref <> value:26 var
+R1904:1907 Kcert.Spec.ir.Scalar <> Bits constr
+R1910:1921 Kcert.Spec.machine.ByteEncoding <> storage_type def
+R1924:1935 Kcert.Spec.machine.Memref <> view_element proj
+R1937:1937 Kcert.Spec.machine.TypedMemref <> d:24 var
+R1941:1943 Kcert.Spec.machine.TypedMemref <> raw:27 var
+R1948:1964 Kcert.Spec.ir.Scalar <> value_well_formed def
+R1966:1967 Kcert.Spec.machine.TypedMemref <> iw:20 var
+R1969:1973 Kcert.Spec.machine.TypedMemref <> value:26 var
+R2003:2021 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R2003:2021 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R2069:2087 Kcert.Spec.machine.TypedMemory <> byte_load_container thm
+R2069:2087 Kcert.Spec.machine.TypedMemory <> byte_load_container thm
+prf 2110:2131 <> typed_memref_load_spec
+binder 2142:2143 <> iw:28
+binder 2145:2147 <> cfg:29
+binder 2149:2151 <> ctx:30
+binder 2153:2153 <> m:31
+binder 2155:2155 <> d:32
+binder 2157:2160 <> args:33
+binder 2162:2162 <> v:34
+R2222:2228 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R2209:2211 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2167:2188 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_load def
+R2190:2191 Kcert.Spec.machine.TypedMemref <> iw:28 var
+R2193:2195 Kcert.Spec.machine.TypedMemref <> cfg:29 var
+R2197:2199 Kcert.Spec.machine.TypedMemref <> ctx:30 var
+R2201:2201 Kcert.Spec.machine.TypedMemref <> m:31 var
+R2203:2203 Kcert.Spec.machine.TypedMemref <> d:32 var
+R2205:2208 Kcert.Spec.machine.TypedMemref <> args:33 var
+R2212:2219 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2221:2221 Kcert.Spec.machine.TypedMemref <> v:34 var
+R2247:2250 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2229:2244 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R2246:2246 Kcert.Spec.machine.TypedMemref <> d:32 var
+R2291:2296 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2271:2273 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2251:2268 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R2270:2270 Kcert.Spec.machine.TypedMemref <> v:34 var
+R2274:2288 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R2290:2290 Kcert.Spec.machine.TypedMemref <> d:32 var
+R2353:2355 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2297:2312 Kcert.Spec.machine.Memref <> eval_memref_load def
+R2314:2315 Kcert.Spec.machine.TypedMemref <> iw:28 var
+R2317:2319 Kcert.Spec.machine.TypedMemref <> cfg:29 var
+R2321:2323 Kcert.Spec.machine.TypedMemref <> ctx:30 var
+R2325:2325 Kcert.Spec.machine.TypedMemref <> m:31 var
+R2328:2344 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R2346:2346 Kcert.Spec.machine.TypedMemref <> d:32 var
+R2349:2352 Kcert.Spec.machine.TypedMemref <> args:33 var
+R2356:2363 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2366:2382 Kcert.Spec.machine.TypedMemory <> storage_container def
+R2384:2384 Kcert.Spec.machine.TypedMemref <> v:34 var
+R2412:2433 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_load def
+R2448:2463 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R2448:2463 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R2486:2506 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R2486:2506 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R2529:2544 Kcert.Spec.machine.Memref <> eval_memref_load def
+R2529:2544 Kcert.Spec.machine.Memref <> eval_memref_load def
+R2670:2690 Kcert.Spec.machine.TypedMemref <> memref_load_container thm
+R2670:2690 Kcert.Spec.machine.TypedMemref <> memref_load_container thm
+R2835:2851 Kcert.Spec.machine.TypedMemory <> storage_container def
+R2866:2881 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R3003:3019 Kcert.Spec.machine.TypedMemory <> storage_container def
+R3117:3137 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R3117:3137 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+prf 3171:3193 <> typed_memref_load_valid
+binder 3204:3205 <> iw:35
+binder 3207:3209 <> cfg:36
+binder 3211:3213 <> ctx:37
+binder 3215:3215 <> m:38
+binder 3217:3217 <> d:39
+binder 3219:3222 <> args:40
+binder 3224:3224 <> v:41
+R3284:3287 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3271:3273 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3229:3250 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_load def
+R3252:3253 Kcert.Spec.machine.TypedMemref <> iw:35 var
+R3255:3257 Kcert.Spec.machine.TypedMemref <> cfg:36 var
+R3259:3261 Kcert.Spec.machine.TypedMemref <> ctx:37 var
+R3263:3263 Kcert.Spec.machine.TypedMemref <> m:38 var
+R3265:3265 Kcert.Spec.machine.TypedMemref <> d:39 var
+R3267:3270 Kcert.Spec.machine.TypedMemref <> args:40 var
+R3274:3281 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3283:3283 Kcert.Spec.machine.TypedMemref <> v:41 var
+R3288:3306 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R3308:3308 Kcert.Spec.machine.TypedMemref <> v:41 var
+R3334:3355 Kcert.Spec.machine.TypedMemref <> typed_memref_load_spec thm
+R3334:3355 Kcert.Spec.machine.TypedMemref <> typed_memref_load_spec thm
+R3389:3409 Kcert.Spec.machine.TypedMemref <> memref_load_container thm
+R3389:3409 Kcert.Spec.machine.TypedMemref <> memref_load_container thm
+R3453:3475 Kcert.Spec.machine.TypedMemory <> storage_container_valid thm
+R3453:3475 Kcert.Spec.machine.TypedMemory <> storage_container_valid thm
+prf 3505:3526 <> typed_memref_load_safe
+binder 3537:3538 <> iw:42
+binder 3540:3542 <> cfg:43
+binder 3544:3546 <> ctx:44
+binder 3548:3548 <> m:45
+binder 3550:3550 <> d:46
+binder 3552:3555 <> args:47
+binder 3557:3557 <> v:48
+R3617:3622 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3604:3606 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3562:3583 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_load def
+R3585:3586 Kcert.Spec.machine.TypedMemref <> iw:42 var
+R3588:3590 Kcert.Spec.machine.TypedMemref <> cfg:43 var
+R3592:3594 Kcert.Spec.machine.TypedMemref <> ctx:44 var
+R3596:3596 Kcert.Spec.machine.TypedMemref <> m:45 var
+R3598:3598 Kcert.Spec.machine.TypedMemref <> d:46 var
+R3600:3603 Kcert.Spec.machine.TypedMemref <> args:47 var
+R3607:3614 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3616:3616 Kcert.Spec.machine.TypedMemref <> v:48 var
+R3664:3667 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3623:3638 Kcert.Spec.machine.Memref <> descriptor_shape def
+R3640:3641 Kcert.Spec.machine.TypedMemref <> iw:42 var
+R3644:3660 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R3662:3662 Kcert.Spec.machine.TypedMemref <> d:46 var
+R3668:3674 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3681:3686 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3675:3680 <> offset:49
+R3756:3763 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3738:3740 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3687:3707 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R3709:3710 Kcert.Spec.machine.TypedMemref <> iw:42 var
+R3713:3729 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R3731:3731 Kcert.Spec.machine.TypedMemref <> d:46 var
+R3734:3737 Kcert.Spec.machine.TypedMemref <> args:47 var
+R3741:3748 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3750:3755 Kcert.Spec.machine.TypedMemref <> offset:49 var
+R3870:3872 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3764:3783 Kcert.Spec.machine.TypedMemory <> eval_typed_byte_load def
+R3785:3786 Kcert.Spec.machine.TypedMemref <> iw:42 var
+R3788:3790 Kcert.Spec.machine.TypedMemref <> cfg:43 var
+R3792:3794 Kcert.Spec.machine.TypedMemref <> ctx:44 var
+R3796:3796 Kcert.Spec.machine.TypedMemref <> m:45 var
+R3799:3813 Kcert.Spec.machine.Memref <> view_allocation proj
+R3816:3832 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R3834:3834 Kcert.Spec.machine.TypedMemref <> d:46 var
+R3844:3849 Kcert.Spec.machine.TypedMemref <> offset:49 var
+R3852:3866 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R3868:3868 Kcert.Spec.machine.TypedMemref <> d:46 var
+R3873:3880 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3882:3882 Kcert.Spec.machine.TypedMemref <> v:48 var
+R3908:3929 Kcert.Spec.machine.TypedMemref <> typed_memref_load_spec thm
+R3908:3929 Kcert.Spec.machine.TypedMemref <> typed_memref_load_spec thm
+R3970:3974 Corelib.Init.Logic <> proj1 thm
+R3977:3998 Kcert.Spec.machine.Memref <> eval_memref_load_typed thm
+R3970:3974 Corelib.Init.Logic <> proj1 thm
+R3977:3998 Kcert.Spec.machine.Memref <> eval_memref_load_typed thm
+R4034:4052 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R4034:4052 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R4136:4155 Kcert.Spec.machine.TypedMemory <> typed_byte_load_spec thm
+R4136:4155 Kcert.Spec.machine.TypedMemory <> typed_byte_load_spec thm
+R4187:4202 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+prf 4252:4274 <> typed_memref_store_spec
+binder 4285:4286 <> iw:50
+binder 4288:4290 <> cfg:51
+binder 4292:4294 <> ctx:52
+binder 4296:4296 <> m:53
+binder 4298:4298 <> d:54
+binder 4300:4303 <> args:55
+binder 4305:4305 <> v:56
+binder 4307:4310 <> next:57
+R4376:4382 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R4360:4362 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4315:4337 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_store def
+R4339:4340 Kcert.Spec.machine.TypedMemref <> iw:50 var
+R4342:4344 Kcert.Spec.machine.TypedMemref <> cfg:51 var
+R4346:4348 Kcert.Spec.machine.TypedMemref <> ctx:52 var
+R4350:4350 Kcert.Spec.machine.TypedMemref <> m:53 var
+R4352:4352 Kcert.Spec.machine.TypedMemref <> d:54 var
+R4354:4357 Kcert.Spec.machine.TypedMemref <> args:55 var
+R4359:4359 Kcert.Spec.machine.TypedMemref <> v:56 var
+R4363:4370 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4372:4375 Kcert.Spec.machine.TypedMemref <> next:57 var
+R4401:4404 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4383:4398 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R4400:4400 Kcert.Spec.machine.TypedMemref <> d:54 var
+R4445:4448 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4425:4427 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4405:4422 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R4424:4424 Kcert.Spec.machine.TypedMemref <> v:56 var
+R4428:4442 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R4444:4444 Kcert.Spec.machine.TypedMemref <> d:54 var
+R4470:4475 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4449:4467 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R4469:4469 Kcert.Spec.machine.TypedMemref <> v:56 var
+R4555:4557 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4476:4492 Kcert.Spec.machine.Memref <> eval_memref_store def
+R4494:4495 Kcert.Spec.machine.TypedMemref <> iw:50 var
+R4497:4499 Kcert.Spec.machine.TypedMemref <> cfg:51 var
+R4501:4503 Kcert.Spec.machine.TypedMemref <> ctx:52 var
+R4505:4505 Kcert.Spec.machine.TypedMemref <> m:53 var
+R4508:4524 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R4526:4526 Kcert.Spec.machine.TypedMemref <> d:54 var
+R4529:4532 Kcert.Spec.machine.TypedMemref <> args:55 var
+R4535:4551 Kcert.Spec.machine.TypedMemory <> storage_container def
+R4553:4553 Kcert.Spec.machine.TypedMemref <> v:56 var
+R4558:4565 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4567:4570 Kcert.Spec.machine.TypedMemref <> next:57 var
+R4597:4619 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_store def
+R4715:4718 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4652:4655 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4634:4649 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R4656:4671 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R4674:4691 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R4697:4711 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R4719:4738 Kcert.Spec.machine.TypedStorage <> typed_storage_validb def
+R4715:4718 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4652:4655 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4634:4649 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R4656:4671 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R4674:4691 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R4697:4711 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R4719:4738 Kcert.Spec.machine.TypedStorage <> typed_storage_validb def
+R4763:4780 Stdlib.Bool.Bool <> andb_true_iff thm
+R4783:4803 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R4806:4826 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R4829:4853 Kcert.Spec.machine.TypedStorage <> typed_storage_validb_spec thm
+R4763:4780 Stdlib.Bool.Bool <> andb_true_iff thm
+R4763:4780 Stdlib.Bool.Bool <> andb_true_iff thm
+R4763:4780 Stdlib.Bool.Bool <> andb_true_iff thm
+R4763:4780 Stdlib.Bool.Bool <> andb_true_iff thm
+R4783:4803 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R4783:4803 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R4806:4826 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R4806:4826 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R4829:4853 Kcert.Spec.machine.TypedStorage <> typed_storage_validb_spec thm
+R4829:4853 Kcert.Spec.machine.TypedStorage <> typed_storage_validb_spec thm
+R4932:4936 Corelib.Init.Logic <> proj2 thm
+R4939:4959 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R4970:4974 Corelib.Init.Logic <> proj2 thm
+R4977:4997 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R5016:5020 Corelib.Init.Logic <> proj2 thm
+R5023:5047 Kcert.Spec.machine.TypedStorage <> typed_storage_validb_spec thm
+R4932:4936 Corelib.Init.Logic <> proj2 thm
+R4939:4959 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R4932:4936 Corelib.Init.Logic <> proj2 thm
+R4939:4959 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R4970:4974 Corelib.Init.Logic <> proj2 thm
+R4977:4997 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R4970:4974 Corelib.Init.Logic <> proj2 thm
+R4977:4997 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R5016:5020 Corelib.Init.Logic <> proj2 thm
+R5023:5047 Kcert.Spec.machine.TypedStorage <> typed_storage_validb_spec thm
+R5016:5020 Corelib.Init.Logic <> proj2 thm
+R5023:5047 Kcert.Spec.machine.TypedStorage <> typed_storage_validb_spec thm
+prf 5089:5111 <> typed_memref_store_safe
+binder 5122:5123 <> iw:58
+binder 5125:5127 <> cfg:59
+binder 5129:5131 <> ctx:60
+binder 5133:5133 <> m:61
+binder 5135:5135 <> d:62
+binder 5137:5140 <> args:63
+binder 5142:5142 <> v:64
+binder 5144:5147 <> next:65
+R5213:5218 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5197:5199 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5152:5174 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_store def
+R5176:5177 Kcert.Spec.machine.TypedMemref <> iw:58 var
+R5179:5181 Kcert.Spec.machine.TypedMemref <> cfg:59 var
+R5183:5185 Kcert.Spec.machine.TypedMemref <> ctx:60 var
+R5187:5187 Kcert.Spec.machine.TypedMemref <> m:61 var
+R5189:5189 Kcert.Spec.machine.TypedMemref <> d:62 var
+R5191:5194 Kcert.Spec.machine.TypedMemref <> args:63 var
+R5196:5196 Kcert.Spec.machine.TypedMemref <> v:64 var
+R5200:5207 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R5209:5212 Kcert.Spec.machine.TypedMemref <> next:65 var
+R5237:5240 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5219:5234 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R5236:5236 Kcert.Spec.machine.TypedMemref <> d:62 var
+R5281:5284 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5261:5263 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5241:5258 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R5260:5260 Kcert.Spec.machine.TypedMemref <> v:64 var
+R5264:5278 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R5280:5280 Kcert.Spec.machine.TypedMemref <> d:62 var
+R5306:5311 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5285:5303 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R5305:5305 Kcert.Spec.machine.TypedMemref <> v:64 var
+R5312:5318 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R5325:5326 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 5319:5324 <> offset:66
+R5396:5403 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5378:5380 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5327:5347 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R5349:5350 Kcert.Spec.machine.TypedMemref <> iw:58 var
+R5353:5369 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R5371:5371 Kcert.Spec.machine.TypedMemref <> d:62 var
+R5374:5377 Kcert.Spec.machine.TypedMemref <> args:63 var
+R5381:5388 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R5390:5395 Kcert.Spec.machine.TypedMemref <> offset:66 var
+R5513:5515 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5404:5424 Kcert.Spec.machine.TypedMemory <> eval_typed_byte_store def
+R5426:5427 Kcert.Spec.machine.TypedMemref <> iw:58 var
+R5429:5431 Kcert.Spec.machine.TypedMemref <> cfg:59 var
+R5433:5435 Kcert.Spec.machine.TypedMemref <> ctx:60 var
+R5437:5437 Kcert.Spec.machine.TypedMemref <> m:61 var
+R5440:5454 Kcert.Spec.machine.Memref <> view_allocation proj
+R5457:5473 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R5475:5475 Kcert.Spec.machine.TypedMemref <> d:62 var
+R5485:5490 Kcert.Spec.machine.TypedMemref <> offset:66 var
+R5493:5507 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R5509:5509 Kcert.Spec.machine.TypedMemref <> d:62 var
+R5512:5512 Kcert.Spec.machine.TypedMemref <> v:64 var
+R5516:5523 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R5525:5528 Kcert.Spec.machine.TypedMemref <> next:65 var
+R5554:5576 Kcert.Spec.machine.TypedMemref <> typed_memref_store_spec thm
+R5554:5576 Kcert.Spec.machine.TypedMemref <> typed_memref_store_spec thm
+R5679:5698 Kcert.Spec.machine.AccessEvents <> memref_store_success thm
+R5679:5698 Kcert.Spec.machine.AccessEvents <> memref_store_success thm
+R5784:5804 Kcert.Spec.machine.TypedMemory <> typed_byte_store_spec thm
+R5784:5804 Kcert.Spec.machine.TypedMemory <> typed_byte_store_spec thm
+R5856:5871 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+prf 5921:5950 <> typed_memref_store_frame_other
+binder 5961:5962 <> iw:67
+binder 5964:5966 <> cfg:68
+binder 5968:5970 <> ctx:69
+binder 5972:5972 <> m:70
+binder 5974:5974 <> d:71
+binder 5976:5979 <> args:72
+binder 5981:5981 <> v:73
+binder 5983:5986 <> next:74
+binder 5988:5992 <> other:75
+R6058:6063 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6042:6044 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5997:6019 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_store def
+R6021:6022 Kcert.Spec.machine.TypedMemref <> iw:67 var
+R6024:6026 Kcert.Spec.machine.TypedMemref <> cfg:68 var
+R6028:6030 Kcert.Spec.machine.TypedMemref <> ctx:69 var
+R6032:6032 Kcert.Spec.machine.TypedMemref <> m:70 var
+R6034:6034 Kcert.Spec.machine.TypedMemref <> d:71 var
+R6036:6039 Kcert.Spec.machine.TypedMemref <> args:72 var
+R6041:6041 Kcert.Spec.machine.TypedMemref <> v:73 var
+R6045:6052 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6054:6057 Kcert.Spec.machine.TypedMemref <> next:74 var
+R6110:6113 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6069:6072 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R6064:6068 Kcert.Spec.machine.TypedMemref <> other:75 var
+R6073:6087 Kcert.Spec.machine.Memref <> view_allocation proj
+R6090:6106 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6108:6108 Kcert.Spec.machine.TypedMemref <> d:71 var
+R6124:6126 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6114:6117 Kcert.Spec.machine.TypedMemref <> next:74 var
+R6119:6123 Kcert.Spec.machine.TypedMemref <> other:75 var
+R6127:6127 Kcert.Spec.machine.TypedMemref <> m:70 var
+R6129:6133 Kcert.Spec.machine.TypedMemref <> other:75 var
+R6159:6181 Kcert.Spec.machine.TypedMemref <> typed_memref_store_spec thm
+R6159:6181 Kcert.Spec.machine.TypedMemref <> typed_memref_store_spec thm
+R6216:6244 Kcert.Spec.machine.Memref <> eval_memref_store_frame_other thm
+R6216:6244 Kcert.Spec.machine.Memref <> eval_memref_store_frame_other thm
+def 6271:6292 <> eval_typed_memref_cast
+binder 6294:6295 <> iw:76
+R6304:6326 Kcert.Spec.machine.TypedMemref <> typed_memref_descriptor rec
+binder 6298:6300 <> src:77
+binder 6329:6332 <> kind:78
+binder 6334:6335 <> ty:79
+R6412:6419 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6365:6368 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6345:6360 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R6362:6364 Kcert.Spec.machine.TypedMemref <> src:77 var
+R6369:6384 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R6387:6401 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6403:6405 Kcert.Spec.machine.TypedMemref <> src:77 var
+R6408:6411 Kcert.Spec.machine.TypedMemref <> kind:78 var
+R6420:6430 Kcert.Spec.machine.Memref <> storage_eqb def
+R6433:6450 Kcert.Spec.machine.Memref <> constraint_element proj
+R6452:6453 Kcert.Spec.machine.TypedMemref <> ty:79 var
+R6457:6478 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R6480:6483 Kcert.Spec.machine.TypedMemref <> kind:78 var
+R6656:6666 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R6495:6508 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 6570:6575 <> layout:80
+R6580:6587 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6592:6606 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6592:6606 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6592:6606 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6617:6633 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6617:6633 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6611:6614 Kcert.Spec.machine.TypedMemref <> kind:78 var
+R6638:6643 Kcert.Spec.machine.TypedMemref <> layout:80 var
+R6511:6526 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R6528:6529 Kcert.Spec.machine.TypedMemref <> iw:76 var
+R6532:6548 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6550:6552 Kcert.Spec.machine.TypedMemref <> src:77 var
+R6555:6556 Kcert.Spec.machine.TypedMemref <> ty:79 var
+def 6709:6733 <> eval_typed_memref_subview
+binder 6735:6736 <> iw:81
+R6745:6767 Kcert.Spec.machine.TypedMemref <> typed_memref_descriptor rec
+binder 6739:6741 <> src:82
+binder 6770:6776 <> offsets:83
+binder 6778:6782 <> sizes:84
+binder 6784:6788 <> steps:85
+R6798:6813 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R6815:6817 Kcert.Spec.machine.TypedMemref <> src:82 var
+R7024:7034 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R6828:6841 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 6923:6928 <> layout:86
+R6933:6940 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6945:6959 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6945:6959 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6945:6959 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6985:7001 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6985:7001 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6964:6978 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R6980:6982 Kcert.Spec.machine.TypedMemref <> src:82 var
+R7006:7011 Kcert.Spec.machine.TypedMemref <> layout:86 var
+R6844:6862 Kcert.Spec.machine.Memref <> eval_memref_subview def
+R6864:6865 Kcert.Spec.machine.TypedMemref <> iw:81 var
+R6868:6884 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R6886:6888 Kcert.Spec.machine.TypedMemref <> src:82 var
+R6891:6897 Kcert.Spec.machine.TypedMemref <> offsets:83 var
+R6899:6903 Kcert.Spec.machine.TypedMemref <> sizes:84 var
+R6905:6909 Kcert.Spec.machine.TypedMemref <> steps:85 var
+prf 7078:7111 <> typed_memref_cast_keeps_descriptor
+binder 7122:7123 <> iw:87
+binder 7125:7127 <> src:88
+binder 7129:7132 <> kind:89
+binder 7134:7135 <> ty:90
+binder 7137:7139 <> dst:91
+R7196:7199 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7181:7183 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7144:7165 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_cast def
+R7167:7168 Kcert.Spec.machine.TypedMemref <> iw:87 var
+R7170:7172 Kcert.Spec.machine.TypedMemref <> src:88 var
+R7174:7177 Kcert.Spec.machine.TypedMemref <> kind:89 var
+R7179:7180 Kcert.Spec.machine.TypedMemref <> ty:90 var
+R7184:7191 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R7193:7195 Kcert.Spec.machine.TypedMemref <> dst:91 var
+R7209:7212 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7203:7205 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7200:7202 Kcert.Spec.machine.TypedMemref <> dst:91 var
+R7206:7208 Kcert.Spec.machine.TypedMemref <> src:88 var
+R7213:7228 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R7230:7232 Kcert.Spec.machine.TypedMemref <> dst:91 var
+R7259:7280 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_cast def
+R7367:7374 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7320:7323 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7300:7315 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R7324:7339 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R7342:7356 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R7375:7385 Kcert.Spec.machine.Memref <> storage_eqb def
+R7388:7405 Kcert.Spec.machine.Memref <> constraint_element proj
+R7412:7433 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R7367:7374 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7320:7323 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7300:7315 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R7324:7339 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R7342:7356 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R7375:7385 Kcert.Spec.machine.Memref <> storage_eqb def
+R7388:7405 Kcert.Spec.machine.Memref <> constraint_element proj
+R7412:7433 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R7477:7494 Stdlib.Bool.Bool <> andb_true_iff thm
+R7497:7517 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R7520:7540 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R7477:7494 Stdlib.Bool.Bool <> andb_true_iff thm
+R7477:7494 Stdlib.Bool.Bool <> andb_true_iff thm
+R7477:7494 Stdlib.Bool.Bool <> andb_true_iff thm
+R7477:7494 Stdlib.Bool.Bool <> andb_true_iff thm
+R7497:7517 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R7497:7517 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R7520:7540 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R7520:7540 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb_spec thm
+R7592:7607 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R7592:7607 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R7680:7707 Kcert.Spec.machine.Memref <> memref_cast_keeps_descriptor thm
+R7680:7707 Kcert.Spec.machine.Memref <> memref_cast_keeps_descriptor thm
+prf 7822:7852 <> typed_memref_subview_keeps_kind
+binder 7863:7864 <> iw:92
+binder 7866:7868 <> src:93
+binder 7870:7876 <> offsets:94
+binder 7878:7882 <> sizes:95
+binder 7884:7888 <> steps:96
+binder 7890:7892 <> dst:97
+R7964:7969 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7949:7951 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7897:7921 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_subview def
+R7923:7924 Kcert.Spec.machine.TypedMemref <> iw:92 var
+R7926:7928 Kcert.Spec.machine.TypedMemref <> src:93 var
+R7930:7936 Kcert.Spec.machine.TypedMemref <> offsets:94 var
+R7938:7942 Kcert.Spec.machine.TypedMemref <> sizes:95 var
+R7944:7948 Kcert.Spec.machine.TypedMemref <> steps:96 var
+R7952:7959 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R7961:7963 Kcert.Spec.machine.TypedMemref <> dst:97 var
+R8011:8014 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7989:7991 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7970:7984 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R7986:7988 Kcert.Spec.machine.TypedMemref <> dst:97 var
+R7992:8006 Kcert.Spec.machine.TypedMemref <> typed_view_kind proj
+R8008:8010 Kcert.Spec.machine.TypedMemref <> src:93 var
+R8035:8040 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8015:8030 Kcert.Spec.machine.TypedMemref <> typed_view_valid def
+R8032:8034 Kcert.Spec.machine.TypedMemref <> dst:97 var
+R8122:8127 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8080:8082 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8041:8055 Kcert.Spec.machine.Memref <> view_allocation proj
+R8058:8074 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R8076:8078 Kcert.Spec.machine.TypedMemref <> dst:97 var
+R8083:8097 Kcert.Spec.machine.Memref <> view_allocation proj
+R8100:8116 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R8118:8120 Kcert.Spec.machine.TypedMemref <> src:93 var
+R8199:8202 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8162:8164 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8128:8137 Kcert.Spec.machine.Memref <> view_space proj
+R8140:8156 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R8158:8160 Kcert.Spec.machine.TypedMemref <> dst:97 var
+R8165:8174 Kcert.Spec.machine.Memref <> view_space proj
+R8177:8193 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R8195:8197 Kcert.Spec.machine.TypedMemref <> src:93 var
+R8203:8218 Kcert.Spec.machine.Memref <> descriptor_shape def
+R8220:8221 Kcert.Spec.machine.TypedMemref <> iw:92 var
+R8224:8240 Kcert.Spec.machine.TypedMemref <> typed_view_layout proj
+R8242:8244 Kcert.Spec.machine.TypedMemref <> dst:97 var
+R8272:8296 Kcert.Spec.machine.TypedMemref <> eval_typed_memref_subview def
+R8316:8331 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R8316:8331 Kcert.Spec.machine.TypedMemref <> typed_view_check def
+R8369:8389 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R8369:8389 Kcert.Spec.machine.TypedMemref <> typed_view_check_spec thm
+R8410:8428 Kcert.Spec.machine.Memref <> eval_memref_subview def
+R8410:8428 Kcert.Spec.machine.Memref <> eval_memref_subview def
+R8538:8561 Kcert.Spec.machine.Memref <> subview_keeps_allocation thm
+R8538:8561 Kcert.Spec.machine.Memref <> subview_keeps_allocation thm
+R8652:8667 Kcert.Spec.machine.TypedMemref <> typed_view_valid def

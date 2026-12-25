@@ -1,0 +1,7 @@
+DIGEST b0654b067bd51ab97babf460c901b5df
+FCheckCollapse
+R61:73 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> <> lib
+R82:93 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_depth_sum thm
+R102:117 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_collapse_mean thm
+R126:149 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_collapse_mean_no_crop thm
+R170:185 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_collapse_mean thm

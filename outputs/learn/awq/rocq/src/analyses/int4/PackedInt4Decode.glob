@@ -1,0 +1,374 @@
+DIGEST 61fcf1708e9b94a2a040995c0fd0c1ef
+FKcert.Analyses.int4.PackedInt4Decode
+R105:114 Stdlib.Lists.List <> <> lib
+R116:128 Stdlib.ZArith.ZArith <> <> lib
+R130:138 Stdlib.Bool.Bool <> <> lib
+R140:142 Stdlib.micromega.Lia <> <> lib
+R179:190 Kcert.Spec.ir.FloatingBits <> <> lib
+R192:206 Kcert.Spec.ir.FloatingCompute <> <> lib
+R208:226 Kcert.Spec.ir.FloatingConversions <> <> lib
+R264:290 Kcert.Analyses.vector.PackedHalfArithmetic <> <> lib
+R300:312 Stdlib.Lists.List ListNotations <> mod
+def 346:356 <> int4_nibble
+binder 358:361 <> word:1
+binder 363:367 <> shift:2
+R389:393 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R370:377 Stdlib.ZArith.BinInt Z shiftr def
+R379:382 Kcert.Analyses.int4.PackedInt4Decode <> word:1 var
+R384:388 Kcert.Analyses.int4.PackedInt4Decode <> shift:2 var
+def 409:422 <> int4_half_bias
+R434:437 Corelib.Init.Datatypes <> bool ind
+binder 425:432 <> negative:3
+R444:451 Kcert.Analyses.int4.PackedInt4Decode <> negative:3 var
+def 487:504 <> int4_biased_packet
+binder 506:513 <> negative:4
+binder 515:518 <> word:5
+binder 520:524 <> shift:6
+R529:533 Stdlib.ZArith.BinInt Z lor def
+R536:541 Stdlib.ZArith.BinInt Z land def
+R544:551 Stdlib.ZArith.BinInt Z shiftr def
+R553:556 Kcert.Analyses.int4.PackedInt4Decode <> word:5 var
+R558:562 Kcert.Analyses.int4.PackedInt4Decode <> shift:6 var
+R575:584 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R587:600 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R602:609 Kcert.Analyses.int4.PackedInt4Decode <> negative:4 var
+R613:626 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R628:635 Kcert.Analyses.int4.PackedInt4Decode <> negative:4 var
+prf 647:659 <> half2_low_lor
+binder 670:674 <> first:7
+binder 676:681 <> second:8
+R715:715 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R685:693 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R696:700 Stdlib.ZArith.BinInt Z lor def
+R702:706 Kcert.Analyses.int4.PackedInt4Decode <> first:7 var
+R708:713 Kcert.Analyses.int4.PackedInt4Decode <> second:8 var
+R716:720 Stdlib.ZArith.BinInt Z lor def
+R723:731 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R733:737 Kcert.Analyses.int4.PackedInt4Decode <> first:7 var
+R741:749 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R751:756 Kcert.Analyses.int4.PackedInt4Decode <> second:8 var
+R782:790 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R815:815 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R815:815 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R848:858 Stdlib.ZArith.BinInt Z land_ones thm
+R861:865 Stdlib.ZArith.BinInt Z lor def
+R848:858 Stdlib.ZArith.BinInt Z land_ones thm
+R861:865 Stdlib.ZArith.BinInt Z lor def
+R848:858 Stdlib.ZArith.BinInt Z land_ones thm
+R861:865 Stdlib.ZArith.BinInt Z lor def
+R906:923 Stdlib.ZArith.BinInt Z land_lor_distr_l thm
+R926:936 Stdlib.ZArith.BinInt Z land_ones thm
+R906:923 Stdlib.ZArith.BinInt Z land_lor_distr_l thm
+R906:923 Stdlib.ZArith.BinInt Z land_lor_distr_l thm
+R926:936 Stdlib.ZArith.BinInt Z land_ones thm
+R926:936 Stdlib.ZArith.BinInt Z land_ones thm
+R926:936 Stdlib.ZArith.BinInt Z land_ones thm
+R926:936 Stdlib.ZArith.BinInt Z land_ones thm
+prf 969:982 <> half2_high_lor
+binder 993:997 <> first:9
+binder 999:1004 <> second:10
+R1039:1039 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1008:1017 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R1020:1024 Stdlib.ZArith.BinInt Z lor def
+R1026:1030 Kcert.Analyses.int4.PackedInt4Decode <> first:9 var
+R1032:1037 Kcert.Analyses.int4.PackedInt4Decode <> second:10 var
+R1040:1044 Stdlib.ZArith.BinInt Z lor def
+R1047:1056 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R1058:1062 Kcert.Analyses.int4.PackedInt4Decode <> first:9 var
+R1066:1075 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R1077:1082 Kcert.Analyses.int4.PackedInt4Decode <> second:10 var
+R1108:1117 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R1142:1142 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1142:1142 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1175:1191 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1194:1198 Stdlib.ZArith.BinInt Z lor def
+R1175:1191 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1194:1198 Stdlib.ZArith.BinInt Z lor def
+R1175:1191 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1194:1198 Stdlib.ZArith.BinInt Z lor def
+R1239:1250 Stdlib.ZArith.BinInt Z shiftr_lor thm
+R1253:1269 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1239:1250 Stdlib.ZArith.BinInt Z shiftr_lor thm
+R1239:1250 Stdlib.ZArith.BinInt Z shiftr_lor thm
+R1253:1269 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1253:1269 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1253:1269 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1253:1269 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+prf 1302:1314 <> int4_mask_low
+binder 1325:1329 <> value:11
+R1364:1364 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1333:1341 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R1344:1349 Stdlib.ZArith.BinInt Z land def
+R1351:1355 Kcert.Analyses.int4.PackedInt4Decode <> value:11 var
+R1370:1374 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1365:1369 Kcert.Analyses.int4.PackedInt4Decode <> value:11 var
+R1401:1409 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R1434:1434 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1434:1434 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1467:1477 Stdlib.ZArith.BinInt Z land_ones thm
+R1480:1485 Stdlib.ZArith.BinInt Z land def
+R1518:1529 Stdlib.ZArith.BinInt Z land_assoc thm
+R1467:1477 Stdlib.ZArith.BinInt Z land_ones thm
+R1480:1485 Stdlib.ZArith.BinInt Z land def
+R1467:1477 Stdlib.ZArith.BinInt Z land_ones thm
+R1480:1485 Stdlib.ZArith.BinInt Z land def
+R1518:1529 Stdlib.ZArith.BinInt Z land_assoc thm
+R1518:1529 Stdlib.ZArith.BinInt Z land_assoc thm
+R1556:1556 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1541:1546 Stdlib.ZArith.BinInt Z land def
+R1562:1566 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1556:1556 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1541:1546 Stdlib.ZArith.BinInt Z land def
+R1562:1566 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1590:1595 Stdlib.ZArith.BinInt Z ones def
+R1623:1633 Stdlib.ZArith.BinInt Z land_ones thm
+R1590:1595 Stdlib.ZArith.BinInt Z ones def
+R1623:1633 Stdlib.ZArith.BinInt Z land_ones thm
+R1623:1633 Stdlib.ZArith.BinInt Z land_ones thm
+prf 1666:1679 <> int4_mask_high
+binder 1690:1694 <> value:12
+R1730:1730 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1698:1707 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R1710:1715 Stdlib.ZArith.BinInt Z land def
+R1717:1721 Kcert.Analyses.int4.PackedInt4Decode <> value:12 var
+R1748:1752 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1731:1738 Stdlib.ZArith.BinInt Z shiftr def
+R1740:1744 Kcert.Analyses.int4.PackedInt4Decode <> value:12 var
+R1779:1788 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R1813:1813 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1813:1813 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1846:1862 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1865:1870 Stdlib.ZArith.BinInt Z land def
+R1901:1913 Stdlib.ZArith.BinInt Z shiftr_land thm
+R1846:1862 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1865:1870 Stdlib.ZArith.BinInt Z land def
+R1846:1862 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1865:1870 Stdlib.ZArith.BinInt Z land def
+R1901:1913 Stdlib.ZArith.BinInt Z shiftr_land thm
+R1901:1913 Stdlib.ZArith.BinInt Z shiftr_land thm
+R1954:1954 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1925:1930 Stdlib.ZArith.BinInt Z land def
+R1933:1940 Stdlib.ZArith.BinInt Z shiftr def
+R1972:1976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1955:1962 Stdlib.ZArith.BinInt Z shiftr def
+R1954:1954 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1925:1930 Stdlib.ZArith.BinInt Z land def
+R1933:1940 Stdlib.ZArith.BinInt Z shiftr def
+R1972:1976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1955:1962 Stdlib.ZArith.BinInt Z shiftr def
+R2000:2005 Stdlib.ZArith.BinInt Z ones def
+R2033:2043 Stdlib.ZArith.BinInt Z land_ones thm
+R2000:2005 Stdlib.ZArith.BinInt Z ones def
+R2033:2043 Stdlib.ZArith.BinInt Z land_ones thm
+R2033:2043 Stdlib.ZArith.BinInt Z land_ones thm
+def 2081:2098 <> int4_bias_or_check
+binder 2100:2107 <> negative:13
+R2110:2116 Stdlib.Lists.List <> forallb def
+R2230:2232 Corelib.Lists.ListDef <> seq def
+binder 2123:2128 <> nibble:14
+R2182:2185 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2133:2137 Stdlib.ZArith.BinInt Z lor def
+R2140:2147 Stdlib.ZArith.BinInt Z of_nat def
+R2149:2154 Kcert.Analyses.int4.PackedInt4Decode <> nibble:14 var
+R2158:2171 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R2173:2180 Kcert.Analyses.int4.PackedInt4Decode <> negative:13 var
+R2209:2211 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2186:2199 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R2201:2208 Kcert.Analyses.int4.PackedInt4Decode <> negative:13 var
+R2212:2219 Stdlib.ZArith.BinInt Z of_nat def
+R2221:2226 Kcert.Analyses.int4.PackedInt4Decode <> nibble:14 var
+prf 2247:2266 <> int4_bias_or_checked
+binder 2277:2284 <> negative:15
+R2313:2313 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2286:2303 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_check def
+R2305:2312 Kcert.Analyses.int4.PackedInt4Decode <> negative:15 var
+R2314:2317 Corelib.Init.Datatypes <> true constr
+prf 2372:2389 <> int4_bias_or_exact
+binder 2400:2407 <> negative:16
+binder 2409:2414 <> nibble:17
+R2434:2437 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2419:2422 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2429:2431 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2423:2428 Kcert.Analyses.int4.PackedInt4Decode <> nibble:17 var
+R2423:2428 Kcert.Analyses.int4.PackedInt4Decode <> nibble:17 var
+R2476:2476 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2438:2442 Stdlib.ZArith.BinInt Z lor def
+R2444:2449 Kcert.Analyses.int4.PackedInt4Decode <> nibble:17 var
+R2452:2465 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R2467:2474 Kcert.Analyses.int4.PackedInt4Decode <> negative:16 var
+R2500:2500 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2477:2490 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R2492:2499 Kcert.Analyses.int4.PackedInt4Decode <> negative:16 var
+R2501:2506 Kcert.Analyses.int4.PackedInt4Decode <> nibble:17 var
+R2558:2577 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_checked thm
+R2558:2577 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_checked thm
+R2609:2626 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_check def
+R2671:2678 Stdlib.ZArith.BinInt Z to_nat def
+R2647:2660 Stdlib.Lists.List <> forallb_forall thm
+R2707:2712 Stdlib.Lists.List <> in_seq thm
+R2671:2678 Stdlib.ZArith.BinInt Z to_nat def
+R2647:2660 Stdlib.Lists.List <> forallb_forall thm
+R2707:2712 Stdlib.Lists.List <> in_seq thm
+R2729:2736 Stdlib.ZArith.Znat Z2Nat id thm
+R2762:2769 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2729:2736 Stdlib.ZArith.Znat Z2Nat id thm
+R2729:2736 Stdlib.ZArith.Znat Z2Nat id thm
+R2762:2769 Stdlib.ZArith.BinInt Z eqb_eq thm
+prf 2797:2816 <> int4_half_bias_valid
+binder 2827:2834 <> negative:18
+R2836:2853 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2855:2862 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2865:2878 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R2880:2887 Kcert.Analyses.int4.PackedInt4Decode <> negative:18 var
+R2918:2921 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2927:2929 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2946:2949 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2955:2957 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2918:2921 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2927:2929 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2946:2949 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2955:2957 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+prf 2985:3008 <> int4_biased_packet_lanes
+binder 3019:3026 <> negative:19
+binder 3028:3031 <> word:20
+binder 3033:3037 <> shift:21
+R3138:3142 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3091:3091 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3041:3049 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R3052:3069 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3071:3078 Kcert.Analyses.int4.PackedInt4Decode <> negative:19 var
+R3080:3083 Kcert.Analyses.int4.PackedInt4Decode <> word:20 var
+R3085:3089 Kcert.Analyses.int4.PackedInt4Decode <> shift:21 var
+R3115:3115 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3092:3105 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3107:3114 Kcert.Analyses.int4.PackedInt4Decode <> negative:19 var
+R3116:3126 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R3128:3131 Kcert.Analyses.int4.PackedInt4Decode <> word:20 var
+R3133:3137 Kcert.Analyses.int4.PackedInt4Decode <> shift:21 var
+R3194:3194 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3143:3152 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R3155:3172 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3174:3181 Kcert.Analyses.int4.PackedInt4Decode <> negative:19 var
+R3183:3186 Kcert.Analyses.int4.PackedInt4Decode <> word:20 var
+R3188:3192 Kcert.Analyses.int4.PackedInt4Decode <> shift:21 var
+R3218:3218 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3195:3208 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3210:3217 Kcert.Analyses.int4.PackedInt4Decode <> negative:19 var
+R3219:3229 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R3231:3234 Kcert.Analyses.int4.PackedInt4Decode <> word:20 var
+R3242:3242 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3237:3241 Kcert.Analyses.int4.PackedInt4Decode <> shift:21 var
+R3295:3311 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R3314:3327 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3340:3353 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3366:3385 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias_valid thm
+R3295:3311 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R3314:3327 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3340:3353 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3366:3385 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias_valid thm
+R3421:3438 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3448:3460 Kcert.Analyses.int4.PackedInt4Decode <> half2_low_lor thm
+R3462:3475 Kcert.Analyses.int4.PackedInt4Decode <> half2_high_lor thm
+R3486:3498 Kcert.Analyses.int4.PackedInt4Decode <> int4_mask_low thm
+R3500:3513 Kcert.Analyses.int4.PackedInt4Decode <> int4_mask_high thm
+R3448:3460 Kcert.Analyses.int4.PackedInt4Decode <> half2_low_lor thm
+R3448:3460 Kcert.Analyses.int4.PackedInt4Decode <> half2_low_lor thm
+R3462:3475 Kcert.Analyses.int4.PackedInt4Decode <> half2_high_lor thm
+R3462:3475 Kcert.Analyses.int4.PackedInt4Decode <> half2_high_lor thm
+R3486:3498 Kcert.Analyses.int4.PackedInt4Decode <> int4_mask_low thm
+R3486:3498 Kcert.Analyses.int4.PackedInt4Decode <> int4_mask_low thm
+R3500:3513 Kcert.Analyses.int4.PackedInt4Decode <> int4_mask_high thm
+R3500:3513 Kcert.Analyses.int4.PackedInt4Decode <> int4_mask_high thm
+R3525:3539 Stdlib.ZArith.BinInt Z shiftr_shiftr thm
+R3555:3565 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R3579:3596 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_exact thm
+R3604:3618 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R3525:3539 Stdlib.ZArith.BinInt Z shiftr_shiftr thm
+R3525:3539 Stdlib.ZArith.BinInt Z shiftr_shiftr thm
+R3579:3596 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_exact thm
+R3579:3596 Kcert.Analyses.int4.PackedInt4Decode <> int4_bias_or_exact thm
+R3604:3618 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R3604:3618 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+prf 3638:3661 <> int4_biased_packet_exact
+binder 3672:3679 <> negative:22
+binder 3681:3684 <> word:23
+binder 3686:3690 <> shift:24
+R3732:3734 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3694:3711 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3713:3720 Kcert.Analyses.int4.PackedInt4Decode <> negative:22 var
+R3722:3725 Kcert.Analyses.int4.PackedInt4Decode <> word:23 var
+R3727:3731 Kcert.Analyses.int4.PackedInt4Decode <> shift:24 var
+R3735:3744 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R3770:3770 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3747:3760 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3762:3769 Kcert.Analyses.int4.PackedInt4Decode <> negative:22 var
+R3771:3781 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R3783:3786 Kcert.Analyses.int4.PackedInt4Decode <> word:23 var
+R3788:3792 Kcert.Analyses.int4.PackedInt4Decode <> shift:24 var
+R3820:3820 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3797:3810 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R3812:3819 Kcert.Analyses.int4.PackedInt4Decode <> negative:22 var
+R3821:3831 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R3833:3836 Kcert.Analyses.int4.PackedInt4Decode <> word:23 var
+R3844:3844 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3839:3843 Kcert.Analyses.int4.PackedInt4Decode <> shift:24 var
+R3900:3916 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R3919:3936 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3900:3916 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R3919:3936 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3983:4006 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_lanes thm
+R3983:4006 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_lanes thm
+prf 4111:4138 <> int4_packed_difference_exact
+binder 4149:4152 <> word:25
+binder 4154:4162 <> zero_word:26
+binder 4164:4168 <> shift:27
+R4288:4290 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4172:4183 Kcert.Spec.target.PackedHalfLanes <> half2_binary def
+R4185:4195 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R4197:4206 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R4210:4227 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R4229:4233 Corelib.Init.Datatypes <> false constr
+R4235:4238 Kcert.Analyses.int4.PackedInt4Decode <> word:25 var
+R4240:4244 Kcert.Analyses.int4.PackedInt4Decode <> shift:27 var
+R4248:4265 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R4267:4270 Corelib.Init.Datatypes <> true constr
+R4272:4280 Kcert.Analyses.int4.PackedInt4Decode <> zero_word:26 var
+R4282:4286 Kcert.Analyses.int4.PackedInt4Decode <> shift:27 var
+R4291:4294 Corelib.Init.Datatypes <> Some constr
+R4297:4306 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R4310:4338 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R4340:4347 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R4349:4359 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R4384:4384 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4362:4372 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R4374:4377 Kcert.Analyses.int4.PackedInt4Decode <> word:25 var
+R4379:4383 Kcert.Analyses.int4.PackedInt4Decode <> shift:27 var
+R4385:4395 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R4397:4405 Kcert.Analyses.int4.PackedInt4Decode <> zero_word:26 var
+R4407:4411 Kcert.Analyses.int4.PackedInt4Decode <> shift:27 var
+R4417:4445 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R4447:4454 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R4456:4466 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R4496:4496 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4469:4479 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R4481:4484 Kcert.Analyses.int4.PackedInt4Decode <> word:25 var
+R4492:4492 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4487:4491 Kcert.Analyses.int4.PackedInt4Decode <> shift:27 var
+R4497:4507 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R4509:4517 Kcert.Analyses.int4.PackedInt4Decode <> zero_word:26 var
+R4525:4525 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4520:4524 Kcert.Analyses.int4.PackedInt4Decode <> shift:27 var
+R4558:4581 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_exact thm
+R4587:4600 Kcert.Analyses.int4.PackedInt4Decode <> int4_half_bias def
+R4558:4581 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_exact thm
+R4558:4581 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_exact thm
+R4558:4581 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_exact thm
+R4558:4581 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet_exact thm
+R4611:4637 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_bias_difference_exact thm
+R4646:4656 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R4664:4678 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R4611:4637 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_bias_difference_exact thm
+R4664:4678 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R4664:4678 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R4664:4678 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R4664:4678 Stdlib.ZArith.BinInt Z mod_pos_bound thm

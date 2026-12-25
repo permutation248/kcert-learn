@@ -1,0 +1,624 @@
+DIGEST 1528347337c4f5d868867d753a183678
+FKcert.Spec.machine.TypedStorage
+R230:239 Stdlib.Lists.List <> <> lib
+R241:253 Stdlib.ZArith.ZArith <> <> lib
+R255:263 Stdlib.Bool.Bool <> <> lib
+R265:267 Stdlib.micromega.Lia <> <> lib
+R304:309 Kcert.Spec.ir.Scalar <> <> lib
+R311:322 Kcert.Spec.ir.FloatingBits <> <> lib
+R364:375 Kcert.Spec.machine.ByteEncoding <> <> lib
+R385:397 Stdlib.Lists.List ListNotations <> mod
+ind 431:442 <> storage_kind
+constr 447:460 <> IntegerStorage
+constr 490:504 <> FloatingStorage
+R471:483 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+binder 463:467 <> width:3
+R516:530 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 507:512 <> format:4
+scheme 431:442 <> storage_kind_rect
+scheme 431:442 <> storage_kind_ind
+scheme 431:442 <> storage_kind_rec
+scheme 431:442 <> storage_kind_sind
+def 546:567 <> storage_representation
+R574:585 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+binder 570:570 <> t:5
+R590:602 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+R615:615 Kcert.Spec.machine.TypedStorage <> t:5 var
+R626:639 Kcert.Spec.machine.TypedStorage <> IntegerStorage constr
+R652:666 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R668:677 Kcert.Spec.ir.FloatingBits <> Float8E5M2 constr
+R681:695 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R697:708 Kcert.Spec.ir.FloatingBits <> Float8E4M3FN constr
+R713:718 Kcert.Spec.machine.ByteEncoding <> Store8 constr
+R713:718 Kcert.Spec.machine.ByteEncoding <> Store8 constr
+R724:738 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R740:747 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R751:765 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R767:774 Kcert.Spec.ir.FloatingBits <> BFloat16 constr
+R779:785 Kcert.Spec.machine.ByteEncoding <> Store16 constr
+R779:785 Kcert.Spec.machine.ByteEncoding <> Store16 constr
+R791:805 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R807:814 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R819:825 Kcert.Spec.machine.ByteEncoding <> Store32 constr
+def 845:863 <> typed_storage_bytes
+R870:881 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+binder 866:866 <> t:7
+R886:888 Corelib.Init.Datatypes <> nat ind
+R895:907 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R910:931 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R933:933 Kcert.Spec.machine.TypedStorage <> t:7 var
+def 948:969 <> typed_storage_capacity
+R976:987 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+binder 972:972 <> t:8
+R992:992 Corelib.Numbers.BinNums <> Z ind
+R999:1011 Kcert.Spec.machine.ByteEncoding <> byte_capacity def
+R1014:1032 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R1034:1034 Kcert.Spec.machine.TypedStorage <> t:8 var
+rec 1046:1064 <> typed_storage_value
+proj 1073:1090 <> typed_storage_kind
+proj 1110:1127 <> typed_storage_bits
+R1094:1105 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+R1131:1131 Corelib.Numbers.BinNums <> Z ind
+def 1147:1165 <> typed_storage_valid
+R1172:1190 Kcert.Spec.machine.TypedStorage <> typed_storage_value rec
+binder 1168:1168 <> v:12
+R1206:1209 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1230:1232 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1210:1227 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R1229:1229 Kcert.Spec.machine.TypedStorage <> v:12 var
+R1210:1227 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R1229:1229 Kcert.Spec.machine.TypedStorage <> v:12 var
+R1233:1254 Kcert.Spec.machine.TypedStorage <> typed_storage_capacity def
+R1257:1274 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R1276:1276 Kcert.Spec.machine.TypedStorage <> v:12 var
+def 1291:1306 <> storage_kind_eqb
+R1315:1326 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+binder 1309:1309 <> a:13
+binder 1311:1311 <> b:14
+R1331:1334 Corelib.Init.Datatypes <> bool ind
+R1350:1350 Kcert.Spec.machine.TypedStorage <> b:14 var
+R1347:1347 Kcert.Spec.machine.TypedStorage <> a:13 var
+R1361:1374 Kcert.Spec.machine.TypedStorage <> IntegerStorage constr
+R1379:1392 Kcert.Spec.machine.TypedStorage <> IntegerStorage constr
+R1399:1405 Stdlib.Arith.PeanoNat Nat eqb def
+R1408:1420 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R1426:1438 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R1447:1461 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1463:1470 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1473:1487 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1489:1496 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1502:1516 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1518:1525 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R1528:1542 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1544:1551 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R1557:1571 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1573:1580 Kcert.Spec.ir.FloatingBits <> BFloat16 constr
+R1583:1597 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1599:1606 Kcert.Spec.ir.FloatingBits <> BFloat16 constr
+R1612:1626 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1628:1637 Kcert.Spec.ir.FloatingBits <> Float8E5M2 constr
+R1640:1654 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1656:1665 Kcert.Spec.ir.FloatingBits <> Float8E5M2 constr
+R1671:1685 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1687:1698 Kcert.Spec.ir.FloatingBits <> Float8E4M3FN constr
+R1701:1715 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R1717:1728 Kcert.Spec.ir.FloatingBits <> Float8E4M3FN constr
+R1733:1736 Corelib.Init.Datatypes <> true constr
+R1733:1736 Corelib.Init.Datatypes <> true constr
+R1733:1736 Corelib.Init.Datatypes <> true constr
+R1733:1736 Corelib.Init.Datatypes <> true constr
+R1733:1736 Corelib.Init.Datatypes <> true constr
+R1750:1754 Corelib.Init.Datatypes <> false constr
+def 1774:1793 <> typed_storage_validb
+R1800:1818 Kcert.Spec.machine.TypedStorage <> typed_storage_value rec
+binder 1796:1796 <> v:17
+R1823:1826 Corelib.Init.Datatypes <> bool ind
+R1833:1833 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1860:1867 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1937:1937 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1835:1839 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1840:1857 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R1859:1859 Kcert.Spec.machine.TypedStorage <> v:17 var
+R1888:1891 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1868:1885 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R1887:1887 Kcert.Spec.machine.TypedStorage <> v:17 var
+R1892:1913 Kcert.Spec.machine.TypedStorage <> typed_storage_capacity def
+R1916:1933 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R1935:1935 Kcert.Spec.machine.TypedStorage <> v:17 var
+prf 1947:1967 <> storage_kind_eqb_spec
+binder 1978:1978 <> a:18
+binder 1980:1980 <> b:19
+R2010:2014 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R2003:2005 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1983:1998 Kcert.Spec.machine.TypedStorage <> storage_kind_eqb def
+R2000:2000 Kcert.Spec.machine.TypedStorage <> a:18 var
+R2002:2002 Kcert.Spec.machine.TypedStorage <> b:19 var
+R2006:2009 Corelib.Init.Datatypes <> true constr
+R2016:2018 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2015:2015 Kcert.Spec.machine.TypedStorage <> a:18 var
+R2019:2019 Kcert.Spec.machine.TypedStorage <> b:19 var
+prf 2150:2174 <> typed_storage_validb_spec
+binder 2185:2185 <> v:20
+R2219:2223 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R2212:2214 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2190:2209 Kcert.Spec.machine.TypedStorage <> typed_storage_validb def
+R2211:2211 Kcert.Spec.machine.TypedStorage <> v:20 var
+R2215:2218 Corelib.Init.Datatypes <> true constr
+R2224:2242 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R2244:2244 Kcert.Spec.machine.TypedStorage <> v:20 var
+R2271:2290 Kcert.Spec.machine.TypedStorage <> typed_storage_validb def
+R2293:2311 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R2324:2341 Stdlib.Bool.Bool <> andb_true_iff thm
+R2344:2351 Stdlib.ZArith.BinInt Z leb_le thm
+R2354:2361 Stdlib.ZArith.BinInt Z ltb_lt thm
+R2324:2341 Stdlib.Bool.Bool <> andb_true_iff thm
+R2324:2341 Stdlib.Bool.Bool <> andb_true_iff thm
+R2344:2351 Stdlib.ZArith.BinInt Z leb_le thm
+R2344:2351 Stdlib.ZArith.BinInt Z leb_le thm
+R2354:2361 Stdlib.ZArith.BinInt Z ltb_lt thm
+R2354:2361 Stdlib.ZArith.BinInt Z ltb_lt thm
+def 2387:2406 <> typed_storage_encode
+R2417:2426 Kcert.Spec.machine.ByteEncoding <> byte_order ind
+binder 2409:2413 <> order:21
+R2434:2452 Kcert.Spec.machine.TypedStorage <> typed_storage_value rec
+binder 2430:2430 <> v:22
+R2457:2460 Corelib.Init.Datatypes <> list ind
+R2462:2462 Corelib.Numbers.BinNums <> Z ind
+R2469:2482 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R2484:2488 Kcert.Spec.machine.TypedStorage <> order:21 var
+R2491:2512 Kcert.Spec.machine.TypedStorage <> storage_representation def
+R2515:2532 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R2534:2534 Kcert.Spec.machine.TypedStorage <> v:22 var
+R2539:2556 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R2558:2558 Kcert.Spec.machine.TypedStorage <> v:22 var
+def 2573:2592 <> typed_storage_decode
+R2603:2612 Kcert.Spec.machine.ByteEncoding <> byte_order ind
+binder 2595:2599 <> order:23
+R2620:2631 Kcert.Spec.machine.TypedStorage <> storage_kind ind
+binder 2616:2616 <> t:24
+R2640:2643 Corelib.Init.Datatypes <> list ind
+R2645:2645 Corelib.Numbers.BinNums <> Z ind
+binder 2635:2636 <> bs:25
+R2652:2657 Corelib.Init.Datatypes <> option ind
+R2659:2677 Kcert.Spec.machine.TypedStorage <> typed_storage_value rec
+R2730:2733 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2687:2693 Stdlib.Arith.PeanoNat Nat eqb def
+R2696:2701 Corelib.Init.Datatypes <> length def
+R2703:2704 Kcert.Spec.machine.TypedStorage <> bs:25 var
+R2708:2726 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R2728:2728 Kcert.Spec.machine.TypedStorage <> t:24 var
+R2734:2740 Stdlib.Lists.List <> forallb def
+R2754:2755 Kcert.Spec.machine.TypedStorage <> bs:25 var
+R2742:2752 Kcert.Spec.machine.ByteEncoding <> byte_validb def
+R2853:2856 Corelib.Init.Datatypes <> None constr
+R2764:2767 Corelib.Init.Datatypes <> Some constr
+R2772:2789 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R2772:2789 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R2772:2789 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R2797:2814 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R2797:2814 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R2794:2794 Kcert.Spec.machine.TypedStorage <> t:24 var
+R2819:2832 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R2834:2838 Kcert.Spec.machine.TypedStorage <> order:23 var
+R2840:2841 Kcert.Spec.machine.TypedStorage <> bs:25 var
+prf 2866:2887 <> typed_integer_capacity
+binder 2898:2899 <> iw:26
+binder 2901:2901 <> w:27
+R2947:2949 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2906:2927 Kcert.Spec.machine.TypedStorage <> typed_storage_capacity def
+R2930:2943 Kcert.Spec.machine.TypedStorage <> IntegerStorage constr
+R2945:2945 Kcert.Spec.machine.TypedStorage <> w:27 var
+R2950:2963 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R2965:2966 Kcert.Spec.machine.TypedStorage <> iw:26 var
+R2969:2980 Kcert.Spec.machine.ByteEncoding <> storage_type def
+R2982:2982 Kcert.Spec.machine.TypedStorage <> w:27 var
+R3007:3022 Kcert.Spec.machine.ByteEncoding <> storage_capacity thm
+R3007:3022 Kcert.Spec.machine.ByteEncoding <> storage_capacity thm
+prf 3037:3059 <> typed_floating_capacity
+binder 3070:3070 <> f:28
+R3117:3119 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3075:3096 Kcert.Spec.machine.TypedStorage <> typed_storage_capacity def
+R3099:3113 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R3115:3115 Kcert.Spec.machine.TypedStorage <> f:28 var
+R3120:3136 Kcert.Spec.ir.FloatingBits <> floating_capacity def
+R3138:3138 Kcert.Spec.machine.TypedStorage <> f:28 var
+prf 3185:3203 <> typed_floating_size
+binder 3214:3214 <> f:29
+R3258:3260 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3219:3237 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R3240:3254 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R3256:3256 Kcert.Spec.machine.TypedStorage <> f:29 var
+R3261:3274 Kcert.Spec.ir.FloatingBits <> floating_bytes def
+R3276:3276 Kcert.Spec.machine.TypedStorage <> f:29 var
+prf 3323:3341 <> decode_little_range
+binder 3352:3353 <> bs:30
+R3378:3381 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3358:3363 Corelib.Lists.ListDef <> Forall ind
+R3376:3377 Kcert.Spec.machine.TypedStorage <> bs:30 var
+R3365:3374 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R3383:3386 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3403:3405 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3387:3399 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3401:3402 Kcert.Spec.machine.TypedStorage <> bs:30 var
+R3387:3399 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3401:3402 Kcert.Spec.machine.TypedStorage <> bs:30 var
+R3406:3418 Kcert.Spec.machine.ByteEncoding <> byte_capacity def
+R3421:3426 Corelib.Init.Datatypes <> length def
+R3428:3429 Kcert.Spec.machine.TypedStorage <> bs:30 var
+R3505:3517 Kcert.Spec.machine.ByteEncoding <> byte_capacity def
+R3543:3546 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3573:3575 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3548:3550 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3554:3556 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3557:3569 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3548:3550 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3554:3556 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3557:3569 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3576:3588 Kcert.Spec.machine.ByteEncoding <> byte_capacity def
+R3591:3591 Corelib.Init.Datatypes <> S constr
+R3594:3599 Corelib.Init.Datatypes <> length def
+R3543:3546 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3573:3575 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3548:3550 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3554:3556 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3557:3569 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3548:3550 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3554:3556 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3557:3569 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3576:3588 Kcert.Spec.machine.ByteEncoding <> byte_capacity def
+R3591:3591 Corelib.Init.Datatypes <> S constr
+R3594:3599 Corelib.Init.Datatypes <> length def
+R3620:3637 Kcert.Spec.machine.ByteEncoding <> byte_capacity_succ thm
+R3620:3637 Kcert.Spec.machine.ByteEncoding <> byte_capacity_succ thm
+R3620:3637 Kcert.Spec.machine.ByteEncoding <> byte_capacity_succ thm
+R3647:3656 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+prf 3682:3701 <> encode_decode_little
+binder 3712:3713 <> bs:31
+R3738:3741 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3718:3723 Corelib.Lists.ListDef <> Forall ind
+R3736:3737 Kcert.Spec.machine.TypedStorage <> bs:31 var
+R3725:3734 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R3786:3788 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3742:3754 Kcert.Spec.machine.ByteEncoding <> encode_little def
+R3757:3762 Corelib.Init.Datatypes <> length def
+R3764:3765 Kcert.Spec.machine.TypedStorage <> bs:31 var
+R3769:3781 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3783:3784 Kcert.Spec.machine.TypedStorage <> bs:31 var
+R3789:3790 Kcert.Spec.machine.TypedStorage <> bs:31 var
+R3981:3983 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3911:3918 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3875:3875 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3902:3907 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3877:3879 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3883:3885 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3886:3898 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3919:3931 Kcert.Spec.machine.ByteEncoding <> encode_little def
+R3934:3939 Corelib.Init.Datatypes <> length def
+R3946:3946 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R3973:3976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R3948:3950 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3954:3956 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3957:3969 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3985:3988 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3981:3983 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3911:3918 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3875:3875 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3902:3907 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3877:3879 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3883:3885 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3886:3898 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3919:3931 Kcert.Spec.machine.ByteEncoding <> encode_little def
+R3934:3939 Corelib.Init.Datatypes <> length def
+R3946:3946 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R3973:3976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R3948:3950 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3954:3956 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3957:3969 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R3985:3988 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R4006:4008 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4012:4014 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4015:4027 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R4040:4042 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4059:4061 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4043:4055 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R4006:4008 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4012:4014 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4015:4027 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R4040:4042 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4059:4061 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4043:4055 Kcert.Spec.machine.ByteEncoding <> decode_little def
+R4086:4094 Stdlib.ZArith.BinInt Z mod_add thm
+R4097:4105 Stdlib.ZArith.BinInt Z div_add thm
+R4086:4094 Stdlib.ZArith.BinInt Z mod_add thm
+R4086:4094 Stdlib.ZArith.BinInt Z mod_add thm
+R4097:4105 Stdlib.ZArith.BinInt Z div_add thm
+R4097:4105 Stdlib.ZArith.BinInt Z div_add thm
+R4125:4135 Stdlib.ZArith.BinInt Z mod_small thm
+R4138:4148 Stdlib.ZArith.BinInt Z div_small thm
+R4125:4135 Stdlib.ZArith.BinInt Z mod_small thm
+R4125:4135 Stdlib.ZArith.BinInt Z mod_small thm
+R4138:4148 Stdlib.ZArith.BinInt Z div_small thm
+R4138:4148 Stdlib.ZArith.BinInt Z div_small thm
+prf 4207:4226 <> decode_integer_range
+binder 4237:4241 <> order:32
+binder 4243:4244 <> bs:33
+R4269:4272 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4249:4254 Corelib.Lists.ListDef <> Forall ind
+R4267:4268 Kcert.Spec.machine.TypedStorage <> bs:33 var
+R4256:4265 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R4274:4277 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4301:4303 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4278:4291 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R4293:4297 Kcert.Spec.machine.TypedStorage <> order:32 var
+R4299:4300 Kcert.Spec.machine.TypedStorage <> bs:33 var
+R4278:4291 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R4293:4297 Kcert.Spec.machine.TypedStorage <> order:32 var
+R4299:4300 Kcert.Spec.machine.TypedStorage <> bs:33 var
+R4304:4316 Kcert.Spec.machine.ByteEncoding <> byte_capacity def
+R4319:4324 Corelib.Init.Datatypes <> length def
+R4326:4327 Kcert.Spec.machine.TypedStorage <> bs:33 var
+R4364:4377 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R4390:4408 Kcert.Spec.machine.TypedStorage <> decode_little_range thm
+R4390:4408 Kcert.Spec.machine.TypedStorage <> decode_little_range thm
+R4435:4444 Stdlib.Lists.List <> length_rev thm
+R4435:4444 Stdlib.Lists.List <> length_rev thm
+R4435:4444 Stdlib.Lists.List <> length_rev thm
+R4453:4471 Kcert.Spec.machine.TypedStorage <> decode_little_range thm
+R4453:4471 Kcert.Spec.machine.TypedStorage <> decode_little_range thm
+R4480:4489 Stdlib.Lists.List <> Forall_rev thm
+R4480:4489 Stdlib.Lists.List <> Forall_rev thm
+prf 4513:4533 <> encode_decode_integer
+binder 4544:4548 <> order:34
+binder 4550:4550 <> w:35
+binder 4552:4553 <> bs:36
+R4585:4588 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4567:4569 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4558:4563 Corelib.Init.Datatypes <> length def
+R4565:4566 Kcert.Spec.machine.TypedStorage <> bs:36 var
+R4570:4582 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R4584:4584 Kcert.Spec.machine.TypedStorage <> w:35 var
+R4609:4614 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4589:4594 Corelib.Lists.ListDef <> Forall ind
+R4607:4608 Kcert.Spec.machine.TypedStorage <> bs:36 var
+R4596:4605 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R4663:4665 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4615:4628 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R4630:4634 Kcert.Spec.machine.TypedStorage <> order:34 var
+R4636:4636 Kcert.Spec.machine.TypedStorage <> w:35 var
+R4639:4652 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R4654:4658 Kcert.Spec.machine.TypedStorage <> order:34 var
+R4660:4661 Kcert.Spec.machine.TypedStorage <> bs:36 var
+R4666:4667 Kcert.Spec.machine.TypedStorage <> bs:36 var
+R4715:4728 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R4731:4744 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R4774:4793 Kcert.Spec.machine.TypedStorage <> encode_decode_little thm
+R4774:4793 Kcert.Spec.machine.TypedStorage <> encode_decode_little thm
+R4835:4844 Stdlib.Lists.List <> length_rev thm
+R4851:4870 Kcert.Spec.machine.TypedStorage <> encode_decode_little thm
+R4835:4844 Stdlib.Lists.List <> length_rev thm
+R4835:4844 Stdlib.Lists.List <> length_rev thm
+R4851:4870 Kcert.Spec.machine.TypedStorage <> encode_decode_little thm
+R4851:4870 Kcert.Spec.machine.TypedStorage <> encode_decode_little thm
+R4851:4870 Kcert.Spec.machine.TypedStorage <> encode_decode_little thm
+R4885:4898 Stdlib.Lists.List <> rev_involutive thm
+R4885:4898 Stdlib.Lists.List <> rev_involutive thm
+R4913:4922 Stdlib.Lists.List <> Forall_rev thm
+R4913:4922 Stdlib.Lists.List <> Forall_rev thm
+prf 4951:4977 <> typed_storage_encode_length
+binder 4988:4992 <> order:37
+binder 4994:4994 <> v:38
+R5036:5038 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4999:5004 Corelib.Init.Datatypes <> length def
+R5007:5026 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R5028:5032 Kcert.Spec.machine.TypedStorage <> order:37 var
+R5034:5034 Kcert.Spec.machine.TypedStorage <> v:38 var
+R5039:5057 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R5060:5077 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R5079:5079 Kcert.Spec.machine.TypedStorage <> v:38 var
+R5104:5124 Kcert.Spec.machine.ByteEncoding <> encode_integer_length thm
+R5104:5124 Kcert.Spec.machine.ByteEncoding <> encode_integer_length thm
+prf 5139:5164 <> typed_storage_encode_valid
+binder 5175:5179 <> order:39
+binder 5181:5181 <> v:40
+R5186:5191 Corelib.Lists.ListDef <> Forall ind
+R5205:5224 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R5226:5230 Kcert.Spec.machine.TypedStorage <> order:39 var
+R5232:5232 Kcert.Spec.machine.TypedStorage <> v:40 var
+R5193:5202 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R5257:5276 Kcert.Spec.machine.ByteEncoding <> encode_integer_valid thm
+R5257:5276 Kcert.Spec.machine.ByteEncoding <> encode_integer_valid thm
+prf 5293:5317 <> typed_storage_decode_spec
+binder 5328:5332 <> order:41
+binder 5334:5334 <> t:42
+binder 5336:5337 <> bs:43
+binder 5339:5339 <> v:44
+R5384:5390 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R5375:5377 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5344:5363 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R5365:5369 Kcert.Spec.machine.TypedStorage <> order:41 var
+R5371:5371 Kcert.Spec.machine.TypedStorage <> t:42 var
+R5373:5374 Kcert.Spec.machine.TypedStorage <> bs:43 var
+R5378:5381 Corelib.Init.Datatypes <> Some constr
+R5383:5383 Kcert.Spec.machine.TypedStorage <> v:44 var
+R5424:5427 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5400:5402 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5391:5396 Corelib.Init.Datatypes <> length def
+R5398:5399 Kcert.Spec.machine.TypedStorage <> bs:43 var
+R5403:5421 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R5423:5423 Kcert.Spec.machine.TypedStorage <> t:42 var
+R5448:5453 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5428:5433 Corelib.Lists.ListDef <> Forall ind
+R5446:5447 Kcert.Spec.machine.TypedStorage <> bs:43 var
+R5435:5444 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R5455:5460 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5531:5533 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5454:5454 Kcert.Spec.machine.TypedStorage <> v:44 var
+R5461:5478 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R5461:5478 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R5461:5478 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R5486:5503 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R5486:5503 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R5483:5483 Kcert.Spec.machine.TypedStorage <> t:42 var
+R5508:5521 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R5523:5527 Kcert.Spec.machine.TypedStorage <> order:41 var
+R5529:5530 Kcert.Spec.machine.TypedStorage <> bs:43 var
+R5573:5592 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R5650:5653 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R5607:5613 Stdlib.Arith.PeanoNat Nat eqb def
+R5616:5621 Corelib.Init.Datatypes <> length def
+R5628:5646 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R5654:5660 Stdlib.Lists.List <> forallb def
+R5662:5672 Kcert.Spec.machine.ByteEncoding <> byte_validb def
+R5650:5653 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R5607:5613 Stdlib.Arith.PeanoNat Nat eqb def
+R5616:5621 Corelib.Init.Datatypes <> length def
+R5628:5646 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R5654:5660 Stdlib.Lists.List <> forallb def
+R5662:5672 Kcert.Spec.machine.ByteEncoding <> byte_validb def
+R5695:5712 Stdlib.Bool.Bool <> andb_true_iff thm
+R5695:5712 Stdlib.Bool.Bool <> andb_true_iff thm
+R5743:5752 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R5743:5752 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R5775:5788 Stdlib.Lists.List <> forallb_forall thm
+R5775:5788 Stdlib.Lists.List <> forallb_forall thm
+R5775:5788 Stdlib.Lists.List <> forallb_forall thm
+R5818:5823 Corelib.Lists.ListDef <> Forall ind
+R5825:5834 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R5818:5823 Corelib.Lists.ListDef <> Forall ind
+R5825:5834 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R5853:5865 Stdlib.Lists.List <> Forall_forall thm
+R5853:5865 Stdlib.Lists.List <> Forall_forall thm
+R5888:5903 Kcert.Spec.machine.ByteEncoding <> byte_validb_spec thm
+R5888:5903 Kcert.Spec.machine.ByteEncoding <> byte_validb_spec thm
+R6115:6117 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6093:6099 Stdlib.Lists.List <> forallb def
+R6101:6111 Kcert.Spec.machine.ByteEncoding <> byte_validb def
+R6118:6121 Corelib.Init.Datatypes <> true constr
+R6115:6117 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6093:6099 Stdlib.Lists.List <> forallb def
+R6101:6111 Kcert.Spec.machine.ByteEncoding <> byte_validb def
+R6118:6121 Corelib.Init.Datatypes <> true constr
+R6137:6150 Stdlib.Lists.List <> forallb_forall thm
+R6137:6150 Stdlib.Lists.List <> forallb_forall thm
+R6173:6188 Kcert.Spec.machine.ByteEncoding <> byte_validb_spec thm
+R6173:6188 Kcert.Spec.machine.ByteEncoding <> byte_validb_spec thm
+R6204:6208 Corelib.Init.Logic <> proj1 thm
+R6211:6223 Stdlib.Lists.List <> Forall_forall thm
+R6225:6234 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R6204:6208 Corelib.Init.Logic <> proj1 thm
+R6211:6223 Stdlib.Lists.List <> Forall_forall thm
+R6225:6234 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+R6279:6290 Stdlib.Arith.PeanoNat Nat eqb_refl thm
+R6279:6290 Stdlib.Arith.PeanoNat Nat eqb_refl thm
+R6279:6290 Stdlib.Arith.PeanoNat Nat eqb_refl thm
+prf 6326:6351 <> typed_storage_decode_valid
+binder 6362:6366 <> order:45
+binder 6368:6368 <> t:46
+binder 6370:6371 <> bs:47
+binder 6373:6373 <> v:48
+R6418:6421 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6409:6411 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6378:6397 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R6399:6403 Kcert.Spec.machine.TypedStorage <> order:45 var
+R6405:6405 Kcert.Spec.machine.TypedStorage <> t:46 var
+R6407:6408 Kcert.Spec.machine.TypedStorage <> bs:47 var
+R6412:6415 Corelib.Init.Datatypes <> Some constr
+R6417:6417 Kcert.Spec.machine.TypedStorage <> v:48 var
+R6422:6440 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R6442:6442 Kcert.Spec.machine.TypedStorage <> v:48 var
+R6483:6507 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R6483:6507 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R6546:6564 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R6567:6588 Kcert.Spec.machine.TypedStorage <> typed_storage_capacity def
+R6621:6640 Kcert.Spec.machine.TypedStorage <> decode_integer_range thm
+R6621:6640 Kcert.Spec.machine.TypedStorage <> decode_integer_range thm
+prf 6671:6697 <> typed_storage_decode_encode
+binder 6708:6712 <> order:49
+binder 6714:6714 <> v:50
+R6740:6745 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6719:6737 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R6739:6739 Kcert.Spec.machine.TypedStorage <> v:50 var
+R6826:6828 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6746:6765 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R6767:6771 Kcert.Spec.machine.TypedStorage <> order:49 var
+R6774:6791 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R6793:6793 Kcert.Spec.machine.TypedStorage <> v:50 var
+R6797:6816 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R6818:6822 Kcert.Spec.machine.TypedStorage <> order:49 var
+R6824:6824 Kcert.Spec.machine.TypedStorage <> v:50 var
+R6829:6832 Corelib.Init.Datatypes <> Some constr
+R6834:6834 Kcert.Spec.machine.TypedStorage <> v:50 var
+R6876:6900 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R6876:6900 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R6919:6945 Kcert.Spec.machine.TypedStorage <> typed_storage_encode_length thm
+R6919:6945 Kcert.Spec.machine.TypedStorage <> typed_storage_encode_length thm
+R6964:6989 Kcert.Spec.machine.TypedStorage <> typed_storage_encode_valid thm
+R6964:6989 Kcert.Spec.machine.TypedStorage <> typed_storage_encode_valid thm
+R7003:7022 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R7039:7059 Kcert.Spec.machine.ByteEncoding <> decode_encode_integer thm
+R7061:7067 Kcert.Spec.ir.Scalar <> Index64 constr
+R7039:7059 Kcert.Spec.machine.ByteEncoding <> decode_encode_integer thm
+R7061:7067 Kcert.Spec.ir.Scalar <> Index64 constr
+R7039:7059 Kcert.Spec.machine.ByteEncoding <> decode_encode_integer thm
+R7061:7067 Kcert.Spec.ir.Scalar <> Index64 constr
+R7039:7059 Kcert.Spec.machine.ByteEncoding <> decode_encode_integer thm
+R7061:7067 Kcert.Spec.ir.Scalar <> Index64 constr
+R7099:7117 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R7120:7141 Kcert.Spec.machine.TypedStorage <> typed_storage_capacity def
+R7144:7162 Kcert.Spec.machine.TypedStorage <> typed_storage_bytes def
+R7193:7208 Kcert.Spec.machine.ByteEncoding <> storage_capacity thm
+R7210:7216 Kcert.Spec.ir.Scalar <> Index64 constr
+R7193:7208 Kcert.Spec.machine.ByteEncoding <> storage_capacity thm
+R7210:7216 Kcert.Spec.ir.Scalar <> Index64 constr
+R7193:7208 Kcert.Spec.machine.ByteEncoding <> storage_capacity thm
+R7210:7216 Kcert.Spec.ir.Scalar <> Index64 constr
+prf 7248:7274 <> typed_storage_encode_decode
+binder 7285:7289 <> order:51
+binder 7291:7291 <> t:52
+binder 7293:7294 <> bs:53
+binder 7296:7296 <> v:54
+R7341:7344 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7332:7334 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7301:7320 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R7322:7326 Kcert.Spec.machine.TypedStorage <> order:51 var
+R7328:7328 Kcert.Spec.machine.TypedStorage <> t:52 var
+R7330:7331 Kcert.Spec.machine.TypedStorage <> bs:53 var
+R7335:7338 Corelib.Init.Datatypes <> Some constr
+R7340:7340 Kcert.Spec.machine.TypedStorage <> v:54 var
+R7373:7375 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7345:7364 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R7366:7370 Kcert.Spec.machine.TypedStorage <> order:51 var
+R7372:7372 Kcert.Spec.machine.TypedStorage <> v:54 var
+R7376:7377 Kcert.Spec.machine.TypedStorage <> bs:53 var
+R7418:7442 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R7418:7442 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R7481:7500 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R7514:7534 Kcert.Spec.machine.TypedStorage <> encode_decode_integer thm
+R7514:7534 Kcert.Spec.machine.TypedStorage <> encode_decode_integer thm
+prf 7563:7587 <> typed_storage_decode_type
+binder 7598:7602 <> order:55
+binder 7604:7604 <> t:56
+binder 7606:7607 <> bs:57
+binder 7609:7609 <> v:58
+R7654:7657 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7645:7647 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7614:7633 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R7635:7639 Kcert.Spec.machine.TypedStorage <> order:55 var
+R7641:7641 Kcert.Spec.machine.TypedStorage <> t:56 var
+R7643:7644 Kcert.Spec.machine.TypedStorage <> bs:57 var
+R7648:7651 Corelib.Init.Datatypes <> Some constr
+R7653:7653 Kcert.Spec.machine.TypedStorage <> v:58 var
+R7678:7680 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7658:7675 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R7677:7677 Kcert.Spec.machine.TypedStorage <> v:58 var
+R7681:7681 Kcert.Spec.machine.TypedStorage <> t:56 var
+R7722:7746 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+R7722:7746 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_spec thm
+prf 7795:7832 <> typed_storage_interpretations_distinct
+binder 7843:7843 <> w:59
+binder 7845:7845 <> f:60
+R7866:7869 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R7850:7863 Kcert.Spec.machine.TypedStorage <> IntegerStorage constr
+R7865:7865 Kcert.Spec.machine.TypedStorage <> w:59 var
+R7870:7884 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R7886:7886 Kcert.Spec.machine.TypedStorage <> f:60 var

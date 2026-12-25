@@ -1,0 +1,84 @@
+AC_INIT([Flocq], [4.2.2],
+        [Sylvie Boldo <sylvie.boldo@inria.fr>, Guillaume Melquiond <guillaume.melquiond@inria.fr>],
+        [flocq])
+
+m4_divert_push(99)
+if test "$ac_init_help" = "long"; then
+  ac_init_help=short
+fi
+m4_divert_pop(99)
+
+AC_DEFUN([AX_VERSION_GE], [AS_VERSION_COMPARE([$1],[$2],[$4],[$3],[$3])])
+
+AC_ARG_VAR(COQBIN, [path to Coq executables [empty]])
+if test ${COQBIN##*/}; then COQBIN=$COQBIN/; fi
+
+AC_ARG_VAR(COQC, [Coq compiler command [coqc]])
+AC_MSG_CHECKING([for coqc])
+if test ! "$COQC"; then
+   COQC=`which ${COQBIN}coqc`
+   if test ! "$COQC"; then
+      AC_MSG_RESULT([not found])
+      AC_MSG_ERROR([missing Coq compiler])
+   fi
+fi
+AC_MSG_RESULT([$COQC])
+
+AC_SUBST(COQVERSION)
+
+AC_MSG_CHECKING(Coq version)
+COQVERSION=`$COQC -v | grep version | sed -e 's/^.*version \([[0-9.]]*\).*$/\1/'`
+AX_VERSION_GE([$COQVERSION], 8.15, [],
+  [AC_MSG_ERROR([must be at least 8.15 (you have version $COQVERSION).])])
+AC_MSG_RESULT($COQVERSION)
+
+AC_ARG_VAR(OCAMLLEX, [OCaml lexer generator [ocamllex]])
+AC_MSG_CHECKING([for ocamllex])
+if test ! "$OCAMLLEX"; then OCAMLLEX=`which ocamllex`; fi
+AC_MSG_RESULT([$OCAMLLEX])
+
+AC_ARG_VAR(OCAMLC, [OCaml compiler [ocamlc]])
+AC_MSG_CHECKING([for ocamlc])
+if test ! "$OCAMLC"; then OCAMLC=`which ocamlc`; fi
+AC_MSG_RESULT([$OCAMLC])
+
+AC_ARG_VAR(COQDOC, [Coq documentation generator command [coqdoc]])
+AC_MSG_CHECKING([for coqdoc])
+if test ! "$COQDOC"; then
+   COQDOC=`which ${COQBIN}coqdoc`
+   if test ! "$COQDOC"; then
+      AC_MSG_RESULT([not found])
+   fi
+fi
+AC_MSG_RESULT([$COQDOC])
+
+AC_ARG_VAR(COQEXTRAFLAGS, [extra flags passed to Coq compiler [empty]])
+
+AC_ARG_VAR(COQUSERCONTRIB, [installation directory [`$COQC -where`/user-contrib]])
+
+if test -z "$COQUSERCONTRIB"; then
+  COQUSERCONTRIB="`$COQC -where | tr -d '\r' | tr '\\\\' '/'`/user-contrib"
+fi
+
+AC_ARG_VAR(REMAKE, [Remake [vendored version]])
+
+if test -z "$REMAKE"; then
+AC_PROG_CXX
+
+AC_MSG_NOTICE([building remake...])
+case `$CXX -v 2>&1 | grep -e "^Target:"` in
+*mingw*)
+	$CXX -Wall -O2 -o remake.exe tools/remake.cpp -lws2_32
+	if test $? != 0; then AC_MSG_FAILURE([failed]); fi
+	REMAKE=./remake.exe
+	;;
+*)
+	$CXX -Wall -O2 -o remake tools/remake.cpp
+	if test $? != 0; then AC_MSG_FAILURE([failed]); fi
+	REMAKE=./remake
+	;;
+esac
+fi
+
+AC_CONFIG_FILES([Remakefile src/Version.v])
+AC_OUTPUT

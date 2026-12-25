@@ -1,0 +1,6 @@
+Ubuntu LLVM version 22.1.8
+  Optimized build.
+KCert 0.1.0 /data/home/wupeihan/projects/kcert/temp/venv/lib/python3.12/site-packages/kcert/__init__.py
+target a100@v0   steps: 2 loop.parallelize -> loop.vectorize
+optimized MLIR size: 10708 bytes; sha256: ad14e23d418629c8a0c381ac569a01703af42460ae811f1f2255961516ca524c
+PASS  Session.replay produced identical MLIR

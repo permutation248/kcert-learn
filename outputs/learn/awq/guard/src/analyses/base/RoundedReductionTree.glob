@@ -1,0 +1,819 @@
+DIGEST 216b9a9c23e63c1c4e166b13b2e5949b
+FKcert.Analyses.base.RoundedReductionTree
+R254:263 Stdlib.Lists.List <> <> lib
+R265:283 Stdlib.Sorting.Permutation <> <> lib
+R285:297 Stdlib.ZArith.ZArith <> <> lib
+R299:312 Stdlib.Arith.PeanoNat <> <> lib
+R314:316 Stdlib.micromega.Lia <> <> lib
+R353:370 Kcert.Spec.ir.AccumulationBudget <> <> lib
+R380:392 Stdlib.Lists.List ListNotations <> mod
+prf 422:446 <> tree_budget_norm_monotone
+binder 457:461 <> steps:1
+binder 463:473 <> denominator:2
+binder 475:479 <> noise:3
+binder 481:485 <> first:4
+binder 487:492 <> second:5
+R510:513 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R498:498 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R499:509 Kcert.Analyses.base.RoundedReductionTree <> denominator:2 var
+R527:532 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R519:520 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R514:518 Kcert.Analyses.base.RoundedReductionTree <> first:4 var
+R521:526 Kcert.Analyses.base.RoundedReductionTree <> second:5 var
+R588:594 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R533:557 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R559:563 Kcert.Analyses.base.RoundedReductionTree <> steps:1 var
+R565:575 Kcert.Analyses.base.RoundedReductionTree <> denominator:2 var
+R577:581 Kcert.Analyses.base.RoundedReductionTree <> noise:3 var
+R583:587 Kcert.Analyses.base.RoundedReductionTree <> first:4 var
+R595:619 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R621:625 Kcert.Analyses.base.RoundedReductionTree <> steps:1 var
+R627:637 Kcert.Analyses.base.RoundedReductionTree <> denominator:2 var
+R639:643 Kcert.Analyses.base.RoundedReductionTree <> noise:3 var
+R645:650 Kcert.Analyses.base.RoundedReductionTree <> second:5 var
+R829:844 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_mono thm
+R856:856 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R857:881 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R925:925 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R926:950 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R829:844 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_mono thm
+R856:856 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R857:881 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R925:925 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R926:950 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+prf 1041:1058 <> tree_budget_chunks
+binder 1069:1073 <> first:6
+binder 1075:1080 <> second:7
+binder 1082:1092 <> denominator:8
+binder 1094:1098 <> noise:9
+binder 1100:1103 <> norm:10
+R1171:1176 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1108:1132 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1140:1140 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1135:1139 Kcert.Analyses.base.RoundedReductionTree <> first:6 var
+R1141:1146 Kcert.Analyses.base.RoundedReductionTree <> second:7 var
+R1149:1159 Kcert.Analyses.base.RoundedReductionTree <> denominator:8 var
+R1161:1165 Kcert.Analyses.base.RoundedReductionTree <> noise:9 var
+R1167:1170 Kcert.Analyses.base.RoundedReductionTree <> norm:10 var
+R1231:1236 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1177:1201 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1203:1207 Kcert.Analyses.base.RoundedReductionTree <> first:6 var
+R1209:1219 Kcert.Analyses.base.RoundedReductionTree <> denominator:8 var
+R1221:1225 Kcert.Analyses.base.RoundedReductionTree <> noise:9 var
+R1227:1230 Kcert.Analyses.base.RoundedReductionTree <> norm:10 var
+R1237:1261 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1263:1268 Kcert.Analyses.base.RoundedReductionTree <> second:7 var
+R1270:1280 Kcert.Analyses.base.RoundedReductionTree <> denominator:8 var
+R1282:1286 Kcert.Analyses.base.RoundedReductionTree <> noise:9 var
+R1299:1299 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1295:1298 Kcert.Analyses.base.RoundedReductionTree <> norm:10 var
+R1300:1324 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1326:1330 Kcert.Analyses.base.RoundedReductionTree <> first:6 var
+R1332:1342 Kcert.Analyses.base.RoundedReductionTree <> denominator:8 var
+R1344:1348 Kcert.Analyses.base.RoundedReductionTree <> noise:9 var
+R1350:1353 Kcert.Analyses.base.RoundedReductionTree <> norm:10 var
+R1446:1456 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R1446:1456 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R1446:1456 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R1479:1492 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R1498:1522 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1479:1492 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R1479:1492 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R1559:1560 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1743:1743 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1615:1622 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1561:1585 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1623:1647 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1687:1687 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1688:1712 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1757:1757 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1817:1827 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1762:1762 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1763:1787 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1828:1852 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1894:1894 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1895:1919 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1559:1560 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1743:1743 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1615:1622 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1561:1585 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1623:1647 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1687:1687 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1688:1712 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1757:1757 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1817:1827 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1762:1762 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1763:1787 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1828:1852 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1894:1894 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1895:1919 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+prf 1984:2003 <> tree_budget_children
+binder 2014:2018 <> first:11
+binder 2020:2025 <> second:12
+binder 2027:2037 <> denominator:13
+binder 2039:2043 <> noise:14
+binder 2045:2053 <> left_norm:15
+binder 2055:2064 <> right_norm:16
+R2082:2084 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2070:2070 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2071:2081 Kcert.Analyses.base.RoundedReductionTree <> denominator:13 var
+R2093:2095 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2086:2087 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2088:2092 Kcert.Analyses.base.RoundedReductionTree <> noise:14 var
+R2108:2110 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2097:2098 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2099:2107 Kcert.Analyses.base.RoundedReductionTree <> left_norm:15 var
+R2124:2129 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2112:2113 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2114:2123 Kcert.Analyses.base.RoundedReductionTree <> right_norm:16 var
+R2256:2262 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2189:2194 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2130:2154 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2156:2160 Kcert.Analyses.base.RoundedReductionTree <> first:11 var
+R2162:2172 Kcert.Analyses.base.RoundedReductionTree <> denominator:13 var
+R2174:2178 Kcert.Analyses.base.RoundedReductionTree <> noise:14 var
+R2180:2188 Kcert.Analyses.base.RoundedReductionTree <> left_norm:15 var
+R2195:2219 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2221:2226 Kcert.Analyses.base.RoundedReductionTree <> second:12 var
+R2228:2238 Kcert.Analyses.base.RoundedReductionTree <> denominator:13 var
+R2240:2244 Kcert.Analyses.base.RoundedReductionTree <> noise:14 var
+R2246:2255 Kcert.Analyses.base.RoundedReductionTree <> right_norm:16 var
+R2263:2287 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2295:2295 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2290:2294 Kcert.Analyses.base.RoundedReductionTree <> first:11 var
+R2296:2301 Kcert.Analyses.base.RoundedReductionTree <> second:12 var
+R2304:2314 Kcert.Analyses.base.RoundedReductionTree <> denominator:13 var
+R2316:2320 Kcert.Analyses.base.RoundedReductionTree <> noise:14 var
+R2331:2331 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2322:2330 Kcert.Analyses.base.RoundedReductionTree <> left_norm:15 var
+R2332:2341 Kcert.Analyses.base.RoundedReductionTree <> right_norm:16 var
+R2453:2470 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_chunks thm
+R2453:2470 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_chunks thm
+R2453:2470 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_chunks thm
+R2486:2510 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_norm_monotone thm
+R2555:2555 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2486:2510 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_norm_monotone thm
+R2555:2555 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2605:2634 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R2669:2669 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2605:2634 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R2669:2669 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2725:2749 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_norm_monotone thm
+R2812:2812 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2801:2801 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2813:2837 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2872:2872 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2725:2749 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_norm_monotone thm
+R2812:2812 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2801:2801 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2813:2837 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2872:2872 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+def 2929:2947 <> reduction_terms_sum
+R2955:2958 Corelib.Init.Datatypes <> list ind
+R2960:2960 Corelib.Numbers.BinNums <> Z ind
+binder 2949:2953 <> terms:17
+R2963:2963 Corelib.Numbers.BinNums <> Z ind
+R2972:2976 Kcert.Analyses.base.RoundedReductionTree <> terms:17 var
+R2983:2984 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R2993:2994 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3005:3005 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3006:3024 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum:18 def
+def 3045:3064 <> reduction_terms_norm
+R3072:3075 Corelib.Init.Datatypes <> list ind
+R3077:3077 Corelib.Numbers.BinNums <> Z ind
+binder 3066:3070 <> terms:20
+R3080:3080 Corelib.Numbers.BinNums <> Z ind
+R3089:3093 Kcert.Analyses.base.RoundedReductionTree <> terms:20 var
+R3100:3101 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3110:3111 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3128:3128 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3118:3122 Stdlib.ZArith.BinInt Z abs def
+R3129:3148 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm:21 def
+prf 3166:3191 <> reduction_terms_sum_append
+binder 3202:3205 <> left:23
+binder 3207:3211 <> right:24
+R3248:3248 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3216:3234 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R3240:3241 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R3236:3239 Kcert.Analyses.base.RoundedReductionTree <> left:23 var
+R3242:3246 Kcert.Analyses.base.RoundedReductionTree <> right:24 var
+R3273:3273 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3249:3267 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R3269:3272 Kcert.Analyses.base.RoundedReductionTree <> left:23 var
+R3274:3292 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R3294:3298 Kcert.Analyses.base.RoundedReductionTree <> right:24 var
+prf 3371:3397 <> reduction_terms_norm_append
+binder 3408:3411 <> left:25
+binder 3413:3417 <> right:26
+R3455:3455 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3422:3441 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3447:3448 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R3443:3446 Kcert.Analyses.base.RoundedReductionTree <> left:25 var
+R3449:3453 Kcert.Analyses.base.RoundedReductionTree <> right:26 var
+R3481:3481 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3456:3475 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3477:3480 Kcert.Analyses.base.RoundedReductionTree <> left:25 var
+R3482:3501 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3503:3507 Kcert.Analyses.base.RoundedReductionTree <> right:26 var
+prf 3580:3611 <> reduction_terms_norm_nonnegative
+binder 3622:3626 <> terms:27
+R3629:3630 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3631:3650 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3652:3656 Kcert.Analyses.base.RoundedReductionTree <> terms:27 var
+R3702:3713 Stdlib.ZArith.BinInt Z abs_nonneg thm
+R3702:3713 Stdlib.ZArith.BinInt Z abs_nonneg thm
+prf 3735:3761 <> reduction_terms_sum_bounded
+binder 3772:3776 <> terms:28
+R3813:3814 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3781:3785 Stdlib.ZArith.BinInt Z abs def
+R3787:3805 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R3807:3811 Kcert.Analyses.base.RoundedReductionTree <> terms:28 var
+R3815:3834 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3836:3840 Kcert.Analyses.base.RoundedReductionTree <> terms:28 var
+R3886:3899 Stdlib.ZArith.BinInt Z abs_triangle thm
+R3903:3921 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R3886:3899 Stdlib.ZArith.BinInt Z abs_triangle thm
+R3903:3921 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+ind 3953:3974 <> rounded_reduction_tree
+constr 4028:4042 <> RoundedTreeLeaf
+constr 4118:4132 <> RoundedTreeJoin
+binder 3976:3986 <> denominator:29
+binder 3988:3992 <> noise:30
+R4002:4005 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3996:3999 Corelib.Init.Datatypes <> list ind
+R4001:4001 Corelib.Numbers.BinNums <> Z ind
+R4009:4012 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4006:4008 Corelib.Init.Datatypes <> nat ind
+R4014:4017 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4013:4013 Corelib.Numbers.BinNums <> Z ind
+binder 4053:4056 <> term:33
+R4063:4084 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree:31 ind
+R4111:4114 Kcert.Analyses.base.RoundedReductionTree <> term:33 var
+R4103:4103 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4108:4108 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4104:4107 Kcert.Analyses.base.RoundedReductionTree <> term:33 var
+R4098:4102 Kcert.Analyses.base.RoundedReductionTree <> noise:30 var
+R4086:4096 Kcert.Analyses.base.RoundedReductionTree <> denominator:29 var
+binder 4143:4146 <> left:34
+binder 4148:4152 <> right:35
+binder 4154:4163 <> left_count:36
+binder 4165:4175 <> right_count:37
+binder 4177:4186 <> left_value:38
+binder 4188:4198 <> right_value:39
+binder 4200:4204 <> value:40
+R4278:4285 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4211:4232 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree:31 ind
+R4268:4277 Kcert.Analyses.base.RoundedReductionTree <> left_value:38 var
+R4257:4266 Kcert.Analyses.base.RoundedReductionTree <> left_count:36 var
+R4252:4255 Kcert.Analyses.base.RoundedReductionTree <> left:34 var
+R4246:4250 Kcert.Analyses.base.RoundedReductionTree <> noise:30 var
+R4234:4244 Kcert.Analyses.base.RoundedReductionTree <> denominator:29 var
+R4356:4363 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4286:4307 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree:31 ind
+R4345:4355 Kcert.Analyses.base.RoundedReductionTree <> right_value:39 var
+R4333:4343 Kcert.Analyses.base.RoundedReductionTree <> right_count:37 var
+R4327:4331 Kcert.Analyses.base.RoundedReductionTree <> right:35 var
+R4321:4325 Kcert.Analyses.base.RoundedReductionTree <> noise:30 var
+R4309:4319 Kcert.Analyses.base.RoundedReductionTree <> denominator:29 var
+R4469:4476 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4413:4421 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4375:4375 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4364:4374 Kcert.Analyses.base.RoundedReductionTree <> denominator:29 var
+R4376:4380 Stdlib.ZArith.BinInt Z abs def
+R4387:4388 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4411:4411 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4382:4386 Kcert.Analyses.base.RoundedReductionTree <> value:40 var
+R4399:4399 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4389:4398 Kcert.Analyses.base.RoundedReductionTree <> left_value:38 var
+R4400:4410 Kcert.Analyses.base.RoundedReductionTree <> right_value:39 var
+R4451:4451 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4422:4426 Stdlib.ZArith.BinInt Z abs def
+R4438:4438 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4428:4437 Kcert.Analyses.base.RoundedReductionTree <> left_value:38 var
+R4439:4449 Kcert.Analyses.base.RoundedReductionTree <> right_value:39 var
+R4463:4463 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4452:4462 Kcert.Analyses.base.RoundedReductionTree <> denominator:29 var
+R4464:4468 Kcert.Analyses.base.RoundedReductionTree <> noise:30 var
+R4477:4498 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree:31 ind
+R4557:4561 Kcert.Analyses.base.RoundedReductionTree <> value:40 var
+R4531:4531 Corelib.Init.Datatypes <> S constr
+R4543:4543 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R4533:4542 Kcert.Analyses.base.RoundedReductionTree <> left_count:36 var
+R4544:4554 Kcert.Analyses.base.RoundedReductionTree <> right_count:37 var
+R4522:4523 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R4518:4521 Kcert.Analyses.base.RoundedReductionTree <> left:34 var
+R4524:4528 Kcert.Analyses.base.RoundedReductionTree <> right:35 var
+R4512:4516 Kcert.Analyses.base.RoundedReductionTree <> noise:30 var
+R4500:4510 Kcert.Analyses.base.RoundedReductionTree <> denominator:29 var
+scheme 3953:3974 <> rounded_reduction_tree_ind
+scheme 3953:3974 <> rounded_reduction_tree_sind
+prf 4573:4604 <> rounded_tree_leaf_and_join_count
+binder 4615:4625 <> denominator:41
+binder 4627:4631 <> noise:42
+binder 4633:4637 <> terms:43
+binder 4639:4643 <> count:44
+binder 4645:4649 <> value:45
+R4712:4717 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4654:4675 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree ind
+R4677:4687 Kcert.Analyses.base.RoundedReductionTree <> denominator:41 var
+R4689:4693 Kcert.Analyses.base.RoundedReductionTree <> noise:42 var
+R4695:4699 Kcert.Analyses.base.RoundedReductionTree <> terms:43 var
+R4701:4705 Kcert.Analyses.base.RoundedReductionTree <> count:44 var
+R4707:4711 Kcert.Analyses.base.RoundedReductionTree <> value:45 var
+R4731:4731 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4719:4724 Corelib.Init.Datatypes <> length def
+R4726:4730 Kcert.Analyses.base.RoundedReductionTree <> terms:43 var
+R4732:4732 Corelib.Init.Datatypes <> S constr
+R4734:4738 Kcert.Analyses.base.RoundedReductionTree <> count:44 var
+R4850:4859 Stdlib.Lists.List <> length_app thm
+R4850:4859 Stdlib.Lists.List <> length_app thm
+R4850:4859 Stdlib.Lists.List <> length_app thm
+prf 4898:4915 <> rounded_tree_error
+binder 4926:4936 <> denominator:46
+binder 4938:4942 <> noise:47
+binder 4944:4948 <> terms:48
+binder 4950:4954 <> count:49
+binder 4956:4960 <> value:50
+R4978:4980 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4966:4966 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4967:4977 Kcert.Analyses.base.RoundedReductionTree <> denominator:46 var
+R4989:4994 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4982:4983 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4984:4988 Kcert.Analyses.base.RoundedReductionTree <> noise:47 var
+R5053:5058 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4995:5016 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree ind
+R5018:5028 Kcert.Analyses.base.RoundedReductionTree <> denominator:46 var
+R5030:5034 Kcert.Analyses.base.RoundedReductionTree <> noise:47 var
+R5036:5040 Kcert.Analyses.base.RoundedReductionTree <> terms:48 var
+R5042:5046 Kcert.Analyses.base.RoundedReductionTree <> count:49 var
+R5048:5052 Kcert.Analyses.base.RoundedReductionTree <> value:50 var
+R5097:5103 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5059:5063 Stdlib.ZArith.BinInt Z abs def
+R5070:5070 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5065:5069 Kcert.Analyses.base.RoundedReductionTree <> value:50 var
+R5071:5089 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5091:5095 Kcert.Analyses.base.RoundedReductionTree <> terms:48 var
+R5104:5128 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5130:5134 Kcert.Analyses.base.RoundedReductionTree <> count:49 var
+R5136:5146 Kcert.Analyses.base.RoundedReductionTree <> denominator:46 var
+R5148:5152 Kcert.Analyses.base.RoundedReductionTree <> noise:47 var
+R5154:5173 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5175:5179 Kcert.Analyses.base.RoundedReductionTree <> terms:48 var
+R5365:5373 Stdlib.ZArith.BinInt Z add_0_r thm
+R5375:5384 Stdlib.ZArith.BinInt Z sub_diag thm
+R5365:5373 Stdlib.ZArith.BinInt Z add_0_r thm
+R5365:5373 Stdlib.ZArith.BinInt Z add_0_r thm
+R5375:5384 Stdlib.ZArith.BinInt Z sub_diag thm
+R5375:5384 Stdlib.ZArith.BinInt Z sub_diag thm
+R5407:5432 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_append thm
+R5434:5460 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R5407:5432 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_append thm
+R5407:5432 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_append thm
+R5434:5460 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R5434:5460 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R5502:5502 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5477:5496 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5503:5522 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5502:5502 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5477:5496 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5503:5522 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5550:5574 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5578:5578 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R5550:5574 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5578:5578 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R5694:5695 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5627:5631 Stdlib.ZArith.BinInt Z abs def
+R5633:5633 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5639:5641 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5692:5692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5636:5636 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5666:5666 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5642:5660 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5667:5685 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5694:5695 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5627:5631 Stdlib.ZArith.BinInt Z abs def
+R5633:5633 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5639:5641 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5692:5692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5636:5636 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5666:5666 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5642:5660 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5667:5685 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5724:5743 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_children thm
+R5769:5788 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5796:5815 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5850:5881 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R5889:5920 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R5724:5743 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_children thm
+R5769:5788 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5796:5815 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R5850:5881 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R5889:5920 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R5945:5945 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5951:5953 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6004:6004 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5948:5948 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5978:5978 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5954:5972 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5979:5997 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6020:6020 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6048:6050 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6079:6079 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6023:6023 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6024:6042 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6053:6053 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6054:6072 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5945:5945 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5951:5953 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6004:6004 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R5948:5948 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5978:5978 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5954:5972 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R5979:5997 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6020:6020 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6048:6050 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6079:6079 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6023:6023 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6024:6042 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6053:6053 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6054:6072 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6107:6120 Stdlib.ZArith.BinInt Z abs_triangle thm
+R6124:6124 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6125:6143 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6153:6153 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6154:6172 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6107:6120 Stdlib.ZArith.BinInt Z abs_triangle thm
+R6124:6124 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6125:6143 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6153:6153 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6154:6172 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6243:6244 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6231:6235 Stdlib.ZArith.BinInt Z abs def
+R6239:6239 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6249:6249 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6243:6244 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6231:6235 Stdlib.ZArith.BinInt Z abs def
+R6239:6239 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6249:6249 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6278:6304 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_bounded thm
+R6310:6311 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R6278:6304 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_bounded thm
+R6310:6311 Corelib.Init.Datatypes <> ::list_scope:x_'++'_x not
+R6343:6368 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_append thm
+R6370:6396 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R6343:6368 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_append thm
+R6343:6368 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum_append thm
+R6370:6396 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R6370:6396 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R6424:6424 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6433:6433 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6494:6505 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6556:6556 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6434:6434 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6440:6442 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6493:6493 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6437:6437 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6467:6467 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6443:6461 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6468:6486 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6530:6530 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6506:6524 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6531:6549 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6424:6424 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6433:6433 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6494:6505 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6556:6556 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6434:6434 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6440:6442 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6493:6493 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6437:6437 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6467:6467 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6443:6461 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6468:6486 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6530:6530 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6506:6524 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6531:6549 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6584:6597 Stdlib.ZArith.BinInt Z abs_triangle thm
+R6599:6599 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6605:6607 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6658:6658 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6602:6602 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6632:6632 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6608:6626 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6633:6651 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6694:6694 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6670:6688 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6695:6713 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6584:6597 Stdlib.ZArith.BinInt Z abs_triangle thm
+R6599:6599 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6605:6607 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6658:6658 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6602:6602 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6632:6632 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6608:6626 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6633:6651 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6694:6694 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6670:6688 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6695:6713 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6787:6788 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6767:6771 Stdlib.ZArith.BinInt Z abs def
+R6778:6779 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6785:6785 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6782:6782 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6826:6826 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6789:6799 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R6805:6805 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6787:6788 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6767:6771 Stdlib.ZArith.BinInt Z abs def
+R6778:6779 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6785:6785 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6782:6782 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6826:6826 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6789:6799 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R6805:6805 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6852:6868 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R6874:6874 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6852:6868 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R6874:6874 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6924:6948 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R6988:6989 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7040:7040 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7014:7014 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6990:7008 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7015:7033 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7054:7054 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7068:7070 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7131:7131 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7060:7061 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7067:7067 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7064:7064 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7071:7071 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7077:7079 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7130:7130 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7074:7074 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7104:7104 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7080:7098 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7105:7123 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R6988:6989 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7040:7040 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7014:7014 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6990:7008 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7015:7033 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7054:7054 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7068:7070 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7131:7131 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7060:7061 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7067:7067 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7064:7064 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7071:7071 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7077:7079 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7130:7130 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7074:7074 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7104:7104 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7080:7098 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7105:7123 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7157:7170 Stdlib.ZArith.BinInt Z abs_triangle thm
+R7177:7178 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7184:7184 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7181:7181 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7187:7187 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7193:7195 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7246:7246 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7190:7190 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7220:7220 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7196:7214 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7221:7239 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7157:7170 Stdlib.ZArith.BinInt Z abs_triangle thm
+R7177:7178 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7184:7184 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7181:7181 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7187:7187 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7193:7195 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7246:7246 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7190:7190 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7220:7220 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7196:7214 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7221:7239 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+prf 7268:7304 <> tree_budget_ceil_denominator_monotone
+binder 7315:7318 <> norm:51
+binder 7320:7324 <> small:52
+binder 7326:7330 <> large:53
+R7342:7344 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7336:7337 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7338:7341 Kcert.Analyses.base.RoundedReductionTree <> norm:51 var
+R7352:7354 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7346:7346 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R7347:7351 Kcert.Analyses.base.RoundedReductionTree <> small:52 var
+R7367:7372 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7360:7361 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7355:7359 Kcert.Analyses.base.RoundedReductionTree <> small:52 var
+R7362:7366 Kcert.Analyses.base.RoundedReductionTree <> large:53 var
+R7395:7396 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7373:7383 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R7385:7388 Kcert.Analyses.base.RoundedReductionTree <> norm:51 var
+R7390:7394 Kcert.Analyses.base.RoundedReductionTree <> large:53 var
+R7397:7407 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R7409:7412 Kcert.Analyses.base.RoundedReductionTree <> norm:51 var
+R7414:7418 Kcert.Analyses.base.RoundedReductionTree <> small:52 var
+R7485:7501 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R7485:7501 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R7543:7565 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R7543:7565 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R7618:7626 Stdlib.ZArith.BinInt Z div_mod thm
+R7638:7638 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7632:7632 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7618:7626 Stdlib.ZArith.BinInt Z div_mod thm
+R7638:7638 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7632:7632 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7684:7698 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R7710:7710 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7704:7704 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7684:7698 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R7710:7710 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R7704:7704 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7753:7763 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+prf 7789:7818 <> tree_budget_precision_monotone
+binder 7829:7833 <> steps:54
+binder 7835:7850 <> fast_denominator:55
+binder 7852:7867 <> slow_denominator:56
+binder 7869:7878 <> fast_noise:57
+binder 7880:7889 <> slow_noise:58
+binder 7891:7894 <> norm:59
+R7906:7908 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7900:7901 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7902:7905 Kcert.Analyses.base.RoundedReductionTree <> norm:59 var
+R7927:7929 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7910:7910 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R7911:7926 Kcert.Analyses.base.RoundedReductionTree <> slow_denominator:56 var
+R7964:7969 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7946:7947 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7930:7945 Kcert.Analyses.base.RoundedReductionTree <> slow_denominator:56 var
+R7948:7963 Kcert.Analyses.base.RoundedReductionTree <> fast_denominator:55 var
+R7983:7985 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7971:7972 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7973:7982 Kcert.Analyses.base.RoundedReductionTree <> fast_noise:57 var
+R8008:8013 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7996:7997 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7986:7995 Kcert.Analyses.base.RoundedReductionTree <> fast_noise:57 var
+R7998:8007 Kcert.Analyses.base.RoundedReductionTree <> slow_noise:58 var
+R8078:8084 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R8014:8038 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8040:8044 Kcert.Analyses.base.RoundedReductionTree <> steps:54 var
+R8046:8061 Kcert.Analyses.base.RoundedReductionTree <> fast_denominator:55 var
+R8063:8072 Kcert.Analyses.base.RoundedReductionTree <> fast_noise:57 var
+R8074:8077 Kcert.Analyses.base.RoundedReductionTree <> norm:59 var
+R8085:8109 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8111:8115 Kcert.Analyses.base.RoundedReductionTree <> steps:54 var
+R8117:8132 Kcert.Analyses.base.RoundedReductionTree <> slow_denominator:56 var
+R8134:8143 Kcert.Analyses.base.RoundedReductionTree <> slow_noise:58 var
+R8145:8148 Kcert.Analyses.base.RoundedReductionTree <> norm:59 var
+R8297:8321 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8473:8502 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R8473:8502 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R8580:8595 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_mono thm
+R8601:8601 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8602:8626 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8677:8677 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8678:8702 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8580:8595 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_mono thm
+R8601:8601 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8602:8626 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8677:8677 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8678:8702 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8797:8833 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_ceil_denominator_monotone thm
+R8839:8839 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8840:8864 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R8797:8833 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_ceil_denominator_monotone thm
+R8839:8839 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R8840:8864 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+prf 8997:9037 <> fp32_tree_within_fp16_accumulation_budget
+binder 9048:9052 <> terms:60
+binder 9054:9058 <> count:61
+binder 9060:9064 <> value:62
+R9120:9125 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9069:9090 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree ind
+R9103:9107 Kcert.Analyses.base.RoundedReductionTree <> terms:60 var
+R9109:9113 Kcert.Analyses.base.RoundedReductionTree <> count:61 var
+R9115:9119 Kcert.Analyses.base.RoundedReductionTree <> value:62 var
+R9164:9170 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R9126:9130 Stdlib.ZArith.BinInt Z abs def
+R9137:9137 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R9132:9136 Kcert.Analyses.base.RoundedReductionTree <> value:62 var
+R9138:9156 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R9158:9162 Kcert.Analyses.base.RoundedReductionTree <> terms:60 var
+R9171:9195 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R9197:9201 Kcert.Analyses.base.RoundedReductionTree <> count:61 var
+R9216:9235 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R9237:9241 Kcert.Analyses.base.RoundedReductionTree <> terms:60 var
+R9299:9316 Kcert.Analyses.base.RoundedReductionTree <> rounded_tree_error thm
+R9299:9316 Kcert.Analyses.base.RoundedReductionTree <> rounded_tree_error thm
+R9389:9418 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_precision_monotone thm
+R9450:9469 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R9483:9514 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R9389:9418 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_precision_monotone thm
+R9450:9469 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R9483:9514 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+prf 9582:9607 <> tree_budget_count_monotone
+binder 9618:9622 <> first:63
+binder 9624:9629 <> second:64
+binder 9631:9641 <> denominator:65
+binder 9643:9647 <> noise:66
+binder 9649:9652 <> norm:67
+R9676:9678 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9663:9664 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R9658:9662 Kcert.Analyses.base.RoundedReductionTree <> first:63 var
+R9665:9670 Kcert.Analyses.base.RoundedReductionTree <> second:64 var
+R9692:9694 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9680:9680 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R9681:9691 Kcert.Analyses.base.RoundedReductionTree <> denominator:65 var
+R9703:9705 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9696:9697 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R9698:9702 Kcert.Analyses.base.RoundedReductionTree <> noise:66 var
+R9713:9718 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9707:9708 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R9709:9712 Kcert.Analyses.base.RoundedReductionTree <> norm:67 var
+R9773:9779 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R9719:9743 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R9745:9749 Kcert.Analyses.base.RoundedReductionTree <> first:63 var
+R9751:9761 Kcert.Analyses.base.RoundedReductionTree <> denominator:65 var
+R9763:9767 Kcert.Analyses.base.RoundedReductionTree <> noise:66 var
+R9769:9772 Kcert.Analyses.base.RoundedReductionTree <> norm:67 var
+R9780:9804 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R9806:9811 Kcert.Analyses.base.RoundedReductionTree <> second:64 var
+R9813:9823 Kcert.Analyses.base.RoundedReductionTree <> denominator:65 var
+R9825:9829 Kcert.Analyses.base.RoundedReductionTree <> noise:66 var
+R9831:9834 Kcert.Analyses.base.RoundedReductionTree <> norm:67 var
+R9951:9975 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R9992:10021 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R9992:10021 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R10086:10108 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R10114:10114 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10115:10139 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R10086:10108 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R10114:10114 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10115:10139 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+prf 10218:10244 <> reduction_terms_permutation
+binder 10255:10262 <> original:68
+binder 10264:10272 <> reordered:69
+R10307:10312 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10277:10287 Stdlib.Sorting.Permutation <> Permutation ind
+R10298:10306 Kcert.Analyses.base.RoundedReductionTree <> reordered:69 var
+R10289:10296 Kcert.Analyses.base.RoundedReductionTree <> original:68 var
+R10371:10378 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10341:10341 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10313:10331 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R10333:10340 Kcert.Analyses.base.RoundedReductionTree <> original:68 var
+R10342:10360 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R10362:10370 Kcert.Analyses.base.RoundedReductionTree <> reordered:69 var
+R10408:10408 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10379:10398 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R10400:10407 Kcert.Analyses.base.RoundedReductionTree <> original:68 var
+R10409:10428 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R10430:10438 Kcert.Analyses.base.RoundedReductionTree <> reordered:69 var
+prf 10616:10660 <> fp32_reordered_tree_within_fp16_source_budget
+binder 10671:10678 <> original:70
+binder 10680:10688 <> reordered:71
+binder 10690:10694 <> count:72
+binder 10696:10700 <> value:73
+R10735:10740 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10705:10715 Stdlib.Sorting.Permutation <> Permutation ind
+R10726:10734 Kcert.Analyses.base.RoundedReductionTree <> reordered:71 var
+R10717:10724 Kcert.Analyses.base.RoundedReductionTree <> original:70 var
+R10796:10801 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10741:10762 Kcert.Analyses.base.RoundedReductionTree <> rounded_reduction_tree ind
+R10775:10783 Kcert.Analyses.base.RoundedReductionTree <> reordered:71 var
+R10785:10789 Kcert.Analyses.base.RoundedReductionTree <> count:72 var
+R10791:10795 Kcert.Analyses.base.RoundedReductionTree <> value:73 var
+R10831:10836 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R10818:10818 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10803:10808 Corelib.Init.Datatypes <> length def
+R10810:10817 Kcert.Analyses.base.RoundedReductionTree <> original:70 var
+R10819:10819 Corelib.Init.Datatypes <> S constr
+R10821:10825 Kcert.Analyses.base.RoundedReductionTree <> count:72 var
+R10878:10884 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R10837:10841 Stdlib.ZArith.BinInt Z abs def
+R10848:10848 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10843:10847 Kcert.Analyses.base.RoundedReductionTree <> value:73 var
+R10849:10867 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R10869:10876 Kcert.Analyses.base.RoundedReductionTree <> original:70 var
+R10885:10909 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R10911:10916 Corelib.Init.Datatypes <> length def
+R10918:10925 Kcert.Analyses.base.RoundedReductionTree <> original:70 var
+R10940:10959 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R10961:10968 Kcert.Analyses.base.RoundedReductionTree <> original:70 var
+R11043:11069 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_permutation thm
+R11043:11069 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_permutation thm
+R11123:11154 Kcert.Analyses.base.RoundedReductionTree <> rounded_tree_leaf_and_join_count thm
+R11123:11154 Kcert.Analyses.base.RoundedReductionTree <> rounded_tree_leaf_and_join_count thm
+R11218:11235 Stdlib.Sorting.Permutation <> Permutation_length thm
+R11218:11235 Stdlib.Sorting.Permutation <> Permutation_length thm
+R11303:11343 Kcert.Analyses.base.RoundedReductionTree <> fp32_tree_within_fp16_accumulation_budget thm
+R11303:11343 Kcert.Analyses.base.RoundedReductionTree <> fp32_tree_within_fp16_accumulation_budget thm
+R11388:11413 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_count_monotone thm
+R11421:11426 Corelib.Init.Datatypes <> length def
+R11450:11469 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R11517:11548 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R11388:11413 Kcert.Analyses.base.RoundedReductionTree <> tree_budget_count_monotone thm
+R11421:11426 Corelib.Init.Datatypes <> length def
+R11450:11469 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R11517:11548 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm

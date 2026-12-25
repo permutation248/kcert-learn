@@ -1,0 +1,936 @@
+checking src/Core/Raux.v
+File "./src/Core/Raux.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Raux.v", line 189, characters 6-14:
+Warning: Notation Rle_Rinv is deprecated since 8.19. Use Rinv_le_contravar.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 189, characters 6-14:
+Warning: Notation Rle_Rinv is deprecated since 8.19. Use Rinv_le_contravar.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 571, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 571, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 583, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 583, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1284, characters 8-24:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1284, characters 8-24:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1284, characters 8-24:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1312, characters 35-43:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1312, characters 35-43:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1312, characters 35-43:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1319, characters 35-47:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1319, characters 35-47:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1319, characters 35-47:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1319, characters 35-47:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 36-44:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 36-44:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 36-44:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 54-66:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 54-66:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 54-66:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1325, characters 54-66:
+Warning: Notation Ropp_div_den is deprecated since 8.16. Use Rdiv_opp_r.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1429, characters 15-30:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1429, characters 15-30:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1429, characters 15-30:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1429, characters 15-30:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1884, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1884, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1994, characters 12-22:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 1994, characters 12-22:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2078, characters 10-19:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2078, characters 10-19:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2078, characters 10-19:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2343, characters 14-29:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2343, characters 14-29:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2343, characters 14-29:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2375, characters 12-27:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2375, characters 12-27:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Raux.v", line 2375, characters 12-27:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+checking src/Core/Defs.v
+File "./src/Core/Defs.v", line 22, characters 0-37:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/Float_prop.v
+File "./src/Core/Float_prop.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Float_prop.v", line 461, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Float_prop.v", line 461, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Float_prop.v", line 471, characters 16-23:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Float_prop.v", line 471, characters 16-23:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+checking src/Core/Round_pred.v
+File "./src/Core/Round_pred.v", line 22, characters 0-30:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/Generic_fmt.v
+File "./src/Core/Generic_fmt.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 1985, characters 52-60:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 1989, characters 47-55:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 1992, characters 24-32:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 1992, characters 24-32:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 1993, characters 27-35:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 1993, characters 27-35:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 2043, characters 43-51:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 2054, characters 33-41:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 2054, characters 33-41:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 2055, characters 36-44:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 2055, characters 36-44:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 2386, characters 33-41:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/Core/Ulp.v
+File "./src/Core/Ulp.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Ulp.v", line 1424, characters 10-20:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Ulp.v", line 1424, characters 10-20:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Ulp.v", line 1451, characters 24-34:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Ulp.v", line 1451, characters 24-34:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+checking src/Core/Round_NE.v
+File "./src/Core/Round_NE.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/FIX.v
+File "./src/Core/FIX.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/FLX.v
+File "./src/Core/FLX.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/FLT.v
+File "./src/Core/FLT.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/Core.v
+checking src/Calc/Bracket.v
+File "./src/Calc/Bracket.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Bracket.v", line 23, characters 0-27:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Bracket.v", line 183, characters 13-23:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Bracket.v", line 183, characters 13-23:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Bracket.v", line 407, characters 5-13:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Bracket.v", line 464, characters 5-13:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/Calc/Round.v
+File "./src/Calc/Round.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Round.v", line 334, characters 34-42:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 368, characters 67-75:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 370, characters 76-84:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 370, characters 76-84:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 560, characters 36-44:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 563, characters 51-59:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 563, characters 51-59:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 570, characters 69-77:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 572, characters 75-83:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 572, characters 75-83:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 582, characters 46-54:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 582, characters 46-54:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 582, characters 46-54:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 582, characters 46-54:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 641, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 651, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 651, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 760, characters 9-17:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 808, characters 13-21:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 836, characters 11-19:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 836, characters 11-19:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1082, characters 55-63:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1085, characters 61-69:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1088, characters 62-70:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1118, characters 54-62:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1121, characters 60-68:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1124, characters 61-69:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1144, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1163, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Round.v", line 1163, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/Calc/Operations.v
+File "./src/Calc/Operations.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Operations.v", line 40, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Operations.v", line 52, characters 6-14:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Operations.v", line 52, characters 6-14:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Operations.v", line 65, characters 35-43:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Operations.v", line 65, characters 35-43:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/Calc/Div.v
+File "./src/Calc/Div.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Div.v", line 64, characters 7-15:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 82, characters 12-20:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 82, characters 12-20:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 89, characters 14-21:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 89, characters 14-21:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 98, characters 14-21:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 98, characters 14-21:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 115, characters 12-19:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 115, characters 12-19:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 117, characters 12-19:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Div.v", line 117, characters 12-19:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+checking src/Calc/Sqrt.v
+File "./src/Calc/Sqrt.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Sqrt.v", line 69, characters 7-15:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Sqrt.v", line 70, characters 25-33:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Sqrt.v", line 157, characters 6-14:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Sqrt.v", line 157, characters 6-14:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/Prop/Relative.v
+File "./src/Prop/Relative.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Relative.v", line 568, characters 17-26:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Relative.v", line 568, characters 17-26:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Relative.v", line 568, characters 17-26:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Relative.v", line 572, characters 43-52:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Relative.v", line 572, characters 43-52:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Relative.v", line 572, characters 43-52:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+checking src/IEEE754/BinarySingleNaN.v
+File "./src/IEEE754/BinarySingleNaN.v", line 22, characters 0-53:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 167, characters 14-25:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 167, characters 14-25:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 702, characters 10-21:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 702, characters 10-21:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 727, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 727, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 775, characters 6-17:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 775, characters 6-17:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 845, characters 13-27:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 845, characters 13-27:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 1230, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 1250, characters 9-17:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 1554, characters 6-17:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 1554, characters 6-17:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2246, characters 11-27:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2246, characters 11-27:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2246, characters 11-27:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2246, characters 11-27:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2288, characters 21-30:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2288, characters 21-30:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2288, characters 21-30:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2288, characters 21-30:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2295, characters 13-21:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2295, characters 13-21:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2297, characters 34-43:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2297, characters 34-43:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2297, characters 34-43:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2297, characters 34-43:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2298, characters 47-56:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2298, characters 47-56:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2298, characters 47-56:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2298, characters 47-56:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2384, characters 14-22:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2384, characters 14-22:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2473, characters 16-18:
+Warning: Unused variable sx might be a misspelled constructor. Use _ or _sx
+to silence this warning. [unused-pattern-matching-variable,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2547, characters 41-52:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2547, characters 41-52:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2589, characters 37-48:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2589, characters 37-48:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2851, characters 21-32:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2851, characters 21-32:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2926, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2949, characters 39-53:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2949, characters 39-53:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2949, characters 39-53:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2987, characters 29-36:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 2987, characters 29-36:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 3026, characters 29-36:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 3026, characters 29-36:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 3058, characters 9-17:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/IEEE754/PrimFloat.v
+File "./src/IEEE754/PrimFloat.v", line 24, characters 0-31:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/PrimFloat.v", line 25, characters 0-54:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/IEEE754/Binary.v
+File "./src/IEEE754/Binary.v", line 22, characters 0-53:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/Binary.v", line 162, characters 2-10:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/IEEE754/Bits.v
+File "./src/IEEE754/Bits.v", line 22, characters 0-51:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/Bits.v", line 80, characters 3-11:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 174, characters 41-49:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 174, characters 41-49:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 175, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 175, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 227, characters 7-15:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 240, characters 7-15:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 267, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 267, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 323, characters 55-66:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 323, characters 55-66:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 350, characters 5-13:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 356, characters 10-18:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/IEEE754/Bits.v", line 536, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 536, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 548, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/IEEE754/Bits.v", line 548, characters 12-23:
+Warning: Reference Zeq_bool_eq is deprecated since 9.0. Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+checking src/Prop/Sterbenz.v
+File "./src/Prop/Sterbenz.v", line 22, characters 0-37:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Prop/Round_odd.v
+File "./src/Prop/Round_odd.v", line 23, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Prop/Plus_error.v
+File "./src/Prop/Plus_error.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Prop/Mult_error.v
+File "./src/Prop/Mult_error.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+checking src/Core/FTZ.v
+File "./src/Core/FTZ.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/FTZ.v", line 43, characters 27-35:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 51, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 51, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 56, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 56, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 60, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 60, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 63, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 63, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 66, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 66, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 121, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 121, characters 6-14:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 329, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FTZ.v", line 329, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+checking src/Prop/Double_rounding.v
+File "./src/Prop/Double_rounding.v", line 24, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 1456, characters 14-20:
+Warning: Notation double is deprecated since 8.19. Use Rplus_diag.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 1456, characters 14-20:
+Warning: Notation double is deprecated since 8.19. Use Rplus_diag.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 1456, characters 14-20:
+Warning: Notation double is deprecated since 8.19. Use Rplus_diag.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 2637, characters 8-18:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 2637, characters 8-18:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3057, characters 8-18:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3057, characters 8-18:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3492, characters 10-25:
+Warning: Notation Rinv_mult_distr is deprecated since 8.16. Use Rinv_mult.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3493, characters 25-32:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3492, characters 10-25:
+Warning: Notation Rinv_mult_distr is deprecated since 8.16. Use Rinv_mult.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3492, characters 10-25:
+Warning: Notation Rinv_mult_distr is deprecated since 8.16. Use Rinv_mult.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3492, characters 10-25:
+Warning: Notation Rinv_mult_distr is deprecated since 8.16. Use Rinv_mult.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3492, characters 10-25:
+Warning: Notation Rinv_mult_distr is deprecated since 8.16. Use Rinv_mult.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3493, characters 25-32:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3497, characters 31-38:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 3497, characters 31-38:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4322, characters 12-20:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4322, characters 12-20:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4322, characters 12-20:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4323, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4323, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4323, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4323, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4337, characters 12-20:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4337, characters 12-20:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4337, characters 12-20:
+Warning: Notation Ropp_div is deprecated since 8.19. Use Rdiv_opp_l.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4352, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4352, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4352, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 4352, characters 28-44:
+Warning: Notation Ropp_inv_permute is deprecated since 8.16. Use Rinv_opp.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+checking src/Prop/Div_sqrt_error.v
+File "./src/Prop/Div_sqrt_error.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 182, characters 11-19:
+Warning: Notation Rsqr_div is deprecated since 8.16. Use Rsqr_div'.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 182, characters 11-19:
+Warning: Notation Rsqr_div is deprecated since 8.16. Use Rsqr_div'.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 182, characters 11-19:
+Warning: Notation Rsqr_div is deprecated since 8.16. Use Rsqr_div'.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 182, characters 11-19:
+Warning: Notation Rsqr_div is deprecated since 8.16. Use Rsqr_div'.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 204, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 204, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 211, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 211, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 218, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 218, characters 10-17:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 522, characters 42-51:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 522, characters 42-51:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 522, characters 42-51:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 522, characters 42-51:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 691, characters 11-20:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 691, characters 11-20:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 691, characters 11-20:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 691, characters 11-20:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+checking src/Calc/Plus.v
+File "./src/Calc/Plus.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Plus.v", line 38, characters 7-15:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Plus.v", line 83, characters 5-13:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Plus.v", line 85, characters 10-18:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Plus.v", line 90, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Calc/Plus.v", line 93, characters 9-17:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]

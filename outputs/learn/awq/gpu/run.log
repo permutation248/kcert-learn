@@ -1,0 +1,40 @@
+TEST  unsafe striped reduction on bounded samples: 1024/1024 close
+CPU   legal: ordered 2.38419e-07 vs unguarded 0 -> 0x0004 vs 0x0000
+CPU   overflow: ordered 65519 vs unguarded 65520 -> 0x7bff vs 0x7c00
+CORE  legal: ref=0x0004, checked=0x0000, charge=4624158, limit=4624158 (x 2^-24)
+CORE  overflow: ref=0x7bff, checked=0x7bff, charge=19973553785597, limit=19973553785597 (x 2^-24)
+REJECT exact_only: pass_rejected / unknown-pass
+ACCEPT 1 parallel-half-dot-fp16 [32] 903.7 ms
+ACCEPT 2 gpu.coalesce_workgroups [8] 139.2 ms
+ACCEPT 3 loop.unroll_hint [32] 202.7 ms
+ACCEPT 4 gpu.coarsen_participants [2] 238.6 ms
+ACCEPT 5 loop.fuse_current_readonly_flat_members [] 456.8 ms
+ACCEPT 6 integer.pack_int4_decode [] 689.4 ms
+ACCEPT 7 loop.tile_ordered [16, 32] 999.7 ms
+ACCEPT 8 loop.unroll_hint [16] 1061.0 ms
+ACCEPT 9 gpu.coalesce_workgroups [8] 4914.7 ms
+REJECT repeat: premise_missing / unproved-premise
+REJECT gap12: premise_missing / unproved-premise
+REJECT group16: premise_missing / unproved-premise
+BUILD group4 replay matched, sm_80, grid=128, block=512
+BUILD group8 replay matched, sm_80, grid=64, block=1024
+REJECT alias: caller_contract_violation / Buffers 'activations' [0x1000, 0x3000) and 'output' [0x1000, 0x3000) overlap; the contract requires them to be
+REJECT too_many_rows: caller_contract_violation / Scalar 'rows' = 4097 is outside the contract bounds [0, 4096]
+GPU   NVIDIA A100-PCIE-40GB CUDA_VISIBLE_DEVICES=1
+PASS  inactive   2 x 4096 words + output guards; first two: a5a5 a5a5
+PASS  k0         2 x 4096 words + output guards; first two: 0000 0000
+PASS  k1         2 x 4096 words + output guards; first two: b380 b0b0
+PASS  k31        2 x 4096 words + output guards; first two: 3c20 b290
+PASS  k32        2 x 4096 words + output guards; first two: 3de0 2fe0
+PASS  k33        2 x 4096 words + output guards; first two: 3ca8 2da0
+PASS  k127       2 x 4096 words + output guards; first two: 40d0 3ede
+PASS  k128       2 x 4096 words + output guards; first two: 4040 3e4e
+PASS  k129       2 x 4096 words + output guards; first two: 4034 3e96
+PASS  k4095      2 x 4096 words + output guards; first two: cba2 42f7
+PASS  k4096      2 x 4096 words + output guards; first two: cb86 432f
+PASS  legal      2 x 4096 words + output guards; first two: 0000 0000
+PASS  overflow   2 x 4096 words + output guards; first two: 7bff 7bff
+PASS  mixed      2 x 4096 words + output guards; first two: 04d8 0000
+GPU   median us {'group4': 26.368, 'group8': 24.704} selected group8
+PASS  AWQ 4096x4096: 9 passes, 6 rejections, 2 replays + CUBINs, native=True
+/data/home/wupeihan/projects/kcert/outputs/learn/awq/gpu/result.json

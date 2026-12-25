@@ -1,0 +1,503 @@
+DIGEST af03837df77064f8300925ccff3ba35e
+FKcert.Spec.ir.FloatingChoicePatch
+R185:197 Stdlib.ZArith.ZArith <> <> lib
+R199:212 Stdlib.Arith.PeanoNat <> <> lib
+R249:260 Kcert.Spec.ir.FloatingBits <> <> lib
+R262:276 Kcert.Spec.ir.FloatingCompute <> <> lib
+R278:291 Kcert.Spec.ir.FloatingResult <> <> lib
+R293:313 Kcert.Spec.ir.FloatingScalarChoices <> <> lib
+def 327:347 <> fp32_reference_binary
+R352:354 Corelib.Init.Datatypes <> nat ind
+binder 357:365 <> operation:1
+binder 367:371 <> first:2
+binder 373:378 <> second:3
+R390:412 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R414:421 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R423:433 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R435:443 Kcert.Spec.ir.FloatingChoicePatch <> operation:1 var
+R445:449 Kcert.Spec.ir.FloatingChoicePatch <> first:2 var
+R451:456 Kcert.Spec.ir.FloatingChoicePatch <> second:3 var
+R463:466 Corelib.Init.Datatypes <> Some constr
+R483:486 Corelib.Init.Datatypes <> None constr
+def 509:526 <> fp32_reference_fma
+R531:533 Corelib.Init.Datatypes <> nat ind
+binder 536:540 <> first:4
+binder 542:547 <> second:5
+binder 549:553 <> third:6
+R565:584 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma def
+R586:593 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R595:605 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R607:611 Kcert.Spec.ir.FloatingChoicePatch <> first:4 var
+R613:618 Kcert.Spec.ir.FloatingChoicePatch <> second:5 var
+R620:624 Kcert.Spec.ir.FloatingChoicePatch <> third:6 var
+R631:634 Corelib.Init.Datatypes <> Some constr
+R651:654 Corelib.Init.Datatypes <> None constr
+def 677:698 <> fp32_reference_choices
+R702:724 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+R744:761 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R744:761 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R744:761 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R786:800 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R786:800 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R764:784 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_binary def
+R803:820 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_fma def
+R744:761 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R744:761 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R744:761 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R786:800 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R786:800 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R764:784 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_binary def
+R803:820 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_fma def
+R906:926 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_binary def
+R951:976 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_refl thm
+R951:976 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_refl thm
+R989:1017 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary_valid thm
+R989:1017 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary_valid thm
+R1118:1135 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_fma def
+R1160:1185 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_refl thm
+R1160:1185 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_refl thm
+R1198:1223 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma_valid thm
+R1198:1223 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma_valid thm
+def 1261:1283 <> fp32_binary_code_eq_dec
+R1297:1329 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary_operation ind
+binder 1286:1289 <> left:7
+binder 1291:1295 <> right:8
+R1334:1334 Corelib.Init.Specif <> ::type_scope:'{'_x_'}'_'+'_'{'_x_'}' not
+R1345:1347 Corelib.Init.Specif <> ::type_scope:'{'_x_'}'_'+'_'{'_x_'}' not
+R1359:1359 Corelib.Init.Specif <> ::type_scope:'{'_x_'}'_'+'_'{'_x_'}' not
+R1339:1339 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1335:1338 Kcert.Spec.ir.FloatingChoicePatch <> left:7 var
+R1340:1344 Kcert.Spec.ir.FloatingChoicePatch <> right:8 var
+R1352:1353 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1348:1351 Kcert.Spec.ir.FloatingChoicePatch <> left:7 var
+R1354:1358 Kcert.Spec.ir.FloatingChoicePatch <> right:8 var
+def 1406:1431 <> fp32_patch_binary_function
+binder 1433:1439 <> choices:9
+binder 1441:1444 <> site:10
+binder 1446:1454 <> operation:11
+binder 1456:1460 <> first:12
+binder 1462:1467 <> second:13
+binder 1469:1474 <> actual:14
+binder 1476:1480 <> other:15
+binder 1482:1485 <> code:16
+binder 1487:1487 <> x:17
+binder 1489:1489 <> y:18
+R1498:1507 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R1509:1513 Kcert.Spec.ir.FloatingChoicePatch <> other:15 var
+R1515:1518 Kcert.Spec.ir.FloatingChoicePatch <> site:10 var
+R1782:1799 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R1801:1807 Kcert.Spec.ir.FloatingChoicePatch <> choices:9 var
+R1809:1813 Kcert.Spec.ir.FloatingChoicePatch <> other:15 var
+R1815:1818 Kcert.Spec.ir.FloatingChoicePatch <> code:16 var
+R1820:1820 Kcert.Spec.ir.FloatingChoicePatch <> x:17 var
+R1822:1822 Kcert.Spec.ir.FloatingChoicePatch <> y:18 var
+R1528:1550 Kcert.Spec.ir.FloatingChoicePatch <> fp32_binary_code_eq_dec def
+R1552:1555 Kcert.Spec.ir.FloatingChoicePatch <> code:16 var
+R1557:1565 Kcert.Spec.ir.FloatingChoicePatch <> operation:11 var
+R1734:1751 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R1753:1759 Kcert.Spec.ir.FloatingChoicePatch <> choices:9 var
+R1761:1765 Kcert.Spec.ir.FloatingChoicePatch <> other:15 var
+R1767:1770 Kcert.Spec.ir.FloatingChoicePatch <> code:16 var
+R1772:1772 Kcert.Spec.ir.FloatingChoicePatch <> x:17 var
+R1774:1774 Kcert.Spec.ir.FloatingChoicePatch <> y:18 var
+R1577:1584 Stdlib.ZArith.BinInt Z eq_dec def
+R1586:1586 Kcert.Spec.ir.FloatingChoicePatch <> x:17 var
+R1588:1592 Kcert.Spec.ir.FloatingChoicePatch <> first:12 var
+R1686:1703 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R1705:1711 Kcert.Spec.ir.FloatingChoicePatch <> choices:9 var
+R1713:1717 Kcert.Spec.ir.FloatingChoicePatch <> other:15 var
+R1719:1722 Kcert.Spec.ir.FloatingChoicePatch <> code:16 var
+R1724:1724 Kcert.Spec.ir.FloatingChoicePatch <> x:17 var
+R1726:1726 Kcert.Spec.ir.FloatingChoicePatch <> y:18 var
+R1602:1609 Stdlib.ZArith.BinInt Z eq_dec def
+R1611:1611 Kcert.Spec.ir.FloatingChoicePatch <> y:18 var
+R1613:1618 Kcert.Spec.ir.FloatingChoicePatch <> second:13 var
+R1637:1654 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R1656:1662 Kcert.Spec.ir.FloatingChoicePatch <> choices:9 var
+R1664:1668 Kcert.Spec.ir.FloatingChoicePatch <> other:15 var
+R1670:1673 Kcert.Spec.ir.FloatingChoicePatch <> code:16 var
+R1675:1675 Kcert.Spec.ir.FloatingChoicePatch <> x:17 var
+R1677:1677 Kcert.Spec.ir.FloatingChoicePatch <> y:18 var
+R1625:1630 Kcert.Spec.ir.FloatingChoicePatch <> actual:14 var
+def 1836:1852 <> fp32_patch_binary
+R1863:1885 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+binder 1855:1861 <> choices:19
+R1894:1896 Corelib.Init.Datatypes <> nat ind
+binder 1889:1892 <> site:20
+R1911:1943 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary_operation ind
+binder 1901:1909 <> operation:21
+R1967:1967 Corelib.Numbers.BinNums <> Z ind
+binder 1947:1951 <> first:22
+binder 1953:1958 <> second:23
+binder 1960:1965 <> actual:24
+binder 1989:1997 <> reference:25
+R2081:2086 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2066:2066 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1999:2021 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R2023:2030 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R2032:2042 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R2044:2052 Kcert.Spec.ir.FloatingChoicePatch <> operation:21 var
+R2054:2058 Kcert.Spec.ir.FloatingChoicePatch <> first:22 var
+R2060:2065 Kcert.Spec.ir.FloatingChoicePatch <> second:23 var
+R2067:2070 Corelib.Init.Datatypes <> Some constr
+R2072:2080 Kcert.Spec.ir.FloatingChoicePatch <> reference:25 var
+R2087:2107 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R2109:2116 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R2118:2126 Kcert.Spec.ir.FloatingChoicePatch <> reference:25 var
+R2128:2133 Kcert.Spec.ir.FloatingChoicePatch <> actual:24 var
+binder 1972:1980 <> Permitted:26
+R2138:2160 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+R2180:2197 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2180:2197 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2180:2197 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2281:2295 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2281:2295 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2200:2225 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary_function def
+R2298:2312 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2180:2197 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2180:2197 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2180:2197 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2281:2295 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2281:2295 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2200:2225 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary_function def
+R2298:2312 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2380:2405 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary_function def
+R2421:2430 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R2463:2488 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2421:2430 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R2463:2488 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2516:2538 Kcert.Spec.ir.FloatingChoicePatch <> fp32_binary_code_eq_dec def
+R2574:2599 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2516:2538 Kcert.Spec.ir.FloatingChoicePatch <> fp32_binary_code_eq_dec def
+R2574:2599 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2627:2634 Stdlib.ZArith.BinInt Z eq_dec def
+R2660:2685 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2627:2634 Stdlib.ZArith.BinInt Z eq_dec def
+R2660:2685 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2713:2720 Stdlib.ZArith.BinInt Z eq_dec def
+R2774:2799 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2713:2720 Stdlib.ZArith.BinInt Z eq_dec def
+R2774:2799 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R2830:2852 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R2830:2852 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+def 2886:2908 <> fp32_patch_fma_function
+binder 2910:2916 <> choices:27
+binder 2918:2921 <> site:28
+binder 2923:2927 <> first:29
+binder 2929:2934 <> second:30
+binder 2936:2940 <> third:31
+binder 2942:2947 <> actual:32
+binder 2949:2953 <> other:33
+binder 2955:2955 <> x:34
+binder 2957:2957 <> y:35
+binder 2959:2959 <> z:36
+R2968:2977 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R2979:2983 Kcert.Spec.ir.FloatingChoicePatch <> other:33 var
+R2985:2988 Kcert.Spec.ir.FloatingChoicePatch <> site:28 var
+R3211:3225 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3227:3233 Kcert.Spec.ir.FloatingChoicePatch <> choices:27 var
+R3235:3239 Kcert.Spec.ir.FloatingChoicePatch <> other:33 var
+R3241:3241 Kcert.Spec.ir.FloatingChoicePatch <> x:34 var
+R3243:3243 Kcert.Spec.ir.FloatingChoicePatch <> y:35 var
+R3245:3245 Kcert.Spec.ir.FloatingChoicePatch <> z:36 var
+R2998:3005 Stdlib.ZArith.BinInt Z eq_dec def
+R3007:3007 Kcert.Spec.ir.FloatingChoicePatch <> x:34 var
+R3009:3013 Kcert.Spec.ir.FloatingChoicePatch <> first:29 var
+R3169:3183 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3185:3191 Kcert.Spec.ir.FloatingChoicePatch <> choices:27 var
+R3193:3197 Kcert.Spec.ir.FloatingChoicePatch <> other:33 var
+R3199:3199 Kcert.Spec.ir.FloatingChoicePatch <> x:34 var
+R3201:3201 Kcert.Spec.ir.FloatingChoicePatch <> y:35 var
+R3203:3203 Kcert.Spec.ir.FloatingChoicePatch <> z:36 var
+R3023:3030 Stdlib.ZArith.BinInt Z eq_dec def
+R3032:3032 Kcert.Spec.ir.FloatingChoicePatch <> y:35 var
+R3034:3039 Kcert.Spec.ir.FloatingChoicePatch <> second:30 var
+R3127:3141 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3143:3149 Kcert.Spec.ir.FloatingChoicePatch <> choices:27 var
+R3151:3155 Kcert.Spec.ir.FloatingChoicePatch <> other:33 var
+R3157:3157 Kcert.Spec.ir.FloatingChoicePatch <> x:34 var
+R3159:3159 Kcert.Spec.ir.FloatingChoicePatch <> y:35 var
+R3161:3161 Kcert.Spec.ir.FloatingChoicePatch <> z:36 var
+R3051:3058 Stdlib.ZArith.BinInt Z eq_dec def
+R3060:3060 Kcert.Spec.ir.FloatingChoicePatch <> z:36 var
+R3062:3066 Kcert.Spec.ir.FloatingChoicePatch <> third:31 var
+R3085:3099 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3101:3107 Kcert.Spec.ir.FloatingChoicePatch <> choices:27 var
+R3109:3113 Kcert.Spec.ir.FloatingChoicePatch <> other:33 var
+R3115:3115 Kcert.Spec.ir.FloatingChoicePatch <> x:34 var
+R3117:3117 Kcert.Spec.ir.FloatingChoicePatch <> y:35 var
+R3119:3119 Kcert.Spec.ir.FloatingChoicePatch <> z:36 var
+R3073:3078 Kcert.Spec.ir.FloatingChoicePatch <> actual:32 var
+def 3259:3272 <> fp32_patch_fma
+R3283:3305 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+binder 3275:3281 <> choices:37
+R3314:3316 Corelib.Init.Datatypes <> nat ind
+binder 3309:3312 <> site:38
+R3346:3346 Corelib.Numbers.BinNums <> Z ind
+binder 3320:3324 <> first:39
+binder 3326:3331 <> second:40
+binder 3333:3337 <> third:41
+binder 3339:3344 <> actual:42
+binder 3368:3376 <> reference:43
+R3453:3458 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3438:3438 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3378:3397 Kcert.Spec.ir.FloatingCompute <> floating_compute_fma def
+R3399:3406 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R3408:3418 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3420:3424 Kcert.Spec.ir.FloatingChoicePatch <> first:39 var
+R3426:3431 Kcert.Spec.ir.FloatingChoicePatch <> second:40 var
+R3433:3437 Kcert.Spec.ir.FloatingChoicePatch <> third:41 var
+R3439:3442 Corelib.Init.Datatypes <> Some constr
+R3444:3452 Kcert.Spec.ir.FloatingChoicePatch <> reference:43 var
+R3459:3479 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3481:3488 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R3490:3498 Kcert.Spec.ir.FloatingChoicePatch <> reference:43 var
+R3500:3505 Kcert.Spec.ir.FloatingChoicePatch <> actual:42 var
+binder 3351:3359 <> Permitted:44
+R3510:3532 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+R3552:3569 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3552:3569 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3552:3569 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3610:3624 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3610:3624 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3572:3589 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3627:3649 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma_function def
+R3552:3569 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3552:3569 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3552:3569 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3610:3624 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3610:3624 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3572:3589 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3627:3649 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma_function def
+R3709:3734 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R3709:3734 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_coupled proj
+R3802:3824 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma_function def
+R3840:3849 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R3882:3904 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R3840:3849 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R3882:3904 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R3932:3939 Stdlib.ZArith.BinInt Z eq_dec def
+R3965:3987 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R3932:3939 Stdlib.ZArith.BinInt Z eq_dec def
+R3965:3987 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R4015:4022 Stdlib.ZArith.BinInt Z eq_dec def
+R4049:4071 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R4015:4022 Stdlib.ZArith.BinInt Z eq_dec def
+R4049:4071 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R4099:4106 Stdlib.ZArith.BinInt Z eq_dec def
+R4159:4181 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+R4099:4106 Stdlib.ZArith.BinInt Z eq_dec def
+R4159:4181 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_coupled proj
+def 4216:4236 <> fp32_choices_agree_at
+binder 4238:4241 <> left:45
+binder 4243:4247 <> right:46
+binder 4249:4252 <> site:47
+R4258:4258 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4351:4357 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4435:4435 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+binder 4266:4269 <> code:48
+binder 4271:4271 <> x:49
+binder 4273:4273 <> y:50
+R4312:4312 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4275:4292 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R4294:4297 Kcert.Spec.ir.FloatingChoicePatch <> left:45 var
+R4299:4302 Kcert.Spec.ir.FloatingChoicePatch <> site:47 var
+R4304:4307 Kcert.Spec.ir.FloatingChoicePatch <> code:48 var
+R4309:4309 Kcert.Spec.ir.FloatingChoicePatch <> x:49 var
+R4311:4311 Kcert.Spec.ir.FloatingChoicePatch <> y:50 var
+R4313:4330 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R4332:4336 Kcert.Spec.ir.FloatingChoicePatch <> right:46 var
+R4338:4341 Kcert.Spec.ir.FloatingChoicePatch <> site:47 var
+R4343:4346 Kcert.Spec.ir.FloatingChoicePatch <> code:48 var
+R4348:4348 Kcert.Spec.ir.FloatingChoicePatch <> x:49 var
+R4350:4350 Kcert.Spec.ir.FloatingChoicePatch <> y:50 var
+binder 4365:4365 <> x:51
+binder 4367:4367 <> y:52
+binder 4369:4369 <> z:53
+R4402:4402 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4371:4385 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R4387:4390 Kcert.Spec.ir.FloatingChoicePatch <> left:45 var
+R4392:4395 Kcert.Spec.ir.FloatingChoicePatch <> site:47 var
+R4397:4397 Kcert.Spec.ir.FloatingChoicePatch <> x:51 var
+R4399:4399 Kcert.Spec.ir.FloatingChoicePatch <> y:52 var
+R4401:4401 Kcert.Spec.ir.FloatingChoicePatch <> z:53 var
+R4403:4417 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R4419:4423 Kcert.Spec.ir.FloatingChoicePatch <> right:46 var
+R4425:4428 Kcert.Spec.ir.FloatingChoicePatch <> site:47 var
+R4430:4430 Kcert.Spec.ir.FloatingChoicePatch <> x:51 var
+R4432:4432 Kcert.Spec.ir.FloatingChoicePatch <> y:52 var
+R4434:4434 Kcert.Spec.ir.FloatingChoicePatch <> z:53 var
+prf 4446:4468 <> fp32_choices_agree_refl
+binder 4479:4485 <> choices:54
+binder 4487:4490 <> site:55
+R4492:4512 Kcert.Spec.ir.FloatingChoicePatch <> fp32_choices_agree_at def
+R4514:4520 Kcert.Spec.ir.FloatingChoicePatch <> choices:54 var
+R4522:4528 Kcert.Spec.ir.FloatingChoicePatch <> choices:54 var
+R4530:4533 Kcert.Spec.ir.FloatingChoicePatch <> site:55 var
+prf 4582:4605 <> fp32_choices_agree_trans
+binder 4616:4620 <> first:56
+binder 4622:4627 <> middle:57
+binder 4629:4632 <> last:58
+binder 4634:4637 <> site:59
+R4680:4683 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4641:4661 Kcert.Spec.ir.FloatingChoicePatch <> fp32_choices_agree_at def
+R4663:4667 Kcert.Spec.ir.FloatingChoicePatch <> first:56 var
+R4669:4674 Kcert.Spec.ir.FloatingChoicePatch <> middle:57 var
+R4676:4679 Kcert.Spec.ir.FloatingChoicePatch <> site:59 var
+R4722:4725 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4684:4704 Kcert.Spec.ir.FloatingChoicePatch <> fp32_choices_agree_at def
+R4706:4711 Kcert.Spec.ir.FloatingChoicePatch <> middle:57 var
+R4713:4716 Kcert.Spec.ir.FloatingChoicePatch <> last:58 var
+R4718:4721 Kcert.Spec.ir.FloatingChoicePatch <> site:59 var
+R4726:4746 Kcert.Spec.ir.FloatingChoicePatch <> fp32_choices_agree_at def
+R4748:4752 Kcert.Spec.ir.FloatingChoicePatch <> first:56 var
+R4754:4757 Kcert.Spec.ir.FloatingChoicePatch <> last:58 var
+R4759:4762 Kcert.Spec.ir.FloatingChoicePatch <> site:59 var
+prf 4921:4943 <> fp32_patch_binary_other
+binder 4954:4960 <> choices:60
+binder 4962:4965 <> site:61
+binder 4967:4975 <> operation:62
+binder 4977:4981 <> first:63
+binder 4983:4988 <> second:64
+binder 4990:4995 <> actual:65
+binder 4997:5005 <> Permitted:66
+binder 5007:5011 <> other:67
+R5026:5029 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5020:5021 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R5015:5019 Kcert.Spec.ir.FloatingChoicePatch <> other:67 var
+R5022:5025 Kcert.Spec.ir.FloatingChoicePatch <> site:61 var
+R5030:5050 Kcert.Spec.ir.FloatingChoicePatch <> fp32_choices_agree_at def
+R5053:5069 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary def
+R5071:5077 Kcert.Spec.ir.FloatingChoicePatch <> choices:60 var
+R5079:5082 Kcert.Spec.ir.FloatingChoicePatch <> site:61 var
+R5084:5092 Kcert.Spec.ir.FloatingChoicePatch <> operation:62 var
+R5094:5098 Kcert.Spec.ir.FloatingChoicePatch <> first:63 var
+R5100:5105 Kcert.Spec.ir.FloatingChoicePatch <> second:64 var
+R5107:5112 Kcert.Spec.ir.FloatingChoicePatch <> actual:65 var
+R5114:5122 Kcert.Spec.ir.FloatingChoicePatch <> Permitted:66 var
+R5125:5131 Kcert.Spec.ir.FloatingChoicePatch <> choices:60 var
+R5133:5137 Kcert.Spec.ir.FloatingChoicePatch <> other:67 var
+R5259:5275 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary def
+R5277:5294 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R5304:5329 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary_function def
+R5343:5352 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R5343:5352 Stdlib.Arith.PeanoNat Nat eq_dec thm
+prf 5408:5427 <> fp32_patch_fma_other
+binder 5438:5444 <> choices:68
+binder 5446:5449 <> site:69
+binder 5451:5455 <> first:70
+binder 5457:5462 <> second:71
+binder 5464:5468 <> third:72
+binder 5470:5475 <> actual:73
+binder 5477:5485 <> Permitted:74
+binder 5487:5491 <> other:75
+R5506:5509 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5500:5501 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R5495:5499 Kcert.Spec.ir.FloatingChoicePatch <> other:75 var
+R5502:5505 Kcert.Spec.ir.FloatingChoicePatch <> site:69 var
+R5510:5530 Kcert.Spec.ir.FloatingChoicePatch <> fp32_choices_agree_at def
+R5533:5546 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma def
+R5548:5554 Kcert.Spec.ir.FloatingChoicePatch <> choices:68 var
+R5556:5559 Kcert.Spec.ir.FloatingChoicePatch <> site:69 var
+R5561:5565 Kcert.Spec.ir.FloatingChoicePatch <> first:70 var
+R5567:5572 Kcert.Spec.ir.FloatingChoicePatch <> second:71 var
+R5574:5578 Kcert.Spec.ir.FloatingChoicePatch <> third:72 var
+R5580:5585 Kcert.Spec.ir.FloatingChoicePatch <> actual:73 var
+R5587:5595 Kcert.Spec.ir.FloatingChoicePatch <> Permitted:74 var
+R5598:5604 Kcert.Spec.ir.FloatingChoicePatch <> choices:68 var
+R5606:5610 Kcert.Spec.ir.FloatingChoicePatch <> other:75 var
+R5728:5741 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma def
+R5743:5757 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R5767:5789 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma_function def
+R5803:5812 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R5803:5812 Stdlib.Arith.PeanoNat Nat eq_dec thm
+prf 5868:5889 <> fp32_patch_binary_here
+binder 5900:5906 <> choices:76
+binder 5908:5911 <> site:77
+binder 5913:5921 <> operation:78
+binder 5923:5927 <> first:79
+binder 5929:5934 <> second:80
+binder 5936:5941 <> actual:81
+binder 5943:5951 <> Permitted:82
+R6074:6074 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5955:5972 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R5975:5991 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary def
+R5993:5999 Kcert.Spec.ir.FloatingChoicePatch <> choices:76 var
+R6001:6004 Kcert.Spec.ir.FloatingChoicePatch <> site:77 var
+R6006:6014 Kcert.Spec.ir.FloatingChoicePatch <> operation:78 var
+R6016:6020 Kcert.Spec.ir.FloatingChoicePatch <> first:79 var
+R6022:6027 Kcert.Spec.ir.FloatingChoicePatch <> second:80 var
+R6029:6034 Kcert.Spec.ir.FloatingChoicePatch <> actual:81 var
+R6036:6044 Kcert.Spec.ir.FloatingChoicePatch <> Permitted:82 var
+R6047:6050 Kcert.Spec.ir.FloatingChoicePatch <> site:77 var
+R6052:6060 Kcert.Spec.ir.FloatingChoicePatch <> operation:78 var
+R6062:6066 Kcert.Spec.ir.FloatingChoicePatch <> first:79 var
+R6068:6073 Kcert.Spec.ir.FloatingChoicePatch <> second:80 var
+R6075:6080 Kcert.Spec.ir.FloatingChoicePatch <> actual:81 var
+R6103:6119 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary def
+R6121:6138 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R6148:6173 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_binary_function def
+R6187:6196 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R6211:6233 Kcert.Spec.ir.FloatingChoicePatch <> fp32_binary_code_eq_dec def
+R6260:6267 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6187:6196 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R6211:6233 Kcert.Spec.ir.FloatingChoicePatch <> fp32_binary_code_eq_dec def
+R6211:6233 Kcert.Spec.ir.FloatingChoicePatch <> fp32_binary_code_eq_dec def
+R6260:6267 Stdlib.ZArith.BinInt Z eq_dec def
+R6260:6267 Stdlib.ZArith.BinInt Z eq_dec def
+R6260:6267 Stdlib.ZArith.BinInt Z eq_dec def
+R6260:6267 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+R6283:6290 Stdlib.ZArith.BinInt Z eq_dec def
+prf 6332:6350 <> fp32_patch_fma_here
+binder 6361:6367 <> choices:83
+binder 6369:6372 <> site:84
+binder 6374:6378 <> first:85
+binder 6380:6385 <> second:86
+binder 6387:6391 <> third:87
+binder 6393:6398 <> actual:88
+binder 6400:6408 <> Permitted:89
+R6517:6517 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6412:6426 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R6429:6442 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma def
+R6444:6450 Kcert.Spec.ir.FloatingChoicePatch <> choices:83 var
+R6452:6455 Kcert.Spec.ir.FloatingChoicePatch <> site:84 var
+R6457:6461 Kcert.Spec.ir.FloatingChoicePatch <> first:85 var
+R6463:6468 Kcert.Spec.ir.FloatingChoicePatch <> second:86 var
+R6470:6474 Kcert.Spec.ir.FloatingChoicePatch <> third:87 var
+R6476:6481 Kcert.Spec.ir.FloatingChoicePatch <> actual:88 var
+R6483:6491 Kcert.Spec.ir.FloatingChoicePatch <> Permitted:89 var
+R6494:6497 Kcert.Spec.ir.FloatingChoicePatch <> site:84 var
+R6499:6503 Kcert.Spec.ir.FloatingChoicePatch <> first:85 var
+R6505:6510 Kcert.Spec.ir.FloatingChoicePatch <> second:86 var
+R6512:6516 Kcert.Spec.ir.FloatingChoicePatch <> third:87 var
+R6518:6523 Kcert.Spec.ir.FloatingChoicePatch <> actual:88 var
+R6546:6559 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma def
+R6561:6575 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R6585:6607 Kcert.Spec.ir.FloatingChoicePatch <> fp32_patch_fma_function def
+R6621:6630 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R6644:6651 Stdlib.ZArith.BinInt Z eq_dec def
+R6667:6674 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6621:6630 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R6644:6651 Stdlib.ZArith.BinInt Z eq_dec def
+R6644:6651 Stdlib.ZArith.BinInt Z eq_dec def
+R6667:6674 Stdlib.ZArith.BinInt Z eq_dec def
+R6667:6674 Stdlib.ZArith.BinInt Z eq_dec def
+R6667:6674 Stdlib.ZArith.BinInt Z eq_dec def
+R6667:6674 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def
+R6692:6699 Stdlib.ZArith.BinInt Z eq_dec def

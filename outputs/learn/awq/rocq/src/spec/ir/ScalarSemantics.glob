@@ -1,0 +1,704 @@
+DIGEST 0f684b39a6ec353a34ebd04df4ba685a
+FKcert.Spec.ir.ScalarSemantics
+R201:214 Stdlib.Strings.String <> <> lib
+R216:225 Stdlib.Lists.List <> <> lib
+R227:239 Stdlib.ZArith.ZArith <> <> lib
+R241:249 Stdlib.Bool.Bool <> <> lib
+R286:291 Kcert.Spec.ir.Scalar <> <> lib
+R293:301 Kcert.Spec.ir.ScalarOps <> <> lib
+R303:318 Kcert.Spec.ir.ExecutionOutcome <> <> lib
+R328:340 Stdlib.Lists.List ListNotations <> mod
+ind 399:412 <> scalar_payload
+constr 417:427 <> PayloadBits
+constr 442:454 <> PayloadPoison
+R437:437 Corelib.Numbers.BinNums <> Z ind
+binder 430:433 <> bits:3
+scheme 399:412 <> scalar_payload_rect
+scheme 399:412 <> scalar_payload_ind
+scheme 399:412 <> scalar_payload_rec
+scheme 399:412 <> scalar_payload_sind
+def 469:478 <> payload_of
+R485:496 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 481:481 <> v:4
+R501:514 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+R527:527 Kcert.Spec.ir.ScalarSemantics <> v:4 var
+R534:537 Kcert.Spec.ir.Scalar <> Bits constr
+R546:556 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R562:567 Kcert.Spec.ir.Scalar <> Poison constr
+R574:586 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+def 605:615 <> pack_scalar
+R623:633 Kcert.Spec.ir.Scalar <> index_width ind
+binder 618:619 <> iw:6
+R641:651 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 637:637 <> t:7
+R663:676 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+binder 659:659 <> v:8
+R681:692 Kcert.Spec.ir.Scalar <> scalar_value ind
+R705:705 Kcert.Spec.ir.ScalarSemantics <> v:8 var
+R716:726 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R733:741 Kcert.Spec.ir.Scalar <> make_bits def
+R743:744 Kcert.Spec.ir.ScalarSemantics <> iw:6 var
+R746:746 Kcert.Spec.ir.ScalarSemantics <> t:7 var
+R754:766 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R771:776 Kcert.Spec.ir.Scalar <> Poison constr
+R778:778 Kcert.Spec.ir.ScalarSemantics <> t:7 var
+prf 794:816 <> pack_scalar_well_formed
+binder 827:828 <> iw:10
+binder 830:830 <> t:11
+binder 832:832 <> v:12
+R872:875 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R868:870 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R837:846 Kcert.Spec.ir.Scalar <> value_type def
+R849:859 Kcert.Spec.ir.ScalarSemantics <> pack_scalar def
+R861:862 Kcert.Spec.ir.ScalarSemantics <> iw:10 var
+R864:864 Kcert.Spec.ir.ScalarSemantics <> t:11 var
+R866:866 Kcert.Spec.ir.ScalarSemantics <> v:12 var
+R871:871 Kcert.Spec.ir.ScalarSemantics <> t:11 var
+R876:892 Kcert.Spec.ir.Scalar <> value_well_formed def
+R894:895 Kcert.Spec.ir.ScalarSemantics <> iw:10 var
+R898:908 Kcert.Spec.ir.ScalarSemantics <> pack_scalar def
+R910:911 Kcert.Spec.ir.ScalarSemantics <> iw:10 var
+R913:913 Kcert.Spec.ir.ScalarSemantics <> t:11 var
+R915:915 Kcert.Spec.ir.ScalarSemantics <> v:12 var
+R980:980 Corelib.Init.Logic <> I constr
+R980:980 Corelib.Init.Logic <> I constr
+R991:1011 Kcert.Spec.ir.Scalar <> make_bits_well_formed thm
+R991:1011 Kcert.Spec.ir.Scalar <> make_bits_well_formed thm
+def 1031:1042 <> compare_bits
+R1050:1060 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1045:1046 <> iw:13
+R1068:1078 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1064:1064 <> t:14
+R1090:1106 Kcert.Spec.ir.ScalarOps <> integer_predicate ind
+binder 1086:1086 <> p:15
+R1116:1116 Corelib.Numbers.BinNums <> Z ind
+binder 1110:1110 <> a:16
+binder 1112:1112 <> b:17
+R1121:1124 Corelib.Init.Datatypes <> bool ind
+R1141:1151 Kcert.Spec.ir.Scalar <> signed_bits def
+R1153:1154 Kcert.Spec.ir.ScalarSemantics <> iw:13 var
+R1156:1156 Kcert.Spec.ir.ScalarSemantics <> t:14 var
+R1158:1158 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+binder 1135:1136 <> sa:18
+R1175:1185 Kcert.Spec.ir.Scalar <> signed_bits def
+R1187:1188 Kcert.Spec.ir.ScalarSemantics <> iw:13 var
+R1190:1190 Kcert.Spec.ir.ScalarSemantics <> t:14 var
+R1192:1192 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+binder 1169:1170 <> sb:19
+R1205:1205 Kcert.Spec.ir.ScalarSemantics <> p:15 var
+R1216:1217 Kcert.Spec.ir.ScalarOps <> Eq constr
+R1223:1226 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1222:1222 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+R1227:1227 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+R1231:1232 Kcert.Spec.ir.ScalarOps <> Ne constr
+R1237:1240 Corelib.Init.Datatypes <> negb def
+R1244:1247 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1243:1243 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+R1248:1248 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+R1255:1257 Kcert.Spec.ir.ScalarOps <> SLt constr
+R1264:1267 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1262:1263 Kcert.Spec.ir.ScalarSemantics <> sa:18 var
+R1268:1269 Kcert.Spec.ir.ScalarSemantics <> sb:19 var
+R1273:1275 Kcert.Spec.ir.ScalarOps <> SLe constr
+R1282:1286 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1280:1281 Kcert.Spec.ir.ScalarSemantics <> sa:18 var
+R1287:1288 Kcert.Spec.ir.ScalarSemantics <> sb:19 var
+R1292:1294 Kcert.Spec.ir.ScalarOps <> SGt constr
+R1301:1304 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1299:1300 Kcert.Spec.ir.ScalarSemantics <> sb:19 var
+R1305:1306 Kcert.Spec.ir.ScalarSemantics <> sa:18 var
+R1310:1312 Kcert.Spec.ir.ScalarOps <> SGe constr
+R1319:1323 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1317:1318 Kcert.Spec.ir.ScalarSemantics <> sb:19 var
+R1324:1325 Kcert.Spec.ir.ScalarSemantics <> sa:18 var
+R1331:1333 Kcert.Spec.ir.ScalarOps <> ULt constr
+R1339:1342 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1338:1338 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+R1343:1343 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+R1347:1349 Kcert.Spec.ir.ScalarOps <> ULe constr
+R1355:1359 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1354:1354 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+R1360:1360 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+R1364:1366 Kcert.Spec.ir.ScalarOps <> UGt constr
+R1372:1375 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1371:1371 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+R1376:1376 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+R1380:1382 Kcert.Spec.ir.ScalarOps <> UGe constr
+R1388:1392 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1387:1387 Kcert.Spec.ir.ScalarSemantics <> b:17 var
+R1393:1393 Kcert.Spec.ir.ScalarSemantics <> a:16 var
+def 1414:1432 <> eval_binary_payload
+R1440:1450 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1435:1436 <> iw:21
+R1458:1468 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 1454:1454 <> t:22
+R1485:1497 Kcert.Spec.ir.ScalarOps <> binary_opcode ind
+binder 1476:1481 <> opcode:23
+R1507:1520 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+binder 1501:1501 <> a:24
+binder 1503:1503 <> b:25
+R1525:1541 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R1543:1556 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+R1569:1569 Kcert.Spec.ir.ScalarSemantics <> b:25 var
+R1580:1592 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R1597:1604 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R1606:1618 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R1624:1634 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R1656:1661 Kcert.Spec.ir.ScalarSemantics <> opcode:23 var
+R1668:1671 Kcert.Spec.ir.ScalarOps <> DivS constr
+R1675:1678 Kcert.Spec.ir.ScalarOps <> DivU constr
+R1682:1685 Kcert.Spec.ir.ScalarOps <> RemS constr
+R1689:1692 Kcert.Spec.ir.ScalarOps <> RemU constr
+R1698:1701 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1698:1701 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1698:1701 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1698:1701 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1711:1715 Corelib.Init.Datatypes <> false constr
+R1801:1801 Kcert.Spec.ir.ScalarSemantics <> a:24 var
+R1818:1830 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R1835:1842 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R1844:1856 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R1868:1878 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R1907:1917 Kcert.Spec.ir.Scalar <> signed_bits def
+R1919:1920 Kcert.Spec.ir.ScalarSemantics <> iw:21 var
+R1922:1922 Kcert.Spec.ir.ScalarSemantics <> t:22 var
+binder 1901:1902 <> sx:29
+R1951:1961 Kcert.Spec.ir.Scalar <> signed_bits def
+R1963:1964 Kcert.Spec.ir.ScalarSemantics <> iw:21 var
+R1966:1966 Kcert.Spec.ir.ScalarSemantics <> t:22 var
+binder 1945:1946 <> sy:30
+R1991:1996 Kcert.Spec.ir.ScalarSemantics <> opcode:23 var
+R2017:2019 Kcert.Spec.ir.ScalarOps <> Add constr
+R2024:2031 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2034:2044 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2048:2050 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2069:2071 Kcert.Spec.ir.ScalarOps <> Sub constr
+R2076:2083 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2086:2096 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2100:2102 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2121:2123 Kcert.Spec.ir.ScalarOps <> Mul constr
+R2128:2135 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2138:2148 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2152:2154 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2173:2176 Kcert.Spec.ir.ScalarOps <> DivS constr
+R2200:2200 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2225:2230 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2239:2239 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2203:2206 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2201:2202 Kcert.Spec.ir.ScalarSemantics <> sx:29 var
+R2207:2208 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R2209:2219 Kcert.Spec.ir.Scalar <> scalar_half def
+R2221:2222 Kcert.Spec.ir.ScalarSemantics <> iw:21 var
+R2224:2224 Kcert.Spec.ir.ScalarSemantics <> t:22 var
+R2233:2236 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R2231:2232 Kcert.Spec.ir.ScalarSemantics <> sy:30 var
+R2322:2329 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2332:2342 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2345:2350 Stdlib.ZArith.BinInt Z quot def
+R2352:2353 Kcert.Spec.ir.ScalarSemantics <> sx:29 var
+R2355:2356 Kcert.Spec.ir.ScalarSemantics <> sy:30 var
+R2264:2272 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R2374:2377 Kcert.Spec.ir.ScalarOps <> DivU constr
+R2382:2389 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2392:2402 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2405:2409 Stdlib.ZArith.BinInt Z div def
+R2431:2434 Kcert.Spec.ir.ScalarOps <> RemS constr
+R2439:2446 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2449:2459 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2462:2466 Stdlib.ZArith.BinInt Z rem def
+R2468:2469 Kcert.Spec.ir.ScalarSemantics <> sx:29 var
+R2471:2472 Kcert.Spec.ir.ScalarSemantics <> sy:30 var
+R2490:2493 Kcert.Spec.ir.ScalarOps <> RemU constr
+R2498:2505 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2508:2518 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2521:2528 Stdlib.ZArith.BinInt Z modulo def
+R2550:2552 Kcert.Spec.ir.ScalarOps <> And constr
+R2557:2564 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2567:2577 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2580:2585 Stdlib.ZArith.BinInt Z land def
+R2607:2608 Kcert.Spec.ir.ScalarOps <> Or constr
+R2613:2620 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2623:2633 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2636:2640 Stdlib.ZArith.BinInt Z lor def
+R2662:2664 Kcert.Spec.ir.ScalarOps <> Xor constr
+R2669:2676 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2679:2689 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2692:2697 Stdlib.ZArith.BinInt Z lxor def
+R2719:2727 Kcert.Spec.ir.ScalarOps <> ShiftLeft constr
+R2752:2755 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R2756:2763 Stdlib.ZArith.BinInt Z of_nat def
+R2766:2776 Kcert.Spec.ir.Scalar <> scalar_bits def
+R2778:2779 Kcert.Spec.ir.ScalarSemantics <> iw:21 var
+R2781:2781 Kcert.Spec.ir.ScalarSemantics <> t:22 var
+R2866:2873 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2875:2887 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R2807:2814 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2817:2827 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R2830:2837 Stdlib.ZArith.BinInt Z shiftl def
+R2903:2913 Kcert.Spec.ir.ScalarOps <> ShiftRightS constr
+R2938:2941 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R2942:2949 Stdlib.ZArith.BinInt Z of_nat def
+R2952:2962 Kcert.Spec.ir.Scalar <> scalar_bits def
+R2964:2965 Kcert.Spec.ir.ScalarSemantics <> iw:21 var
+R2967:2967 Kcert.Spec.ir.ScalarSemantics <> t:22 var
+R3053:3060 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3062:3074 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R2993:3000 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3003:3013 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3016:3023 Stdlib.ZArith.BinInt Z shiftr def
+R3025:3026 Kcert.Spec.ir.ScalarSemantics <> sx:29 var
+R3090:3100 Kcert.Spec.ir.ScalarOps <> ShiftRightU constr
+R3125:3128 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R3129:3136 Stdlib.ZArith.BinInt Z of_nat def
+R3139:3149 Kcert.Spec.ir.Scalar <> scalar_bits def
+R3151:3152 Kcert.Spec.ir.ScalarSemantics <> iw:21 var
+R3154:3154 Kcert.Spec.ir.ScalarSemantics <> t:22 var
+R3239:3246 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3248:3260 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R3180:3187 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3190:3200 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3203:3210 Stdlib.ZArith.BinInt Z shiftr def
+R1734:1742 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+def 3309:3328 <> eval_compare_payload
+R3336:3346 Kcert.Spec.ir.Scalar <> index_width ind
+binder 3331:3332 <> iw:32
+R3354:3364 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 3350:3350 <> t:33
+R3376:3392 Kcert.Spec.ir.ScalarOps <> integer_predicate ind
+binder 3372:3372 <> p:34
+R3402:3415 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+binder 3396:3396 <> a:35
+binder 3398:3398 <> b:36
+R3420:3436 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R3438:3451 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+R3467:3467 Kcert.Spec.ir.ScalarSemantics <> b:36 var
+R3464:3464 Kcert.Spec.ir.ScalarSemantics <> a:35 var
+R3478:3488 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3493:3503 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3516:3523 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3526:3536 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3542:3553 Kcert.Spec.ir.ScalarSemantics <> compare_bits def
+R3555:3556 Kcert.Spec.ir.ScalarSemantics <> iw:32 var
+R3558:3558 Kcert.Spec.ir.ScalarSemantics <> t:33 var
+R3560:3560 Kcert.Spec.ir.ScalarSemantics <> p:34 var
+R3594:3601 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3603:3615 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+def 3636:3652 <> eval_cast_payload
+R3660:3670 Kcert.Spec.ir.Scalar <> index_width ind
+binder 3655:3656 <> iw:39
+R3680:3690 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 3674:3676 <> src:40
+R3702:3712 Kcert.Spec.ir.ScalarOps <> cast_opcode ind
+binder 3698:3698 <> c:41
+R3720:3733 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+binder 3716:3716 <> v:42
+R3738:3754 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R3756:3769 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+R3782:3782 Kcert.Spec.ir.ScalarSemantics <> v:42 var
+R3793:3803 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3810:3817 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3820:3830 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R3845:3845 Kcert.Spec.ir.ScalarSemantics <> c:41 var
+R3852:3858 Kcert.Spec.ir.ScalarOps <> ExtendS constr
+R3862:3871 Kcert.Spec.ir.ScalarOps <> IndexCastS constr
+R3876:3886 Kcert.Spec.ir.Scalar <> signed_bits def
+R3888:3889 Kcert.Spec.ir.ScalarSemantics <> iw:39 var
+R3891:3893 Kcert.Spec.ir.ScalarSemantics <> src:40 var
+R3876:3886 Kcert.Spec.ir.Scalar <> signed_bits def
+R3888:3889 Kcert.Spec.ir.ScalarSemantics <> iw:39 var
+R3891:3893 Kcert.Spec.ir.ScalarSemantics <> src:40 var
+R3916:3928 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R3933:3940 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3942:3954 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+def 3975:3993 <> eval_select_payload
+R4004:4017 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+binder 3996:3996 <> p:45
+binder 3998:3998 <> a:46
+binder 4000:4000 <> b:47
+R4022:4038 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R4040:4053 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+R4066:4066 Kcert.Spec.ir.ScalarSemantics <> p:45 var
+R4077:4089 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R4094:4101 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4103:4115 Kcert.Spec.ir.ScalarSemantics <> PayloadPoison constr
+R4121:4131 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R4138:4145 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4152:4155 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R4170:4170 Kcert.Spec.ir.ScalarSemantics <> a:46 var
+R4163:4163 Kcert.Spec.ir.ScalarSemantics <> b:47 var
+def 4192:4210 <> eval_scalar_payload
+R4218:4228 Kcert.Spec.ir.Scalar <> index_width ind
+binder 4213:4214 <> iw:49
+R4236:4251 Kcert.Spec.ir.ScalarOps <> scalar_operation rec
+binder 4232:4232 <> o:50
+R4266:4269 Corelib.Init.Datatypes <> list ind
+R4271:4282 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 4259:4262 <> args:51
+R4287:4303 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R4305:4318 Kcert.Spec.ir.ScalarSemantics <> scalar_payload ind
+R4353:4356 Kcert.Spec.ir.ScalarSemantics <> args:51 var
+R4331:4348 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R4350:4350 Kcert.Spec.ir.ScalarSemantics <> o:50 var
+R4367:4374 Kcert.Spec.ir.ScalarOps <> Constant constr
+R4379:4380 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R4385:4392 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4395:4405 Kcert.Spec.ir.ScalarSemantics <> PayloadBits constr
+R4414:4419 Kcert.Spec.ir.ScalarOps <> Binary constr
+R4427:4427 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4429:4430 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4432:4432 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4443:4461 Kcert.Spec.ir.ScalarSemantics <> eval_binary_payload def
+R4463:4464 Kcert.Spec.ir.ScalarSemantics <> iw:49 var
+R4467:4479 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R4481:4481 Kcert.Spec.ir.ScalarSemantics <> o:50 var
+R4490:4499 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4505:4514 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4523:4529 Kcert.Spec.ir.ScalarOps <> Compare constr
+R4534:4534 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4536:4537 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4539:4539 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4550:4569 Kcert.Spec.ir.ScalarSemantics <> eval_compare_payload def
+R4571:4572 Kcert.Spec.ir.ScalarSemantics <> iw:49 var
+R4575:4584 Kcert.Spec.ir.Scalar <> value_type def
+R4592:4601 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4607:4616 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4625:4628 Kcert.Spec.ir.ScalarOps <> Cast constr
+R4633:4633 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4635:4635 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4640:4656 Kcert.Spec.ir.ScalarSemantics <> eval_cast_payload def
+R4658:4659 Kcert.Spec.ir.ScalarSemantics <> iw:49 var
+R4662:4671 Kcert.Spec.ir.Scalar <> value_type def
+R4679:4688 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4697:4702 Kcert.Spec.ir.ScalarOps <> Select constr
+R4705:4705 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4707:4708 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4710:4711 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4713:4713 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4718:4736 Kcert.Spec.ir.ScalarSemantics <> eval_select_payload def
+R4739:4748 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4754:4763 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4769:4778 Kcert.Spec.ir.ScalarSemantics <> payload_of def
+R4795:4805 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+def 4849:4870 <> scalar_arguments_check
+R4878:4888 Kcert.Spec.ir.Scalar <> index_width ind
+binder 4873:4874 <> iw:53
+R4900:4903 Corelib.Init.Datatypes <> list ind
+R4905:4915 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 4892:4896 <> types:54
+R4930:4933 Corelib.Init.Datatypes <> list ind
+R4935:4946 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 4923:4926 <> args:55
+R4951:4954 Corelib.Init.Datatypes <> bool ind
+R4974:4977 Kcert.Spec.ir.ScalarSemantics <> args:55 var
+R4967:4971 Kcert.Spec.ir.ScalarSemantics <> types:54 var
+R4988:4989 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R4992:4993 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R4998:5001 Corelib.Init.Datatypes <> true constr
+R5008:5011 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R5017:5020 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R5085:5096 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R5067:5070 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R5035:5049 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R5052:5061 Kcert.Spec.ir.Scalar <> value_type def
+R5071:5079 Kcert.Spec.ir.Scalar <> value_wfb def
+R5081:5082 Kcert.Spec.ir.ScalarSemantics <> iw:53 var
+R5097:5118 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check:56 def
+R5120:5121 Kcert.Spec.ir.ScalarSemantics <> iw:53 var
+R5143:5147 Corelib.Init.Datatypes <> false constr
+def 5168:5195 <> scalar_arguments_well_formed
+R5203:5213 Kcert.Spec.ir.Scalar <> index_width ind
+binder 5198:5199 <> iw:59
+R5229:5232 Corelib.Init.Datatypes <> list ind
+R5234:5244 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 5221:5225 <> types:60
+R5255:5258 Corelib.Init.Datatypes <> list ind
+R5260:5271 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 5248:5251 <> args:61
+R5286:5292 Stdlib.Lists.List <> Forall2 ind
+R5356:5359 Kcert.Spec.ir.ScalarSemantics <> args:61 var
+R5350:5354 Kcert.Spec.ir.ScalarSemantics <> types:60 var
+binder 5299:5299 <> t:62
+binder 5301:5301 <> a:63
+R5322:5325 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5318:5320 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5306:5315 Kcert.Spec.ir.Scalar <> value_type def
+R5317:5317 Kcert.Spec.ir.ScalarSemantics <> a:63 var
+R5321:5321 Kcert.Spec.ir.ScalarSemantics <> t:62 var
+R5326:5342 Kcert.Spec.ir.Scalar <> value_well_formed def
+R5344:5345 Kcert.Spec.ir.ScalarSemantics <> iw:59 var
+R5347:5347 Kcert.Spec.ir.ScalarSemantics <> a:63 var
+prf 5371:5398 <> scalar_arguments_check_sound
+binder 5409:5410 <> iw:64
+binder 5412:5416 <> types:65
+binder 5418:5421 <> args:66
+R5469:5472 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5462:5464 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5426:5447 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check def
+R5449:5450 Kcert.Spec.ir.ScalarSemantics <> iw:64 var
+R5452:5456 Kcert.Spec.ir.ScalarSemantics <> types:65 var
+R5458:5461 Kcert.Spec.ir.ScalarSemantics <> args:66 var
+R5465:5468 Corelib.Init.Datatypes <> true constr
+R5473:5500 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_well_formed def
+R5502:5503 Kcert.Spec.ir.ScalarSemantics <> iw:64 var
+R5505:5509 Kcert.Spec.ir.ScalarSemantics <> types:65 var
+R5511:5514 Kcert.Spec.ir.ScalarSemantics <> args:66 var
+R5658:5675 Stdlib.Bool.Bool <> andb_true_iff thm
+R5658:5675 Stdlib.Bool.Bool <> andb_true_iff thm
+R5658:5675 Stdlib.Bool.Bool <> andb_true_iff thm
+R5658:5675 Stdlib.Bool.Bool <> andb_true_iff thm
+R5658:5675 Stdlib.Bool.Bool <> andb_true_iff thm
+R5658:5675 Stdlib.Bool.Bool <> andb_true_iff thm
+R5734:5753 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5734:5753 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5778:5791 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R5778:5791 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R5833:5850 Stdlib.Bool.Bool <> andb_true_iff thm
+R5833:5850 Stdlib.Bool.Bool <> andb_true_iff thm
+R5833:5850 Stdlib.Bool.Bool <> andb_true_iff thm
+R5833:5850 Stdlib.Bool.Bool <> andb_true_iff thm
+R5833:5850 Stdlib.Bool.Bool <> andb_true_iff thm
+R5833:5850 Stdlib.Bool.Bool <> andb_true_iff thm
+def 5882:5892 <> eval_scalar
+R5900:5910 Kcert.Spec.ir.Scalar <> index_width ind
+binder 5895:5896 <> iw:67
+R5918:5933 Kcert.Spec.ir.ScalarOps <> scalar_operation rec
+binder 5914:5914 <> o:68
+R5948:5951 Corelib.Init.Datatypes <> list ind
+R5953:5964 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 5941:5944 <> args:69
+R5969:5985 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R5987:5998 Kcert.Spec.ir.Scalar <> scalar_value ind
+R6008:6032 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R6034:6035 Kcert.Spec.ir.ScalarSemantics <> iw:67 var
+R6037:6037 Kcert.Spec.ir.ScalarSemantics <> o:68 var
+R6278:6288 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R6051:6072 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check def
+R6074:6075 Kcert.Spec.ir.ScalarSemantics <> iw:67 var
+R6078:6092 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R6094:6094 Kcert.Spec.ir.ScalarSemantics <> o:68 var
+R6097:6100 Kcert.Spec.ir.ScalarSemantics <> args:69 var
+R6234:6244 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R6113:6126 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 6173:6173 <> p:70
+R6178:6185 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6188:6198 Kcert.Spec.ir.ScalarSemantics <> pack_scalar def
+R6200:6201 Kcert.Spec.ir.ScalarSemantics <> iw:67 var
+R6204:6216 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R6218:6218 Kcert.Spec.ir.ScalarSemantics <> o:68 var
+R6221:6221 Kcert.Spec.ir.ScalarSemantics <> p:70 var
+R6129:6147 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_payload def
+R6149:6150 Kcert.Spec.ir.ScalarSemantics <> iw:67 var
+R6152:6152 Kcert.Spec.ir.ScalarSemantics <> o:68 var
+R6154:6157 Kcert.Spec.ir.ScalarSemantics <> args:69 var
+prf 6326:6349 <> eval_scalar_return_typed
+binder 6360:6361 <> iw:71
+binder 6363:6363 <> o:72
+binder 6365:6368 <> args:73
+binder 6370:6370 <> v:74
+R6409:6414 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6396:6398 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6375:6385 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R6387:6388 Kcert.Spec.ir.ScalarSemantics <> iw:71 var
+R6390:6390 Kcert.Spec.ir.ScalarSemantics <> o:72 var
+R6392:6395 Kcert.Spec.ir.ScalarSemantics <> args:73 var
+R6399:6406 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6408:6408 Kcert.Spec.ir.ScalarSemantics <> v:74 var
+R6445:6448 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6427:6429 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6415:6424 Kcert.Spec.ir.Scalar <> value_type def
+R6426:6426 Kcert.Spec.ir.ScalarSemantics <> v:74 var
+R6430:6442 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R6444:6444 Kcert.Spec.ir.ScalarSemantics <> o:72 var
+R6449:6465 Kcert.Spec.ir.Scalar <> value_well_formed def
+R6467:6468 Kcert.Spec.ir.ScalarSemantics <> iw:71 var
+R6470:6470 Kcert.Spec.ir.ScalarSemantics <> v:74 var
+R6511:6521 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R6541:6565 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R6541:6565 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R6603:6624 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check def
+R6630:6644 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R6603:6624 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check def
+R6630:6644 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R6685:6703 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_payload def
+R6685:6703 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_payload def
+R6773:6795 Kcert.Spec.ir.ScalarSemantics <> pack_scalar_well_formed thm
+R6773:6795 Kcert.Spec.ir.ScalarSemantics <> pack_scalar_well_formed thm
+prf 6812:6846 <> eval_scalar_requires_checked_inputs
+binder 6857:6858 <> iw:75
+binder 6860:6860 <> o:76
+binder 6862:6865 <> args:77
+binder 6867:6867 <> v:78
+R6906:6911 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6893:6895 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6872:6882 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R6884:6885 Kcert.Spec.ir.ScalarSemantics <> iw:75 var
+R6887:6887 Kcert.Spec.ir.ScalarSemantics <> o:76 var
+R6889:6892 Kcert.Spec.ir.ScalarSemantics <> args:77 var
+R6896:6903 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6905:6905 Kcert.Spec.ir.ScalarSemantics <> v:78 var
+R6945:6950 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6912:6939 Kcert.Spec.ir.ScalarOps <> scalar_operation_well_formed def
+R6941:6942 Kcert.Spec.ir.ScalarSemantics <> iw:75 var
+R6944:6944 Kcert.Spec.ir.ScalarSemantics <> o:76 var
+R6951:6978 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_well_formed def
+R6980:6981 Kcert.Spec.ir.ScalarSemantics <> iw:75 var
+R6984:6998 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R7000:7000 Kcert.Spec.ir.ScalarSemantics <> o:76 var
+R7003:7006 Kcert.Spec.ir.ScalarSemantics <> args:77 var
+R7047:7057 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R7077:7101 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R7077:7101 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R7146:7167 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check def
+R7173:7187 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R7146:7167 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check def
+R7173:7187 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R7242:7272 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation_sound thm
+R7242:7272 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation_sound thm
+R7295:7322 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check_sound thm
+R7295:7322 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_check_sound thm
+def 7448:7475 <> conservative_remainder_check
+R7483:7493 Kcert.Spec.ir.Scalar <> index_width ind
+binder 7478:7479 <> iw:79
+R7501:7516 Kcert.Spec.ir.ScalarOps <> scalar_operation rec
+binder 7497:7497 <> o:80
+R7531:7534 Corelib.Init.Datatypes <> list ind
+R7536:7547 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 7524:7527 <> args:81
+R7552:7555 Corelib.Init.Datatypes <> bool ind
+R7590:7593 Kcert.Spec.ir.ScalarSemantics <> args:81 var
+R7568:7585 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R7587:7587 Kcert.Spec.ir.ScalarSemantics <> o:80 var
+R7604:7609 Kcert.Spec.ir.ScalarOps <> Binary constr
+R7611:7614 Kcert.Spec.ir.ScalarOps <> RemS constr
+R7617:7617 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R7626:7627 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R7636:7636 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R7618:7621 Kcert.Spec.ir.Scalar <> Bits constr
+R7628:7631 Kcert.Spec.ir.Scalar <> Bits constr
+R7647:7650 Corelib.Init.Datatypes <> negb def
+R7653:7653 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7694:7699 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7724:7724 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R7672:7675 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R7654:7664 Kcert.Spec.ir.Scalar <> signed_bits def
+R7666:7667 Kcert.Spec.ir.ScalarSemantics <> iw:79 var
+R7676:7677 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R7678:7688 Kcert.Spec.ir.Scalar <> scalar_half def
+R7690:7691 Kcert.Spec.ir.ScalarSemantics <> iw:79 var
+R7718:7721 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R7700:7710 Kcert.Spec.ir.Scalar <> signed_bits def
+R7712:7713 Kcert.Spec.ir.ScalarSemantics <> iw:79 var
+R7739:7742 Corelib.Init.Datatypes <> true constr
+def 7763:7782 <> scalar_defined_check
+R7790:7800 Kcert.Spec.ir.Scalar <> index_width ind
+binder 7785:7786 <> iw:83
+R7808:7823 Kcert.Spec.ir.ScalarOps <> scalar_operation rec
+binder 7804:7804 <> o:84
+R7838:7841 Corelib.Init.Datatypes <> list ind
+R7843:7854 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 7831:7834 <> args:85
+R7859:7862 Corelib.Init.Datatypes <> bool ind
+R7875:7885 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R7887:7888 Kcert.Spec.ir.ScalarSemantics <> iw:83 var
+R7890:7890 Kcert.Spec.ir.ScalarSemantics <> o:84 var
+R7892:7895 Kcert.Spec.ir.ScalarSemantics <> args:85 var
+R7906:7913 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R7916:7919 Kcert.Spec.ir.Scalar <> Bits constr
+R7929:7956 Kcert.Spec.ir.ScalarSemantics <> conservative_remainder_check def
+R7958:7959 Kcert.Spec.ir.ScalarSemantics <> iw:83 var
+R7961:7961 Kcert.Spec.ir.ScalarSemantics <> o:84 var
+R7963:7966 Kcert.Spec.ir.ScalarSemantics <> args:85 var
+R7977:7981 Corelib.Init.Datatypes <> false constr
+prf 7999:8024 <> scalar_defined_check_sound
+binder 8035:8036 <> iw:86
+binder 8038:8038 <> o:87
+binder 8040:8043 <> args:88
+R8085:8090 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8078:8080 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8048:8067 Kcert.Spec.ir.ScalarSemantics <> scalar_defined_check def
+R8069:8070 Kcert.Spec.ir.ScalarSemantics <> iw:86 var
+R8072:8072 Kcert.Spec.ir.ScalarSemantics <> o:87 var
+R8074:8077 Kcert.Spec.ir.ScalarSemantics <> args:88 var
+R8081:8084 Corelib.Init.Datatypes <> true constr
+R8091:8097 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R8101:8102 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 8098:8098 <> t:89
+binder 8100:8100 <> z:90
+R8146:8153 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8124:8126 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8103:8113 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R8115:8116 Kcert.Spec.ir.ScalarSemantics <> iw:86 var
+R8118:8118 Kcert.Spec.ir.ScalarSemantics <> o:87 var
+R8120:8123 Kcert.Spec.ir.ScalarSemantics <> args:88 var
+R8127:8134 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R8137:8140 Kcert.Spec.ir.Scalar <> Bits constr
+R8142:8142 Kcert.Spec.ir.ScalarSemantics <> t:89 var
+R8144:8144 Kcert.Spec.ir.ScalarSemantics <> z:90 var
+R8187:8194 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8154:8181 Kcert.Spec.ir.ScalarOps <> scalar_operation_well_formed def
+R8183:8184 Kcert.Spec.ir.ScalarSemantics <> iw:86 var
+R8186:8186 Kcert.Spec.ir.ScalarSemantics <> o:87 var
+R8251:8258 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8195:8222 Kcert.Spec.ir.ScalarSemantics <> scalar_arguments_well_formed def
+R8224:8225 Kcert.Spec.ir.ScalarSemantics <> iw:86 var
+R8228:8242 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R8244:8244 Kcert.Spec.ir.ScalarSemantics <> o:87 var
+R8247:8250 Kcert.Spec.ir.ScalarSemantics <> args:88 var
+R8259:8275 Kcert.Spec.ir.Scalar <> value_well_formed def
+R8277:8278 Kcert.Spec.ir.ScalarSemantics <> iw:86 var
+R8281:8284 Kcert.Spec.ir.Scalar <> Bits constr
+R8286:8286 Kcert.Spec.ir.ScalarSemantics <> t:89 var
+R8288:8288 Kcert.Spec.ir.ScalarSemantics <> z:90 var
+R8328:8347 Kcert.Spec.ir.ScalarSemantics <> scalar_defined_check def
+R8367:8377 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R8367:8377 Kcert.Spec.ir.ScalarSemantics <> eval_scalar def
+R8488:8522 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_requires_checked_inputs thm
+R8535:8538 Kcert.Spec.ir.Scalar <> Bits constr
+R8488:8522 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_requires_checked_inputs thm
+R8535:8538 Kcert.Spec.ir.Scalar <> Bits constr
+R8575:8598 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_return_typed thm
+R8611:8614 Kcert.Spec.ir.Scalar <> Bits constr
+R8575:8598 Kcert.Spec.ir.ScalarSemantics <> eval_scalar_return_typed thm
+R8611:8614 Kcert.Spec.ir.Scalar <> Bits constr
+prf 8658:8685 <> eval_add_payload_commutative
+binder 8696:8697 <> iw:91
+binder 8699:8699 <> t:92
+binder 8701:8701 <> a:93
+binder 8703:8703 <> b:94
+R8740:8742 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8708:8726 Kcert.Spec.ir.ScalarSemantics <> eval_binary_payload def
+R8728:8729 Kcert.Spec.ir.ScalarSemantics <> iw:91 var
+R8731:8731 Kcert.Spec.ir.ScalarSemantics <> t:92 var
+R8733:8735 Kcert.Spec.ir.ScalarOps <> Add constr
+R8737:8737 Kcert.Spec.ir.ScalarSemantics <> a:93 var
+R8739:8739 Kcert.Spec.ir.ScalarSemantics <> b:94 var
+R8743:8761 Kcert.Spec.ir.ScalarSemantics <> eval_binary_payload def
+R8763:8764 Kcert.Spec.ir.ScalarSemantics <> iw:91 var
+R8766:8766 Kcert.Spec.ir.ScalarSemantics <> t:92 var
+R8768:8770 Kcert.Spec.ir.ScalarOps <> Add constr
+R8772:8772 Kcert.Spec.ir.ScalarSemantics <> b:94 var
+R8774:8774 Kcert.Spec.ir.ScalarSemantics <> a:93 var
+R8841:8850 Stdlib.ZArith.BinInt Z add_comm thm
+R8841:8850 Stdlib.ZArith.BinInt Z add_comm thm
+R8841:8850 Stdlib.ZArith.BinInt Z add_comm thm
+prf 8880:8907 <> eval_mul_payload_commutative
+binder 8918:8919 <> iw:95
+binder 8921:8921 <> t:96
+binder 8923:8923 <> a:97
+binder 8925:8925 <> b:98
+R8962:8964 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8930:8948 Kcert.Spec.ir.ScalarSemantics <> eval_binary_payload def
+R8950:8951 Kcert.Spec.ir.ScalarSemantics <> iw:95 var
+R8953:8953 Kcert.Spec.ir.ScalarSemantics <> t:96 var
+R8955:8957 Kcert.Spec.ir.ScalarOps <> Mul constr
+R8959:8959 Kcert.Spec.ir.ScalarSemantics <> a:97 var
+R8961:8961 Kcert.Spec.ir.ScalarSemantics <> b:98 var
+R8965:8983 Kcert.Spec.ir.ScalarSemantics <> eval_binary_payload def
+R8985:8986 Kcert.Spec.ir.ScalarSemantics <> iw:95 var
+R8988:8988 Kcert.Spec.ir.ScalarSemantics <> t:96 var
+R8990:8992 Kcert.Spec.ir.ScalarOps <> Mul constr
+R8994:8994 Kcert.Spec.ir.ScalarSemantics <> b:98 var
+R8996:8996 Kcert.Spec.ir.ScalarSemantics <> a:97 var
+R9063:9072 Stdlib.ZArith.BinInt Z mul_comm thm
+R9063:9072 Stdlib.ZArith.BinInt Z mul_comm thm
+R9063:9072 Stdlib.ZArith.BinInt Z mul_comm thm

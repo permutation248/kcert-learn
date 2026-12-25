@@ -1,0 +1,63 @@
+{
+  "schema": "kcert.recipe/v1",
+  "schema_version": 1,
+  "problem_identity": "a6d34edec400421370c7b675a2783d9a",
+  "compiler_sha256": "106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114",
+  "pins_sha256": "52bbf10e6661ce2e6e969dc235c9caee92da697b02786c5796927cb8d33854f8",
+  "target": "a100@v0",
+  "allowed_policies": [
+    "exact"
+  ],
+  "blobs": {},
+  "steps": [
+    {
+      "op": "lower",
+      "stages": [
+        "increment"
+      ],
+      "pass": "integer.add.swap",
+      "version": 1,
+      "sites": [
+        3,
+        1
+      ],
+      "params": {},
+      "policy": "exact"
+    },
+    {
+      "op": "lower",
+      "stages": [
+        "increment"
+      ],
+      "pass": "loop.parallelize",
+      "version": 1,
+      "sites": [
+        3
+      ],
+      "params": {
+        "integers": [
+          2,
+          8
+        ]
+      },
+      "policy": "exact"
+    },
+    {
+      "op": "lower",
+      "stages": [
+        "increment"
+      ],
+      "pass": "loop.vectorize",
+      "version": 1,
+      "sites": [
+        10
+      ],
+      "params": {
+        "integers": [
+          4
+        ]
+      },
+      "policy": "exact"
+    }
+  ]
+}

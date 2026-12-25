@@ -1,0 +1,3749 @@
+DIGEST 2aa3ba7175dd4f2fdc646262365e24f3
+FFlocq.IEEE754.Binary
+R739:744 Stdlib.ZArith.ZArith <> <> lib
+R746:750 Stdlib.Reals.Reals <> <> lib
+R752:756 Stdlib.micromega.Psatz <> <> lib
+R758:766 Stdlib.Floats.SpecFloat <> <> lib
+R785:788 Flocq.Core.Core <> <> lib
+R790:794 Flocq.Calc.Round <> <> lib
+R796:802 Flocq.Calc.Bracket <> <> lib
+R804:813 Flocq.Calc.Operations <> <> lib
+R815:817 Flocq.Calc.Div <> <> lib
+R819:822 Flocq.Calc.Sqrt <> <> lib
+R824:831 Flocq.Prop.Relative <> <> lib
+R833:847 Flocq.IEEE754.BinarySingleNaN <> <> lib
+R861:885 Flocq.IEEE754.BinarySingleNaN <> B754_zero constr
+R861:885 Flocq.IEEE754.BinarySingleNaN <> B754_zero constr
+R910:938 Flocq.IEEE754.BinarySingleNaN <> B754_infinity constr
+R910:938 Flocq.IEEE754.BinarySingleNaN <> B754_infinity constr
+R963:986 Flocq.IEEE754.BinarySingleNaN <> B754_nan constr
+R963:986 Flocq.IEEE754.BinarySingleNaN <> B754_nan constr
+R1011:1037 Flocq.IEEE754.BinarySingleNaN <> B754_finite constr
+R1011:1037 Flocq.IEEE754.BinarySingleNaN <> B754_finite constr
+sec 1061:1068 <> AnyRadix
+ind 1082:1091 <> full_float
+constr 1100:1108 <> F754_zero
+constr 1125:1137 <> F754_infinity
+constr 1154:1161 <> F754_nan
+constr 1193:1203 <> F754_finite
+R1115:1118 Corelib.Init.Datatypes <> bool ind
+binder 1111:1111 <> s:3
+R1144:1147 Corelib.Init.Datatypes <> bool ind
+binder 1140:1140 <> s:4
+R1168:1171 Corelib.Init.Datatypes <> bool ind
+binder 1164:1164 <> s:5
+R1179:1186 Corelib.Numbers.BinNums <> positive ind
+binder 1175:1175 <> m:6
+R1210:1213 Corelib.Init.Datatypes <> bool ind
+binder 1206:1206 <> s:7
+R1221:1228 Corelib.Numbers.BinNums <> positive ind
+binder 1217:1217 <> m:8
+R1236:1236 Corelib.Numbers.BinNums <> Z ind
+binder 1232:1232 <> e:9
+scheme 1082:1091 <> full_float_rect
+scheme 1082:1091 <> full_float_ind
+scheme 1082:1091 <> full_float_rec
+scheme 1082:1091 <> full_float_sind
+def 1252:1256 <> FF2SF
+binder 1258:1258 <> x:10
+R1271:1271 Flocq.IEEE754.Binary <> x:10 var
+R1282:1290 Flocq.IEEE754.Binary <> F754_zero constr
+R1297:1305 Corelib.Floats.SpecFloat <> S754_zero constr
+R1313:1325 Flocq.IEEE754.Binary <> F754_infinity constr
+R1332:1344 Corelib.Floats.SpecFloat <> S754_infinity constr
+R1352:1359 Flocq.IEEE754.Binary <> F754_nan constr
+R1368:1375 Corelib.Floats.SpecFloat <> S754_nan constr
+R1381:1391 Flocq.IEEE754.Binary <> F754_finite constr
+R1402:1412 Corelib.Floats.SpecFloat <> S754_finite constr
+def 1439:1442 <> FF2R
+binder 1444:1447 <> beta:12
+binder 1449:1449 <> x:13
+R1462:1462 Flocq.IEEE754.Binary <> x:13 var
+R1473:1483 Flocq.IEEE754.Binary <> F754_finite constr
+R1494:1496 Flocq.Core.Defs <> F2R def
+R1499:1503 Flocq.Core.Defs <> Float constr
+R1505:1508 Flocq.IEEE754.Binary <> beta:12 var
+R1511:1519 Corelib.Floats.SpecFloat <> cond_Zopp def
+R1524:1527 Corelib.Numbers.BinNums <> Zpos constr
+prf 1563:1572 <> SF2R_FF2SF
+binder 1585:1588 <> beta:15
+binder 1590:1590 <> x:16
+R1614:1616 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1595:1598 Flocq.IEEE754.BinarySingleNaN <> SF2R def
+R1600:1603 Flocq.IEEE754.Binary <> beta:15 var
+R1606:1610 Flocq.IEEE754.Binary <> FF2SF def
+R1612:1612 Flocq.IEEE754.Binary <> x:16 var
+R1617:1620 Flocq.IEEE754.Binary <> FF2R def
+R1622:1625 Flocq.IEEE754.Binary <> beta:15 var
+R1627:1627 Flocq.IEEE754.Binary <> x:16 var
+def 1687:1691 <> SF2FF
+binder 1693:1693 <> x:17
+R1706:1706 Flocq.IEEE754.Binary <> x:17 var
+R1717:1725 Corelib.Floats.SpecFloat <> S754_zero constr
+R1732:1740 Flocq.IEEE754.Binary <> F754_zero constr
+R1748:1760 Corelib.Floats.SpecFloat <> S754_infinity constr
+R1767:1779 Flocq.IEEE754.Binary <> F754_infinity constr
+R1787:1794 Corelib.Floats.SpecFloat <> S754_nan constr
+R1799:1806 Flocq.IEEE754.Binary <> F754_nan constr
+R1808:1812 Corelib.Init.Datatypes <> false constr
+R1814:1815 Corelib.Numbers.BinNums <> xH constr
+R1821:1831 Corelib.Floats.SpecFloat <> S754_finite constr
+R1842:1852 Flocq.IEEE754.Binary <> F754_finite constr
+prf 1874:1884 <> FF2SF_SF2FF
+binder 1897:1897 <> x:19
+R1917:1919 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1902:1906 Flocq.IEEE754.Binary <> FF2SF def
+R1909:1913 Flocq.IEEE754.Binary <> SF2FF def
+R1915:1915 Flocq.IEEE754.Binary <> x:19 var
+R1920:1920 Flocq.IEEE754.Binary <> x:19 var
+prf 1968:1977 <> FF2R_SF2FF
+binder 1990:1993 <> beta:20
+binder 1995:1995 <> x:21
+R2019:2021 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2000:2003 Flocq.IEEE754.Binary <> FF2R def
+R2005:2008 Flocq.IEEE754.Binary <> beta:20 var
+R2011:2015 Flocq.IEEE754.Binary <> SF2FF def
+R2017:2017 Flocq.IEEE754.Binary <> x:21 var
+R2022:2025 Flocq.IEEE754.BinarySingleNaN <> SF2R def
+R2027:2030 Flocq.IEEE754.Binary <> beta:20 var
+R2032:2032 Flocq.IEEE754.Binary <> x:21 var
+def 2090:2098 <> is_nan_FF
+binder 2100:2100 <> f:22
+R2113:2113 Flocq.IEEE754.Binary <> f:22 var
+R2124:2131 Flocq.IEEE754.Binary <> F754_nan constr
+R2140:2143 Corelib.Init.Datatypes <> true constr
+R2154:2158 Corelib.Init.Datatypes <> false constr
+prf 2174:2185 <> is_nan_SF2FF
+binder 2198:2198 <> x:24
+R2222:2224 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2203:2211 Flocq.IEEE754.Binary <> is_nan_FF def
+R2214:2218 Flocq.IEEE754.Binary <> SF2FF def
+R2220:2220 Flocq.IEEE754.Binary <> x:24 var
+R2225:2233 Flocq.IEEE754.BinarySingleNaN <> is_nan_SF def
+R2235:2235 Flocq.IEEE754.Binary <> x:24 var
+prf 2283:2294 <> is_nan_FF2SF
+binder 2307:2307 <> x:25
+R2331:2333 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2312:2320 Flocq.IEEE754.BinarySingleNaN <> is_nan_SF def
+R2323:2327 Flocq.IEEE754.Binary <> FF2SF def
+R2329:2329 Flocq.IEEE754.Binary <> x:25 var
+R2334:2342 Flocq.IEEE754.Binary <> is_nan_FF def
+R2344:2344 Flocq.IEEE754.Binary <> x:25 var
+prf 2394:2404 <> SF2FF_FF2SF
+binder 2417:2417 <> x:26
+R2441:2446 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2433:2435 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2422:2430 Flocq.IEEE754.Binary <> is_nan_FF def
+R2432:2432 Flocq.IEEE754.Binary <> x:26 var
+R2436:2440 Corelib.Init.Datatypes <> false constr
+R2462:2464 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2447:2451 Flocq.IEEE754.Binary <> SF2FF def
+R2454:2458 Flocq.IEEE754.Binary <> FF2SF def
+R2460:2460 Flocq.IEEE754.Binary <> x:26 var
+R2465:2465 Flocq.IEEE754.Binary <> x:26 var
+def 2522:2528 <> sign_FF
+binder 2530:2530 <> x:27
+R2543:2543 Flocq.IEEE754.Binary <> x:27 var
+R2554:2561 Flocq.IEEE754.Binary <> F754_nan constr
+R2576:2584 Flocq.IEEE754.Binary <> F754_zero constr
+R2597:2609 Flocq.IEEE754.Binary <> F754_infinity constr
+R2622:2632 Flocq.IEEE754.Binary <> F754_finite constr
+def 2664:2675 <> is_finite_FF
+binder 2677:2677 <> f:29
+R2690:2690 Flocq.IEEE754.Binary <> f:29 var
+R2701:2711 Flocq.IEEE754.Binary <> F754_finite constr
+R2722:2725 Corelib.Init.Datatypes <> true constr
+R2731:2739 Flocq.IEEE754.Binary <> F754_zero constr
+R2746:2749 Corelib.Init.Datatypes <> true constr
+R2760:2764 Corelib.Init.Datatypes <> false constr
+prf 2780:2794 <> is_finite_SF2FF
+binder 2807:2807 <> x:31
+R2834:2836 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2812:2823 Flocq.IEEE754.Binary <> is_finite_FF def
+R2826:2830 Flocq.IEEE754.Binary <> SF2FF def
+R2832:2832 Flocq.IEEE754.Binary <> x:31 var
+R2837:2848 Flocq.IEEE754.BinarySingleNaN <> is_finite_SF def
+R2850:2850 Flocq.IEEE754.Binary <> x:31 var
+prf 2892:2901 <> sign_SF2FF
+binder 2914:2914 <> x:32
+R2936:2938 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2919:2925 Flocq.IEEE754.Binary <> sign_FF def
+R2928:2932 Flocq.IEEE754.Binary <> SF2FF def
+R2934:2934 Flocq.IEEE754.Binary <> x:32 var
+R2939:2945 Flocq.IEEE754.BinarySingleNaN <> sign_SF def
+R2947:2947 Flocq.IEEE754.Binary <> x:32 var
+R2987:2994 Flocq.IEEE754.Binary AnyRadix <> sec
+sec 3006:3011 <> Binary
+R3025:3029 Corelib.Init.Specif <> exist constr
+R3025:3029 Corelib.Init.Specif <> exist constr
+var 3247:3250 Binary prec
+var 3252:3255 Binary emax
+R3259:3259 Corelib.Numbers.BinNums <> Z ind
+var  3271:3280 Binary prec_gt_0_
+R3284:3292 Flocq.Core.FLX <> Prec_gt_0 class
+R3294:3297 Flocq.IEEE754.Binary <> Binary.prec var
+var  3310:3322 Binary prec_lt_emax_
+R3326:3337 Flocq.IEEE754.BinarySingleNaN <> Prec_lt_emax class
+R3344:3347 Flocq.IEEE754.Binary <> Binary.emax var
+R3339:3342 Flocq.IEEE754.Binary <> Binary.prec var
+abbrev 3361:3364 <> emin
+R3370:3373 Corelib.Floats.SpecFloat <> emin def
+R3380:3383 Flocq.IEEE754.Binary <> Binary.emax var
+R3375:3378 Flocq.IEEE754.Binary <> Binary.prec var
+abbrev 3411:3414 <> fexp
+R3420:3423 Corelib.Floats.SpecFloat <> fexp def
+R3430:3433 Flocq.IEEE754.Binary <> Binary.emax var
+R3425:3428 Flocq.IEEE754.Binary <> Binary.prec var
+inst 3461:3472 <> fexp_correct
+R3476:3484 Flocq.Core.Generic_fmt <> Valid_exp class
+R3486:3489 Flocq.IEEE754.Binary <> fexp abbrev
+R3494:3506 Flocq.Core.FLT <> FLT_exp_valid inst
+R3513:3516 Flocq.IEEE754.Binary <> Binary.prec var
+R3508:3511 Flocq.IEEE754.Binary <> emin abbrev
+inst 3528:3540 <> fexp_monotone
+R3544:3555 Flocq.Core.Generic_fmt <> Monotone_exp class
+R3557:3560 Flocq.IEEE754.Binary <> fexp abbrev
+R3565:3580 Flocq.Core.FLT <> FLT_exp_monotone inst
+R3587:3590 Flocq.IEEE754.Binary <> Binary.prec var
+R3582:3585 Flocq.IEEE754.Binary <> emin abbrev
+abbrev 3603:3620 <> canonical_mantissa
+R3626:3643 Corelib.Floats.SpecFloat <> canonical_mantissa def
+R3650:3653 Flocq.IEEE754.Binary <> Binary.emax var
+R3645:3648 Flocq.IEEE754.Binary <> Binary.prec var
+abbrev 3667:3673 <> bounded
+R3679:3695 Corelib.Floats.SpecFloat <> bounded def
+R3702:3705 Flocq.IEEE754.Binary <> Binary.emax var
+R3697:3700 Flocq.IEEE754.Binary <> Binary.prec var
+def 3721:3726 <> nan_pl
+binder 3728:3729 <> pl:39
+R3736:3743 Stdlib.ZArith.Zbool <> Zlt_bool abbrev
+R3746:3749 Corelib.Numbers.BinNums <> Zpos constr
+R3752:3762 Corelib.Floats.SpecFloat <> digits2_pos def
+R3764:3765 Flocq.IEEE754.Binary <> pl:39 var
+R3769:3772 Flocq.IEEE754.Binary <> Binary.prec var
+abbrev 3785:3799 <> valid_binary_SF
+R3805:3816 Corelib.Floats.SpecFloat <> valid_binary def
+R3823:3826 Flocq.IEEE754.Binary <> Binary.emax var
+R3818:3821 Flocq.IEEE754.Binary <> Binary.prec var
+def 3842:3853 <> valid_binary
+binder 3855:3855 <> x:40
+R3868:3868 Flocq.IEEE754.Binary <> x:40 var
+R3879:3889 Flocq.IEEE754.Binary <> F754_finite constr
+R3900:3906 Flocq.IEEE754.Binary <> bounded abbrev
+R3916:3923 Flocq.IEEE754.Binary <> F754_nan constr
+R3933:3938 Flocq.IEEE754.Binary <> nan_pl def
+R3952:3955 Corelib.Init.Datatypes <> true constr
+prf 3971:3988 <> valid_binary_SF2FF
+binder 4001:4001 <> x:42
+R4025:4030 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4017:4019 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4006:4014 Flocq.IEEE754.BinarySingleNaN <> is_nan_SF def
+R4016:4016 Flocq.IEEE754.Binary <> x:42 var
+R4020:4024 Corelib.Init.Datatypes <> false constr
+R4053:4055 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4031:4042 Flocq.IEEE754.Binary <> valid_binary def
+R4045:4049 Flocq.IEEE754.Binary <> SF2FF def
+R4051:4051 Flocq.IEEE754.Binary <> x:42 var
+R4056:4070 Flocq.IEEE754.Binary <> valid_binary_SF abbrev
+R4072:4072 Flocq.IEEE754.Binary <> x:42 var
+ind 4252:4263 <> binary_float
+constr 4272:4280 <> B754_zero
+constr 4297:4309 <> B754_infinity
+constr 4326:4333 <> B754_nan
+constr 4405:4415 <> B754_finite
+R4287:4290 Corelib.Init.Datatypes <> bool ind
+binder 4283:4283 <> s:45
+R4316:4319 Corelib.Init.Datatypes <> bool ind
+binder 4312:4312 <> s:46
+R4340:4343 Corelib.Init.Datatypes <> bool ind
+binder 4336:4336 <> s:47
+R4352:4359 Corelib.Numbers.BinNums <> positive ind
+binder 4347:4348 <> pl:48
+R4384:4387 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4377:4379 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4368:4373 Flocq.IEEE754.Binary <> nan_pl def
+R4375:4376 Flocq.IEEE754.Binary <> pl:48 var
+R4380:4383 Corelib.Init.Datatypes <> true constr
+R4388:4399 Flocq.IEEE754.Binary <> binary_float:43 ind
+R4422:4425 Corelib.Init.Datatypes <> bool ind
+binder 4418:4418 <> s:49
+R4433:4440 Corelib.Numbers.BinNums <> positive ind
+binder 4429:4429 <> m:50
+R4448:4448 Corelib.Numbers.BinNums <> Z ind
+binder 4444:4444 <> e:51
+R4475:4478 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4468:4470 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4457:4463 Flocq.IEEE754.Binary <> bounded abbrev
+R4465:4465 Flocq.IEEE754.Binary <> m:50 var
+R4467:4467 Flocq.IEEE754.Binary <> e:51 var
+R4471:4474 Corelib.Init.Datatypes <> true constr
+R4479:4490 Flocq.IEEE754.Binary <> binary_float:43 ind
+scheme 4252:4263 <> binary_float_rect
+scheme 4252:4263 <> binary_float_ind
+scheme 4252:4263 <> binary_float_rec
+scheme 4252:4263 <> binary_float_sind
+def 4505:4509 <> B2BSN
+R4516:4527 Flocq.IEEE754.Binary <> binary_float ind
+binder 4512:4512 <> x:52
+R4532:4559 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R4566:4569 Flocq.IEEE754.Binary <> Binary.emax var
+R4561:4564 Flocq.IEEE754.Binary <> Binary.prec var
+R4582:4582 Flocq.IEEE754.Binary <> x:52 var
+R4593:4601 Flocq.IEEE754.Binary <> B754_zero constr
+R4608:4632 Flocq.IEEE754.BinarySingleNaN <> B754_zero constr
+R4640:4652 Flocq.IEEE754.Binary <> B754_infinity constr
+R4659:4687 Flocq.IEEE754.BinarySingleNaN <> B754_infinity constr
+R4695:4702 Flocq.IEEE754.Binary <> B754_nan constr
+R4713:4736 Flocq.IEEE754.BinarySingleNaN <> B754_nan constr
+R4742:4752 Flocq.IEEE754.Binary <> B754_finite constr
+R4765:4791 Flocq.IEEE754.BinarySingleNaN <> B754_finite constr
+def 4820:4823 <> FF2B
+binder 4825:4825 <> x:54
+R4838:4838 Flocq.IEEE754.Binary <> x:54 var
+R4873:4876 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4866:4868 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4852:4863 Flocq.IEEE754.Binary <> valid_binary def
+R4865:4865 Flocq.IEEE754.Binary <> x:55 var
+R4869:4872 Corelib.Init.Datatypes <> true constr
+R4877:4888 Flocq.IEEE754.Binary <> binary_float ind
+R4899:4909 Flocq.IEEE754.Binary <> F754_finite constr
+R4920:4930 Flocq.IEEE754.Binary <> B754_finite constr
+R4942:4954 Flocq.IEEE754.Binary <> F754_infinity constr
+R4970:4982 Flocq.IEEE754.Binary <> B754_infinity constr
+R4990:4998 Flocq.IEEE754.Binary <> F754_zero constr
+R5014:5022 Flocq.IEEE754.Binary <> B754_zero constr
+R5030:5037 Flocq.IEEE754.Binary <> F754_nan constr
+binder 5051:5051 <> H:56
+R5056:5063 Flocq.IEEE754.Binary <> B754_nan constr
+R5070:5070 Flocq.IEEE754.Binary <> H:56 var
+def 5091:5094 <> B2FF
+binder 5096:5096 <> x:57
+R5109:5109 Flocq.IEEE754.Binary <> x:57 var
+R5120:5130 Flocq.IEEE754.Binary <> B754_finite constr
+R5143:5153 Flocq.IEEE754.Binary <> F754_finite constr
+R5165:5177 Flocq.IEEE754.Binary <> B754_infinity constr
+R5184:5196 Flocq.IEEE754.Binary <> F754_infinity constr
+R5204:5212 Flocq.IEEE754.Binary <> B754_zero constr
+R5219:5227 Flocq.IEEE754.Binary <> F754_zero constr
+R5235:5242 Flocq.IEEE754.Binary <> B754_nan constr
+R5254:5261 Flocq.IEEE754.Binary <> F754_nan constr
+def 5287:5289 <> B2R
+binder 5291:5291 <> f:59
+R5304:5304 Flocq.IEEE754.Binary <> f:59 var
+R5315:5325 Flocq.IEEE754.Binary <> B754_finite constr
+R5338:5340 Flocq.Core.Defs <> F2R def
+R5343:5347 Flocq.Core.Defs <> Float constr
+R5349:5354 Flocq.Core.Zaux <> radix2 def
+R5357:5365 Corelib.Floats.SpecFloat <> cond_Zopp def
+R5370:5373 Corelib.Numbers.BinNums <> Zpos constr
+def 5414:5417 <> B2SF
+R5424:5435 Flocq.IEEE754.Binary <> binary_float ind
+binder 5420:5420 <> x:61
+R5449:5449 Flocq.IEEE754.Binary <> x:61 var
+R5460:5470 Flocq.IEEE754.Binary <> B754_finite constr
+R5483:5493 Corelib.Floats.SpecFloat <> S754_finite constr
+R5505:5517 Flocq.IEEE754.Binary <> B754_infinity constr
+R5524:5536 Corelib.Floats.SpecFloat <> S754_infinity constr
+R5544:5552 Flocq.IEEE754.Binary <> B754_zero constr
+R5559:5567 Corelib.Floats.SpecFloat <> S754_zero constr
+R5575:5582 Flocq.IEEE754.Binary <> B754_nan constr
+R5593:5600 Corelib.Floats.SpecFloat <> S754_nan constr
+prf 5616:5625 <> B2SF_B2BSN
+binder 5638:5638 <> x:63
+R5673:5675 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5643:5662 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R5665:5669 Flocq.IEEE754.Binary <> B2BSN def
+R5671:5671 Flocq.IEEE754.Binary <> x:63 var
+R5676:5679 Flocq.IEEE754.Binary <> B2SF def
+R5681:5681 Flocq.IEEE754.Binary <> x:63 var
+prf 5744:5752 <> B2SF_FF2B
+binder 5765:5765 <> x:64
+binder 5767:5768 <> Bx:65
+R5789:5791 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5773:5776 Flocq.IEEE754.Binary <> B2SF def
+R5779:5782 Flocq.IEEE754.Binary <> FF2B def
+R5784:5784 Flocq.IEEE754.Binary <> x:64 var
+R5786:5787 Flocq.IEEE754.Binary <> Bx:65 var
+R5792:5796 Flocq.IEEE754.Binary <> FF2SF def
+R5798:5798 Flocq.IEEE754.Binary <> x:64 var
+prf 5858:5866 <> B2R_B2BSN
+binder 5879:5879 <> x:66
+R5911:5913 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5882:5900 Flocq.IEEE754.BinarySingleNaN <> B2R def
+R5903:5907 Flocq.IEEE754.Binary <> B2BSN def
+R5909:5909 Flocq.IEEE754.Binary <> x:66 var
+R5914:5916 Flocq.IEEE754.Binary <> B2R def
+R5918:5918 Flocq.IEEE754.Binary <> x:66 var
+prf 5966:5975 <> FF2SF_B2FF
+binder 5988:5988 <> x:67
+R6007:6009 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5993:5997 Flocq.IEEE754.Binary <> FF2SF def
+R6000:6003 Flocq.IEEE754.Binary <> B2FF def
+R6005:6005 Flocq.IEEE754.Binary <> x:67 var
+R6010:6013 Flocq.IEEE754.Binary <> B2SF def
+R6015:6015 Flocq.IEEE754.Binary <> x:67 var
+prf 6075:6083 <> FF2R_B2FF
+binder 6096:6096 <> x:68
+R6121:6123 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6101:6104 Flocq.IEEE754.Binary <> FF2R def
+R6106:6111 Flocq.Core.Zaux <> radix2 def
+R6114:6117 Flocq.IEEE754.Binary <> B2FF def
+R6119:6119 Flocq.IEEE754.Binary <> x:68 var
+R6124:6126 Flocq.IEEE754.Binary <> B2R def
+R6128:6128 Flocq.IEEE754.Binary <> x:68 var
+prf 6196:6204 <> B2FF_FF2B
+binder 6217:6217 <> x:69
+binder 6219:6220 <> Hx:70
+R6241:6243 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6225:6228 Flocq.IEEE754.Binary <> B2FF def
+R6231:6234 Flocq.IEEE754.Binary <> FF2B def
+R6236:6236 Flocq.IEEE754.Binary <> x:69 var
+R6238:6239 Flocq.IEEE754.Binary <> Hx:70 var
+R6244:6244 Flocq.IEEE754.Binary <> x:69 var
+prf 6307:6323 <> valid_binary_B2FF
+binder 6336:6336 <> x:71
+R6362:6364 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6341:6352 Flocq.IEEE754.Binary <> valid_binary def
+R6355:6358 Flocq.IEEE754.Binary <> B2FF def
+R6360:6360 Flocq.IEEE754.Binary <> x:71 var
+R6365:6368 Corelib.Init.Datatypes <> true constr
+prf 6436:6444 <> FF2B_B2FF
+binder 6457:6457 <> x:72
+binder 6459:6459 <> H:73
+R6479:6481 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6464:6467 Flocq.IEEE754.Binary <> FF2B def
+R6470:6473 Flocq.IEEE754.Binary <> B2FF def
+R6475:6475 Flocq.IEEE754.Binary <> x:72 var
+R6478:6478 Flocq.IEEE754.Binary <> H:73 var
+R6482:6482 Flocq.IEEE754.Binary <> x:72 var
+R6551:6557 Corelib.Init.Logic <> f_equal thm
+R6560:6577 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R6551:6557 Corelib.Init.Logic <> f_equal thm
+R6560:6577 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R6586:6592 Corelib.Init.Logic <> f_equal thm
+R6595:6612 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R6586:6592 Corelib.Init.Logic <> f_equal thm
+R6595:6612 Flocq.Core.Zaux <> eqbool_irrelevance thm
+prf 6629:6643 <> FF2B_B2FF_valid
+binder 6656:6656 <> x:74
+R6696:6698 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6661:6664 Flocq.IEEE754.Binary <> FF2B def
+R6667:6670 Flocq.IEEE754.Binary <> B2FF def
+R6672:6672 Flocq.IEEE754.Binary <> x:74 var
+R6676:6692 Flocq.IEEE754.Binary <> valid_binary_B2FF thm
+R6694:6694 Flocq.IEEE754.Binary <> x:74 var
+R6699:6699 Flocq.IEEE754.Binary <> x:74 var
+R6725:6733 Flocq.IEEE754.Binary <> FF2B_B2FF thm
+R6725:6733 Flocq.IEEE754.Binary <> FF2B_B2FF thm
+prf 6750:6757 <> B2R_FF2B
+binder 6770:6770 <> x:75
+binder 6772:6773 <> Hx:76
+R6793:6795 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6778:6780 Flocq.IEEE754.Binary <> B2R def
+R6783:6786 Flocq.IEEE754.Binary <> FF2B def
+R6788:6788 Flocq.IEEE754.Binary <> x:75 var
+R6790:6791 Flocq.IEEE754.Binary <> Hx:76 var
+R6796:6799 Flocq.IEEE754.Binary <> FF2R def
+R6801:6806 Flocq.Core.Zaux <> radix2 def
+R6808:6808 Flocq.IEEE754.Binary <> x:75 var
+prf 6871:6880 <> match_FF2B
+binder 6894:6894 <> T:77
+binder 6897:6898 <> fz:78
+binder 6900:6901 <> fi:79
+binder 6903:6904 <> fn:80
+binder 6906:6907 <> ff:81
+binder 6909:6909 <> x:82
+binder 6911:6912 <> Hx:83
+R7079:7083 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6923:6926 Flocq.IEEE754.Binary <> FF2B def
+R6928:6928 Flocq.IEEE754.Binary <> x:82 var
+R6930:6931 Flocq.IEEE754.Binary <> Hx:83 var
+R6940:6940 Flocq.IEEE754.Binary <> T:77 var
+R6951:6959 Flocq.IEEE754.Binary <> B754_zero constr
+R6967:6968 Flocq.IEEE754.Binary <> fz:78 var
+R6977:6989 Flocq.IEEE754.Binary <> B754_infinity constr
+R6997:6998 Flocq.IEEE754.Binary <> fi:79 var
+R7007:7014 Flocq.IEEE754.Binary <> B754_nan constr
+R7025:7026 Flocq.IEEE754.Binary <> fn:80 var
+R7036:7046 Flocq.IEEE754.Binary <> B754_finite constr
+R7062:7063 Flocq.IEEE754.Binary <> ff:81 var
+R7090:7090 Flocq.IEEE754.Binary <> x:82 var
+R7101:7109 Flocq.IEEE754.Binary <> F754_zero constr
+R7117:7118 Flocq.IEEE754.Binary <> fz:78 var
+R7127:7139 Flocq.IEEE754.Binary <> F754_infinity constr
+R7147:7148 Flocq.IEEE754.Binary <> fi:79 var
+R7157:7164 Flocq.IEEE754.Binary <> F754_nan constr
+R7173:7174 Flocq.IEEE754.Binary <> fn:80 var
+R7184:7194 Flocq.IEEE754.Binary <> F754_finite constr
+R7208:7209 Flocq.IEEE754.Binary <> ff:81 var
+prf 7301:7328 <> canonical_canonical_mantissa
+R7347:7350 Corelib.Init.Datatypes <> bool ind
+binder 7342:7343 <> sx:85
+binder 7353:7354 <> mx:86
+binder 7356:7357 <> ex:87
+R7393:7398 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7386:7388 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7362:7379 Flocq.IEEE754.Binary <> canonical_mantissa abbrev
+R7381:7382 Flocq.IEEE754.Binary <> mx:86 var
+R7384:7385 Flocq.IEEE754.Binary <> ex:87 var
+R7389:7392 Corelib.Init.Datatypes <> true constr
+R7399:7407 Flocq.Core.Generic_fmt <> canonical def
+R7422:7426 Flocq.Core.Defs <> Float constr
+R7428:7433 Flocq.Core.Zaux <> radix2 def
+R7436:7444 Corelib.Floats.SpecFloat <> cond_Zopp def
+R7446:7447 Flocq.IEEE754.Binary <> sx:85 var
+R7450:7453 Corelib.Numbers.BinNums <> Zpos constr
+R7455:7456 Flocq.IEEE754.Binary <> mx:86 var
+R7460:7461 Flocq.IEEE754.Binary <> ex:87 var
+R7416:7419 Flocq.IEEE754.Binary <> fexp abbrev
+R7409:7414 Flocq.Core.Zaux <> radix2 def
+R7501:7528 Flocq.IEEE754.BinarySingleNaN <> canonical_canonical_mantissa thm
+R7501:7528 Flocq.IEEE754.BinarySingleNaN <> canonical_canonical_mantissa thm
+prf 7545:7562 <> generic_format_B2R
+binder 7575:7575 <> x:88
+R7580:7593 Flocq.Core.Generic_fmt <> generic_format def
+R7608:7610 Flocq.IEEE754.Binary <> B2R def
+R7612:7612 Flocq.IEEE754.Binary <> x:88 var
+R7602:7605 Flocq.IEEE754.Binary <> fexp abbrev
+R7595:7600 Flocq.Core.Zaux <> radix2 def
+R7673:7688 Flocq.Core.Generic_fmt <> generic_format_0 thm
+R7673:7688 Flocq.Core.Generic_fmt <> generic_format_0 thm
+R7673:7688 Flocq.Core.Generic_fmt <> generic_format_0 thm
+R7673:7688 Flocq.Core.Generic_fmt <> generic_format_0 thm
+R7673:7688 Flocq.Core.Generic_fmt <> generic_format_0 thm
+R7704:7727 Flocq.Core.Generic_fmt <> generic_format_canonical thm
+R7704:7727 Flocq.Core.Generic_fmt <> generic_format_canonical thm
+R7740:7756 Flocq.IEEE754.BinarySingleNaN <> canonical_bounded thm
+R7740:7756 Flocq.IEEE754.BinarySingleNaN <> canonical_bounded thm
+prf 7773:7786 <> FLT_format_B2R
+binder 7799:7799 <> x:89
+R7804:7813 Flocq.Core.FLT <> FLT_format ind
+R7833:7835 Flocq.IEEE754.Binary <> B2R def
+R7837:7837 Flocq.IEEE754.Binary <> x:89 var
+R7827:7830 Flocq.IEEE754.Binary <> Binary.prec var
+R7822:7825 Flocq.IEEE754.Binary <> emin abbrev
+R7815:7820 Flocq.Core.Zaux <> radix2 def
+R7899:7916 Flocq.Core.FLT <> FLT_format_generic thm
+R7899:7916 Flocq.Core.FLT <> FLT_format_generic thm
+R7927:7944 Flocq.IEEE754.Binary <> generic_format_B2R thm
+R7927:7944 Flocq.IEEE754.Binary <> generic_format_B2R thm
+prf 7961:7968 <> B2FF_inj
+R7987:7998 Flocq.IEEE754.Binary <> binary_float ind
+binder 7981:7981 <> x:90
+binder 7983:7983 <> y:91
+R8018:8023 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8009:8011 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8003:8006 Flocq.IEEE754.Binary <> B2FF def
+R8008:8008 Flocq.IEEE754.Binary <> x:90 var
+R8012:8015 Flocq.IEEE754.Binary <> B2FF def
+R8017:8017 Flocq.IEEE754.Binary <> y:91 var
+R8025:8027 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8024:8024 Flocq.IEEE754.Binary <> x:90 var
+R8028:8028 Flocq.IEEE754.Binary <> y:91 var
+R8267:8273 Corelib.Init.Logic <> f_equal thm
+R8276:8293 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R8267:8273 Corelib.Init.Logic <> f_equal thm
+R8276:8293 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R8378:8384 Corelib.Init.Logic <> f_equal thm
+R8387:8404 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R8378:8384 Corelib.Init.Logic <> f_equal thm
+R8387:8404 Flocq.Core.Zaux <> eqbool_irrelevance thm
+def 8424:8439 <> is_finite_strict
+binder 8441:8441 <> f:92
+R8454:8454 Flocq.IEEE754.Binary <> f:92 var
+R8465:8475 Flocq.IEEE754.Binary <> B754_finite constr
+R8488:8491 Corelib.Init.Datatypes <> true constr
+R8502:8506 Corelib.Init.Datatypes <> false constr
+prf 8522:8543 <> is_finite_strict_B2BSN
+binder 8556:8556 <> x:94
+R8601:8603 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8559:8590 Flocq.IEEE754.BinarySingleNaN <> is_finite_strict def
+R8593:8597 Flocq.IEEE754.Binary <> B2BSN def
+R8599:8599 Flocq.IEEE754.Binary <> x:94 var
+R8604:8619 Flocq.IEEE754.Binary <> is_finite_strict def
+R8621:8621 Flocq.IEEE754.Binary <> x:94 var
+prf 8671:8677 <> B2R_inj
+R8695:8706 Flocq.IEEE754.Binary <> binary_float ind
+binder 8689:8689 <> x:95
+binder 8691:8691 <> y:96
+R8736:8741 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8729:8731 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8711:8726 Flocq.IEEE754.Binary <> is_finite_strict def
+R8728:8728 Flocq.IEEE754.Binary <> x:95 var
+R8732:8735 Corelib.Init.Datatypes <> true constr
+R8767:8772 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8760:8762 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8742:8757 Flocq.IEEE754.Binary <> is_finite_strict def
+R8759:8759 Flocq.IEEE754.Binary <> y:96 var
+R8763:8766 Corelib.Init.Datatypes <> true constr
+R8786:8791 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8778:8780 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8773:8775 Flocq.IEEE754.Binary <> B2R def
+R8777:8777 Flocq.IEEE754.Binary <> x:95 var
+R8781:8783 Flocq.IEEE754.Binary <> B2R def
+R8785:8785 Flocq.IEEE754.Binary <> y:96 var
+R8793:8795 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8792:8792 Flocq.IEEE754.Binary <> x:95 var
+R8796:8796 Flocq.IEEE754.Binary <> y:96 var
+R8906:8908 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8906:8908 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8991:8999 Corelib.Init.Logic <> False_ind scheme
+R8991:8999 Corelib.Init.Logic <> False_ind scheme
+R8991:8999 Corelib.Init.Logic <> False_ind scheme
+R9021:9030 Stdlib.Reals.RIneq <> Rlt_not_eq thm
+R9021:9030 Stdlib.Reals.RIneq <> Rlt_not_eq thm
+R9054:9055 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R0 defax
+R9039:9047 Stdlib.Reals.Raxioms <> Rlt_trans thm
+R9054:9055 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R0 defax
+R9039:9047 Stdlib.Reals.Raxioms <> Rlt_trans thm
+R9068:9075 Flocq.Core.Float_prop <> F2R_lt_0 thm
+R9068:9075 Flocq.Core.Float_prop <> F2R_lt_0 thm
+R9088:9095 Flocq.Core.Float_prop <> F2R_gt_0 thm
+R9088:9095 Flocq.Core.Float_prop <> F2R_gt_0 thm
+R9104:9113 Stdlib.Reals.RIneq <> Rgt_not_eq thm
+R9104:9113 Stdlib.Reals.RIneq <> Rgt_not_eq thm
+R9137:9138 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R0 defax
+R9122:9130 Stdlib.Reals.RIneq <> Rgt_trans thm
+R9137:9138 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R0 defax
+R9122:9130 Stdlib.Reals.RIneq <> Rgt_trans thm
+R9151:9158 Flocq.Core.Float_prop <> F2R_gt_0 thm
+R9151:9158 Flocq.Core.Float_prop <> F2R_gt_0 thm
+R9171:9178 Flocq.Core.Float_prop <> F2R_lt_0 thm
+R9171:9178 Flocq.Core.Float_prop <> F2R_lt_0 thm
+R9196:9199 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9191:9193 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9202:9204 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9196:9199 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9191:9193 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9202:9204 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9227:9242 Flocq.Core.Generic_fmt <> canonical_unique thm
+R9246:9249 Flocq.IEEE754.Binary <> fexp abbrev
+R9227:9242 Flocq.Core.Generic_fmt <> canonical_unique thm
+R9246:9249 Flocq.IEEE754.Binary <> fexp abbrev
+R9333:9349 Flocq.IEEE754.BinarySingleNaN <> canonical_bounded thm
+R9333:9349 Flocq.IEEE754.BinarySingleNaN <> canonical_bounded thm
+R9362:9378 Flocq.IEEE754.BinarySingleNaN <> canonical_bounded thm
+R9362:9378 Flocq.IEEE754.BinarySingleNaN <> canonical_bounded thm
+R9411:9415 Corelib.Init.Logic <> proj1 thm
+R9422:9426 Corelib.Init.Logic <> proj2 thm
+R9411:9415 Corelib.Init.Logic <> proj1 thm
+R9411:9415 Corelib.Init.Logic <> proj1 thm
+R9422:9426 Corelib.Init.Logic <> proj2 thm
+R9422:9426 Corelib.Init.Logic <> proj2 thm
+R9449:9455 Corelib.Init.Logic <> f_equal thm
+R9449:9455 Corelib.Init.Logic <> f_equal thm
+R9464:9481 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R9464:9481 Flocq.Core.Zaux <> eqbool_irrelevance thm
+def 9501:9505 <> Bsign
+binder 9507:9507 <> x:97
+R9520:9520 Flocq.IEEE754.Binary <> x:97 var
+R9531:9538 Flocq.IEEE754.Binary <> B754_nan constr
+R9555:9563 Flocq.IEEE754.Binary <> B754_zero constr
+R9576:9588 Flocq.IEEE754.Binary <> B754_infinity constr
+R9601:9611 Flocq.IEEE754.Binary <> B754_finite constr
+prf 9642:9651 <> Bsign_FF2B
+binder 9664:9664 <> x:99
+binder 9666:9666 <> H:100
+R9687:9689 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9671:9675 Flocq.IEEE754.Binary <> Bsign def
+R9678:9681 Flocq.IEEE754.Binary <> FF2B def
+R9683:9683 Flocq.IEEE754.Binary <> x:99 var
+R9685:9685 Flocq.IEEE754.Binary <> H:100 var
+R9690:9696 Flocq.IEEE754.Binary <> sign_FF def
+R9698:9698 Flocq.IEEE754.Binary <> x:99 var
+def 9763:9771 <> is_finite
+binder 9773:9773 <> f:101
+R9786:9786 Flocq.IEEE754.Binary <> f:101 var
+R9797:9807 Flocq.IEEE754.Binary <> B754_finite constr
+R9820:9823 Corelib.Init.Datatypes <> true constr
+R9829:9837 Flocq.IEEE754.Binary <> B754_zero constr
+R9844:9847 Corelib.Init.Datatypes <> true constr
+R9858:9862 Corelib.Init.Datatypes <> false constr
+prf 9878:9892 <> is_finite_B2BSN
+binder 9905:9905 <> x:103
+R9943:9945 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9908:9932 Flocq.IEEE754.BinarySingleNaN <> is_finite def
+R9935:9939 Flocq.IEEE754.Binary <> B2BSN def
+R9941:9941 Flocq.IEEE754.Binary <> x:103 var
+R9946:9954 Flocq.IEEE754.Binary <> is_finite def
+R9956:9956 Flocq.IEEE754.Binary <> x:103 var
+prf 10006:10019 <> is_finite_FF2B
+binder 10032:10032 <> x:104
+binder 10034:10035 <> Hx:105
+R10061:10063 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10040:10048 Flocq.IEEE754.Binary <> is_finite def
+R10051:10054 Flocq.IEEE754.Binary <> FF2B def
+R10056:10056 Flocq.IEEE754.Binary <> x:104 var
+R10058:10059 Flocq.IEEE754.Binary <> Hx:105 var
+R10064:10075 Flocq.IEEE754.Binary <> is_finite_FF def
+R10077:10077 Flocq.IEEE754.Binary <> x:104 var
+prf 10121:10134 <> is_finite_B2FF
+binder 10147:10147 <> x:106
+R10173:10175 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10152:10163 Flocq.IEEE754.Binary <> is_finite_FF def
+R10166:10169 Flocq.IEEE754.Binary <> B2FF def
+R10171:10171 Flocq.IEEE754.Binary <> x:106 var
+R10176:10184 Flocq.IEEE754.Binary <> is_finite def
+R10186:10186 Flocq.IEEE754.Binary <> x:106 var
+prf 10230:10242 <> B2R_Bsign_inj
+R10260:10271 Flocq.IEEE754.Binary <> binary_float ind
+binder 10254:10254 <> x:107
+binder 10256:10256 <> y:108
+R10296:10303 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10289:10291 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10278:10286 Flocq.IEEE754.Binary <> is_finite def
+R10288:10288 Flocq.IEEE754.Binary <> x:107 var
+R10292:10295 Corelib.Init.Datatypes <> true constr
+R10322:10329 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10315:10317 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10304:10312 Flocq.IEEE754.Binary <> is_finite def
+R10314:10314 Flocq.IEEE754.Binary <> y:108 var
+R10318:10321 Corelib.Init.Datatypes <> true constr
+R10343:10350 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10335:10337 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10330:10332 Flocq.IEEE754.Binary <> B2R def
+R10334:10334 Flocq.IEEE754.Binary <> x:107 var
+R10338:10340 Flocq.IEEE754.Binary <> B2R def
+R10342:10342 Flocq.IEEE754.Binary <> y:108 var
+R10368:10375 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10358:10360 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10351:10355 Flocq.IEEE754.Binary <> Bsign def
+R10357:10357 Flocq.IEEE754.Binary <> x:107 var
+R10361:10365 Flocq.IEEE754.Binary <> Bsign def
+R10367:10367 Flocq.IEEE754.Binary <> y:108 var
+R10377:10379 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10376:10376 Flocq.IEEE754.Binary <> x:107 var
+R10380:10380 Flocq.IEEE754.Binary <> y:108 var
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10424:10430 Flocq.IEEE754.Binary <> B2R_inj thm
+R10496:10509 Stdlib.Reals.RIneq <> Rmult_integral thm
+R10496:10509 Stdlib.Reals.RIneq <> Rmult_integral thm
+R10540:10545 Stdlib.Reals.RIneq <> eq_IZR thm
+R10540:10545 Stdlib.Reals.RIneq <> eq_IZR thm
+R10616:10624 Flocq.Core.Raux <> bpow_gt_0 thm
+R10626:10631 Flocq.Core.Zaux <> radix2 def
+R10616:10624 Flocq.Core.Raux <> bpow_gt_0 thm
+R10626:10631 Flocq.Core.Zaux <> radix2 def
+R10663:10672 Stdlib.Reals.RIneq <> Rlt_irrefl thm
+R10663:10672 Stdlib.Reals.RIneq <> Rlt_irrefl thm
+R10702:10715 Stdlib.Reals.RIneq <> Rmult_integral thm
+R10702:10715 Stdlib.Reals.RIneq <> Rmult_integral thm
+R10746:10751 Stdlib.Reals.RIneq <> eq_IZR thm
+R10746:10751 Stdlib.Reals.RIneq <> eq_IZR thm
+R10821:10829 Flocq.Core.Raux <> bpow_gt_0 thm
+R10831:10836 Flocq.Core.Zaux <> radix2 def
+R10821:10829 Flocq.Core.Raux <> bpow_gt_0 thm
+R10831:10836 Flocq.Core.Zaux <> radix2 def
+R10868:10877 Stdlib.Reals.RIneq <> Rlt_irrefl thm
+R10868:10877 Stdlib.Reals.RIneq <> Rlt_irrefl thm
+def 10916:10921 <> is_nan
+binder 10923:10923 <> f:109
+R10936:10936 Flocq.IEEE754.Binary <> f:109 var
+R10947:10954 Flocq.IEEE754.Binary <> B754_nan constr
+R10965:10968 Corelib.Init.Datatypes <> true constr
+R10979:10983 Corelib.Init.Datatypes <> false constr
+prf 10999:11010 <> is_nan_B2BSN
+binder 11023:11023 <> x:111
+R11060:11063 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11028:11049 Flocq.IEEE754.BinarySingleNaN <> is_nan def
+R11052:11056 Flocq.IEEE754.Binary <> B2BSN def
+R11058:11058 Flocq.IEEE754.Binary <> x:111 var
+R11064:11069 Flocq.IEEE754.Binary <> is_nan def
+R11071:11071 Flocq.IEEE754.Binary <> x:111 var
+prf 11127:11137 <> is_nan_FF2B
+binder 11150:11150 <> x:112
+binder 11152:11153 <> Hx:113
+R11176:11178 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11158:11163 Flocq.IEEE754.Binary <> is_nan def
+R11166:11169 Flocq.IEEE754.Binary <> FF2B def
+R11171:11171 Flocq.IEEE754.Binary <> x:112 var
+R11173:11174 Flocq.IEEE754.Binary <> Hx:113 var
+R11179:11187 Flocq.IEEE754.Binary <> is_nan_FF def
+R11189:11189 Flocq.IEEE754.Binary <> x:112 var
+prf 11233:11243 <> is_nan_B2FF
+binder 11256:11256 <> x:114
+R11279:11281 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11261:11269 Flocq.IEEE754.Binary <> is_nan_FF def
+R11272:11275 Flocq.IEEE754.Binary <> B2FF def
+R11277:11277 Flocq.IEEE754.Binary <> x:114 var
+R11282:11287 Flocq.IEEE754.Binary <> is_nan def
+R11289:11289 Flocq.IEEE754.Binary <> x:114 var
+def 11339:11348 <> get_nan_pl
+R11355:11366 Flocq.IEEE754.Binary <> binary_float ind
+binder 11351:11351 <> x:115
+R11371:11378 Corelib.Numbers.BinNums <> positive ind
+R11391:11391 Flocq.IEEE754.Binary <> x:115 var
+R11398:11405 Flocq.IEEE754.Binary <> B754_nan constr
+R11427:11428 Corelib.Numbers.BinNums <> xH constr
+def 11447:11455 <> build_nan
+R11462:11463 Corelib.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+R11465:11467 Corelib.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+R11483:11484 Corelib.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+binder 11464:11464 <> x:117
+R11476:11478 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11468:11473 Flocq.IEEE754.Binary <> is_nan def
+R11475:11475 Flocq.IEEE754.Binary <> x:117 var
+R11479:11482 Corelib.Init.Datatypes <> true constr
+binder 11458:11458 <> x:118
+R11489:11500 Flocq.IEEE754.Binary <> binary_float ind
+R11517:11524 Flocq.IEEE754.Binary <> B754_nan constr
+R11527:11531 Flocq.IEEE754.Binary <> Bsign def
+R11534:11542 Corelib.Init.Specif <> proj1_sig def
+R11549:11558 Flocq.IEEE754.Binary <> get_nan_pl def
+R11561:11569 Corelib.Init.Specif <> proj1_sig def
+R11517:11524 Flocq.IEEE754.Binary <> B754_nan constr
+R11527:11531 Flocq.IEEE754.Binary <> Bsign def
+R11534:11542 Corelib.Init.Specif <> proj1_sig def
+R11549:11558 Flocq.IEEE754.Binary <> get_nan_pl def
+R11561:11569 Corelib.Init.Specif <> proj1_sig def
+R11621:11624 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11614:11616 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11609:11613 Corelib.Init.Datatypes <> false constr
+R11617:11620 Corelib.Init.Datatypes <> true constr
+R11633:11635 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11625:11630 Flocq.IEEE754.Binary <> nan_pl def
+R11636:11639 Corelib.Init.Datatypes <> true constr
+R11666:11685 Stdlib.Bool.Bool <> diff_false_true thm
+R11621:11624 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11614:11616 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11609:11613 Corelib.Init.Datatypes <> false constr
+R11617:11620 Corelib.Init.Datatypes <> true constr
+R11633:11635 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11625:11630 Flocq.IEEE754.Binary <> nan_pl def
+R11636:11639 Corelib.Init.Datatypes <> true constr
+R11666:11685 Stdlib.Bool.Bool <> diff_false_true thm
+prf 11801:11817 <> build_nan_correct
+R11834:11835 Corelib.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+R11837:11839 Corelib.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+R11855:11856 Corelib.Init.Specif <> ::type_scope:'{'_x_'|'_x_'}' not
+binder 11836:11836 <> x:119
+R11848:11850 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11840:11845 Flocq.IEEE754.Binary <> is_nan def
+R11847:11847 Flocq.IEEE754.Binary <> x:119 var
+R11851:11854 Corelib.Init.Datatypes <> true constr
+binder 11830:11830 <> x:120
+R11872:11874 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11861:11869 Flocq.IEEE754.Binary <> build_nan def
+R11871:11871 Flocq.IEEE754.Binary <> x:120 var
+R11875:11883 Corelib.Init.Specif <> proj1_sig def
+R11885:11885 Flocq.IEEE754.Binary <> x:120 var
+prf 11939:11951 <> B2R_build_nan
+binder 11964:11964 <> x:121
+R11984:11986 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11967:11969 Flocq.IEEE754.Binary <> B2R def
+R11972:11980 Flocq.IEEE754.Binary <> build_nan def
+R11982:11982 Flocq.IEEE754.Binary <> x:121 var
+prf 12019:12037 <> is_finite_build_nan
+binder 12050:12050 <> x:122
+R12076:12078 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12053:12061 Flocq.IEEE754.Binary <> is_finite def
+R12064:12072 Flocq.IEEE754.Binary <> build_nan def
+R12074:12074 Flocq.IEEE754.Binary <> x:122 var
+R12079:12083 Corelib.Init.Datatypes <> false constr
+prf 12113:12128 <> is_nan_build_nan
+binder 12141:12141 <> x:123
+R12164:12166 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12144:12149 Flocq.IEEE754.Binary <> is_nan def
+R12152:12160 Flocq.IEEE754.Binary <> build_nan def
+R12162:12162 Flocq.IEEE754.Binary <> x:123 var
+R12167:12170 Corelib.Init.Datatypes <> true constr
+def 12203:12207 <> BSN2B
+R12216:12216 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R12218:12220 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R12233:12235 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R12251:12252 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R12221:12232 Flocq.IEEE754.Binary <> binary_float ind
+binder 12217:12217 <> x:124
+R12244:12246 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12236:12241 Flocq.IEEE754.Binary <> is_nan def
+R12243:12243 Flocq.IEEE754.Binary <> x:124 var
+R12247:12250 Corelib.Init.Datatypes <> true constr
+binder 12210:12212 <> nan:125
+R12260:12287 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R12294:12297 Flocq.IEEE754.Binary <> Binary.emax var
+R12289:12292 Flocq.IEEE754.Binary <> Binary.prec var
+binder 12256:12256 <> x:126
+R12302:12313 Flocq.IEEE754.Binary <> binary_float ind
+R12326:12326 Flocq.IEEE754.Binary <> x:126 var
+R12337:12360 Flocq.IEEE754.BinarySingleNaN <> B754_nan constr
+R12365:12373 Flocq.IEEE754.Binary <> build_nan def
+R12375:12377 Flocq.IEEE754.Binary <> nan:125 var
+R12383:12407 Flocq.IEEE754.BinarySingleNaN <> B754_zero constr
+R12414:12422 Flocq.IEEE754.Binary <> B754_zero constr
+R12430:12458 Flocq.IEEE754.BinarySingleNaN <> B754_infinity constr
+R12465:12477 Flocq.IEEE754.Binary <> B754_infinity constr
+R12485:12511 Flocq.IEEE754.BinarySingleNaN <> B754_finite constr
+R12524:12534 Flocq.IEEE754.Binary <> B754_finite constr
+prf 12558:12568 <> B2BSN_BSN2B
+binder 12581:12583 <> nan:128
+binder 12585:12585 <> x:129
+R12609:12611 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12590:12594 Flocq.IEEE754.Binary <> B2BSN def
+R12597:12601 Flocq.IEEE754.Binary <> BSN2B def
+R12603:12605 Flocq.IEEE754.Binary <> nan:128 var
+R12607:12607 Flocq.IEEE754.Binary <> x:129 var
+R12612:12612 Flocq.IEEE754.Binary <> x:129 var
+prf 12666:12674 <> B2R_BSN2B
+binder 12687:12689 <> nan:130
+binder 12691:12691 <> x:131
+R12711:12713 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12694:12696 Flocq.IEEE754.Binary <> B2R def
+R12699:12703 Flocq.IEEE754.Binary <> BSN2B def
+R12705:12707 Flocq.IEEE754.Binary <> nan:130 var
+R12709:12709 Flocq.IEEE754.Binary <> x:131 var
+R12714:12732 Flocq.IEEE754.BinarySingleNaN <> B2R def
+R12734:12734 Flocq.IEEE754.Binary <> x:131 var
+prf 12788:12802 <> is_finite_BSN2B
+binder 12815:12817 <> nan:132
+binder 12819:12819 <> x:133
+R12845:12847 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12822:12830 Flocq.IEEE754.Binary <> is_finite def
+R12833:12837 Flocq.IEEE754.Binary <> BSN2B def
+R12839:12841 Flocq.IEEE754.Binary <> nan:132 var
+R12843:12843 Flocq.IEEE754.Binary <> x:133 var
+R12848:12872 Flocq.IEEE754.BinarySingleNaN <> is_finite def
+R12874:12874 Flocq.IEEE754.Binary <> x:133 var
+prf 12928:12939 <> is_nan_BSN2B
+binder 12952:12954 <> nan:134
+binder 12956:12956 <> x:135
+R12979:12981 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12959:12964 Flocq.IEEE754.Binary <> is_nan def
+R12967:12971 Flocq.IEEE754.Binary <> BSN2B def
+R12973:12975 Flocq.IEEE754.Binary <> nan:134 var
+R12977:12977 Flocq.IEEE754.Binary <> x:135 var
+R12982:13003 Flocq.IEEE754.BinarySingleNaN <> is_nan def
+R13005:13005 Flocq.IEEE754.Binary <> x:135 var
+prf 13059:13069 <> Bsign_B2BSN
+binder 13082:13082 <> x:136
+R13101:13104 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13093:13095 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13085:13090 Flocq.IEEE754.Binary <> is_nan def
+R13092:13092 Flocq.IEEE754.Binary <> x:136 var
+R13096:13100 Corelib.Init.Datatypes <> false constr
+R13136:13138 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13105:13125 Flocq.IEEE754.BinarySingleNaN <> Bsign def
+R13128:13132 Flocq.IEEE754.Binary <> B2BSN def
+R13134:13134 Flocq.IEEE754.Binary <> x:136 var
+R13139:13143 Flocq.IEEE754.Binary <> Bsign def
+R13145:13145 Flocq.IEEE754.Binary <> x:136 var
+prf 13195:13205 <> Bsign_BSN2B
+binder 13218:13220 <> nan:137
+binder 13222:13222 <> x:138
+R13257:13262 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13249:13251 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13225:13246 Flocq.IEEE754.BinarySingleNaN <> is_nan def
+R13248:13248 Flocq.IEEE754.Binary <> x:138 var
+R13252:13256 Corelib.Init.Datatypes <> false constr
+R13282:13284 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13263:13267 Flocq.IEEE754.Binary <> Bsign def
+R13270:13274 Flocq.IEEE754.Binary <> BSN2B def
+R13276:13278 Flocq.IEEE754.Binary <> nan:137 var
+R13280:13280 Flocq.IEEE754.Binary <> x:138 var
+R13285:13305 Flocq.IEEE754.BinarySingleNaN <> Bsign def
+R13307:13307 Flocq.IEEE754.Binary <> x:138 var
+def 13366:13371 <> BSN2B'
+R13378:13405 Flocq.IEEE754.BinarySingleNaN <> binary_float ind
+R13412:13415 Flocq.IEEE754.Binary <> Binary.emax var
+R13407:13410 Flocq.IEEE754.Binary <> Binary.prec var
+binder 13374:13374 <> x:139
+R13452:13455 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13444:13446 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13420:13441 Flocq.IEEE754.BinarySingleNaN <> is_nan def
+R13443:13443 Flocq.IEEE754.Binary <> x:139 var
+R13447:13451 Corelib.Init.Datatypes <> false constr
+R13456:13467 Flocq.IEEE754.Binary <> binary_float ind
+R13532:13540 Flocq.IEEE754.Binary <> B754_zero constr
+R13532:13540 Flocq.IEEE754.Binary <> B754_zero constr
+R13554:13566 Flocq.IEEE754.Binary <> B754_infinity constr
+R13554:13566 Flocq.IEEE754.Binary <> B754_infinity constr
+R13582:13601 Stdlib.Bool.Bool <> diff_true_false thm
+R13582:13601 Stdlib.Bool.Bool <> diff_true_false thm
+R13611:13621 Flocq.IEEE754.Binary <> B754_finite constr
+R13611:13621 Flocq.IEEE754.Binary <> B754_finite constr
+prf 13653:13664 <> B2BSN_BSN2B'
+binder 13677:13677 <> x:140
+binder 13679:13680 <> Nx:141
+R13704:13706 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13685:13689 Flocq.IEEE754.Binary <> B2BSN def
+R13692:13697 Flocq.IEEE754.Binary <> BSN2B' def
+R13699:13699 Flocq.IEEE754.Binary <> x:140 var
+R13701:13702 Flocq.IEEE754.Binary <> Nx:141 var
+R13707:13707 Flocq.IEEE754.Binary <> x:140 var
+prf 13760:13769 <> B2R_BSN2B'
+binder 13782:13782 <> x:142
+binder 13784:13785 <> Nx:143
+R13807:13809 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13790:13792 Flocq.IEEE754.Binary <> B2R def
+R13795:13800 Flocq.IEEE754.Binary <> BSN2B' def
+R13802:13802 Flocq.IEEE754.Binary <> x:142 var
+R13804:13805 Flocq.IEEE754.Binary <> Nx:143 var
+R13810:13828 Flocq.IEEE754.BinarySingleNaN <> B2R def
+R13830:13830 Flocq.IEEE754.Binary <> x:142 var
+prf 13889:13899 <> B2FF_BSN2B'
+binder 13912:13912 <> x:144
+binder 13914:13915 <> Nx:145
+R13938:13940 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13920:13923 Flocq.IEEE754.Binary <> B2FF def
+R13926:13931 Flocq.IEEE754.Binary <> BSN2B' def
+R13933:13933 Flocq.IEEE754.Binary <> x:144 var
+R13935:13936 Flocq.IEEE754.Binary <> Nx:145 var
+R13941:13945 Flocq.IEEE754.Binary <> SF2FF def
+R13948:13967 Flocq.IEEE754.BinarySingleNaN <> B2SF def
+R13969:13969 Flocq.IEEE754.Binary <> x:144 var
+prf 14029:14040 <> Bsign_BSN2B'
+binder 14053:14053 <> x:146
+binder 14055:14056 <> Nx:147
+R14080:14082 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14061:14065 Flocq.IEEE754.Binary <> Bsign def
+R14068:14073 Flocq.IEEE754.Binary <> BSN2B' def
+R14075:14075 Flocq.IEEE754.Binary <> x:146 var
+R14077:14078 Flocq.IEEE754.Binary <> Nx:147 var
+R14083:14103 Flocq.IEEE754.BinarySingleNaN <> Bsign def
+R14105:14105 Flocq.IEEE754.Binary <> x:146 var
+prf 14164:14179 <> is_finite_BSN2B'
+binder 14192:14192 <> x:148
+binder 14194:14195 <> Nx:149
+R14223:14225 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14200:14208 Flocq.IEEE754.Binary <> is_finite def
+R14211:14216 Flocq.IEEE754.Binary <> BSN2B' def
+R14218:14218 Flocq.IEEE754.Binary <> x:148 var
+R14220:14221 Flocq.IEEE754.Binary <> Nx:149 var
+R14226:14250 Flocq.IEEE754.BinarySingleNaN <> is_finite def
+R14252:14252 Flocq.IEEE754.Binary <> x:148 var
+prf 14311:14323 <> is_nan_BSN2B'
+binder 14336:14336 <> x:150
+binder 14338:14339 <> Nx:151
+R14364:14366 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14344:14349 Flocq.IEEE754.Binary <> is_nan def
+R14352:14357 Flocq.IEEE754.Binary <> BSN2B' def
+R14359:14359 Flocq.IEEE754.Binary <> x:150 var
+R14361:14362 Flocq.IEEE754.Binary <> Nx:151 var
+R14367:14371 Corelib.Init.Datatypes <> false constr
+def 14435:14439 <> erase
+R14446:14457 Flocq.IEEE754.Binary <> binary_float ind
+binder 14442:14442 <> x:152
+R14462:14473 Flocq.IEEE754.Binary <> binary_float ind
+R14528:14536 Flocq.IEEE754.Binary <> B754_zero constr
+R14528:14536 Flocq.IEEE754.Binary <> B754_zero constr
+R14551:14563 Flocq.IEEE754.Binary <> B754_infinity constr
+R14551:14563 Flocq.IEEE754.Binary <> B754_infinity constr
+R14578:14585 Flocq.IEEE754.Binary <> B754_nan constr
+R14578:14585 Flocq.IEEE754.Binary <> B754_nan constr
+R14605:14610 Flocq.IEEE754.Binary <> nan_pl def
+R14621:14627 Corelib.Init.Logic <> eq_refl constr
+R14621:14627 Corelib.Init.Logic <> eq_refl constr
+R14650:14660 Flocq.IEEE754.Binary <> B754_finite constr
+R14650:14660 Flocq.IEEE754.Binary <> B754_finite constr
+R14681:14687 Flocq.IEEE754.Binary <> bounded abbrev
+R14698:14704 Corelib.Init.Logic <> eq_refl constr
+R14698:14704 Corelib.Init.Logic <> eq_refl constr
+prf 14736:14748 <> erase_correct
+binder 14761:14761 <> x:153
+R14771:14773 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14764:14768 Flocq.IEEE754.Binary <> erase def
+R14770:14770 Flocq.IEEE754.Binary <> x:153 var
+R14774:14774 Flocq.IEEE754.Binary <> x:153 var
+R14847:14853 Corelib.Init.Logic <> f_equal thm
+R14856:14873 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R14847:14853 Corelib.Init.Logic <> f_equal thm
+R14856:14873 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R14884:14890 Corelib.Init.Logic <> f_equal thm
+R14893:14910 Flocq.Core.Zaux <> eqbool_irrelevance thm
+R14884:14890 Corelib.Init.Logic <> f_equal thm
+R14893:14910 Flocq.Core.Zaux <> eqbool_irrelevance thm
+def 14947:14950 <> Bopp
+binder 14952:14958 <> opp_nan:154
+binder 14960:14960 <> x:155
+R14973:14973 Flocq.IEEE754.Binary <> x:155 var
+R14984:14991 Flocq.IEEE754.Binary <> B754_nan constr
+R15002:15010 Flocq.IEEE754.Binary <> build_nan def
+R15013:15019 Flocq.IEEE754.Binary <> opp_nan:154 var
+R15021:15021 Flocq.IEEE754.Binary <> x:155 var
+R15028:15040 Flocq.IEEE754.Binary <> B754_infinity constr
+R15048:15060 Flocq.IEEE754.Binary <> B754_infinity constr
+R15063:15066 Corelib.Init.Datatypes <> negb def
+R15076:15086 Flocq.IEEE754.Binary <> B754_finite constr
+R15103:15113 Flocq.IEEE754.Binary <> B754_finite constr
+R15116:15119 Corelib.Init.Datatypes <> negb def
+R15138:15146 Flocq.IEEE754.Binary <> B754_zero constr
+R15154:15162 Flocq.IEEE754.Binary <> B754_zero constr
+R15165:15168 Corelib.Init.Datatypes <> negb def
+prf 15190:15204 <> Bopp_involutive
+binder 15217:15223 <> opp_nan:157
+binder 15225:15225 <> x:158
+R15246:15251 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15238:15240 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15230:15235 Flocq.IEEE754.Binary <> is_nan def
+R15237:15237 Flocq.IEEE754.Binary <> x:158 var
+R15241:15245 Corelib.Init.Datatypes <> false constr
+R15281:15283 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15252:15255 Flocq.IEEE754.Binary <> Bopp def
+R15257:15263 Flocq.IEEE754.Binary <> opp_nan:157 var
+R15266:15269 Flocq.IEEE754.Binary <> Bopp def
+R15271:15277 Flocq.IEEE754.Binary <> opp_nan:157 var
+R15279:15279 Flocq.IEEE754.Binary <> x:158 var
+R15284:15284 Flocq.IEEE754.Binary <> x:158 var
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+R15362:15381 Stdlib.Bool.Bool <> negb_involutive thm
+prf 15398:15405 <> B2R_Bopp
+binder 15418:15424 <> opp_nan:159
+binder 15426:15426 <> x:160
+R15451:15453 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15431:15433 Flocq.IEEE754.Binary <> B2R def
+R15436:15439 Flocq.IEEE754.Binary <> Bopp def
+R15441:15447 Flocq.IEEE754.Binary <> opp_nan:159 var
+R15449:15449 Flocq.IEEE754.Binary <> x:160 var
+R15455:15456 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R15457:15459 Flocq.IEEE754.Binary <> B2R def
+R15461:15461 Flocq.IEEE754.Binary <> x:160 var
+R15528:15533 Corelib.Init.Logic <> sym_eq abbrev
+R15547:15552 Stdlib.Reals.RIneq <> Ropp_0 thm
+R15528:15533 Corelib.Init.Logic <> sym_eq abbrev
+R15528:15533 Corelib.Init.Logic <> sym_eq abbrev
+R15528:15533 Corelib.Init.Logic <> sym_eq abbrev
+R15528:15533 Corelib.Init.Logic <> sym_eq abbrev
+R15547:15552 Stdlib.Reals.RIneq <> Ropp_0 thm
+R15547:15552 Stdlib.Reals.RIneq <> Ropp_0 thm
+R15547:15552 Stdlib.Reals.RIneq <> Ropp_0 thm
+R15547:15552 Stdlib.Reals.RIneq <> Ropp_0 thm
+R15573:15579 Flocq.Calc.Operations <> F2R_opp thm
+R15573:15579 Flocq.Calc.Operations <> F2R_opp thm
+R15573:15579 Flocq.Calc.Operations <> F2R_opp thm
+prf 15609:15622 <> is_finite_Bopp
+binder 15635:15641 <> opp_nan:161
+binder 15643:15643 <> x:162
+R15674:15676 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15648:15656 Flocq.IEEE754.Binary <> is_finite def
+R15659:15662 Flocq.IEEE754.Binary <> Bopp def
+R15664:15670 Flocq.IEEE754.Binary <> opp_nan:161 var
+R15672:15672 Flocq.IEEE754.Binary <> x:162 var
+R15677:15685 Flocq.IEEE754.Binary <> is_finite def
+R15687:15687 Flocq.IEEE754.Binary <> x:162 var
+prf 15737:15746 <> Bsign_Bopp
+binder 15759:15765 <> opp_nan:163
+binder 15767:15767 <> x:164
+R15786:15789 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15778:15780 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15770:15775 Flocq.IEEE754.Binary <> is_nan def
+R15777:15777 Flocq.IEEE754.Binary <> x:164 var
+R15781:15785 Corelib.Init.Datatypes <> false constr
+R15812:15814 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15790:15794 Flocq.IEEE754.Binary <> Bsign def
+R15797:15800 Flocq.IEEE754.Binary <> Bopp def
+R15802:15808 Flocq.IEEE754.Binary <> opp_nan:163 var
+R15810:15810 Flocq.IEEE754.Binary <> x:164 var
+R15815:15818 Corelib.Init.Datatypes <> negb def
+R15821:15825 Flocq.IEEE754.Binary <> Bsign def
+R15827:15827 Flocq.IEEE754.Binary <> x:164 var
+def 15919:15922 <> Babs
+binder 15924:15930 <> abs_nan:165
+R15937:15948 Flocq.IEEE754.Binary <> binary_float ind
+binder 15933:15933 <> x:166
+R15953:15964 Flocq.IEEE754.Binary <> binary_float ind
+R15977:15977 Flocq.IEEE754.Binary <> x:166 var
+R15988:15995 Flocq.IEEE754.Binary <> B754_nan constr
+R16006:16014 Flocq.IEEE754.Binary <> build_nan def
+R16017:16023 Flocq.IEEE754.Binary <> abs_nan:165 var
+R16025:16025 Flocq.IEEE754.Binary <> x:166 var
+R16032:16044 Flocq.IEEE754.Binary <> B754_infinity constr
+R16052:16064 Flocq.IEEE754.Binary <> B754_infinity constr
+R16066:16070 Corelib.Init.Datatypes <> false constr
+R16076:16086 Flocq.IEEE754.Binary <> B754_finite constr
+R16103:16113 Flocq.IEEE754.Binary <> B754_finite constr
+R16115:16119 Corelib.Init.Datatypes <> false constr
+R16134:16142 Flocq.IEEE754.Binary <> B754_zero constr
+R16150:16158 Flocq.IEEE754.Binary <> B754_zero constr
+R16160:16164 Corelib.Init.Datatypes <> false constr
+prf 16182:16189 <> B2R_Babs
+binder 16202:16208 <> abs_nan:168
+binder 16210:16210 <> x:169
+R16235:16237 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16215:16217 Flocq.IEEE754.Binary <> B2R def
+R16220:16223 Flocq.IEEE754.Binary <> Babs def
+R16225:16231 Flocq.IEEE754.Binary <> abs_nan:168 var
+R16233:16233 Flocq.IEEE754.Binary <> x:169 var
+R16238:16241 Stdlib.Reals.Rbasic_fun <> Rabs def
+R16244:16246 Flocq.IEEE754.Binary <> B2R def
+R16248:16248 Flocq.IEEE754.Binary <> x:169 var
+R16313:16318 Corelib.Init.Logic <> sym_eq abbrev
+R16332:16338 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R16313:16318 Corelib.Init.Logic <> sym_eq abbrev
+R16313:16318 Corelib.Init.Logic <> sym_eq abbrev
+R16313:16318 Corelib.Init.Logic <> sym_eq abbrev
+R16313:16318 Corelib.Init.Logic <> sym_eq abbrev
+R16332:16338 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R16332:16338 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R16332:16338 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R16332:16338 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R16361:16367 Flocq.Calc.Operations <> F2R_abs thm
+R16361:16367 Flocq.Calc.Operations <> F2R_abs thm
+R16361:16367 Flocq.Calc.Operations <> F2R_abs thm
+prf 16401:16414 <> is_finite_Babs
+binder 16427:16433 <> abs_nan:170
+binder 16435:16435 <> x:171
+R16466:16468 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16440:16448 Flocq.IEEE754.Binary <> is_finite def
+R16451:16454 Flocq.IEEE754.Binary <> Babs def
+R16456:16462 Flocq.IEEE754.Binary <> abs_nan:170 var
+R16464:16464 Flocq.IEEE754.Binary <> x:171 var
+R16469:16477 Flocq.IEEE754.Binary <> is_finite def
+R16479:16479 Flocq.IEEE754.Binary <> x:171 var
+prf 16533:16542 <> Bsign_Babs
+binder 16555:16561 <> abs_nan:172
+binder 16563:16563 <> x:173
+R16584:16589 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16576:16578 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16568:16573 Flocq.IEEE754.Binary <> is_nan def
+R16575:16575 Flocq.IEEE754.Binary <> x:173 var
+R16579:16583 Corelib.Init.Datatypes <> false constr
+R16612:16614 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16590:16594 Flocq.IEEE754.Binary <> Bsign def
+R16597:16600 Flocq.IEEE754.Binary <> Babs def
+R16602:16608 Flocq.IEEE754.Binary <> abs_nan:172 var
+R16610:16610 Flocq.IEEE754.Binary <> x:173 var
+R16615:16619 Corelib.Init.Datatypes <> false constr
+prf 16673:16687 <> Babs_idempotent
+binder 16700:16706 <> abs_nan:174
+R16712:16723 Flocq.IEEE754.Binary <> binary_float ind
+binder 16709:16709 <> x:175
+R16745:16750 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16737:16739 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16729:16734 Flocq.IEEE754.Binary <> is_nan def
+R16736:16736 Flocq.IEEE754.Binary <> x:175 var
+R16740:16744 Corelib.Init.Datatypes <> false constr
+R16780:16782 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16751:16754 Flocq.IEEE754.Binary <> Babs def
+R16756:16762 Flocq.IEEE754.Binary <> abs_nan:174 var
+R16765:16768 Flocq.IEEE754.Binary <> Babs def
+R16770:16776 Flocq.IEEE754.Binary <> abs_nan:174 var
+R16778:16778 Flocq.IEEE754.Binary <> x:175 var
+R16783:16786 Flocq.IEEE754.Binary <> Babs def
+R16788:16794 Flocq.IEEE754.Binary <> abs_nan:174 var
+R16796:16796 Flocq.IEEE754.Binary <> x:175 var
+prf 16869:16877 <> Babs_Bopp
+binder 16890:16896 <> abs_nan:176
+binder 16898:16904 <> opp_nan:177
+binder 16906:16906 <> x:178
+R16927:16932 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16919:16921 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16911:16916 Flocq.IEEE754.Binary <> is_nan def
+R16918:16918 Flocq.IEEE754.Binary <> x:178 var
+R16922:16926 Corelib.Init.Datatypes <> false constr
+R16962:16964 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16933:16936 Flocq.IEEE754.Binary <> Babs def
+R16938:16944 Flocq.IEEE754.Binary <> abs_nan:176 var
+R16947:16950 Flocq.IEEE754.Binary <> Bopp def
+R16952:16958 Flocq.IEEE754.Binary <> opp_nan:177 var
+R16960:16960 Flocq.IEEE754.Binary <> x:178 var
+R16965:16968 Flocq.IEEE754.Binary <> Babs def
+R16970:16976 Flocq.IEEE754.Binary <> abs_nan:176 var
+R16978:16978 Flocq.IEEE754.Binary <> x:178 var
+def 17122:17129 <> Bcompare
+R17140:17151 Flocq.IEEE754.Binary <> binary_float ind
+binder 17132:17133 <> f1:179
+binder 17135:17136 <> f2:180
+R17156:17161 Corelib.Init.Datatypes <> option ind
+R17163:17172 Corelib.Init.Datatypes <> comparison ind
+R17179:17202 Flocq.IEEE754.BinarySingleNaN <> Bcompare def
+R17216:17220 Flocq.IEEE754.Binary <> B2BSN def
+R17222:17223 Flocq.IEEE754.Binary <> f2:180 var
+R17205:17209 Flocq.IEEE754.Binary <> B2BSN def
+R17211:17212 Flocq.IEEE754.Binary <> f1:179 var
+prf 17236:17251 <> Bcompare_correct
+binder 17264:17265 <> f1:181
+binder 17267:17268 <> f2:182
+R17292:17295 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17285:17287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17273:17281 Flocq.IEEE754.Binary <> is_finite def
+R17283:17284 Flocq.IEEE754.Binary <> f1:181 var
+R17288:17291 Corelib.Init.Datatypes <> true constr
+R17315:17320 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17308:17310 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17296:17304 Flocq.IEEE754.Binary <> is_finite def
+R17306:17307 Flocq.IEEE754.Binary <> f2:182 var
+R17311:17314 Corelib.Init.Datatypes <> true constr
+R17335:17337 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17321:17328 Flocq.IEEE754.Binary <> Bcompare def
+R17330:17331 Flocq.IEEE754.Binary <> f1:181 var
+R17333:17334 Flocq.IEEE754.Binary <> f2:182 var
+R17338:17341 Corelib.Init.Datatypes <> Some constr
+R17344:17351 Flocq.Core.Raux <> Rcompare def
+R17354:17356 Flocq.IEEE754.Binary <> B2R def
+R17358:17359 Flocq.IEEE754.Binary <> f1:181 var
+R17363:17365 Flocq.IEEE754.Binary <> B2R def
+R17367:17368 Flocq.IEEE754.Binary <> f2:182 var
+R17411:17418 Flocq.IEEE754.Binary <> Bcompare def
+R17431:17462 Flocq.IEEE754.BinarySingleNaN <> Bcompare_correct thm
+R17431:17462 Flocq.IEEE754.BinarySingleNaN <> Bcompare_correct thm
+R17431:17462 Flocq.IEEE754.BinarySingleNaN <> Bcompare_correct thm
+R17431:17462 Flocq.IEEE754.BinarySingleNaN <> Bcompare_correct thm
+R17431:17462 Flocq.IEEE754.BinarySingleNaN <> Bcompare_correct thm
+R17481:17489 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R17481:17489 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R17481:17489 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R17481:17489 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R17506:17520 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R17506:17520 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R17506:17520 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R17537:17551 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R17537:17551 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R17537:17551 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+prf 17568:17580 <> Bcompare_swap
+binder 17593:17593 <> x:183
+binder 17595:17595 <> y:184
+R17612:17614 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17600:17607 Flocq.IEEE754.Binary <> Bcompare def
+R17609:17609 Flocq.IEEE754.Binary <> y:184 var
+R17611:17611 Flocq.IEEE754.Binary <> x:183 var
+R17621:17628 Flocq.IEEE754.Binary <> Bcompare def
+R17630:17630 Flocq.IEEE754.Binary <> x:183 var
+R17632:17632 Flocq.IEEE754.Binary <> y:184 var
+R17639:17642 Corelib.Init.Datatypes <> Some constr
+R17649:17652 Corelib.Init.Datatypes <> Some constr
+R17655:17661 Corelib.Init.Datatypes <> CompOpp def
+R17668:17671 Corelib.Init.Datatypes <> None constr
+R17676:17679 Corelib.Init.Datatypes <> None constr
+R17711:17739 Flocq.IEEE754.BinarySingleNaN <> Bcompare_swap thm
+R17711:17739 Flocq.IEEE754.BinarySingleNaN <> Bcompare_swap thm
+prf 17756:17781 <> bounded_le_emax_minus_prec
+binder 17794:17795 <> mx:185
+binder 17797:17798 <> ex:186
+R17823:17828 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17816:17818 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17803:17809 Flocq.IEEE754.Binary <> bounded abbrev
+R17811:17812 Flocq.IEEE754.Binary <> mx:185 var
+R17814:17815 Flocq.IEEE754.Binary <> ex:186 var
+R17819:17822 Corelib.Init.Datatypes <> true constr
+R17861:17867 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R17830:17832 Flocq.Core.Defs <> F2R def
+R17835:17839 Flocq.Core.Defs <> Float constr
+R17841:17846 Flocq.Core.Zaux <> radix2 def
+R17849:17852 Corelib.Numbers.BinNums <> Zpos constr
+R17854:17855 Flocq.IEEE754.Binary <> mx:185 var
+R17858:17859 Flocq.IEEE754.Binary <> ex:186 var
+R17884:17886 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R17868:17871 Flocq.Core.Raux <> bpow def
+R17880:17883 Flocq.IEEE754.Binary <> Binary.emax var
+R17873:17878 Flocq.Core.Zaux <> radix2 def
+R17887:17890 Flocq.Core.Raux <> bpow def
+R17904:17906 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R17900:17903 Flocq.IEEE754.Binary <> Binary.emax var
+R17907:17910 Flocq.IEEE754.Binary <> Binary.prec var
+R17892:17897 Flocq.Core.Zaux <> radix2 def
+R17934:17975 Flocq.IEEE754.BinarySingleNaN <> bounded_le_emax_minus_prec thm
+R17934:17975 Flocq.IEEE754.BinarySingleNaN <> bounded_le_emax_minus_prec thm
+prf 17992:18006 <> bounded_lt_emax
+binder 18019:18020 <> mx:187
+binder 18022:18023 <> ex:188
+R18048:18053 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18041:18043 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18028:18034 Flocq.IEEE754.Binary <> bounded abbrev
+R18036:18037 Flocq.IEEE754.Binary <> mx:187 var
+R18039:18040 Flocq.IEEE754.Binary <> ex:188 var
+R18044:18047 Corelib.Init.Datatypes <> true constr
+R18086:18088 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R18055:18057 Flocq.Core.Defs <> F2R def
+R18060:18064 Flocq.Core.Defs <> Float constr
+R18066:18071 Flocq.Core.Zaux <> radix2 def
+R18074:18077 Corelib.Numbers.BinNums <> Zpos constr
+R18079:18080 Flocq.IEEE754.Binary <> mx:187 var
+R18083:18084 Flocq.IEEE754.Binary <> ex:188 var
+R18089:18092 Flocq.Core.Raux <> bpow def
+R18101:18104 Flocq.IEEE754.Binary <> Binary.emax var
+R18094:18099 Flocq.Core.Zaux <> radix2 def
+R18127:18141 Flocq.IEEE754.BinarySingleNaN <> bounded_lt_emax thm
+R18127:18141 Flocq.IEEE754.BinarySingleNaN <> bounded_lt_emax thm
+prf 18158:18172 <> bounded_ge_emin
+binder 18185:18186 <> mx:189
+binder 18188:18189 <> ex:190
+R18214:18219 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18207:18209 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18194:18200 Flocq.IEEE754.Binary <> bounded abbrev
+R18202:18203 Flocq.IEEE754.Binary <> mx:189 var
+R18205:18206 Flocq.IEEE754.Binary <> ex:190 var
+R18210:18213 Corelib.Init.Datatypes <> true constr
+R18237:18240 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R18221:18224 Flocq.Core.Raux <> bpow def
+R18233:18236 Flocq.IEEE754.Binary <> emin abbrev
+R18226:18231 Flocq.Core.Zaux <> radix2 def
+R18241:18243 Flocq.Core.Defs <> F2R def
+R18246:18250 Flocq.Core.Defs <> Float constr
+R18252:18257 Flocq.Core.Zaux <> radix2 def
+R18260:18263 Corelib.Numbers.BinNums <> Zpos constr
+R18265:18266 Flocq.IEEE754.Binary <> mx:189 var
+R18269:18270 Flocq.IEEE754.Binary <> ex:190 var
+R18294:18308 Flocq.IEEE754.BinarySingleNaN <> bounded_ge_emin thm
+R18294:18308 Flocq.IEEE754.BinarySingleNaN <> bounded_ge_emin thm
+prf 18325:18350 <> abs_B2R_le_emax_minus_prec
+binder 18363:18363 <> x:191
+R18381:18384 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R18369:18372 Stdlib.Reals.Rbasic_fun <> Rabs def
+R18375:18377 Flocq.IEEE754.Binary <> B2R def
+R18379:18379 Flocq.IEEE754.Binary <> x:191 var
+R18401:18403 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R18385:18388 Flocq.Core.Raux <> bpow def
+R18397:18400 Flocq.IEEE754.Binary <> Binary.emax var
+R18390:18395 Flocq.Core.Zaux <> radix2 def
+R18404:18407 Flocq.Core.Raux <> bpow def
+R18421:18423 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R18417:18420 Flocq.IEEE754.Binary <> Binary.emax var
+R18424:18427 Flocq.IEEE754.Binary <> Binary.prec var
+R18409:18414 Flocq.Core.Zaux <> radix2 def
+R18462:18470 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18462:18470 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18462:18470 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18483:18508 Flocq.IEEE754.BinarySingleNaN <> abs_B2R_le_emax_minus_prec thm
+R18483:18508 Flocq.IEEE754.BinarySingleNaN <> abs_B2R_le_emax_minus_prec thm
+prf 18525:18539 <> abs_B2R_lt_emax
+binder 18552:18552 <> x:192
+R18570:18572 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R18558:18561 Stdlib.Reals.Rbasic_fun <> Rabs def
+R18564:18566 Flocq.IEEE754.Binary <> B2R def
+R18568:18568 Flocq.IEEE754.Binary <> x:192 var
+R18573:18576 Flocq.Core.Raux <> bpow def
+R18585:18588 Flocq.IEEE754.Binary <> Binary.emax var
+R18578:18583 Flocq.Core.Zaux <> radix2 def
+R18622:18630 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18622:18630 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18622:18630 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18643:18657 Flocq.IEEE754.BinarySingleNaN <> abs_B2R_lt_emax thm
+R18643:18657 Flocq.IEEE754.BinarySingleNaN <> abs_B2R_lt_emax thm
+prf 18674:18688 <> abs_B2R_ge_emin
+binder 18701:18701 <> x:193
+R18731:18736 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18724:18726 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18706:18721 Flocq.IEEE754.Binary <> is_finite_strict def
+R18723:18723 Flocq.IEEE754.Binary <> x:193 var
+R18727:18730 Corelib.Init.Datatypes <> true constr
+R18754:18757 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R18738:18741 Flocq.Core.Raux <> bpow def
+R18750:18753 Flocq.IEEE754.Binary <> emin abbrev
+R18743:18748 Flocq.Core.Zaux <> radix2 def
+R18758:18761 Stdlib.Reals.Rbasic_fun <> Rabs def
+R18764:18766 Flocq.IEEE754.Binary <> B2R def
+R18768:18768 Flocq.IEEE754.Binary <> x:193 var
+R18803:18824 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R18803:18824 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R18803:18824 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R18838:18846 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18838:18846 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18838:18846 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R18859:18873 Flocq.IEEE754.BinarySingleNaN <> abs_B2R_ge_emin thm
+R18859:18873 Flocq.IEEE754.BinarySingleNaN <> abs_B2R_ge_emin thm
+prf 18890:18914 <> bounded_canonical_lt_emax
+binder 18927:18928 <> mx:194
+binder 18930:18931 <> ex:195
+R18985:18990 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18936:18944 Flocq.Core.Generic_fmt <> canonical def
+R18959:18963 Flocq.Core.Defs <> Float constr
+R18965:18970 Flocq.Core.Zaux <> radix2 def
+R18973:18976 Corelib.Numbers.BinNums <> Zpos constr
+R18978:18979 Flocq.IEEE754.Binary <> mx:194 var
+R18982:18983 Flocq.IEEE754.Binary <> ex:195 var
+R18953:18956 Flocq.IEEE754.Binary <> fexp abbrev
+R18946:18951 Flocq.Core.Zaux <> radix2 def
+R19045:19050 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19023:19025 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R18992:18994 Flocq.Core.Defs <> F2R def
+R18997:19001 Flocq.Core.Defs <> Float constr
+R19003:19008 Flocq.Core.Zaux <> radix2 def
+R19011:19014 Corelib.Numbers.BinNums <> Zpos constr
+R19016:19017 Flocq.IEEE754.Binary <> mx:194 var
+R19020:19021 Flocq.IEEE754.Binary <> ex:195 var
+R19026:19029 Flocq.Core.Raux <> bpow def
+R19038:19041 Flocq.IEEE754.Binary <> Binary.emax var
+R19031:19036 Flocq.Core.Zaux <> radix2 def
+R19064:19066 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19051:19057 Flocq.IEEE754.Binary <> bounded abbrev
+R19059:19060 Flocq.IEEE754.Binary <> mx:194 var
+R19062:19063 Flocq.IEEE754.Binary <> ex:195 var
+R19067:19070 Corelib.Init.Datatypes <> true constr
+R19104:19128 Flocq.IEEE754.BinarySingleNaN <> bounded_canonical_lt_emax thm
+R19104:19128 Flocq.IEEE754.BinarySingleNaN <> bounded_canonical_lt_emax thm
+abbrev 19165:19172 <> shr_fexp
+R19178:19185 Corelib.Floats.SpecFloat <> shr_fexp def
+R19192:19195 Flocq.IEEE754.Binary <> Binary.emax var
+R19187:19190 Flocq.IEEE754.Binary <> Binary.prec var
+prf 19223:19239 <> shr_fexp_truncate
+binder 19252:19252 <> m:196
+binder 19254:19254 <> e:197
+binder 19256:19256 <> l:198
+R19271:19276 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19263:19266 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R19267:19267 Flocq.IEEE754.Binary <> m:196 var
+R19291:19295 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19277:19284 Flocq.IEEE754.Binary <> shr_fexp abbrev
+R19286:19286 Flocq.IEEE754.Binary <> m:196 var
+R19288:19288 Flocq.IEEE754.Binary <> e:197 var
+R19290:19290 Flocq.IEEE754.Binary <> l:198 var
+R19317:19324 Flocq.Calc.Round <> truncate def
+R19338:19338 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19340:19341 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19343:19344 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19346:19346 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19339:19339 Flocq.IEEE754.Binary <> m:196 var
+R19342:19342 Flocq.IEEE754.Binary <> e:197 var
+R19345:19345 Flocq.IEEE754.Binary <> l:198 var
+R19333:19336 Flocq.IEEE754.Binary <> fexp abbrev
+R19326:19331 Flocq.Core.Zaux <> radix2 def
+R19301:19301 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19304:19305 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19308:19309 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19312:19312 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19351:19351 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19375:19376 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19379:19379 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R19352:19368 Corelib.Floats.SpecFloat <> shr_record_of_loc def
+R19413:19429 Flocq.IEEE754.BinarySingleNaN <> shr_fexp_truncate thm
+R19413:19429 Flocq.IEEE754.BinarySingleNaN <> shr_fexp_truncate thm
+def 19472:19486 <> binary_overflow
+binder 19488:19488 <> m:199
+binder 19490:19490 <> s:200
+R19497:19501 Flocq.IEEE754.Binary <> SF2FF def
+R19504:19518 Flocq.IEEE754.BinarySingleNaN <> binary_overflow def
+R19530:19530 Flocq.IEEE754.Binary <> m:199 var
+R19532:19532 Flocq.IEEE754.Binary <> s:200 var
+R19525:19528 Flocq.IEEE754.Binary <> Binary.emax var
+R19520:19523 Flocq.IEEE754.Binary <> Binary.prec var
+prf 19543:19566 <> eq_binary_overflow_FF2SF
+binder 19579:19579 <> x:201
+binder 19581:19581 <> m:202
+binder 19583:19583 <> s:203
+R19643:19648 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19595:19597 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19588:19592 Flocq.IEEE754.Binary <> FF2SF def
+R19594:19594 Flocq.IEEE754.Binary <> x:201 var
+R19598:19628 Flocq.IEEE754.BinarySingleNaN <> binary_overflow def
+R19640:19640 Flocq.IEEE754.Binary <> m:202 var
+R19642:19642 Flocq.IEEE754.Binary <> s:203 var
+R19635:19638 Flocq.IEEE754.Binary <> Binary.emax var
+R19630:19633 Flocq.IEEE754.Binary <> Binary.prec var
+R19650:19652 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19649:19649 Flocq.IEEE754.Binary <> x:201 var
+R19653:19667 Flocq.IEEE754.Binary <> binary_overflow def
+R19669:19669 Flocq.IEEE754.Binary <> m:202 var
+R19671:19671 Flocq.IEEE754.Binary <> s:203 var
+R19704:19718 Flocq.IEEE754.Binary <> binary_overflow def
+R19741:19746 Corelib.Init.Logic <> eq_sym thm
+R19749:19759 Flocq.IEEE754.Binary <> SF2FF_FF2SF thm
+R19741:19746 Corelib.Init.Logic <> eq_sym thm
+R19749:19759 Flocq.IEEE754.Binary <> SF2FF_FF2SF thm
+R19773:19784 Flocq.IEEE754.Binary <> is_nan_FF2SF thm
+R19773:19784 Flocq.IEEE754.Binary <> is_nan_FF2SF thm
+R19773:19784 Flocq.IEEE754.Binary <> is_nan_FF2SF thm
+R19796:19817 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R19796:19817 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+def 19837:19852 <> binary_round_aux
+binder 19854:19857 <> mode:204
+binder 19859:19860 <> sx:205
+binder 19862:19863 <> mx:206
+binder 19865:19866 <> ex:207
+binder 19868:19869 <> lx:208
+R19876:19880 Flocq.IEEE754.Binary <> SF2FF def
+R19883:19898 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux def
+R19910:19913 Flocq.IEEE754.Binary <> mode:204 var
+R19915:19916 Flocq.IEEE754.Binary <> sx:205 var
+R19918:19919 Flocq.IEEE754.Binary <> mx:206 var
+R19921:19922 Flocq.IEEE754.Binary <> ex:207 var
+R19924:19925 Flocq.IEEE754.Binary <> lx:208 var
+R19905:19908 Flocq.IEEE754.Binary <> Binary.emax var
+R19900:19903 Flocq.IEEE754.Binary <> Binary.prec var
+prf 19938:19962 <> binary_round_aux_correct'
+binder 19975:19978 <> mode:209
+binder 19980:19980 <> x:210
+binder 19982:19983 <> mx:211
+binder 19985:19986 <> ex:212
+binder 19988:19989 <> lx:213
+R20004:20009 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19996:19999 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R19995:19995 Flocq.IEEE754.Binary <> x:210 var
+R20050:20055 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20010:20024 Flocq.Calc.Bracket <> inbetween_float def
+R20033:20034 Flocq.IEEE754.Binary <> mx:211 var
+R20036:20037 Flocq.IEEE754.Binary <> ex:212 var
+R20040:20043 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20045:20045 Flocq.IEEE754.Binary <> x:210 var
+R20048:20049 Flocq.IEEE754.Binary <> lx:213 var
+R20026:20031 Flocq.Core.Zaux <> radix2 def
+R20084:20089 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20059:20062 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R20057:20058 Flocq.IEEE754.Binary <> ex:212 var
+R20063:20066 Flocq.Core.Generic_fmt <> cexp def
+R20080:20080 Flocq.IEEE754.Binary <> x:210 var
+R20075:20078 Flocq.IEEE754.Binary <> fexp abbrev
+R20068:20073 Flocq.Core.Zaux <> radix2 def
+R20099:20114 Flocq.IEEE754.Binary <> binary_round_aux def
+R20116:20119 Flocq.IEEE754.Binary <> mode:209 var
+R20122:20129 Flocq.Core.Raux <> Rlt_bool def
+R20131:20131 Flocq.IEEE754.Binary <> x:210 var
+R20136:20137 Flocq.IEEE754.Binary <> mx:211 var
+R20139:20140 Flocq.IEEE754.Binary <> ex:212 var
+R20142:20143 Flocq.IEEE754.Binary <> lx:213 var
+binder 20094:20094 <> z:214
+R20171:20176 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R20164:20166 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20150:20161 Flocq.IEEE754.Binary <> valid_binary def
+R20163:20163 Flocq.IEEE754.Binary <> z:214 var
+R20167:20170 Corelib.Init.Datatypes <> true constr
+R20180:20187 Flocq.Core.Raux <> Rlt_bool def
+R20190:20193 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20196:20200 Flocq.Core.Generic_fmt <> round def
+R20232:20232 Flocq.IEEE754.Binary <> x:210 var
+R20215:20224 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R20226:20229 Flocq.IEEE754.Binary <> mode:209 var
+R20209:20212 Flocq.IEEE754.Binary <> fexp abbrev
+R20202:20207 Flocq.Core.Zaux <> radix2 def
+R20237:20240 Flocq.Core.Raux <> bpow def
+R20249:20252 Flocq.IEEE754.Binary <> Binary.emax var
+R20242:20247 Flocq.Core.Zaux <> radix2 def
+R20387:20389 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20386:20386 Flocq.IEEE754.Binary <> z:214 var
+R20390:20404 Flocq.IEEE754.Binary <> binary_overflow def
+R20406:20409 Flocq.IEEE754.Binary <> mode:209 var
+R20412:20419 Flocq.Core.Raux <> Rlt_bool def
+R20421:20421 Flocq.IEEE754.Binary <> x:210 var
+R20317:20324 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R20277:20279 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20264:20267 Flocq.IEEE754.Binary <> FF2R def
+R20269:20274 Flocq.Core.Zaux <> radix2 def
+R20276:20276 Flocq.IEEE754.Binary <> z:214 var
+R20280:20284 Flocq.Core.Generic_fmt <> round def
+R20316:20316 Flocq.IEEE754.Binary <> x:210 var
+R20299:20308 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R20310:20313 Flocq.IEEE754.Binary <> mode:209 var
+R20293:20296 Flocq.IEEE754.Binary <> fexp abbrev
+R20286:20291 Flocq.Core.Zaux <> radix2 def
+R20346:20349 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R20339:20341 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20325:20336 Flocq.IEEE754.Binary <> is_finite_FF def
+R20338:20338 Flocq.IEEE754.Binary <> z:214 var
+R20342:20345 Corelib.Init.Datatypes <> true constr
+R20359:20361 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20350:20356 Flocq.IEEE754.Binary <> sign_FF def
+R20358:20358 Flocq.IEEE754.Binary <> z:214 var
+R20362:20369 Flocq.Core.Raux <> Rlt_bool def
+R20371:20371 Flocq.IEEE754.Binary <> x:210 var
+R20479:20503 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux_correct' thm
+R20510:20513 Flocq.IEEE754.Binary <> Binary.emax var
+R20505:20508 Flocq.IEEE754.Binary <> Binary.prec var
+R20479:20503 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux_correct' thm
+R20510:20513 Flocq.IEEE754.Binary <> Binary.emax var
+R20505:20508 Flocq.IEEE754.Binary <> Binary.prec var
+R20553:20568 Flocq.IEEE754.Binary <> binary_round_aux def
+R20581:20588 Flocq.Core.Raux <> Rlt_bool def
+R20591:20594 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20581:20588 Flocq.Core.Raux <> Rlt_bool def
+R20591:20594 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20618:20649 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux def
+R20618:20649 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux def
+R20738:20759 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R20710:20727 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R20710:20727 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R20738:20759 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R20710:20727 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R20774:20796 Flocq.IEEE754.BinarySingleNaN <> binary_overflow_correct thm
+R20774:20796 Flocq.IEEE754.BinarySingleNaN <> binary_overflow_correct thm
+prf 20821:20844 <> binary_round_aux_correct
+binder 20857:20860 <> mode:215
+binder 20862:20862 <> x:216
+binder 20864:20865 <> mx:217
+binder 20867:20868 <> ex:218
+binder 20870:20871 <> lx:219
+R20923:20928 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20876:20890 Flocq.Calc.Bracket <> inbetween_float def
+R20900:20903 Corelib.Numbers.BinNums <> Zpos constr
+R20905:20906 Flocq.IEEE754.Binary <> mx:217 var
+R20909:20910 Flocq.IEEE754.Binary <> ex:218 var
+R20913:20916 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20918:20918 Flocq.IEEE754.Binary <> x:216 var
+R20921:20922 Flocq.IEEE754.Binary <> lx:219 var
+R20892:20897 Flocq.Core.Zaux <> radix2 def
+R20975:20980 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20932:20935 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R20930:20931 Flocq.IEEE754.Binary <> ex:218 var
+R20936:20939 Flocq.IEEE754.Binary <> fexp abbrev
+R20966:20968 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R20942:20948 Flocq.Core.Digits <> Zdigits def
+R20958:20961 Corelib.Numbers.BinNums <> Zpos constr
+R20963:20964 Flocq.IEEE754.Binary <> mx:217 var
+R20950:20955 Flocq.Core.Zaux <> radix2 def
+R20969:20970 Flocq.IEEE754.Binary <> ex:218 var
+R20990:21005 Flocq.IEEE754.Binary <> binary_round_aux def
+R21007:21010 Flocq.IEEE754.Binary <> mode:215 var
+R21013:21020 Flocq.Core.Raux <> Rlt_bool def
+R21022:21022 Flocq.IEEE754.Binary <> x:216 var
+R21028:21031 Corelib.Numbers.BinNums <> Zpos constr
+R21033:21034 Flocq.IEEE754.Binary <> mx:217 var
+R21037:21038 Flocq.IEEE754.Binary <> ex:218 var
+R21040:21041 Flocq.IEEE754.Binary <> lx:219 var
+binder 20985:20985 <> z:220
+R21069:21074 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R21062:21064 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21048:21059 Flocq.IEEE754.Binary <> valid_binary def
+R21061:21061 Flocq.IEEE754.Binary <> z:220 var
+R21065:21068 Corelib.Init.Datatypes <> true constr
+R21078:21085 Flocq.Core.Raux <> Rlt_bool def
+R21088:21091 Stdlib.Reals.Rbasic_fun <> Rabs def
+R21094:21098 Flocq.Core.Generic_fmt <> round def
+R21130:21130 Flocq.IEEE754.Binary <> x:216 var
+R21113:21122 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R21124:21127 Flocq.IEEE754.Binary <> mode:215 var
+R21107:21110 Flocq.IEEE754.Binary <> fexp abbrev
+R21100:21105 Flocq.Core.Zaux <> radix2 def
+R21135:21138 Flocq.Core.Raux <> bpow def
+R21147:21150 Flocq.IEEE754.Binary <> Binary.emax var
+R21140:21145 Flocq.Core.Zaux <> radix2 def
+R21285:21287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21284:21284 Flocq.IEEE754.Binary <> z:220 var
+R21288:21302 Flocq.IEEE754.Binary <> binary_overflow def
+R21304:21307 Flocq.IEEE754.Binary <> mode:215 var
+R21310:21317 Flocq.Core.Raux <> Rlt_bool def
+R21319:21319 Flocq.IEEE754.Binary <> x:216 var
+R21215:21222 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R21175:21177 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21162:21165 Flocq.IEEE754.Binary <> FF2R def
+R21167:21172 Flocq.Core.Zaux <> radix2 def
+R21174:21174 Flocq.IEEE754.Binary <> z:220 var
+R21178:21182 Flocq.Core.Generic_fmt <> round def
+R21214:21214 Flocq.IEEE754.Binary <> x:216 var
+R21197:21206 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R21208:21211 Flocq.IEEE754.Binary <> mode:215 var
+R21191:21194 Flocq.IEEE754.Binary <> fexp abbrev
+R21184:21189 Flocq.Core.Zaux <> radix2 def
+R21244:21247 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R21237:21239 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21223:21234 Flocq.IEEE754.Binary <> is_finite_FF def
+R21236:21236 Flocq.IEEE754.Binary <> z:220 var
+R21240:21243 Corelib.Init.Datatypes <> true constr
+R21257:21259 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21248:21254 Flocq.IEEE754.Binary <> sign_FF def
+R21256:21256 Flocq.IEEE754.Binary <> z:220 var
+R21260:21267 Flocq.Core.Raux <> Rlt_bool def
+R21269:21269 Flocq.IEEE754.Binary <> x:216 var
+R21374:21397 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux_correct thm
+R21404:21407 Flocq.IEEE754.Binary <> Binary.emax var
+R21399:21402 Flocq.IEEE754.Binary <> Binary.prec var
+R21374:21397 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux_correct thm
+R21404:21407 Flocq.IEEE754.Binary <> Binary.emax var
+R21399:21402 Flocq.IEEE754.Binary <> Binary.prec var
+R21444:21459 Flocq.IEEE754.Binary <> binary_round_aux def
+R21472:21479 Flocq.Core.Raux <> Rlt_bool def
+R21482:21485 Stdlib.Reals.Rbasic_fun <> Rabs def
+R21472:21479 Flocq.Core.Raux <> Rlt_bool def
+R21482:21485 Stdlib.Reals.Rbasic_fun <> Rabs def
+R21509:21540 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux def
+R21509:21540 Flocq.IEEE754.BinarySingleNaN <> binary_round_aux def
+R21629:21650 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R21601:21618 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R21601:21618 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R21629:21650 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R21601:21618 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R21665:21687 Flocq.IEEE754.BinarySingleNaN <> binary_overflow_correct thm
+R21665:21687 Flocq.IEEE754.BinarySingleNaN <> binary_overflow_correct thm
+def 21738:21742 <> Bmult
+binder 21744:21751 <> mult_nan:221
+binder 21753:21753 <> m:222
+binder 21755:21755 <> x:223
+binder 21757:21757 <> y:224
+R21764:21768 Flocq.IEEE754.Binary <> BSN2B def
+R21771:21778 Flocq.IEEE754.Binary <> mult_nan:221 var
+R21780:21780 Flocq.IEEE754.Binary <> x:223 var
+R21782:21782 Flocq.IEEE754.Binary <> y:224 var
+R21786:21790 Flocq.IEEE754.BinarySingleNaN <> Bmult def
+R21805:21809 Flocq.IEEE754.Binary <> B2BSN def
+R21811:21811 Flocq.IEEE754.Binary <> y:224 var
+R21795:21799 Flocq.IEEE754.Binary <> B2BSN def
+R21801:21801 Flocq.IEEE754.Binary <> x:223 var
+R21792:21792 Flocq.IEEE754.Binary <> m:222 var
+prf 21825:21837 <> Bmult_correct
+binder 21850:21857 <> mult_nan:225
+binder 21859:21859 <> m:226
+binder 21861:21861 <> x:227
+binder 21863:21863 <> y:228
+R21871:21878 Flocq.Core.Raux <> Rlt_bool def
+R21881:21884 Stdlib.Reals.Rbasic_fun <> Rabs def
+R21887:21891 Flocq.Core.Generic_fmt <> round def
+R21926:21928 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R21921:21923 Flocq.IEEE754.Binary <> B2R def
+R21925:21925 Flocq.IEEE754.Binary <> x:227 var
+R21929:21931 Flocq.IEEE754.Binary <> B2R def
+R21933:21933 Flocq.IEEE754.Binary <> y:228 var
+R21906:21915 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R21917:21917 Flocq.IEEE754.Binary <> m:226 var
+R21900:21903 Flocq.IEEE754.Binary <> fexp abbrev
+R21893:21898 Flocq.Core.Zaux <> radix2 def
+R21939:21942 Flocq.Core.Raux <> bpow def
+R21951:21954 Flocq.IEEE754.Binary <> Binary.emax var
+R21944:21949 Flocq.Core.Zaux <> radix2 def
+R22269:22271 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22242:22245 Flocq.IEEE754.Binary <> B2FF def
+R22248:22252 Flocq.IEEE754.Binary <> Bmult def
+R22254:22261 Flocq.IEEE754.Binary <> mult_nan:225 var
+R22263:22263 Flocq.IEEE754.Binary <> m:226 var
+R22265:22265 Flocq.IEEE754.Binary <> x:227 var
+R22267:22267 Flocq.IEEE754.Binary <> y:228 var
+R22272:22286 Flocq.IEEE754.Binary <> binary_overflow def
+R22288:22288 Flocq.IEEE754.Binary <> m:226 var
+R22291:22294 Corelib.Init.Datatypes <> xorb def
+R22307:22311 Flocq.IEEE754.Binary <> Bsign def
+R22313:22313 Flocq.IEEE754.Binary <> y:228 var
+R22297:22301 Flocq.IEEE754.Binary <> Bsign def
+R22303:22303 Flocq.IEEE754.Binary <> x:227 var
+R22043:22050 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R21992:21994 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21966:21968 Flocq.IEEE754.Binary <> B2R def
+R21971:21975 Flocq.IEEE754.Binary <> Bmult def
+R21977:21984 Flocq.IEEE754.Binary <> mult_nan:225 var
+R21986:21986 Flocq.IEEE754.Binary <> m:226 var
+R21988:21988 Flocq.IEEE754.Binary <> x:227 var
+R21990:21990 Flocq.IEEE754.Binary <> y:228 var
+R21995:21999 Flocq.Core.Generic_fmt <> round def
+R22034:22036 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R22029:22031 Flocq.IEEE754.Binary <> B2R def
+R22033:22033 Flocq.IEEE754.Binary <> x:227 var
+R22037:22039 Flocq.IEEE754.Binary <> B2R def
+R22041:22041 Flocq.IEEE754.Binary <> y:228 var
+R22014:22023 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R22025:22025 Flocq.IEEE754.Binary <> m:226 var
+R22008:22011 Flocq.IEEE754.Binary <> fexp abbrev
+R22001:22006 Flocq.Core.Zaux <> radix2 def
+R22118:22126 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R22229:22229 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R22083:22085 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22051:22059 Flocq.IEEE754.Binary <> is_finite def
+R22062:22066 Flocq.IEEE754.Binary <> Bmult def
+R22068:22075 Flocq.IEEE754.Binary <> mult_nan:225 var
+R22077:22077 Flocq.IEEE754.Binary <> m:226 var
+R22079:22079 Flocq.IEEE754.Binary <> x:227 var
+R22081:22081 Flocq.IEEE754.Binary <> y:228 var
+R22086:22089 Corelib.Init.Datatypes <> andb def
+R22106:22114 Flocq.IEEE754.Binary <> is_finite def
+R22116:22116 Flocq.IEEE754.Binary <> y:228 var
+R22092:22100 Flocq.IEEE754.Binary <> is_finite def
+R22102:22102 Flocq.IEEE754.Binary <> x:227 var
+R22164:22173 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22156:22158 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22127:22132 Flocq.IEEE754.Binary <> is_nan def
+R22135:22139 Flocq.IEEE754.Binary <> Bmult def
+R22141:22148 Flocq.IEEE754.Binary <> mult_nan:225 var
+R22150:22150 Flocq.IEEE754.Binary <> m:226 var
+R22152:22152 Flocq.IEEE754.Binary <> x:227 var
+R22154:22154 Flocq.IEEE754.Binary <> y:228 var
+R22159:22163 Corelib.Init.Datatypes <> false constr
+R22202:22204 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22174:22178 Flocq.IEEE754.Binary <> Bsign def
+R22181:22185 Flocq.IEEE754.Binary <> Bmult def
+R22187:22194 Flocq.IEEE754.Binary <> mult_nan:225 var
+R22196:22196 Flocq.IEEE754.Binary <> m:226 var
+R22198:22198 Flocq.IEEE754.Binary <> x:227 var
+R22200:22200 Flocq.IEEE754.Binary <> y:228 var
+R22205:22208 Corelib.Init.Datatypes <> xorb def
+R22221:22225 Flocq.IEEE754.Binary <> Bsign def
+R22227:22227 Flocq.IEEE754.Binary <> y:228 var
+R22211:22215 Flocq.IEEE754.Binary <> Bsign def
+R22217:22217 Flocq.IEEE754.Binary <> x:227 var
+R22363:22375 Flocq.IEEE754.BinarySingleNaN <> Bmult_correct thm
+R22397:22401 Flocq.IEEE754.Binary <> B2BSN def
+R22407:22411 Flocq.IEEE754.Binary <> B2BSN def
+R22382:22385 Flocq.IEEE754.Binary <> Binary.emax var
+R22377:22380 Flocq.IEEE754.Binary <> Binary.prec var
+R22363:22375 Flocq.IEEE754.BinarySingleNaN <> Bmult_correct thm
+R22397:22401 Flocq.IEEE754.Binary <> B2BSN def
+R22407:22411 Flocq.IEEE754.Binary <> B2BSN def
+R22382:22385 Flocq.IEEE754.Binary <> Binary.emax var
+R22377:22380 Flocq.IEEE754.Binary <> Binary.prec var
+R22427:22447 Flocq.IEEE754.BinarySingleNaN <> Bmult def
+R22462:22466 Flocq.IEEE754.Binary <> B2BSN def
+R22469:22473 Flocq.IEEE754.Binary <> Bmult def
+R22504:22514 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R22427:22447 Flocq.IEEE754.BinarySingleNaN <> Bmult def
+R22462:22466 Flocq.IEEE754.Binary <> B2BSN def
+R22469:22473 Flocq.IEEE754.Binary <> Bmult def
+R22504:22514 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22674:22680 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22683:22695 Flocq.Core.Raux <> Rlt_bool_true thm
+R22718:22726 Flocq.Core.Raux <> bpow_gt_0 thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22642:22650 Stdlib.Reals.RIneq <> Rmult_0_r thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22654:22662 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R22665:22671 Flocq.Core.Generic_fmt <> round_0 thm
+R22788:22796 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R22788:22796 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R22788:22796 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R22788:22796 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R22808:22815 Flocq.Core.Raux <> Rlt_bool def
+R22833:22837 Flocq.IEEE754.Binary <> Bmult def
+R22860:22883 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R22860:22883 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R22900:22909 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R22915:22924 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R22900:22909 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R22900:22909 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R22915:22924 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R22915:22924 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+def 22979:22992 <> shl_align_fexp
+binder 22994:22995 <> mx:229
+binder 22997:22998 <> ex:230
+R23005:23013 Corelib.Floats.SpecFloat <> shl_align def
+R23015:23016 Flocq.IEEE754.Binary <> mx:229 var
+R23018:23019 Flocq.IEEE754.Binary <> ex:230 var
+R23022:23025 Flocq.IEEE754.Binary <> fexp abbrev
+R23049:23051 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23028:23031 Corelib.Numbers.BinNums <> Zpos constr
+R23034:23044 Corelib.Floats.SpecFloat <> digits2_pos def
+R23046:23047 Flocq.IEEE754.Binary <> mx:229 var
+R23052:23053 Flocq.IEEE754.Binary <> ex:230 var
+prf 23065:23086 <> shl_align_fexp_correct
+binder 23099:23100 <> mx:231
+binder 23102:23103 <> ex:232
+R23126:23139 Flocq.IEEE754.Binary <> shl_align_fexp def
+R23141:23142 Flocq.IEEE754.Binary <> mx:231 var
+R23144:23145 Flocq.IEEE754.Binary <> ex:232 var
+binder 23113:23115 <> mx':233
+binder 23118:23120 <> ex':234
+R23219:23224 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R23183:23185 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23152:23154 Flocq.Core.Defs <> F2R def
+R23157:23161 Flocq.Core.Defs <> Float constr
+R23163:23168 Flocq.Core.Zaux <> radix2 def
+R23171:23174 Corelib.Numbers.BinNums <> Zpos constr
+R23176:23177 Flocq.IEEE754.Binary <> mx:231 var
+R23180:23181 Flocq.IEEE754.Binary <> ex:232 var
+R23186:23188 Flocq.Core.Defs <> F2R def
+R23191:23195 Flocq.Core.Defs <> Float constr
+R23197:23202 Flocq.Core.Zaux <> radix2 def
+R23205:23208 Corelib.Numbers.BinNums <> Zpos constr
+R23210:23212 Flocq.IEEE754.Binary <> mx':233 var
+R23215:23217 Flocq.IEEE754.Binary <> ex':234 var
+R23229:23232 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R23226:23228 Flocq.IEEE754.Binary <> ex':234 var
+R23233:23236 Flocq.IEEE754.Binary <> fexp abbrev
+R23264:23266 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R23239:23245 Flocq.Core.Digits <> Zdigits def
+R23255:23258 Corelib.Numbers.BinNums <> Zpos constr
+R23260:23262 Flocq.IEEE754.Binary <> mx':233 var
+R23247:23252 Flocq.Core.Zaux <> radix2 def
+R23267:23269 Flocq.IEEE754.Binary <> ex':234 var
+R23303:23324 Flocq.IEEE754.BinarySingleNaN <> shl_align_fexp_correct thm
+R23303:23324 Flocq.IEEE754.BinarySingleNaN <> shl_align_fexp_correct thm
+def 23344:23355 <> binary_round
+binder 23357:23357 <> m:235
+binder 23359:23360 <> sx:236
+binder 23362:23363 <> mx:237
+binder 23365:23366 <> ex:238
+R23373:23377 Flocq.IEEE754.Binary <> SF2FF def
+R23380:23391 Flocq.IEEE754.BinarySingleNaN <> binary_round def
+R23403:23403 Flocq.IEEE754.Binary <> m:235 var
+R23405:23406 Flocq.IEEE754.Binary <> sx:236 var
+R23408:23409 Flocq.IEEE754.Binary <> mx:237 var
+R23411:23412 Flocq.IEEE754.Binary <> ex:238 var
+R23398:23401 Flocq.IEEE754.Binary <> Binary.emax var
+R23393:23396 Flocq.IEEE754.Binary <> Binary.prec var
+prf 23425:23444 <> binary_round_correct
+binder 23457:23457 <> m:239
+binder 23459:23460 <> sx:240
+binder 23462:23463 <> mx:241
+binder 23465:23466 <> ex:242
+R23480:23491 Flocq.IEEE754.Binary <> binary_round def
+R23493:23493 Flocq.IEEE754.Binary <> m:239 var
+R23495:23496 Flocq.IEEE754.Binary <> sx:240 var
+R23498:23499 Flocq.IEEE754.Binary <> mx:241 var
+R23501:23502 Flocq.IEEE754.Binary <> ex:242 var
+binder 23475:23475 <> z:243
+R23530:23535 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R23523:23525 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23509:23520 Flocq.IEEE754.Binary <> valid_binary def
+R23522:23522 Flocq.IEEE754.Binary <> z:243 var
+R23526:23529 Corelib.Init.Datatypes <> true constr
+R23545:23547 Flocq.Core.Defs <> F2R def
+R23550:23554 Flocq.Core.Defs <> Float constr
+R23556:23561 Flocq.Core.Zaux <> radix2 def
+R23564:23572 Corelib.Floats.SpecFloat <> cond_Zopp def
+R23574:23575 Flocq.IEEE754.Binary <> sx:240 var
+R23578:23581 Corelib.Numbers.BinNums <> Zpos constr
+R23583:23584 Flocq.IEEE754.Binary <> mx:241 var
+R23588:23589 Flocq.IEEE754.Binary <> ex:242 var
+binder 23540:23540 <> x:244
+R23600:23607 Flocq.Core.Raux <> Rlt_bool def
+R23610:23613 Stdlib.Reals.Rbasic_fun <> Rabs def
+R23616:23620 Flocq.Core.Generic_fmt <> round def
+R23649:23649 Flocq.IEEE754.Binary <> x:244 var
+R23635:23644 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R23646:23646 Flocq.IEEE754.Binary <> m:239 var
+R23629:23632 Flocq.IEEE754.Binary <> fexp abbrev
+R23622:23627 Flocq.Core.Zaux <> radix2 def
+R23654:23657 Flocq.Core.Raux <> bpow def
+R23666:23669 Flocq.IEEE754.Binary <> Binary.emax var
+R23659:23664 Flocq.Core.Zaux <> radix2 def
+R23795:23797 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23794:23794 Flocq.IEEE754.Binary <> z:243 var
+R23798:23812 Flocq.IEEE754.Binary <> binary_overflow def
+R23814:23814 Flocq.IEEE754.Binary <> m:239 var
+R23816:23817 Flocq.IEEE754.Binary <> sx:240 var
+R23731:23738 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R23694:23696 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23681:23684 Flocq.IEEE754.Binary <> FF2R def
+R23686:23691 Flocq.Core.Zaux <> radix2 def
+R23693:23693 Flocq.IEEE754.Binary <> z:243 var
+R23697:23701 Flocq.Core.Generic_fmt <> round def
+R23730:23730 Flocq.IEEE754.Binary <> x:244 var
+R23716:23725 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R23727:23727 Flocq.IEEE754.Binary <> m:239 var
+R23710:23713 Flocq.IEEE754.Binary <> fexp abbrev
+R23703:23708 Flocq.Core.Zaux <> radix2 def
+R23760:23767 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R23753:23755 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23739:23750 Flocq.IEEE754.Binary <> is_finite_FF def
+R23752:23752 Flocq.IEEE754.Binary <> z:243 var
+R23756:23759 Corelib.Init.Datatypes <> true constr
+R23777:23779 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R23768:23774 Flocq.IEEE754.Binary <> sign_FF def
+R23776:23776 Flocq.IEEE754.Binary <> z:243 var
+R23780:23781 Flocq.IEEE754.Binary <> sx:240 var
+R23861:23880 Flocq.IEEE754.BinarySingleNaN <> binary_round_correct thm
+R23887:23890 Flocq.IEEE754.Binary <> Binary.emax var
+R23882:23885 Flocq.IEEE754.Binary <> Binary.prec var
+R23861:23880 Flocq.IEEE754.BinarySingleNaN <> binary_round_correct thm
+R23887:23890 Flocq.IEEE754.Binary <> Binary.emax var
+R23882:23885 Flocq.IEEE754.Binary <> Binary.prec var
+R23926:23937 Flocq.IEEE754.Binary <> binary_round def
+R23949:23956 Flocq.Core.Raux <> Rlt_bool def
+R23974:24001 Flocq.IEEE754.BinarySingleNaN <> binary_round def
+R23974:24001 Flocq.IEEE754.BinarySingleNaN <> binary_round def
+R24069:24090 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R24041:24058 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R24041:24058 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R24069:24090 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_overflow thm
+R24041:24058 Flocq.IEEE754.Binary <> valid_binary_SF2FF thm
+R24105:24127 Flocq.IEEE754.BinarySingleNaN <> binary_overflow_correct thm
+R24105:24127 Flocq.IEEE754.BinarySingleNaN <> binary_overflow_correct thm
+def 24155:24170 <> binary_normalize
+binder 24172:24175 <> mode:245
+binder 24177:24177 <> m:246
+binder 24179:24179 <> e:247
+binder 24181:24185 <> szero:248
+R24192:24197 Flocq.IEEE754.Binary <> BSN2B' def
+R24202:24224 Flocq.IEEE754.BinarySingleNaN <> is_nan_binary_normalize thm
+R24240:24243 Flocq.IEEE754.Binary <> mode:245 var
+R24245:24245 Flocq.IEEE754.Binary <> m:246 var
+R24247:24247 Flocq.IEEE754.Binary <> e:247 var
+R24249:24253 Flocq.IEEE754.Binary <> szero:248 var
+R24231:24234 Flocq.IEEE754.Binary <> Binary.emax var
+R24226:24229 Flocq.IEEE754.Binary <> Binary.prec var
+prf 24266:24289 <> binary_normalize_correct
+binder 24302:24302 <> m:249
+binder 24304:24305 <> mx:250
+binder 24307:24308 <> ex:251
+binder 24310:24314 <> szero:252
+R24322:24329 Flocq.Core.Raux <> Rlt_bool def
+R24332:24335 Stdlib.Reals.Rbasic_fun <> Rabs def
+R24338:24342 Flocq.Core.Generic_fmt <> round def
+R24372:24374 Flocq.Core.Defs <> F2R def
+R24377:24381 Flocq.Core.Defs <> Float constr
+R24383:24388 Flocq.Core.Zaux <> radix2 def
+R24390:24391 Flocq.IEEE754.Binary <> mx:250 var
+R24393:24394 Flocq.IEEE754.Binary <> ex:251 var
+R24357:24366 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R24368:24368 Flocq.IEEE754.Binary <> m:249 var
+R24351:24354 Flocq.IEEE754.Binary <> fexp abbrev
+R24344:24349 Flocq.Core.Zaux <> radix2 def
+R24401:24404 Flocq.Core.Raux <> bpow def
+R24413:24416 Flocq.IEEE754.Binary <> Binary.emax var
+R24406:24411 Flocq.Core.Zaux <> radix2 def
+R24810:24812 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R24773:24776 Flocq.IEEE754.Binary <> B2FF def
+R24779:24794 Flocq.IEEE754.Binary <> binary_normalize def
+R24796:24796 Flocq.IEEE754.Binary <> m:249 var
+R24798:24799 Flocq.IEEE754.Binary <> mx:250 var
+R24801:24802 Flocq.IEEE754.Binary <> ex:251 var
+R24804:24808 Flocq.IEEE754.Binary <> szero:252 var
+R24813:24827 Flocq.IEEE754.Binary <> binary_overflow def
+R24829:24829 Flocq.IEEE754.Binary <> m:249 var
+R24832:24839 Flocq.Core.Raux <> Rlt_bool def
+R24842:24844 Flocq.Core.Defs <> F2R def
+R24847:24851 Flocq.Core.Defs <> Float constr
+R24853:24858 Flocq.Core.Zaux <> radix2 def
+R24860:24861 Flocq.IEEE754.Binary <> mx:250 var
+R24863:24864 Flocq.IEEE754.Binary <> ex:251 var
+R24526:24533 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R24464:24466 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R24428:24430 Flocq.IEEE754.Binary <> B2R def
+R24433:24448 Flocq.IEEE754.Binary <> binary_normalize def
+R24450:24450 Flocq.IEEE754.Binary <> m:249 var
+R24452:24453 Flocq.IEEE754.Binary <> mx:250 var
+R24455:24456 Flocq.IEEE754.Binary <> ex:251 var
+R24458:24462 Flocq.IEEE754.Binary <> szero:252 var
+R24467:24471 Flocq.Core.Generic_fmt <> round def
+R24501:24503 Flocq.Core.Defs <> F2R def
+R24506:24510 Flocq.Core.Defs <> Float constr
+R24512:24517 Flocq.Core.Zaux <> radix2 def
+R24519:24520 Flocq.IEEE754.Binary <> mx:250 var
+R24522:24523 Flocq.IEEE754.Binary <> ex:251 var
+R24486:24495 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R24497:24497 Flocq.IEEE754.Binary <> m:249 var
+R24480:24483 Flocq.IEEE754.Binary <> fexp abbrev
+R24473:24478 Flocq.Core.Zaux <> radix2 def
+R24583:24590 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R24576:24578 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R24534:24542 Flocq.IEEE754.Binary <> is_finite def
+R24545:24560 Flocq.IEEE754.Binary <> binary_normalize def
+R24562:24562 Flocq.IEEE754.Binary <> m:249 var
+R24564:24565 Flocq.IEEE754.Binary <> mx:250 var
+R24567:24568 Flocq.IEEE754.Binary <> ex:251 var
+R24570:24574 Flocq.IEEE754.Binary <> szero:252 var
+R24579:24582 Corelib.Init.Datatypes <> true constr
+R24629:24637 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R24591:24595 Flocq.IEEE754.Binary <> Bsign def
+R24598:24613 Flocq.IEEE754.Binary <> binary_normalize def
+R24615:24615 Flocq.IEEE754.Binary <> m:249 var
+R24617:24618 Flocq.IEEE754.Binary <> mx:250 var
+R24620:24621 Flocq.IEEE754.Binary <> ex:251 var
+R24623:24627 Flocq.IEEE754.Binary <> szero:252 var
+R24644:24651 Flocq.Core.Raux <> Rcompare def
+R24654:24656 Flocq.Core.Defs <> F2R def
+R24659:24663 Flocq.Core.Defs <> Float constr
+R24665:24670 Flocq.Core.Zaux <> radix2 def
+R24672:24673 Flocq.IEEE754.Binary <> mx:250 var
+R24675:24676 Flocq.IEEE754.Binary <> ex:251 var
+R24697:24698 Corelib.Init.Datatypes <> Eq constr
+R24703:24707 Flocq.IEEE754.Binary <> szero:252 var
+R24719:24720 Corelib.Init.Datatypes <> Lt constr
+R24725:24728 Corelib.Init.Datatypes <> true constr
+R24740:24741 Corelib.Init.Datatypes <> Gt constr
+R24746:24750 Corelib.Init.Datatypes <> false constr
+R24916:24939 Flocq.IEEE754.BinarySingleNaN <> binary_normalize_correct thm
+R24946:24949 Flocq.IEEE754.Binary <> Binary.emax var
+R24941:24944 Flocq.IEEE754.Binary <> Binary.prec var
+R24916:24939 Flocq.IEEE754.BinarySingleNaN <> binary_normalize_correct thm
+R24946:24949 Flocq.IEEE754.Binary <> Binary.emax var
+R24941:24944 Flocq.IEEE754.Binary <> Binary.prec var
+R24983:25014 Flocq.IEEE754.BinarySingleNaN <> binary_normalize def
+R25039:25043 Flocq.IEEE754.Binary <> B2BSN def
+R25046:25061 Flocq.IEEE754.Binary <> binary_normalize def
+R25091:25102 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+R24983:25014 Flocq.IEEE754.BinarySingleNaN <> binary_normalize def
+R25039:25043 Flocq.IEEE754.Binary <> B2BSN def
+R25046:25061 Flocq.IEEE754.Binary <> binary_normalize def
+R25091:25102 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+R25121:25128 Flocq.Core.Raux <> Rlt_bool def
+R25146:25161 Flocq.IEEE754.Binary <> binary_normalize def
+R25184:25207 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R25184:25207 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R25224:25233 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R25239:25248 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R25224:25233 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R25224:25233 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R25239:25248 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R25239:25248 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+def 25285:25289 <> Bplus
+binder 25291:25298 <> plus_nan:253
+binder 25300:25300 <> m:254
+binder 25302:25302 <> x:255
+binder 25304:25304 <> y:256
+R25311:25315 Flocq.IEEE754.Binary <> BSN2B def
+R25318:25325 Flocq.IEEE754.Binary <> plus_nan:253 var
+R25327:25327 Flocq.IEEE754.Binary <> x:255 var
+R25329:25329 Flocq.IEEE754.Binary <> y:256 var
+R25333:25337 Flocq.IEEE754.BinarySingleNaN <> Bplus def
+R25352:25356 Flocq.IEEE754.Binary <> B2BSN def
+R25358:25358 Flocq.IEEE754.Binary <> y:256 var
+R25342:25346 Flocq.IEEE754.Binary <> B2BSN def
+R25348:25348 Flocq.IEEE754.Binary <> x:255 var
+R25339:25339 Flocq.IEEE754.Binary <> m:254 var
+prf 25372:25384 <> Bplus_correct
+binder 25397:25404 <> plus_nan:257
+binder 25406:25406 <> m:258
+binder 25408:25408 <> x:259
+binder 25410:25410 <> y:260
+R25433:25438 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25426:25428 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25415:25423 Flocq.IEEE754.Binary <> is_finite def
+R25425:25425 Flocq.IEEE754.Binary <> x:259 var
+R25429:25432 Corelib.Init.Datatypes <> true constr
+R25457:25462 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25450:25452 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25439:25447 Flocq.IEEE754.Binary <> is_finite def
+R25449:25449 Flocq.IEEE754.Binary <> y:260 var
+R25453:25456 Corelib.Init.Datatypes <> true constr
+R25466:25473 Flocq.Core.Raux <> Rlt_bool def
+R25476:25479 Stdlib.Reals.Rbasic_fun <> Rabs def
+R25482:25486 Flocq.Core.Generic_fmt <> round def
+R25521:25523 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R25516:25518 Flocq.IEEE754.Binary <> B2R def
+R25520:25520 Flocq.IEEE754.Binary <> x:259 var
+R25524:25526 Flocq.IEEE754.Binary <> B2R def
+R25528:25528 Flocq.IEEE754.Binary <> y:260 var
+R25501:25510 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R25512:25512 Flocq.IEEE754.Binary <> m:258 var
+R25495:25498 Flocq.IEEE754.Binary <> fexp abbrev
+R25488:25493 Flocq.Core.Zaux <> radix2 def
+R25534:25537 Flocq.Core.Raux <> bpow def
+R25546:25549 Flocq.IEEE754.Binary <> Binary.emax var
+R25539:25544 Flocq.Core.Zaux <> radix2 def
+R26023:26026 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R25993:25995 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25966:25969 Flocq.IEEE754.Binary <> B2FF def
+R25972:25976 Flocq.IEEE754.Binary <> Bplus def
+R25978:25985 Flocq.IEEE754.Binary <> plus_nan:257 var
+R25987:25987 Flocq.IEEE754.Binary <> m:258 var
+R25989:25989 Flocq.IEEE754.Binary <> x:259 var
+R25991:25991 Flocq.IEEE754.Binary <> y:260 var
+R25996:26010 Flocq.IEEE754.Binary <> binary_overflow def
+R26012:26012 Flocq.IEEE754.Binary <> m:258 var
+R26015:26019 Flocq.IEEE754.Binary <> Bsign def
+R26021:26021 Flocq.IEEE754.Binary <> x:259 var
+R26034:26036 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26027:26031 Flocq.IEEE754.Binary <> Bsign def
+R26033:26033 Flocq.IEEE754.Binary <> x:259 var
+R26037:26041 Flocq.IEEE754.Binary <> Bsign def
+R26043:26043 Flocq.IEEE754.Binary <> y:260 var
+R25638:25645 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R25587:25589 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25561:25563 Flocq.IEEE754.Binary <> B2R def
+R25566:25570 Flocq.IEEE754.Binary <> Bplus def
+R25572:25579 Flocq.IEEE754.Binary <> plus_nan:257 var
+R25581:25581 Flocq.IEEE754.Binary <> m:258 var
+R25583:25583 Flocq.IEEE754.Binary <> x:259 var
+R25585:25585 Flocq.IEEE754.Binary <> y:260 var
+R25590:25594 Flocq.Core.Generic_fmt <> round def
+R25629:25631 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R25624:25626 Flocq.IEEE754.Binary <> B2R def
+R25628:25628 Flocq.IEEE754.Binary <> x:259 var
+R25632:25634 Flocq.IEEE754.Binary <> B2R def
+R25636:25636 Flocq.IEEE754.Binary <> y:260 var
+R25609:25618 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R25620:25620 Flocq.IEEE754.Binary <> m:258 var
+R25603:25606 Flocq.IEEE754.Binary <> fexp abbrev
+R25596:25601 Flocq.Core.Zaux <> radix2 def
+R25685:25692 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R25678:25680 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25646:25654 Flocq.IEEE754.Binary <> is_finite def
+R25657:25661 Flocq.IEEE754.Binary <> Bplus def
+R25663:25670 Flocq.IEEE754.Binary <> plus_nan:257 var
+R25672:25672 Flocq.IEEE754.Binary <> m:258 var
+R25674:25674 Flocq.IEEE754.Binary <> x:259 var
+R25676:25676 Flocq.IEEE754.Binary <> y:260 var
+R25681:25684 Corelib.Init.Datatypes <> true constr
+R25721:25729 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25693:25697 Flocq.IEEE754.Binary <> Bsign def
+R25700:25704 Flocq.IEEE754.Binary <> Bplus def
+R25706:25713 Flocq.IEEE754.Binary <> plus_nan:257 var
+R25715:25715 Flocq.IEEE754.Binary <> m:258 var
+R25717:25717 Flocq.IEEE754.Binary <> x:259 var
+R25719:25719 Flocq.IEEE754.Binary <> y:260 var
+R25736:25743 Flocq.Core.Raux <> Rcompare def
+R25751:25753 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R25746:25748 Flocq.IEEE754.Binary <> B2R def
+R25750:25750 Flocq.IEEE754.Binary <> x:259 var
+R25754:25756 Flocq.IEEE754.Binary <> B2R def
+R25758:25758 Flocq.IEEE754.Binary <> y:260 var
+R25778:25779 Corelib.Init.Datatypes <> Eq constr
+R25790:25790 Flocq.IEEE754.Binary <> m:258 var
+R25797:25803 Flocq.IEEE754.BinarySingleNaN <> mode_DN constr
+R25808:25810 Corelib.Init.Datatypes <> orb def
+R25823:25827 Flocq.IEEE754.Binary <> Bsign def
+R25829:25829 Flocq.IEEE754.Binary <> y:260 var
+R25813:25817 Flocq.IEEE754.Binary <> Bsign def
+R25819:25819 Flocq.IEEE754.Binary <> x:259 var
+R25872:25875 Corelib.Init.Datatypes <> andb def
+R25888:25892 Flocq.IEEE754.Binary <> Bsign def
+R25894:25894 Flocq.IEEE754.Binary <> y:260 var
+R25878:25882 Flocq.IEEE754.Binary <> Bsign def
+R25884:25884 Flocq.IEEE754.Binary <> x:259 var
+R25911:25912 Corelib.Init.Datatypes <> Lt constr
+R25917:25920 Corelib.Init.Datatypes <> true constr
+R25932:25933 Corelib.Init.Datatypes <> Gt constr
+R25938:25942 Corelib.Init.Datatypes <> false constr
+R26132:26146 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R26132:26146 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R26132:26146 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R26171:26183 Flocq.IEEE754.BinarySingleNaN <> Bplus_correct thm
+R26190:26193 Flocq.IEEE754.Binary <> Binary.emax var
+R26185:26188 Flocq.IEEE754.Binary <> Binary.prec var
+R26171:26183 Flocq.IEEE754.BinarySingleNaN <> Bplus_correct thm
+R26190:26193 Flocq.IEEE754.Binary <> Binary.emax var
+R26185:26188 Flocq.IEEE754.Binary <> Binary.prec var
+R26225:26245 Flocq.IEEE754.BinarySingleNaN <> Bplus def
+R26260:26264 Flocq.IEEE754.Binary <> B2BSN def
+R26267:26271 Flocq.IEEE754.Binary <> Bplus def
+R26302:26312 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R26225:26245 Flocq.IEEE754.BinarySingleNaN <> Bplus def
+R26260:26264 Flocq.IEEE754.Binary <> B2BSN def
+R26267:26271 Flocq.IEEE754.Binary <> Bplus def
+R26302:26312 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R26325:26333 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R26325:26333 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R26325:26333 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R26325:26333 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R26345:26355 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R26345:26355 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R26345:26355 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R26402:26412 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R26402:26412 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R26402:26412 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R26459:26466 Flocq.Core.Raux <> Rlt_bool def
+R26484:26488 Flocq.IEEE754.Binary <> Bplus def
+R26519:26522 Corelib.Init.Logic <> conj constr
+R26519:26522 Corelib.Init.Logic <> conj constr
+R26539:26562 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R26539:26562 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R26579:26588 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R26594:26603 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R26579:26588 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R26579:26588 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R26594:26603 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R26594:26603 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+def 26643:26648 <> Bminus
+binder 26650:26658 <> minus_nan:262
+binder 26660:26660 <> m:263
+binder 26662:26662 <> x:264
+binder 26664:26664 <> y:265
+R26671:26675 Flocq.IEEE754.Binary <> BSN2B def
+R26678:26686 Flocq.IEEE754.Binary <> minus_nan:262 var
+R26688:26688 Flocq.IEEE754.Binary <> x:264 var
+R26690:26690 Flocq.IEEE754.Binary <> y:265 var
+R26694:26699 Flocq.IEEE754.BinarySingleNaN <> Bminus def
+R26714:26718 Flocq.IEEE754.Binary <> B2BSN def
+R26720:26720 Flocq.IEEE754.Binary <> y:265 var
+R26704:26708 Flocq.IEEE754.Binary <> B2BSN def
+R26710:26710 Flocq.IEEE754.Binary <> x:264 var
+R26701:26701 Flocq.IEEE754.Binary <> m:263 var
+prf 26734:26747 <> Bminus_correct
+binder 26760:26768 <> minus_nan:266
+binder 26770:26770 <> m:267
+binder 26772:26772 <> x:268
+binder 26774:26774 <> y:269
+R26797:26802 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26790:26792 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26779:26787 Flocq.IEEE754.Binary <> is_finite def
+R26789:26789 Flocq.IEEE754.Binary <> x:268 var
+R26793:26796 Corelib.Init.Datatypes <> true constr
+R26821:26826 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26814:26816 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26803:26811 Flocq.IEEE754.Binary <> is_finite def
+R26813:26813 Flocq.IEEE754.Binary <> y:269 var
+R26817:26820 Corelib.Init.Datatypes <> true constr
+R26830:26837 Flocq.Core.Raux <> Rlt_bool def
+R26840:26843 Stdlib.Reals.Rbasic_fun <> Rabs def
+R26846:26850 Flocq.Core.Generic_fmt <> round def
+R26885:26887 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R26880:26882 Flocq.IEEE754.Binary <> B2R def
+R26884:26884 Flocq.IEEE754.Binary <> x:268 var
+R26888:26890 Flocq.IEEE754.Binary <> B2R def
+R26892:26892 Flocq.IEEE754.Binary <> y:269 var
+R26865:26874 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R26876:26876 Flocq.IEEE754.Binary <> m:267 var
+R26859:26862 Flocq.IEEE754.Binary <> fexp abbrev
+R26852:26857 Flocq.Core.Zaux <> radix2 def
+R26898:26901 Flocq.Core.Raux <> bpow def
+R26910:26913 Flocq.IEEE754.Binary <> Binary.emax var
+R26903:26908 Flocq.Core.Zaux <> radix2 def
+R27409:27412 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R27379:27381 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27350:27353 Flocq.IEEE754.Binary <> B2FF def
+R27356:27361 Flocq.IEEE754.Binary <> Bminus def
+R27363:27371 Flocq.IEEE754.Binary <> minus_nan:266 var
+R27373:27373 Flocq.IEEE754.Binary <> m:267 var
+R27375:27375 Flocq.IEEE754.Binary <> x:268 var
+R27377:27377 Flocq.IEEE754.Binary <> y:269 var
+R27382:27396 Flocq.IEEE754.Binary <> binary_overflow def
+R27398:27398 Flocq.IEEE754.Binary <> m:267 var
+R27401:27405 Flocq.IEEE754.Binary <> Bsign def
+R27407:27407 Flocq.IEEE754.Binary <> x:268 var
+R27420:27422 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27413:27417 Flocq.IEEE754.Binary <> Bsign def
+R27419:27419 Flocq.IEEE754.Binary <> x:268 var
+R27423:27426 Corelib.Init.Datatypes <> negb def
+R27429:27433 Flocq.IEEE754.Binary <> Bsign def
+R27435:27435 Flocq.IEEE754.Binary <> y:269 var
+R27004:27011 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R26953:26955 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26925:26927 Flocq.IEEE754.Binary <> B2R def
+R26930:26935 Flocq.IEEE754.Binary <> Bminus def
+R26937:26945 Flocq.IEEE754.Binary <> minus_nan:266 var
+R26947:26947 Flocq.IEEE754.Binary <> m:267 var
+R26949:26949 Flocq.IEEE754.Binary <> x:268 var
+R26951:26951 Flocq.IEEE754.Binary <> y:269 var
+R26956:26960 Flocq.Core.Generic_fmt <> round def
+R26995:26997 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R26990:26992 Flocq.IEEE754.Binary <> B2R def
+R26994:26994 Flocq.IEEE754.Binary <> x:268 var
+R26998:27000 Flocq.IEEE754.Binary <> B2R def
+R27002:27002 Flocq.IEEE754.Binary <> y:269 var
+R26975:26984 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R26986:26986 Flocq.IEEE754.Binary <> m:267 var
+R26969:26972 Flocq.IEEE754.Binary <> fexp abbrev
+R26962:26967 Flocq.Core.Zaux <> radix2 def
+R27053:27060 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R27046:27048 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27012:27020 Flocq.IEEE754.Binary <> is_finite def
+R27023:27028 Flocq.IEEE754.Binary <> Bminus def
+R27030:27038 Flocq.IEEE754.Binary <> minus_nan:266 var
+R27040:27040 Flocq.IEEE754.Binary <> m:267 var
+R27042:27042 Flocq.IEEE754.Binary <> x:268 var
+R27044:27044 Flocq.IEEE754.Binary <> y:269 var
+R27049:27052 Corelib.Init.Datatypes <> true constr
+R27091:27099 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27061:27065 Flocq.IEEE754.Binary <> Bsign def
+R27068:27073 Flocq.IEEE754.Binary <> Bminus def
+R27075:27083 Flocq.IEEE754.Binary <> minus_nan:266 var
+R27085:27085 Flocq.IEEE754.Binary <> m:267 var
+R27087:27087 Flocq.IEEE754.Binary <> x:268 var
+R27089:27089 Flocq.IEEE754.Binary <> y:269 var
+R27106:27113 Flocq.Core.Raux <> Rcompare def
+R27121:27123 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R27116:27118 Flocq.IEEE754.Binary <> B2R def
+R27120:27120 Flocq.IEEE754.Binary <> x:268 var
+R27124:27126 Flocq.IEEE754.Binary <> B2R def
+R27128:27128 Flocq.IEEE754.Binary <> y:269 var
+R27148:27149 Corelib.Init.Datatypes <> Eq constr
+R27160:27160 Flocq.IEEE754.Binary <> m:267 var
+R27167:27173 Flocq.IEEE754.BinarySingleNaN <> mode_DN constr
+R27178:27180 Corelib.Init.Datatypes <> orb def
+R27193:27196 Corelib.Init.Datatypes <> negb def
+R27199:27203 Flocq.IEEE754.Binary <> Bsign def
+R27205:27205 Flocq.IEEE754.Binary <> y:269 var
+R27183:27187 Flocq.IEEE754.Binary <> Bsign def
+R27189:27189 Flocq.IEEE754.Binary <> x:268 var
+R27249:27252 Corelib.Init.Datatypes <> andb def
+R27265:27268 Corelib.Init.Datatypes <> negb def
+R27271:27275 Flocq.IEEE754.Binary <> Bsign def
+R27277:27277 Flocq.IEEE754.Binary <> y:269 var
+R27255:27259 Flocq.IEEE754.Binary <> Bsign def
+R27261:27261 Flocq.IEEE754.Binary <> x:268 var
+R27295:27296 Corelib.Init.Datatypes <> Lt constr
+R27301:27304 Corelib.Init.Datatypes <> true constr
+R27316:27317 Corelib.Init.Datatypes <> Gt constr
+R27322:27326 Corelib.Init.Datatypes <> false constr
+R27526:27540 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R27526:27540 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R27526:27540 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R27565:27578 Flocq.IEEE754.BinarySingleNaN <> Bminus_correct thm
+R27585:27588 Flocq.IEEE754.Binary <> Binary.emax var
+R27580:27583 Flocq.IEEE754.Binary <> Binary.prec var
+R27565:27578 Flocq.IEEE754.BinarySingleNaN <> Bminus_correct thm
+R27585:27588 Flocq.IEEE754.Binary <> Binary.emax var
+R27580:27583 Flocq.IEEE754.Binary <> Binary.prec var
+R27620:27641 Flocq.IEEE754.BinarySingleNaN <> Bminus def
+R27656:27660 Flocq.IEEE754.Binary <> B2BSN def
+R27663:27668 Flocq.IEEE754.Binary <> Bminus def
+R27700:27710 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R27620:27641 Flocq.IEEE754.BinarySingleNaN <> Bminus def
+R27656:27660 Flocq.IEEE754.Binary <> B2BSN def
+R27663:27668 Flocq.IEEE754.Binary <> Bminus def
+R27700:27710 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R27723:27731 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R27723:27731 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R27723:27731 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R27723:27731 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R27743:27753 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R27743:27753 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R27743:27753 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R27800:27810 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R27800:27810 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R27800:27810 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R27857:27864 Flocq.Core.Raux <> Rlt_bool def
+R27882:27887 Flocq.IEEE754.Binary <> Bminus def
+R27918:27921 Corelib.Init.Logic <> conj constr
+R27918:27921 Corelib.Init.Logic <> conj constr
+R27938:27961 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R27938:27961 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R27978:27987 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R27993:28002 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R27978:27987 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R27978:27987 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R27993:28002 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R27993:28002 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+def 28049:28058 <> Bfma_szero
+binder 28060:28060 <> m:271
+R28071:28082 Flocq.IEEE754.Binary <> binary_float ind
+binder 28063:28063 <> x:272
+binder 28065:28065 <> y:273
+binder 28067:28067 <> z:274
+R28090:28099 Flocq.IEEE754.BinarySingleNaN <> Bfma_szero def
+R28111:28111 Flocq.IEEE754.Binary <> m:271 var
+R28114:28118 Flocq.IEEE754.Binary <> B2BSN def
+R28120:28120 Flocq.IEEE754.Binary <> x:272 var
+R28124:28128 Flocq.IEEE754.Binary <> B2BSN def
+R28130:28130 Flocq.IEEE754.Binary <> y:273 var
+R28134:28138 Flocq.IEEE754.Binary <> B2BSN def
+R28140:28140 Flocq.IEEE754.Binary <> z:274 var
+R28106:28109 Flocq.IEEE754.Binary <> Binary.emax var
+R28101:28104 Flocq.IEEE754.Binary <> Binary.prec var
+def 28156:28159 <> Bfma
+binder 28161:28167 <> fma_nan:275
+binder 28169:28169 <> m:276
+R28179:28190 Flocq.IEEE754.Binary <> binary_float ind
+binder 28172:28172 <> x:277
+binder 28174:28174 <> y:278
+binder 28176:28176 <> z:279
+R28198:28202 Flocq.IEEE754.Binary <> BSN2B def
+R28205:28211 Flocq.IEEE754.Binary <> fma_nan:275 var
+R28213:28213 Flocq.IEEE754.Binary <> x:277 var
+R28215:28215 Flocq.IEEE754.Binary <> y:278 var
+R28217:28217 Flocq.IEEE754.Binary <> z:279 var
+R28221:28224 Flocq.IEEE754.BinarySingleNaN <> Bfma def
+R28249:28253 Flocq.IEEE754.Binary <> B2BSN def
+R28255:28255 Flocq.IEEE754.Binary <> z:279 var
+R28239:28243 Flocq.IEEE754.Binary <> B2BSN def
+R28245:28245 Flocq.IEEE754.Binary <> y:278 var
+R28229:28233 Flocq.IEEE754.Binary <> B2BSN def
+R28235:28235 Flocq.IEEE754.Binary <> x:277 var
+R28226:28226 Flocq.IEEE754.Binary <> m:276 var
+prf 28269:28280 <> Bfma_correct
+binder 28292:28298 <> fma_nan:280
+binder 28300:28300 <> m:281
+binder 28302:28302 <> x:282
+binder 28304:28304 <> y:283
+binder 28306:28306 <> z:284
+R28329:28334 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28322:28324 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28311:28319 Flocq.IEEE754.Binary <> is_finite def
+R28321:28321 Flocq.IEEE754.Binary <> x:282 var
+R28325:28328 Corelib.Init.Datatypes <> true constr
+R28353:28358 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28346:28348 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28335:28343 Flocq.IEEE754.Binary <> is_finite def
+R28345:28345 Flocq.IEEE754.Binary <> y:283 var
+R28349:28352 Corelib.Init.Datatypes <> true constr
+R28377:28382 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28370:28372 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28359:28367 Flocq.IEEE754.Binary <> is_finite def
+R28369:28369 Flocq.IEEE754.Binary <> z:284 var
+R28373:28376 Corelib.Init.Datatypes <> true constr
+R28408:28410 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R28400:28402 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R28395:28397 Flocq.IEEE754.Binary <> B2R def
+R28399:28399 Flocq.IEEE754.Binary <> x:282 var
+R28403:28405 Flocq.IEEE754.Binary <> B2R def
+R28407:28407 Flocq.IEEE754.Binary <> y:283 var
+R28411:28413 Flocq.IEEE754.Binary <> B2R def
+R28415:28415 Flocq.IEEE754.Binary <> z:284 var
+binder 28387:28389 <> res:285
+R28428:28435 Flocq.Core.Raux <> Rlt_bool def
+R28438:28441 Stdlib.Reals.Rbasic_fun <> Rabs def
+R28444:28448 Flocq.Core.Generic_fmt <> round def
+R28477:28479 Flocq.IEEE754.Binary <> res:285 var
+R28463:28472 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R28474:28474 Flocq.IEEE754.Binary <> m:281 var
+R28457:28460 Flocq.IEEE754.Binary <> fexp abbrev
+R28450:28455 Flocq.Core.Zaux <> radix2 def
+R28484:28487 Flocq.Core.Raux <> bpow def
+R28496:28499 Flocq.IEEE754.Binary <> Binary.emax var
+R28489:28494 Flocq.Core.Zaux <> radix2 def
+R28820:28822 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28793:28796 Flocq.IEEE754.Binary <> B2FF def
+R28799:28802 Flocq.IEEE754.Binary <> Bfma def
+R28804:28810 Flocq.IEEE754.Binary <> fma_nan:280 var
+R28812:28812 Flocq.IEEE754.Binary <> m:281 var
+R28814:28814 Flocq.IEEE754.Binary <> x:282 var
+R28816:28816 Flocq.IEEE754.Binary <> y:283 var
+R28818:28818 Flocq.IEEE754.Binary <> z:284 var
+R28823:28837 Flocq.IEEE754.Binary <> binary_overflow def
+R28839:28839 Flocq.IEEE754.Binary <> m:281 var
+R28842:28849 Flocq.Core.Raux <> Rlt_bool def
+R28851:28853 Flocq.IEEE754.Binary <> res:285 var
+R28576:28583 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R28537:28539 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28511:28513 Flocq.IEEE754.Binary <> B2R def
+R28516:28519 Flocq.IEEE754.Binary <> Bfma def
+R28521:28527 Flocq.IEEE754.Binary <> fma_nan:280 var
+R28529:28529 Flocq.IEEE754.Binary <> m:281 var
+R28531:28531 Flocq.IEEE754.Binary <> x:282 var
+R28533:28533 Flocq.IEEE754.Binary <> y:283 var
+R28535:28535 Flocq.IEEE754.Binary <> z:284 var
+R28540:28544 Flocq.Core.Generic_fmt <> round def
+R28573:28575 Flocq.IEEE754.Binary <> res:285 var
+R28559:28568 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R28570:28570 Flocq.IEEE754.Binary <> m:281 var
+R28553:28556 Flocq.IEEE754.Binary <> fexp abbrev
+R28546:28551 Flocq.Core.Zaux <> radix2 def
+R28623:28630 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R28616:28618 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28584:28592 Flocq.IEEE754.Binary <> is_finite def
+R28595:28598 Flocq.IEEE754.Binary <> Bfma def
+R28600:28606 Flocq.IEEE754.Binary <> fma_nan:280 var
+R28608:28608 Flocq.IEEE754.Binary <> m:281 var
+R28610:28610 Flocq.IEEE754.Binary <> x:282 var
+R28612:28612 Flocq.IEEE754.Binary <> y:283 var
+R28614:28614 Flocq.IEEE754.Binary <> z:284 var
+R28619:28622 Corelib.Init.Datatypes <> true constr
+R28659:28667 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R28631:28635 Flocq.IEEE754.Binary <> Bsign def
+R28638:28641 Flocq.IEEE754.Binary <> Bfma def
+R28643:28649 Flocq.IEEE754.Binary <> fma_nan:280 var
+R28651:28651 Flocq.IEEE754.Binary <> m:281 var
+R28653:28653 Flocq.IEEE754.Binary <> x:282 var
+R28655:28655 Flocq.IEEE754.Binary <> y:283 var
+R28657:28657 Flocq.IEEE754.Binary <> z:284 var
+R28674:28681 Flocq.Core.Raux <> Rcompare def
+R28683:28685 Flocq.IEEE754.Binary <> res:285 var
+R28704:28705 Corelib.Init.Datatypes <> Eq constr
+R28710:28719 Flocq.IEEE754.Binary <> Bfma_szero def
+R28721:28721 Flocq.IEEE754.Binary <> m:281 var
+R28723:28723 Flocq.IEEE754.Binary <> x:282 var
+R28725:28725 Flocq.IEEE754.Binary <> y:283 var
+R28727:28727 Flocq.IEEE754.Binary <> z:284 var
+R28739:28740 Corelib.Init.Datatypes <> Lt constr
+R28745:28748 Corelib.Init.Datatypes <> true constr
+R28760:28761 Corelib.Init.Datatypes <> Gt constr
+R28766:28770 Corelib.Init.Datatypes <> false constr
+R28913:28927 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R28913:28927 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R28913:28927 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R28956:28967 Flocq.IEEE754.BinarySingleNaN <> Bfma_correct thm
+R28974:28977 Flocq.IEEE754.Binary <> Binary.emax var
+R28969:28972 Flocq.IEEE754.Binary <> Binary.prec var
+R28956:28967 Flocq.IEEE754.BinarySingleNaN <> Bfma_correct thm
+R28974:28977 Flocq.IEEE754.Binary <> Binary.emax var
+R28969:28972 Flocq.IEEE754.Binary <> Binary.prec var
+R29014:29033 Flocq.IEEE754.BinarySingleNaN <> Bfma def
+R29050:29054 Flocq.IEEE754.Binary <> B2BSN def
+R29057:29060 Flocq.IEEE754.Binary <> Bfma def
+R29092:29102 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R29014:29033 Flocq.IEEE754.BinarySingleNaN <> Bfma def
+R29050:29054 Flocq.IEEE754.Binary <> B2BSN def
+R29057:29060 Flocq.IEEE754.Binary <> Bfma def
+R29092:29102 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R29115:29123 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29115:29123 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29115:29123 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29115:29123 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29115:29123 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29145:29152 Flocq.Core.Raux <> Rlt_bool def
+R29170:29173 Flocq.IEEE754.Binary <> Bfma def
+R29196:29219 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R29196:29219 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R29236:29245 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R29251:29260 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R29236:29245 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R29236:29245 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R29251:29260 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R29251:29260 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+def 29297:29300 <> Bdiv
+binder 29302:29308 <> div_nan:286
+binder 29310:29310 <> m:287
+binder 29312:29312 <> x:288
+binder 29314:29314 <> y:289
+R29321:29325 Flocq.IEEE754.Binary <> BSN2B def
+R29328:29334 Flocq.IEEE754.Binary <> div_nan:286 var
+R29336:29336 Flocq.IEEE754.Binary <> x:288 var
+R29338:29338 Flocq.IEEE754.Binary <> y:289 var
+R29342:29345 Flocq.IEEE754.BinarySingleNaN <> Bdiv def
+R29360:29364 Flocq.IEEE754.Binary <> B2BSN def
+R29366:29366 Flocq.IEEE754.Binary <> y:289 var
+R29350:29354 Flocq.IEEE754.Binary <> B2BSN def
+R29356:29356 Flocq.IEEE754.Binary <> x:288 var
+R29347:29347 Flocq.IEEE754.Binary <> m:287 var
+prf 29380:29391 <> Bdiv_correct
+binder 29404:29410 <> div_nan:290
+binder 29412:29412 <> m:291
+binder 29414:29414 <> x:292
+binder 29416:29416 <> y:293
+R29433:29438 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29426:29429 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R29421:29423 Flocq.IEEE754.Binary <> B2R def
+R29425:29425 Flocq.IEEE754.Binary <> y:293 var
+R29442:29449 Flocq.Core.Raux <> Rlt_bool def
+R29452:29455 Stdlib.Reals.Rbasic_fun <> Rabs def
+R29458:29462 Flocq.Core.Generic_fmt <> round def
+R29497:29499 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R29492:29494 Flocq.IEEE754.Binary <> B2R def
+R29496:29496 Flocq.IEEE754.Binary <> x:292 var
+R29500:29502 Flocq.IEEE754.Binary <> B2R def
+R29504:29504 Flocq.IEEE754.Binary <> y:293 var
+R29477:29486 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R29488:29488 Flocq.IEEE754.Binary <> m:291 var
+R29471:29474 Flocq.IEEE754.Binary <> fexp abbrev
+R29464:29469 Flocq.Core.Zaux <> radix2 def
+R29510:29513 Flocq.Core.Raux <> bpow def
+R29522:29525 Flocq.IEEE754.Binary <> Binary.emax var
+R29515:29520 Flocq.Core.Zaux <> radix2 def
+R29809:29811 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29784:29787 Flocq.IEEE754.Binary <> B2FF def
+R29790:29793 Flocq.IEEE754.Binary <> Bdiv def
+R29795:29801 Flocq.IEEE754.Binary <> div_nan:290 var
+R29803:29803 Flocq.IEEE754.Binary <> m:291 var
+R29805:29805 Flocq.IEEE754.Binary <> x:292 var
+R29807:29807 Flocq.IEEE754.Binary <> y:293 var
+R29812:29826 Flocq.IEEE754.Binary <> binary_overflow def
+R29828:29828 Flocq.IEEE754.Binary <> m:291 var
+R29831:29834 Corelib.Init.Datatypes <> xorb def
+R29847:29851 Flocq.IEEE754.Binary <> Bsign def
+R29853:29853 Flocq.IEEE754.Binary <> y:293 var
+R29837:29841 Flocq.IEEE754.Binary <> Bsign def
+R29843:29843 Flocq.IEEE754.Binary <> x:292 var
+R29612:29619 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R29561:29563 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29537:29539 Flocq.IEEE754.Binary <> B2R def
+R29542:29545 Flocq.IEEE754.Binary <> Bdiv def
+R29547:29553 Flocq.IEEE754.Binary <> div_nan:290 var
+R29555:29555 Flocq.IEEE754.Binary <> m:291 var
+R29557:29557 Flocq.IEEE754.Binary <> x:292 var
+R29559:29559 Flocq.IEEE754.Binary <> y:293 var
+R29564:29568 Flocq.Core.Generic_fmt <> round def
+R29603:29605 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R29598:29600 Flocq.IEEE754.Binary <> B2R def
+R29602:29602 Flocq.IEEE754.Binary <> x:292 var
+R29606:29608 Flocq.IEEE754.Binary <> B2R def
+R29610:29610 Flocq.IEEE754.Binary <> y:293 var
+R29583:29592 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R29594:29594 Flocq.IEEE754.Binary <> m:291 var
+R29577:29580 Flocq.IEEE754.Binary <> fexp abbrev
+R29570:29575 Flocq.Core.Zaux <> radix2 def
+R29664:29672 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R29771:29771 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R29650:29652 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29620:29628 Flocq.IEEE754.Binary <> is_finite def
+R29631:29634 Flocq.IEEE754.Binary <> Bdiv def
+R29636:29642 Flocq.IEEE754.Binary <> div_nan:290 var
+R29644:29644 Flocq.IEEE754.Binary <> m:291 var
+R29646:29646 Flocq.IEEE754.Binary <> x:292 var
+R29648:29648 Flocq.IEEE754.Binary <> y:293 var
+R29653:29661 Flocq.IEEE754.Binary <> is_finite def
+R29663:29663 Flocq.IEEE754.Binary <> x:292 var
+R29708:29717 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29700:29702 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29673:29678 Flocq.IEEE754.Binary <> is_nan def
+R29681:29684 Flocq.IEEE754.Binary <> Bdiv def
+R29686:29692 Flocq.IEEE754.Binary <> div_nan:290 var
+R29694:29694 Flocq.IEEE754.Binary <> m:291 var
+R29696:29696 Flocq.IEEE754.Binary <> x:292 var
+R29698:29698 Flocq.IEEE754.Binary <> y:293 var
+R29703:29707 Corelib.Init.Datatypes <> false constr
+R29744:29746 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R29718:29722 Flocq.IEEE754.Binary <> Bsign def
+R29725:29728 Flocq.IEEE754.Binary <> Bdiv def
+R29730:29736 Flocq.IEEE754.Binary <> div_nan:290 var
+R29738:29738 Flocq.IEEE754.Binary <> m:291 var
+R29740:29740 Flocq.IEEE754.Binary <> x:292 var
+R29742:29742 Flocq.IEEE754.Binary <> y:293 var
+R29747:29750 Corelib.Init.Datatypes <> xorb def
+R29763:29767 Flocq.IEEE754.Binary <> Bsign def
+R29769:29769 Flocq.IEEE754.Binary <> y:293 var
+R29753:29757 Flocq.IEEE754.Binary <> Bsign def
+R29759:29759 Flocq.IEEE754.Binary <> x:292 var
+R29904:29912 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29904:29912 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29904:29912 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R29933:29944 Flocq.IEEE754.BinarySingleNaN <> Bdiv_correct thm
+R29966:29970 Flocq.IEEE754.Binary <> B2BSN def
+R29951:29954 Flocq.IEEE754.Binary <> Binary.emax var
+R29946:29949 Flocq.IEEE754.Binary <> Binary.prec var
+R29933:29944 Flocq.IEEE754.BinarySingleNaN <> Bdiv_correct thm
+R29966:29970 Flocq.IEEE754.Binary <> B2BSN def
+R29951:29954 Flocq.IEEE754.Binary <> Binary.emax var
+R29946:29949 Flocq.IEEE754.Binary <> Binary.prec var
+R29991:30010 Flocq.IEEE754.BinarySingleNaN <> Bdiv def
+R30025:30029 Flocq.IEEE754.Binary <> B2BSN def
+R30032:30035 Flocq.IEEE754.Binary <> Bdiv def
+R30065:30075 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R29991:30010 Flocq.IEEE754.BinarySingleNaN <> Bdiv def
+R30025:30029 Flocq.IEEE754.Binary <> B2BSN def
+R30032:30035 Flocq.IEEE754.Binary <> Bdiv def
+R30065:30075 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R30085:30088 Stdlib.Reals.Rdefinitions <> Rdiv def
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30299:30311 Flocq.IEEE754.Binary <> B2R_build_nan thm
+R30314:30332 Flocq.IEEE754.Binary <> is_finite_build_nan thm
+R30335:30350 Flocq.IEEE754.Binary <> is_nan_build_nan thm
+R30360:30368 Flocq.Core.Raux <> bpow_gt_0 thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30360:30368 Flocq.Core.Raux <> bpow_gt_0 thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30360:30368 Flocq.Core.Raux <> bpow_gt_0 thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30232:30238 Flocq.Core.Generic_fmt <> round_0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30241:30247 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30250:30262 Flocq.Core.Raux <> Rlt_bool_true thm
+R30360:30368 Flocq.Core.Raux <> bpow_gt_0 thm
+R30221:30229 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R30416:30423 Flocq.Core.Raux <> Rlt_bool def
+R30441:30444 Flocq.IEEE754.Binary <> Bdiv def
+R30467:30490 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R30467:30490 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R30507:30516 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R30522:30531 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R30507:30516 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R30507:30516 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R30522:30531 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R30522:30531 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+def 30571:30575 <> Bsqrt
+binder 30577:30584 <> sqrt_nan:294
+binder 30586:30586 <> m:295
+binder 30588:30588 <> x:296
+R30595:30599 Flocq.IEEE754.Binary <> BSN2B def
+R30602:30609 Flocq.IEEE754.Binary <> sqrt_nan:294 var
+R30611:30611 Flocq.IEEE754.Binary <> x:296 var
+R30615:30619 Flocq.IEEE754.BinarySingleNaN <> Bsqrt def
+R30624:30628 Flocq.IEEE754.Binary <> B2BSN def
+R30630:30630 Flocq.IEEE754.Binary <> x:296 var
+R30621:30621 Flocq.IEEE754.Binary <> m:295 var
+prf 30644:30656 <> Bsqrt_correct
+binder 30669:30676 <> sqrt_nan:297
+binder 30678:30678 <> m:298
+binder 30680:30680 <> x:299
+R30759:30764 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30709:30711 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30685:30687 Flocq.IEEE754.Binary <> B2R def
+R30690:30694 Flocq.IEEE754.Binary <> Bsqrt def
+R30696:30703 Flocq.IEEE754.Binary <> sqrt_nan:297 var
+R30705:30705 Flocq.IEEE754.Binary <> m:298 var
+R30707:30707 Flocq.IEEE754.Binary <> x:299 var
+R30712:30716 Flocq.Core.Generic_fmt <> round def
+R30746:30749 Stdlib.Reals.R_sqrt <> sqrt def
+R30752:30754 Flocq.IEEE754.Binary <> B2R def
+R30756:30756 Flocq.IEEE754.Binary <> x:299 var
+R30731:30740 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R30742:30742 Flocq.IEEE754.Binary <> m:298 var
+R30725:30728 Flocq.IEEE754.Binary <> fexp abbrev
+R30718:30723 Flocq.Core.Zaux <> radix2 def
+R30881:30887 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30963:30963 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R30795:30797 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30765:30773 Flocq.IEEE754.Binary <> is_finite def
+R30776:30780 Flocq.IEEE754.Binary <> Bsqrt def
+R30782:30789 Flocq.IEEE754.Binary <> sqrt_nan:297 var
+R30791:30791 Flocq.IEEE754.Binary <> m:298 var
+R30793:30793 Flocq.IEEE754.Binary <> x:299 var
+R30804:30804 Flocq.IEEE754.Binary <> x:299 var
+R30811:30819 Flocq.IEEE754.Binary <> B754_zero constr
+R30826:30829 Corelib.Init.Datatypes <> true constr
+R30833:30843 Flocq.IEEE754.Binary <> B754_finite constr
+R30845:30849 Corelib.Init.Datatypes <> false constr
+R30860:30863 Corelib.Init.Datatypes <> true constr
+R30872:30876 Corelib.Init.Datatypes <> false constr
+R30923:30926 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30915:30917 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30888:30893 Flocq.IEEE754.Binary <> is_nan def
+R30896:30900 Flocq.IEEE754.Binary <> Bsqrt def
+R30902:30909 Flocq.IEEE754.Binary <> sqrt_nan:297 var
+R30911:30911 Flocq.IEEE754.Binary <> m:298 var
+R30913:30913 Flocq.IEEE754.Binary <> x:299 var
+R30918:30922 Corelib.Init.Datatypes <> false constr
+R30953:30955 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30927:30931 Flocq.IEEE754.Binary <> Bsign def
+R30934:30938 Flocq.IEEE754.Binary <> Bsqrt def
+R30940:30947 Flocq.IEEE754.Binary <> sqrt_nan:297 var
+R30949:30949 Flocq.IEEE754.Binary <> m:298 var
+R30951:30951 Flocq.IEEE754.Binary <> x:299 var
+R30956:30960 Flocq.IEEE754.Binary <> Bsign def
+R30962:30962 Flocq.IEEE754.Binary <> x:299 var
+R31009:31021 Flocq.IEEE754.BinarySingleNaN <> Bsqrt_correct thm
+R31043:31047 Flocq.IEEE754.Binary <> B2BSN def
+R31028:31031 Flocq.IEEE754.Binary <> Binary.emax var
+R31023:31026 Flocq.IEEE754.Binary <> Binary.prec var
+R31009:31021 Flocq.IEEE754.BinarySingleNaN <> Bsqrt_correct thm
+R31043:31047 Flocq.IEEE754.Binary <> B2BSN def
+R31028:31031 Flocq.IEEE754.Binary <> Binary.emax var
+R31023:31026 Flocq.IEEE754.Binary <> Binary.prec var
+R31063:31083 Flocq.IEEE754.BinarySingleNaN <> Bsqrt def
+R31096:31100 Flocq.IEEE754.Binary <> B2BSN def
+R31103:31107 Flocq.IEEE754.Binary <> Bsqrt def
+R31136:31146 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R31063:31083 Flocq.IEEE754.BinarySingleNaN <> Bsqrt def
+R31096:31100 Flocq.IEEE754.Binary <> B2BSN def
+R31103:31107 Flocq.IEEE754.Binary <> Bsqrt def
+R31136:31146 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R31231:31235 Flocq.IEEE754.Binary <> Bsqrt def
+def 31284:31293 <> Bnearbyint
+binder 31295:31307 <> nearbyint_nan:301
+binder 31309:31309 <> m:302
+binder 31311:31311 <> x:303
+R31318:31322 Flocq.IEEE754.Binary <> BSN2B def
+R31325:31337 Flocq.IEEE754.Binary <> nearbyint_nan:301 var
+R31339:31339 Flocq.IEEE754.Binary <> x:303 var
+R31343:31352 Flocq.IEEE754.BinarySingleNaN <> Bnearbyint def
+R31357:31361 Flocq.IEEE754.Binary <> B2BSN def
+R31363:31363 Flocq.IEEE754.Binary <> x:303 var
+R31354:31354 Flocq.IEEE754.Binary <> m:302 var
+prf 31377:31394 <> Bnearbyint_correct
+binder 31407:31419 <> nearbyint_nan:304
+binder 31421:31422 <> md:305
+binder 31424:31424 <> x:306
+R31515:31520 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31464:31466 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31429:31431 Flocq.IEEE754.Binary <> B2R def
+R31434:31443 Flocq.IEEE754.Binary <> Bnearbyint def
+R31445:31457 Flocq.IEEE754.Binary <> nearbyint_nan:304 var
+R31459:31460 Flocq.IEEE754.Binary <> md:305 var
+R31462:31462 Flocq.IEEE754.Binary <> x:306 var
+R31467:31471 Flocq.Core.Generic_fmt <> round def
+R31509:31511 Flocq.IEEE754.Binary <> B2R def
+R31513:31513 Flocq.IEEE754.Binary <> x:306 var
+R31493:31502 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R31504:31505 Flocq.IEEE754.Binary <> md:305 var
+R31481:31487 Flocq.Core.FIX <> FIX_exp def
+R31473:31478 Flocq.Core.Zaux <> radix2 def
+R31576:31582 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31680:31680 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R31562:31564 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31521:31529 Flocq.IEEE754.Binary <> is_finite def
+R31532:31541 Flocq.IEEE754.Binary <> Bnearbyint def
+R31543:31555 Flocq.IEEE754.Binary <> nearbyint_nan:304 var
+R31557:31558 Flocq.IEEE754.Binary <> md:305 var
+R31560:31560 Flocq.IEEE754.Binary <> x:306 var
+R31565:31573 Flocq.IEEE754.Binary <> is_finite def
+R31575:31575 Flocq.IEEE754.Binary <> x:306 var
+R31629:31632 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31621:31623 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31583:31588 Flocq.IEEE754.Binary <> is_nan def
+R31591:31600 Flocq.IEEE754.Binary <> Bnearbyint def
+R31602:31614 Flocq.IEEE754.Binary <> nearbyint_nan:304 var
+R31616:31617 Flocq.IEEE754.Binary <> md:305 var
+R31619:31619 Flocq.IEEE754.Binary <> x:306 var
+R31624:31628 Corelib.Init.Datatypes <> false constr
+R31670:31672 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R31633:31637 Flocq.IEEE754.Binary <> Bsign def
+R31640:31649 Flocq.IEEE754.Binary <> Bnearbyint def
+R31651:31663 Flocq.IEEE754.Binary <> nearbyint_nan:304 var
+R31665:31666 Flocq.IEEE754.Binary <> md:305 var
+R31668:31668 Flocq.IEEE754.Binary <> x:306 var
+R31673:31677 Flocq.IEEE754.Binary <> Bsign def
+R31679:31679 Flocq.IEEE754.Binary <> x:306 var
+R31731:31748 Flocq.IEEE754.BinarySingleNaN <> Bnearbyint_correct thm
+R31768:31772 Flocq.IEEE754.Binary <> B2BSN def
+R31755:31758 Flocq.IEEE754.Binary <> Binary.emax var
+R31750:31753 Flocq.IEEE754.Binary <> Binary.prec var
+R31731:31748 Flocq.IEEE754.BinarySingleNaN <> Bnearbyint_correct thm
+R31768:31772 Flocq.IEEE754.Binary <> B2BSN def
+R31755:31758 Flocq.IEEE754.Binary <> Binary.emax var
+R31750:31753 Flocq.IEEE754.Binary <> Binary.prec var
+R31788:31813 Flocq.IEEE754.BinarySingleNaN <> Bnearbyint def
+R31826:31830 Flocq.IEEE754.Binary <> B2BSN def
+R31833:31842 Flocq.IEEE754.Binary <> Bnearbyint def
+R31876:31886 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R31788:31813 Flocq.IEEE754.BinarySingleNaN <> Bnearbyint def
+R31826:31830 Flocq.IEEE754.Binary <> B2BSN def
+R31833:31842 Flocq.IEEE754.Binary <> Bnearbyint def
+R31876:31886 Flocq.IEEE754.Binary <> B2BSN_BSN2B thm
+R31971:31980 Flocq.IEEE754.Binary <> Bnearbyint def
+def 32000:32005 <> Btrunc
+binder 32007:32007 <> x:307
+R32012:32017 Flocq.IEEE754.BinarySingleNaN <> Btrunc def
+R32020:32024 Flocq.IEEE754.Binary <> B2BSN def
+R32026:32026 Flocq.IEEE754.Binary <> x:307 var
+prf 32039:32052 <> Btrunc_correct
+binder 32065:32065 <> x:308
+R32084:32086 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32070:32072 Stdlib.Reals.Rdefinitions <> IZR def
+R32075:32080 Flocq.IEEE754.Binary <> Btrunc def
+R32082:32082 Flocq.IEEE754.Binary <> x:308 var
+R32087:32091 Flocq.Core.Generic_fmt <> round def
+R32120:32122 Flocq.IEEE754.Binary <> B2R def
+R32124:32124 Flocq.IEEE754.Binary <> x:308 var
+R32112:32117 Flocq.Core.Raux <> Ztrunc def
+R32101:32107 Flocq.Core.FIX <> FIX_exp def
+R32093:32098 Flocq.Core.Zaux <> radix2 def
+R32159:32167 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R32159:32167 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R32159:32167 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R32182:32195 Flocq.IEEE754.BinarySingleNaN <> Btrunc_correct thm
+R32182:32195 Flocq.IEEE754.BinarySingleNaN <> Btrunc_correct thm
+def 32236:32239 <> Bone
+R32246:32251 Flocq.IEEE754.Binary <> BSN2B' def
+R32257:32267 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bone thm
+R32269:32272 Flocq.IEEE754.Binary <> Binary.prec var
+R32274:32277 Flocq.IEEE754.Binary <> Binary.emax var
+prf 32294:32305 <> Bone_correct
+R32317:32319 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32309:32311 Flocq.IEEE754.Binary <> B2R def
+R32313:32316 Flocq.IEEE754.Binary <> Bone def
+R32339:32342 Flocq.IEEE754.Binary <> Bone def
+R32353:32362 Flocq.IEEE754.Binary <> B2R_BSN2B' thm
+R32353:32362 Flocq.IEEE754.Binary <> B2R_BSN2B' thm
+R32353:32362 Flocq.IEEE754.Binary <> B2R_BSN2B' thm
+R32371:32382 Flocq.IEEE754.BinarySingleNaN <> Bone_correct thm
+R32371:32382 Flocq.IEEE754.BinarySingleNaN <> Bone_correct thm
+prf 32397:32410 <> is_finite_Bone
+R32428:32430 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32414:32422 Flocq.IEEE754.Binary <> is_finite def
+R32424:32427 Flocq.IEEE754.Binary <> Bone def
+R32431:32434 Corelib.Init.Datatypes <> true constr
+R32451:32454 Flocq.IEEE754.Binary <> Bone def
+R32465:32480 Flocq.IEEE754.Binary <> is_finite_BSN2B' thm
+R32465:32480 Flocq.IEEE754.Binary <> is_finite_BSN2B' thm
+R32465:32480 Flocq.IEEE754.Binary <> is_finite_BSN2B' thm
+R32489:32502 Flocq.IEEE754.BinarySingleNaN <> is_finite_Bone thm
+R32489:32502 Flocq.IEEE754.BinarySingleNaN <> is_finite_Bone thm
+prf 32517:32526 <> Bsign_Bone
+R32540:32542 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32530:32534 Flocq.IEEE754.Binary <> Bsign def
+R32536:32539 Flocq.IEEE754.Binary <> Bone def
+R32543:32547 Corelib.Init.Datatypes <> false constr
+R32564:32567 Flocq.IEEE754.Binary <> Bone def
+R32578:32589 Flocq.IEEE754.Binary <> Bsign_BSN2B' thm
+R32578:32589 Flocq.IEEE754.Binary <> Bsign_BSN2B' thm
+R32578:32589 Flocq.IEEE754.Binary <> Bsign_BSN2B' thm
+R32598:32607 Flocq.IEEE754.BinarySingleNaN <> Bsign_Bone thm
+R32598:32607 Flocq.IEEE754.BinarySingleNaN <> Bsign_Bone thm
+def 32627:32636 <> Bmax_float
+R32643:32648 Flocq.IEEE754.Binary <> BSN2B' def
+R32650:32659 Flocq.IEEE754.BinarySingleNaN <> Bmax_float def
+R32661:32667 Corelib.Init.Logic <> eq_refl constr
+def 32735:32750 <> Bnormfr_mantissa
+binder 32752:32752 <> x:309
+R32759:32774 Flocq.IEEE754.BinarySingleNaN <> Bnormfr_mantissa def
+R32777:32781 Flocq.IEEE754.Binary <> B2BSN def
+R32783:32783 Flocq.IEEE754.Binary <> x:309 var
+def 32799:32802 <> lift
+binder 32804:32804 <> x:310
+binder 32806:32806 <> y:311
+R32849:32851 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32815:32836 Flocq.IEEE754.BinarySingleNaN <> is_nan def
+R32838:32841 Flocq.IEEE754.Binary <> Binary.prec var
+R32843:32846 Flocq.IEEE754.Binary <> Binary.emax var
+R32848:32848 Flocq.IEEE754.Binary <> y:311 var
+R32852:32857 Flocq.IEEE754.Binary <> is_nan def
+R32859:32859 Flocq.IEEE754.Binary <> x:310 var
+binder 32809:32810 <> Ny:312
+R32864:32875 Flocq.IEEE754.Binary <> binary_float ind
+R32895:32900 Flocq.IEEE754.Binary <> is_nan def
+R32895:32900 Flocq.IEEE754.Binary <> is_nan def
+R32926:32931 Flocq.IEEE754.Binary <> BSN2B' def
+R32926:32931 Flocq.IEEE754.Binary <> BSN2B' def
+prf 32953:32962 <> B2BSN_lift
+binder 32975:32975 <> x:313
+binder 32977:32977 <> y:314
+binder 32979:32980 <> Ny:315
+R33004:33006 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R32985:32989 Flocq.IEEE754.Binary <> B2BSN def
+R32992:32995 Flocq.IEEE754.Binary <> lift def
+R32997:32997 Flocq.IEEE754.Binary <> x:313 var
+R32999:32999 Flocq.IEEE754.Binary <> y:314 var
+R33001:33002 Flocq.IEEE754.Binary <> Ny:315 var
+R33007:33007 Flocq.IEEE754.Binary <> y:314 var
+R33039:33042 Flocq.IEEE754.Binary <> lift def
+R33108:33119 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+R33108:33119 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+R33108:33119 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+R33108:33119 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+R33108:33119 Flocq.IEEE754.Binary <> B2BSN_BSN2B' thm
+def 33155:33160 <> Bldexp
+R33170:33173 Flocq.IEEE754.BinarySingleNaN <> mode ind
+binder 33163:33166 <> mode:316
+R33181:33192 Flocq.IEEE754.Binary <> binary_float ind
+binder 33177:33177 <> x:317
+R33200:33200 Corelib.Numbers.BinNums <> Z ind
+binder 33196:33196 <> e:318
+R33205:33216 Flocq.IEEE754.Binary <> binary_float ind
+R33233:33236 Flocq.IEEE754.Binary <> lift def
+R33241:33246 Flocq.IEEE754.BinarySingleNaN <> Bldexp def
+R33254:33258 Flocq.IEEE754.Binary <> B2BSN def
+R33233:33236 Flocq.IEEE754.Binary <> lift def
+R33241:33246 Flocq.IEEE754.BinarySingleNaN <> Bldexp def
+R33254:33258 Flocq.IEEE754.Binary <> B2BSN def
+R33279:33290 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R33279:33290 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R33279:33290 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R33299:33311 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bldexp thm
+R33299:33311 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bldexp thm
+prf 33332:33345 <> Bldexp_correct
+binder 33358:33358 <> m:319
+R33365:33376 Flocq.IEEE754.Binary <> binary_float ind
+binder 33361:33361 <> f:320
+binder 33379:33379 <> e:321
+R33387:33394 Flocq.Core.Raux <> Rlt_bool def
+R33404:33407 Stdlib.Reals.Rbasic_fun <> Rabs def
+R33410:33414 Flocq.Core.Generic_fmt <> round def
+R33449:33451 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R33444:33446 Flocq.IEEE754.Binary <> B2R def
+R33448:33448 Flocq.IEEE754.Binary <> f:320 var
+R33452:33455 Flocq.Core.Raux <> bpow def
+R33464:33464 Flocq.IEEE754.Binary <> e:321 var
+R33457:33462 Flocq.Core.Zaux <> radix2 def
+R33429:33438 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R33440:33440 Flocq.IEEE754.Binary <> m:319 var
+R33423:33426 Flocq.IEEE754.Binary <> fexp abbrev
+R33416:33421 Flocq.Core.Zaux <> radix2 def
+R33477:33480 Flocq.Core.Raux <> bpow def
+R33489:33492 Flocq.IEEE754.Binary <> Binary.emax var
+R33482:33487 Flocq.Core.Zaux <> radix2 def
+R33705:33707 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33686:33689 Flocq.IEEE754.Binary <> B2FF def
+R33692:33697 Flocq.IEEE754.Binary <> Bldexp def
+R33699:33699 Flocq.IEEE754.Binary <> m:319 var
+R33701:33701 Flocq.IEEE754.Binary <> f:320 var
+R33703:33703 Flocq.IEEE754.Binary <> e:321 var
+R33708:33722 Flocq.IEEE754.Binary <> binary_overflow def
+R33724:33724 Flocq.IEEE754.Binary <> m:319 var
+R33727:33731 Flocq.IEEE754.Binary <> Bsign def
+R33733:33733 Flocq.IEEE754.Binary <> f:320 var
+R33590:33597 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R33523:33530 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33505:33507 Flocq.IEEE754.Binary <> B2R def
+R33510:33515 Flocq.IEEE754.Binary <> Bldexp def
+R33517:33517 Flocq.IEEE754.Binary <> m:319 var
+R33519:33519 Flocq.IEEE754.Binary <> f:320 var
+R33521:33521 Flocq.IEEE754.Binary <> e:321 var
+R33531:33535 Flocq.Core.Generic_fmt <> round def
+R33570:33572 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R33565:33567 Flocq.IEEE754.Binary <> B2R def
+R33569:33569 Flocq.IEEE754.Binary <> f:320 var
+R33573:33576 Flocq.Core.Raux <> bpow def
+R33585:33585 Flocq.IEEE754.Binary <> e:321 var
+R33578:33583 Flocq.Core.Zaux <> radix2 def
+R33550:33559 Flocq.IEEE754.BinarySingleNaN <> round_mode def
+R33561:33561 Flocq.IEEE754.Binary <> m:319 var
+R33544:33547 Flocq.IEEE754.Binary <> fexp abbrev
+R33537:33542 Flocq.Core.Zaux <> radix2 def
+R33636:33643 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R33622:33624 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33598:33606 Flocq.IEEE754.Binary <> is_finite def
+R33609:33614 Flocq.IEEE754.Binary <> Bldexp def
+R33616:33616 Flocq.IEEE754.Binary <> m:319 var
+R33618:33618 Flocq.IEEE754.Binary <> f:320 var
+R33620:33620 Flocq.IEEE754.Binary <> e:321 var
+R33625:33633 Flocq.IEEE754.Binary <> is_finite def
+R33635:33635 Flocq.IEEE754.Binary <> f:320 var
+R33664:33666 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R33644:33648 Flocq.IEEE754.Binary <> Bsign def
+R33651:33656 Flocq.IEEE754.Binary <> Bldexp def
+R33658:33658 Flocq.IEEE754.Binary <> m:319 var
+R33660:33660 Flocq.IEEE754.Binary <> f:320 var
+R33662:33662 Flocq.IEEE754.Binary <> e:321 var
+R33667:33671 Flocq.IEEE754.Binary <> Bsign def
+R33673:33673 Flocq.IEEE754.Binary <> f:320 var
+R33773:33786 Flocq.IEEE754.BinarySingleNaN <> Bldexp_correct thm
+R33808:33812 Flocq.IEEE754.Binary <> B2BSN def
+R33793:33796 Flocq.IEEE754.Binary <> Binary.emax var
+R33788:33791 Flocq.IEEE754.Binary <> Binary.prec var
+R33773:33786 Flocq.IEEE754.BinarySingleNaN <> Bldexp_correct thm
+R33808:33812 Flocq.IEEE754.Binary <> B2BSN def
+R33793:33796 Flocq.IEEE754.Binary <> Binary.emax var
+R33788:33791 Flocq.IEEE754.Binary <> Binary.prec var
+R33830:33851 Flocq.IEEE754.BinarySingleNaN <> Bldexp def
+R33866:33870 Flocq.IEEE754.Binary <> B2BSN def
+R33873:33878 Flocq.IEEE754.Binary <> Bldexp def
+R33900:33909 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R33830:33851 Flocq.IEEE754.BinarySingleNaN <> Bldexp def
+R33866:33870 Flocq.IEEE754.Binary <> B2BSN def
+R33873:33878 Flocq.IEEE754.Binary <> Bldexp def
+R33900:33909 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R33920:33928 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R33920:33928 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R33920:33928 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R33940:33947 Flocq.Core.Raux <> Rlt_bool def
+R34022:34027 Flocq.IEEE754.Binary <> Bldexp def
+R34050:34073 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R34050:34073 Flocq.IEEE754.Binary <> eq_binary_overflow_FF2SF thm
+R34086:34095 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R34086:34095 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R34086:34095 Flocq.IEEE754.Binary <> B2SF_B2BSN thm
+R34113:34122 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R34113:34122 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R34113:34122 Flocq.IEEE754.Binary <> FF2SF_B2FF thm
+R34223:34253 Flocq.IEEE754.BinarySingleNaN <> binary_overflow def
+R34271:34285 Flocq.IEEE754.BinarySingleNaN <> overflow_to_inf def
+sec 34302:34307 Binary Bfrexp
+var 34481:34485 Binary.Bfrexp Hemax
+R34491:34493 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R34494:34497 Flocq.IEEE754.Binary <> Binary.emax var
+def 34515:34520 <> Bfrexp
+R34527:34538 Flocq.IEEE754.Binary <> binary_float ind
+binder 34523:34523 <> x:324
+R34555:34557 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R34543:34554 Flocq.IEEE754.Binary <> binary_float ind
+R34558:34558 Corelib.Numbers.BinNums <> Z ind
+R34578:34583 Flocq.IEEE754.BinarySingleNaN <> Bfrexp def
+R34586:34590 Flocq.IEEE754.Binary <> B2BSN def
+R34578:34583 Flocq.IEEE754.BinarySingleNaN <> Bfrexp def
+R34586:34590 Flocq.IEEE754.Binary <> B2BSN def
+R34605:34608 Corelib.Init.Datatypes <> pair constr
+R34613:34615 Corelib.Init.Datatypes <> snd def
+R34605:34608 Corelib.Init.Datatypes <> pair constr
+R34613:34615 Corelib.Init.Datatypes <> snd def
+R34629:34632 Flocq.IEEE754.Binary <> lift def
+R34637:34639 Corelib.Init.Datatypes <> fst def
+R34629:34632 Flocq.IEEE754.Binary <> lift def
+R34637:34639 Corelib.Init.Datatypes <> fst def
+R34657:34668 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R34657:34668 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R34657:34668 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R34677:34689 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bfrexp thm
+R34677:34689 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bfrexp thm
+prf 34710:34723 <> Bfrexp_correct
+binder 34736:34736 <> f:325
+R34766:34771 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34759:34761 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34741:34756 Flocq.IEEE754.Binary <> is_finite_strict def
+R34758:34758 Flocq.IEEE754.Binary <> f:325 var
+R34762:34765 Corelib.Init.Datatypes <> true constr
+R34781:34783 Flocq.IEEE754.Binary <> B2R def
+R34785:34785 Flocq.IEEE754.Binary <> f:325 var
+binder 34776:34776 <> x:326
+R34801:34803 Corelib.Init.Datatypes <> fst def
+R34806:34811 Flocq.IEEE754.Binary <> Bfrexp def
+R34813:34813 Flocq.IEEE754.Binary <> f:325 var
+binder 34796:34796 <> z:327
+R34830:34832 Corelib.Init.Datatypes <> snd def
+R34835:34840 Flocq.IEEE754.Binary <> Bfrexp def
+R34842:34842 Flocq.IEEE754.Binary <> f:325 var
+binder 34825:34825 <> e:328
+R34876:34881 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R34853:34856 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<'_x not
+R34869:34871 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<'_x not
+R34851:34851 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R34857:34860 Stdlib.Reals.Rbasic_fun <> Rabs def
+R34863:34865 Flocq.IEEE754.Binary <> B2R def
+R34867:34867 Flocq.IEEE754.Binary <> z:327 var
+R34857:34860 Stdlib.Reals.Rbasic_fun <> Rabs def
+R34863:34865 Flocq.IEEE754.Binary <> B2R def
+R34867:34867 Flocq.IEEE754.Binary <> z:327 var
+R34911:34916 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R34884:34886 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34883:34883 Flocq.IEEE754.Binary <> x:326 var
+R34892:34894 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R34887:34889 Flocq.IEEE754.Binary <> B2R def
+R34891:34891 Flocq.IEEE754.Binary <> z:327 var
+R34895:34898 Flocq.Core.Raux <> bpow def
+R34907:34907 Flocq.IEEE754.Binary <> e:328 var
+R34900:34905 Flocq.Core.Zaux <> radix2 def
+R34918:34920 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R34917:34917 Flocq.IEEE754.Binary <> e:328 var
+R34921:34923 Flocq.Core.Raux <> mag def
+R34932:34932 Flocq.IEEE754.Binary <> x:326 var
+R34925:34930 Flocq.Core.Zaux <> radix2 def
+R34966:34987 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R34966:34987 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R34966:34987 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R35008:35021 Flocq.IEEE754.BinarySingleNaN <> Bfrexp_correct thm
+R35036:35040 Flocq.IEEE754.Binary <> B2BSN def
+R35028:35031 Flocq.IEEE754.Binary <> Binary.emax var
+R35023:35026 Flocq.IEEE754.Binary <> Binary.prec var
+R35008:35021 Flocq.IEEE754.BinarySingleNaN <> Bfrexp_correct thm
+R35036:35040 Flocq.IEEE754.Binary <> B2BSN def
+R35028:35031 Flocq.IEEE754.Binary <> Binary.emax var
+R35023:35026 Flocq.IEEE754.Binary <> Binary.prec var
+R35068:35076 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35068:35076 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35068:35076 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35087:35096 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R35087:35096 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R35087:35096 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R35108:35129 Flocq.IEEE754.BinarySingleNaN <> Bfrexp def
+R35108:35129 Flocq.IEEE754.BinarySingleNaN <> Bfrexp def
+R35149:35157 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35149:35157 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35149:35157 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35195:35200 Flocq.IEEE754.Binary Binary.Bfrexp <> sec
+def 35227:35230 <> Bulp
+R35237:35248 Flocq.IEEE754.Binary <> binary_float ind
+binder 35233:35233 <> x:329
+R35253:35264 Flocq.IEEE754.Binary <> binary_float ind
+R35281:35284 Flocq.IEEE754.Binary <> lift def
+R35289:35292 Flocq.IEEE754.BinarySingleNaN <> Bulp def
+R35295:35299 Flocq.IEEE754.Binary <> B2BSN def
+R35281:35284 Flocq.IEEE754.Binary <> lift def
+R35289:35292 Flocq.IEEE754.BinarySingleNaN <> Bulp def
+R35295:35299 Flocq.IEEE754.Binary <> B2BSN def
+R35318:35329 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R35318:35329 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R35318:35329 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R35338:35348 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bulp thm
+R35338:35348 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bulp thm
+prf 35369:35380 <> Bulp_correct
+binder 35393:35393 <> x:330
+R35416:35421 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R35409:35411 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R35398:35406 Flocq.IEEE754.Binary <> is_finite def
+R35408:35408 Flocq.IEEE754.Binary <> x:330 var
+R35412:35415 Corelib.Init.Datatypes <> true constr
+R35460:35465 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R35434:35436 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R35422:35424 Flocq.IEEE754.Binary <> B2R def
+R35427:35430 Flocq.IEEE754.Binary <> Bulp def
+R35432:35432 Flocq.IEEE754.Binary <> x:330 var
+R35437:35439 Flocq.Core.Ulp <> ulp def
+R35454:35456 Flocq.IEEE754.Binary <> B2R def
+R35458:35458 Flocq.IEEE754.Binary <> x:330 var
+R35448:35451 Flocq.IEEE754.Binary <> fexp abbrev
+R35441:35446 Flocq.Core.Zaux <> radix2 def
+R35491:35496 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R35484:35486 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R35466:35474 Flocq.IEEE754.Binary <> is_finite def
+R35477:35480 Flocq.IEEE754.Binary <> Bulp def
+R35482:35482 Flocq.IEEE754.Binary <> x:330 var
+R35487:35490 Corelib.Init.Datatypes <> true constr
+R35511:35513 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R35497:35501 Flocq.IEEE754.Binary <> Bsign def
+R35504:35507 Flocq.IEEE754.Binary <> Bulp def
+R35509:35509 Flocq.IEEE754.Binary <> x:330 var
+R35514:35518 Corelib.Init.Datatypes <> false constr
+R35552:35566 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R35552:35566 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R35552:35566 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R35587:35598 Flocq.IEEE754.BinarySingleNaN <> Bulp_correct thm
+R35605:35608 Flocq.IEEE754.Binary <> Binary.emax var
+R35600:35603 Flocq.IEEE754.Binary <> Binary.prec var
+R35587:35598 Flocq.IEEE754.BinarySingleNaN <> Bulp_correct thm
+R35605:35608 Flocq.IEEE754.Binary <> Binary.emax var
+R35600:35603 Flocq.IEEE754.Binary <> Binary.prec var
+R35630:35649 Flocq.IEEE754.BinarySingleNaN <> Bulp def
+R35652:35656 Flocq.IEEE754.Binary <> B2BSN def
+R35668:35672 Flocq.IEEE754.Binary <> B2BSN def
+R35675:35678 Flocq.IEEE754.Binary <> Bulp def
+R35693:35702 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R35630:35649 Flocq.IEEE754.BinarySingleNaN <> Bulp def
+R35652:35656 Flocq.IEEE754.Binary <> B2BSN def
+R35668:35672 Flocq.IEEE754.Binary <> B2BSN def
+R35675:35678 Flocq.IEEE754.Binary <> Bulp def
+R35693:35702 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R35715:35723 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35715:35723 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35715:35723 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35715:35723 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R35739:35742 Flocq.IEEE754.Binary <> Bulp def
+def 35798:35802 <> Bsucc
+R35809:35820 Flocq.IEEE754.Binary <> binary_float ind
+binder 35805:35805 <> x:331
+R35825:35836 Flocq.IEEE754.Binary <> binary_float ind
+R35853:35856 Flocq.IEEE754.Binary <> lift def
+R35861:35865 Flocq.IEEE754.BinarySingleNaN <> Bsucc def
+R35868:35872 Flocq.IEEE754.Binary <> B2BSN def
+R35853:35856 Flocq.IEEE754.Binary <> lift def
+R35861:35865 Flocq.IEEE754.BinarySingleNaN <> Bsucc def
+R35868:35872 Flocq.IEEE754.Binary <> B2BSN def
+R35891:35902 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R35891:35902 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R35891:35902 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R35911:35922 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bsucc thm
+R35911:35922 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bsucc thm
+prf 35941:35953 <> Bsucc_correct
+binder 35966:35966 <> x:332
+R35989:35994 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R35982:35984 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R35971:35979 Flocq.IEEE754.Binary <> is_finite def
+R35981:35981 Flocq.IEEE754.Binary <> x:332 var
+R35985:35988 Corelib.Init.Datatypes <> true constr
+R35998:36005 Flocq.Core.Raux <> Rlt_bool def
+R36008:36011 Flocq.Core.Ulp <> succ def
+R36026:36028 Flocq.IEEE754.Binary <> B2R def
+R36030:36030 Flocq.IEEE754.Binary <> x:332 var
+R36020:36023 Flocq.IEEE754.Binary <> fexp abbrev
+R36013:36018 Flocq.Core.Zaux <> radix2 def
+R36035:36038 Flocq.Core.Raux <> bpow def
+R36047:36050 Flocq.IEEE754.Binary <> Binary.emax var
+R36040:36045 Flocq.Core.Zaux <> radix2 def
+R36224:36226 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36210:36213 Flocq.IEEE754.Binary <> B2FF def
+R36216:36220 Flocq.IEEE754.Binary <> Bsucc def
+R36222:36222 Flocq.IEEE754.Binary <> x:332 var
+R36227:36239 Flocq.IEEE754.Binary <> F754_infinity constr
+R36241:36245 Corelib.Init.Datatypes <> false constr
+R36102:36109 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R36075:36077 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36062:36064 Flocq.IEEE754.Binary <> B2R def
+R36067:36071 Flocq.IEEE754.Binary <> Bsucc def
+R36073:36073 Flocq.IEEE754.Binary <> x:332 var
+R36078:36081 Flocq.Core.Ulp <> succ def
+R36096:36098 Flocq.IEEE754.Binary <> B2R def
+R36100:36100 Flocq.IEEE754.Binary <> x:332 var
+R36090:36093 Flocq.IEEE754.Binary <> fexp abbrev
+R36083:36088 Flocq.Core.Zaux <> radix2 def
+R36136:36143 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R36129:36131 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36110:36118 Flocq.IEEE754.Binary <> is_finite def
+R36121:36125 Flocq.IEEE754.Binary <> Bsucc def
+R36127:36127 Flocq.IEEE754.Binary <> x:332 var
+R36132:36135 Corelib.Init.Datatypes <> true constr
+R36160:36162 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36145:36149 Flocq.IEEE754.Binary <> Bsign def
+R36152:36156 Flocq.IEEE754.Binary <> Bsucc def
+R36158:36158 Flocq.IEEE754.Binary <> x:332 var
+R36170:36173 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R36163:36167 Flocq.IEEE754.Binary <> Bsign def
+R36169:36169 Flocq.IEEE754.Binary <> x:332 var
+R36174:36189 Flocq.IEEE754.Binary <> is_finite_strict def
+R36191:36191 Flocq.IEEE754.Binary <> x:332 var
+R36279:36293 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R36279:36293 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R36279:36293 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R36314:36326 Flocq.IEEE754.BinarySingleNaN <> Bsucc_correct thm
+R36333:36336 Flocq.IEEE754.Binary <> Binary.emax var
+R36328:36331 Flocq.IEEE754.Binary <> Binary.prec var
+R36314:36326 Flocq.IEEE754.BinarySingleNaN <> Bsucc_correct thm
+R36333:36336 Flocq.IEEE754.Binary <> Binary.emax var
+R36328:36331 Flocq.IEEE754.Binary <> Binary.prec var
+R36358:36378 Flocq.IEEE754.BinarySingleNaN <> Bsucc def
+R36381:36385 Flocq.IEEE754.Binary <> B2BSN def
+R36397:36401 Flocq.IEEE754.Binary <> B2BSN def
+R36404:36408 Flocq.IEEE754.Binary <> Bsucc def
+R36423:36432 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R36358:36378 Flocq.IEEE754.BinarySingleNaN <> Bsucc def
+R36381:36385 Flocq.IEEE754.Binary <> B2BSN def
+R36397:36401 Flocq.IEEE754.Binary <> B2BSN def
+R36404:36408 Flocq.IEEE754.Binary <> Bsucc def
+R36423:36432 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R36445:36453 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R36445:36453 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R36445:36453 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R36445:36453 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R36465:36472 Flocq.Core.Raux <> Rlt_bool def
+R36486:36496 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R36486:36496 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R36486:36496 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R36530:36551 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R36530:36551 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R36530:36551 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R36569:36573 Flocq.IEEE754.Binary <> Bsucc def
+R36591:36595 Flocq.IEEE754.Binary <> Bsucc def
+def 36628:36632 <> Bpred
+R36639:36650 Flocq.IEEE754.Binary <> binary_float ind
+binder 36635:36635 <> x:333
+R36655:36666 Flocq.IEEE754.Binary <> binary_float ind
+R36683:36686 Flocq.IEEE754.Binary <> lift def
+R36691:36695 Flocq.IEEE754.BinarySingleNaN <> Bpred def
+R36698:36702 Flocq.IEEE754.Binary <> B2BSN def
+R36683:36686 Flocq.IEEE754.Binary <> lift def
+R36691:36695 Flocq.IEEE754.BinarySingleNaN <> Bpred def
+R36698:36702 Flocq.IEEE754.Binary <> B2BSN def
+R36721:36732 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R36721:36732 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R36721:36732 Flocq.IEEE754.Binary <> is_nan_B2BSN thm
+R36741:36752 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bpred thm
+R36741:36752 Flocq.IEEE754.BinarySingleNaN <> is_nan_Bpred thm
+prf 36771:36783 <> Bpred_correct
+binder 36796:36796 <> x:334
+R36819:36824 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R36812:36814 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36801:36809 Flocq.IEEE754.Binary <> is_finite def
+R36811:36811 Flocq.IEEE754.Binary <> x:334 var
+R36815:36818 Corelib.Init.Datatypes <> true constr
+R36828:36835 Flocq.Core.Raux <> Rlt_bool def
+R36838:36839 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R36840:36843 Flocq.Core.Raux <> bpow def
+R36852:36855 Flocq.IEEE754.Binary <> Binary.emax var
+R36845:36850 Flocq.Core.Zaux <> radix2 def
+R36859:36862 Flocq.Core.Ulp <> pred def
+R36877:36879 Flocq.IEEE754.Binary <> B2R def
+R36881:36881 Flocq.IEEE754.Binary <> x:334 var
+R36871:36874 Flocq.IEEE754.Binary <> fexp abbrev
+R36864:36869 Flocq.Core.Zaux <> radix2 def
+R37063:37065 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R37049:37052 Flocq.IEEE754.Binary <> B2FF def
+R37055:37059 Flocq.IEEE754.Binary <> Bpred def
+R37061:37061 Flocq.IEEE754.Binary <> x:334 var
+R37066:37078 Flocq.IEEE754.Binary <> F754_infinity constr
+R37080:37083 Corelib.Init.Datatypes <> true constr
+R36934:36941 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R36907:36909 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36894:36896 Flocq.IEEE754.Binary <> B2R def
+R36899:36903 Flocq.IEEE754.Binary <> Bpred def
+R36905:36905 Flocq.IEEE754.Binary <> x:334 var
+R36910:36913 Flocq.Core.Ulp <> pred def
+R36928:36930 Flocq.IEEE754.Binary <> B2R def
+R36932:36932 Flocq.IEEE754.Binary <> x:334 var
+R36922:36925 Flocq.IEEE754.Binary <> fexp abbrev
+R36915:36920 Flocq.Core.Zaux <> radix2 def
+R36968:36975 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R36961:36963 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36942:36950 Flocq.IEEE754.Binary <> is_finite def
+R36953:36957 Flocq.IEEE754.Binary <> Bpred def
+R36959:36959 Flocq.IEEE754.Binary <> x:334 var
+R36964:36967 Corelib.Init.Datatypes <> true constr
+R36992:36994 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R36977:36981 Flocq.IEEE754.Binary <> Bsign def
+R36984:36988 Flocq.IEEE754.Binary <> Bpred def
+R36990:36990 Flocq.IEEE754.Binary <> x:334 var
+R37002:37005 Corelib.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R36995:36999 Flocq.IEEE754.Binary <> Bsign def
+R37001:37001 Flocq.IEEE754.Binary <> x:334 var
+R37006:37009 Corelib.Init.Datatypes <> negb def
+R37012:37027 Flocq.IEEE754.Binary <> is_finite_strict def
+R37029:37029 Flocq.IEEE754.Binary <> x:334 var
+R37117:37131 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R37117:37131 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R37117:37131 Flocq.IEEE754.Binary <> is_finite_B2BSN thm
+R37152:37164 Flocq.IEEE754.BinarySingleNaN <> Bpred_correct thm
+R37171:37174 Flocq.IEEE754.Binary <> Binary.emax var
+R37166:37169 Flocq.IEEE754.Binary <> Binary.prec var
+R37152:37164 Flocq.IEEE754.BinarySingleNaN <> Bpred_correct thm
+R37171:37174 Flocq.IEEE754.Binary <> Binary.emax var
+R37166:37169 Flocq.IEEE754.Binary <> Binary.prec var
+R37196:37216 Flocq.IEEE754.BinarySingleNaN <> Bpred def
+R37219:37223 Flocq.IEEE754.Binary <> B2BSN def
+R37235:37239 Flocq.IEEE754.Binary <> B2BSN def
+R37242:37246 Flocq.IEEE754.Binary <> Bpred def
+R37261:37270 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R37196:37216 Flocq.IEEE754.BinarySingleNaN <> Bpred def
+R37219:37223 Flocq.IEEE754.Binary <> B2BSN def
+R37235:37239 Flocq.IEEE754.Binary <> B2BSN def
+R37242:37246 Flocq.IEEE754.Binary <> Bpred def
+R37261:37270 Flocq.IEEE754.Binary <> B2BSN_lift thm
+R37283:37291 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R37283:37291 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R37283:37291 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R37283:37291 Flocq.IEEE754.Binary <> B2R_B2BSN thm
+R37303:37310 Flocq.Core.Raux <> Rlt_bool def
+R37324:37334 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R37324:37334 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R37324:37334 Flocq.IEEE754.Binary <> Bsign_B2BSN thm
+R37368:37389 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R37368:37389 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R37368:37389 Flocq.IEEE754.Binary <> is_finite_strict_B2BSN thm
+R37407:37411 Flocq.IEEE754.Binary <> Bpred def
+R37429:37433 Flocq.IEEE754.Binary <> Bpred def
+R37459:37464 Flocq.IEEE754.Binary Binary <> sec

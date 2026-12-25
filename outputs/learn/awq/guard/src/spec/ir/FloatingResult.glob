@@ -1,0 +1,410 @@
+DIGEST b53af2d8bf58077649c64b3f843c8de2
+FKcert.Spec.ir.FloatingResult
+R172:184 Stdlib.ZArith.ZArith <> <> lib
+R186:194 Stdlib.Bool.Bool <> <> lib
+R196:198 Stdlib.micromega.Lia <> <> lib
+R235:246 Kcert.Spec.ir.FloatingBits <> <> lib
+def 429:450 <> floating_nan_fractionb
+binder 452:452 <> f:1
+binder 454:461 <> fraction:2
+R474:492 Kcert.Spec.ir.FloatingBits <> ff_special_encoding proj
+R495:514 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R516:516 Kcert.Spec.ir.FloatingResult <> f:1 var
+R528:538 Kcert.Spec.ir.FloatingBits <> SpecialIEEE constr
+R543:546 Corelib.Init.Datatypes <> negb def
+R549:553 Stdlib.ZArith.BinInt Z eqb def
+R555:562 Kcert.Spec.ir.FloatingResult <> fraction:2 var
+R571:589 Kcert.Spec.ir.FloatingBits <> SpecialFiniteOneNaN constr
+R594:598 Stdlib.ZArith.BinInt Z eqb def
+R600:607 Kcert.Spec.ir.FloatingResult <> fraction:2 var
+R638:640 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R610:635 Kcert.Spec.ir.FloatingBits <> floating_fraction_capacity def
+R637:637 Kcert.Spec.ir.FloatingResult <> f:1 var
+R648:664 Kcert.Spec.ir.FloatingBits <> SpecialFiniteOnly constr
+R669:673 Corelib.Init.Datatypes <> false constr
+def 693:705 <> floating_nanb
+binder 707:707 <> f:3
+binder 709:711 <> raw:4
+R732:746 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R748:748 Kcert.Spec.ir.FloatingResult <> f:3 var
+R750:752 Kcert.Spec.ir.FloatingResult <> raw:4 var
+binder 722:727 <> fields:5
+R826:833 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R759:763 Stdlib.ZArith.BinInt Z eqb def
+R766:782 Kcert.Spec.ir.FloatingBits <> floating_exponent proj
+R784:789 Kcert.Spec.ir.FloatingResult <> fields:5 var
+R821:823 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R793:818 Kcert.Spec.ir.FloatingBits <> floating_exponent_capacity def
+R820:820 Kcert.Spec.ir.FloatingResult <> f:3 var
+R834:855 Kcert.Spec.ir.FloatingResult <> floating_nan_fractionb def
+R857:857 Kcert.Spec.ir.FloatingResult <> f:3 var
+R860:876 Kcert.Spec.ir.FloatingBits <> floating_fraction proj
+R878:883 Kcert.Spec.ir.FloatingResult <> fields:5 var
+def 898:912 <> floating_is_nan
+binder 914:914 <> f:6
+binder 916:918 <> raw:7
+R975:977 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R932:948 Kcert.Spec.ir.FloatingBits <> floating_classify def
+R950:950 Kcert.Spec.ir.FloatingResult <> f:6 var
+R953:967 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R969:969 Kcert.Spec.ir.FloatingResult <> f:6 var
+R971:973 Kcert.Spec.ir.FloatingResult <> raw:7 var
+R978:988 Kcert.Spec.ir.FloatingBits <> FloatingNaN constr
+def 1002:1022 <> floating_result_equiv
+binder 1024:1024 <> f:8
+binder 1026:1034 <> reference:9
+binder 1036:1041 <> actual:10
+R1085:1088 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1055:1072 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1074:1074 Kcert.Spec.ir.FloatingResult <> f:8 var
+R1076:1084 Kcert.Spec.ir.FloatingResult <> reference:9 var
+R1116:1122 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1202:1202 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1089:1106 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1108:1108 Kcert.Spec.ir.FloatingResult <> f:8 var
+R1110:1115 Kcert.Spec.ir.FloatingResult <> actual:10 var
+R1141:1145 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R1201:1201 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R1132:1134 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1123:1131 Kcert.Spec.ir.FloatingResult <> reference:9 var
+R1135:1140 Kcert.Spec.ir.FloatingResult <> actual:10 var
+R1173:1176 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1146:1160 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R1162:1162 Kcert.Spec.ir.FloatingResult <> f:8 var
+R1164:1172 Kcert.Spec.ir.FloatingResult <> reference:9 var
+R1177:1191 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R1193:1193 Kcert.Spec.ir.FloatingResult <> f:8 var
+R1195:1200 Kcert.Spec.ir.FloatingResult <> actual:10 var
+def 1216:1237 <> floating_result_equivb
+binder 1239:1239 <> f:11
+binder 1241:1249 <> reference:12
+binder 1251:1256 <> actual:13
+R1326:1334 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1414:1414 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1294:1297 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1263:1281 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R1283:1283 Kcert.Spec.ir.FloatingResult <> f:11 var
+R1285:1293 Kcert.Spec.ir.FloatingResult <> reference:12 var
+R1298:1316 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R1318:1318 Kcert.Spec.ir.FloatingResult <> f:11 var
+R1320:1325 Kcert.Spec.ir.FloatingResult <> actual:13 var
+R1357:1361 Corelib.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R1413:1413 Corelib.Init.Datatypes <> ::bool_scope:x_'||'_x not
+R1335:1339 Stdlib.ZArith.BinInt Z eqb def
+R1341:1349 Kcert.Spec.ir.FloatingResult <> reference:12 var
+R1351:1356 Kcert.Spec.ir.FloatingResult <> actual:13 var
+R1387:1390 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1362:1374 Kcert.Spec.ir.FloatingResult <> floating_nanb def
+R1376:1376 Kcert.Spec.ir.FloatingResult <> f:11 var
+R1378:1386 Kcert.Spec.ir.FloatingResult <> reference:12 var
+R1391:1403 Kcert.Spec.ir.FloatingResult <> floating_nanb def
+R1405:1405 Kcert.Spec.ir.FloatingResult <> f:11 var
+R1407:1412 Kcert.Spec.ir.FloatingResult <> actual:13 var
+prf 1424:1441 <> floating_nanb_spec
+binder 1452:1452 <> f:14
+binder 1454:1456 <> raw:15
+R1485:1489 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1480:1480 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1461:1473 Kcert.Spec.ir.FloatingResult <> floating_nanb def
+R1475:1475 Kcert.Spec.ir.FloatingResult <> f:14 var
+R1477:1479 Kcert.Spec.ir.FloatingResult <> raw:15 var
+R1481:1484 Corelib.Init.Datatypes <> true constr
+R1490:1504 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R1506:1506 Kcert.Spec.ir.FloatingResult <> f:14 var
+R1508:1510 Kcert.Spec.ir.FloatingResult <> raw:15 var
+R1542:1554 Kcert.Spec.ir.FloatingResult <> floating_nanb def
+R1556:1570 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R1572:1593 Kcert.Spec.ir.FloatingResult <> floating_nan_fractionb def
+R1610:1632 Kcert.Spec.ir.FloatingBits <> floating_class_desc_nan thm
+R1635:1654 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R1660:1674 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R1688:1713 Kcert.Spec.ir.FloatingBits <> floating_format_desc_valid thm
+R1610:1632 Kcert.Spec.ir.FloatingBits <> floating_class_desc_nan thm
+R1635:1654 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R1660:1674 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R1688:1713 Kcert.Spec.ir.FloatingBits <> floating_format_desc_valid thm
+R1792:1800 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1778:1780 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1735:1751 Kcert.Spec.ir.FloatingBits <> floating_classify def
+R1756:1770 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R1781:1791 Kcert.Spec.ir.FloatingBits <> FloatingNaN constr
+R1877:1884 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1842:1844 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1801:1817 Kcert.Spec.ir.FloatingBits <> floating_exponent proj
+R1820:1834 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R1873:1875 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1845:1870 Kcert.Spec.ir.FloatingBits <> floating_exponent_capacity def
+R1891:1909 Kcert.Spec.ir.FloatingBits <> ff_special_encoding proj
+R1912:1931 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R1947:1957 Kcert.Spec.ir.FloatingBits <> SpecialIEEE constr
+R2003:2006 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1962:1978 Kcert.Spec.ir.FloatingBits <> floating_fraction proj
+R1981:1995 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R2015:2033 Kcert.Spec.ir.FloatingBits <> SpecialFiniteOneNaN constr
+R2079:2081 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2038:2054 Kcert.Spec.ir.FloatingBits <> floating_fraction proj
+R2057:2071 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R2110:2112 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2082:2107 Kcert.Spec.ir.FloatingBits <> floating_fraction_capacity def
+R2121:2137 Kcert.Spec.ir.FloatingBits <> SpecialFiniteOnly constr
+R2142:2146 Corelib.Init.Logic <> False ind
+R1792:1800 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1778:1780 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1735:1751 Kcert.Spec.ir.FloatingBits <> floating_classify def
+R1756:1770 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R1781:1791 Kcert.Spec.ir.FloatingBits <> FloatingNaN constr
+R1877:1884 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1842:1844 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1801:1817 Kcert.Spec.ir.FloatingBits <> floating_exponent proj
+R1820:1834 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R1873:1875 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1845:1870 Kcert.Spec.ir.FloatingBits <> floating_exponent_capacity def
+R1891:1909 Kcert.Spec.ir.FloatingBits <> ff_special_encoding proj
+R1912:1931 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R1947:1957 Kcert.Spec.ir.FloatingBits <> SpecialIEEE constr
+R2003:2006 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1962:1978 Kcert.Spec.ir.FloatingBits <> floating_fraction proj
+R1981:1995 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R2015:2033 Kcert.Spec.ir.FloatingBits <> SpecialFiniteOneNaN constr
+R2079:2081 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2038:2054 Kcert.Spec.ir.FloatingBits <> floating_fraction proj
+R2057:2071 Kcert.Spec.ir.FloatingBits <> floating_unpack def
+R2110:2112 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2082:2107 Kcert.Spec.ir.FloatingBits <> floating_fraction_capacity def
+R2121:2137 Kcert.Spec.ir.FloatingBits <> SpecialFiniteOnly constr
+R2142:2146 Corelib.Init.Logic <> False ind
+R2175:2192 Stdlib.Bool.Bool <> andb_true_iff thm
+R2194:2201 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2175:2192 Stdlib.Bool.Bool <> andb_true_iff thm
+R2175:2192 Stdlib.Bool.Bool <> andb_true_iff thm
+R2194:2201 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2194:2201 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2216:2234 Kcert.Spec.ir.FloatingBits <> ff_special_encoding proj
+R2237:2256 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R2276:2293 Stdlib.Bool.Bool <> negb_true_iff thm
+R2295:2303 Stdlib.ZArith.BinInt Z eqb_neq thm
+R2313:2320 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2216:2234 Kcert.Spec.ir.FloatingBits <> ff_special_encoding proj
+R2237:2256 Kcert.Spec.ir.FloatingBits <> floating_format_desc def
+R2276:2293 Stdlib.Bool.Bool <> negb_true_iff thm
+R2276:2293 Stdlib.Bool.Bool <> negb_true_iff thm
+R2295:2303 Stdlib.ZArith.BinInt Z eqb_neq thm
+R2295:2303 Stdlib.ZArith.BinInt Z eqb_neq thm
+R2313:2320 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2313:2320 Stdlib.ZArith.BinInt Z eqb_eq thm
+prf 2361:2387 <> floating_result_equivb_spec
+binder 2398:2398 <> f:16
+binder 2400:2408 <> reference:17
+binder 2410:2415 <> actual:18
+R2466:2470 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R2461:2461 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2420:2441 Kcert.Spec.ir.FloatingResult <> floating_result_equivb def
+R2443:2443 Kcert.Spec.ir.FloatingResult <> f:16 var
+R2445:2453 Kcert.Spec.ir.FloatingResult <> reference:17 var
+R2455:2460 Kcert.Spec.ir.FloatingResult <> actual:18 var
+R2462:2465 Corelib.Init.Datatypes <> true constr
+R2471:2491 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R2493:2493 Kcert.Spec.ir.FloatingResult <> f:16 var
+R2495:2503 Kcert.Spec.ir.FloatingResult <> reference:17 var
+R2505:2510 Kcert.Spec.ir.FloatingResult <> actual:18 var
+R2536:2557 Kcert.Spec.ir.FloatingResult <> floating_result_equivb def
+R2559:2579 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R2593:2610 Stdlib.Bool.Bool <> andb_true_iff thm
+R2612:2628 Stdlib.Bool.Bool <> orb_true_iff thm
+R2593:2610 Stdlib.Bool.Bool <> andb_true_iff thm
+R2593:2610 Stdlib.Bool.Bool <> andb_true_iff thm
+R2593:2610 Stdlib.Bool.Bool <> andb_true_iff thm
+R2593:2610 Stdlib.Bool.Bool <> andb_true_iff thm
+R2612:2628 Stdlib.Bool.Bool <> orb_true_iff thm
+R2612:2628 Stdlib.Bool.Bool <> orb_true_iff thm
+R2642:2659 Stdlib.Bool.Bool <> andb_true_iff thm
+R2661:2668 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2671:2694 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2697:2714 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R2642:2659 Stdlib.Bool.Bool <> andb_true_iff thm
+R2642:2659 Stdlib.Bool.Bool <> andb_true_iff thm
+R2642:2659 Stdlib.Bool.Bool <> andb_true_iff thm
+R2661:2668 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2661:2668 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2671:2694 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2671:2694 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2671:2694 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2671:2694 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R2697:2714 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R2697:2714 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R2697:2714 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R2697:2714 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+prf 2734:2760 <> floating_result_equiv_valid
+binder 2771:2771 <> f:19
+binder 2773:2781 <> reference:20
+binder 2783:2788 <> actual:21
+R2833:2836 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2793:2813 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R2815:2815 Kcert.Spec.ir.FloatingResult <> f:19 var
+R2817:2825 Kcert.Spec.ir.FloatingResult <> reference:20 var
+R2827:2832 Kcert.Spec.ir.FloatingResult <> actual:21 var
+R2867:2870 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2837:2854 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2856:2856 Kcert.Spec.ir.FloatingResult <> f:19 var
+R2858:2866 Kcert.Spec.ir.FloatingResult <> reference:20 var
+R2871:2888 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2890:2890 Kcert.Spec.ir.FloatingResult <> f:19 var
+R2892:2897 Kcert.Spec.ir.FloatingResult <> actual:21 var
+R2914:2934 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 2954:2979 <> floating_result_equiv_refl
+binder 2990:2990 <> f:22
+binder 2992:2996 <> value:23
+R3027:3030 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3001:3018 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R3020:3020 Kcert.Spec.ir.FloatingResult <> f:22 var
+R3022:3026 Kcert.Spec.ir.FloatingResult <> value:23 var
+R3031:3051 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3053:3053 Kcert.Spec.ir.FloatingResult <> f:22 var
+R3055:3059 Kcert.Spec.ir.FloatingResult <> value:23 var
+R3061:3065 Kcert.Spec.ir.FloatingResult <> value:23 var
+R3082:3102 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 3122:3146 <> floating_result_equiv_sym
+binder 3157:3157 <> f:24
+binder 3159:3163 <> first:25
+binder 3165:3170 <> second:26
+R3211:3214 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3175:3195 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3197:3197 Kcert.Spec.ir.FloatingResult <> f:24 var
+R3199:3203 Kcert.Spec.ir.FloatingResult <> first:25 var
+R3205:3210 Kcert.Spec.ir.FloatingResult <> second:26 var
+R3215:3235 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3237:3237 Kcert.Spec.ir.FloatingResult <> f:24 var
+R3239:3244 Kcert.Spec.ir.FloatingResult <> second:26 var
+R3246:3250 Kcert.Spec.ir.FloatingResult <> first:25 var
+R3267:3287 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 3329:3355 <> floating_result_equiv_trans
+binder 3366:3366 <> f:27
+binder 3368:3372 <> first:28
+binder 3374:3379 <> middle:29
+binder 3381:3384 <> last:30
+R3425:3428 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3389:3409 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3411:3411 Kcert.Spec.ir.FloatingResult <> f:27 var
+R3413:3417 Kcert.Spec.ir.FloatingResult <> first:28 var
+R3419:3424 Kcert.Spec.ir.FloatingResult <> middle:29 var
+R3464:3467 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3429:3449 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3451:3451 Kcert.Spec.ir.FloatingResult <> f:27 var
+R3453:3458 Kcert.Spec.ir.FloatingResult <> middle:29 var
+R3460:3463 Kcert.Spec.ir.FloatingResult <> last:30 var
+R3468:3488 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3490:3490 Kcert.Spec.ir.FloatingResult <> f:27 var
+R3492:3496 Kcert.Spec.ir.FloatingResult <> first:28 var
+R3498:3501 Kcert.Spec.ir.FloatingResult <> last:30 var
+R3518:3538 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 3580:3614 <> floating_result_equiv_non_nan_exact
+binder 3625:3625 <> f:31
+binder 3627:3635 <> reference:32
+binder 3637:3642 <> actual:33
+R3687:3690 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3647:3667 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3669:3669 Kcert.Spec.ir.FloatingResult <> f:31 var
+R3671:3679 Kcert.Spec.ir.FloatingResult <> reference:32 var
+R3681:3686 Kcert.Spec.ir.FloatingResult <> actual:33 var
+R3720:3723 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3691:3692 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R3693:3707 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R3709:3709 Kcert.Spec.ir.FloatingResult <> f:31 var
+R3711:3719 Kcert.Spec.ir.FloatingResult <> reference:32 var
+R3733:3733 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3724:3732 Kcert.Spec.ir.FloatingResult <> reference:32 var
+R3734:3739 Kcert.Spec.ir.FloatingResult <> actual:33 var
+R3756:3776 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 3796:3837 <> floating_result_equiv_actual_non_nan_exact
+binder 3848:3848 <> f:34
+binder 3850:3858 <> reference:35
+binder 3860:3865 <> actual:36
+R3910:3913 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3870:3890 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R3892:3892 Kcert.Spec.ir.FloatingResult <> f:34 var
+R3894:3902 Kcert.Spec.ir.FloatingResult <> reference:35 var
+R3904:3909 Kcert.Spec.ir.FloatingResult <> actual:36 var
+R3940:3943 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3914:3915 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R3916:3930 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R3932:3932 Kcert.Spec.ir.FloatingResult <> f:34 var
+R3934:3939 Kcert.Spec.ir.FloatingResult <> actual:36 var
+R3953:3953 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3944:3952 Kcert.Spec.ir.FloatingResult <> reference:35 var
+R3954:3959 Kcert.Spec.ir.FloatingResult <> actual:36 var
+R3976:3996 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 4016:4046 <> floating_result_equiv_nan_class
+binder 4057:4057 <> f:37
+binder 4059:4067 <> reference:38
+binder 4069:4074 <> actual:39
+R4119:4123 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4180:4180 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4079:4099 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R4101:4101 Kcert.Spec.ir.FloatingResult <> f:37 var
+R4103:4111 Kcert.Spec.ir.FloatingResult <> reference:38 var
+R4113:4118 Kcert.Spec.ir.FloatingResult <> actual:39 var
+R4151:4155 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R4124:4138 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R4140:4140 Kcert.Spec.ir.FloatingResult <> f:37 var
+R4142:4150 Kcert.Spec.ir.FloatingResult <> reference:38 var
+R4156:4170 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R4172:4172 Kcert.Spec.ir.FloatingResult <> f:37 var
+R4174:4179 Kcert.Spec.ir.FloatingResult <> actual:39 var
+R4197:4217 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 4259:4292 <> floating_result_equiv_nan_admitted
+binder 4303:4303 <> f:40
+binder 4305:4313 <> reference:41
+binder 4315:4320 <> actual:42
+R4355:4358 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4325:4342 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4344:4344 Kcert.Spec.ir.FloatingResult <> f:40 var
+R4346:4354 Kcert.Spec.ir.FloatingResult <> reference:41 var
+R4386:4391 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4359:4376 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4378:4378 Kcert.Spec.ir.FloatingResult <> f:40 var
+R4380:4385 Kcert.Spec.ir.FloatingResult <> actual:42 var
+R4419:4422 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4392:4406 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R4408:4408 Kcert.Spec.ir.FloatingResult <> f:40 var
+R4410:4418 Kcert.Spec.ir.FloatingResult <> reference:41 var
+R4447:4450 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4423:4437 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R4439:4439 Kcert.Spec.ir.FloatingResult <> f:40 var
+R4441:4446 Kcert.Spec.ir.FloatingResult <> actual:42 var
+R4451:4471 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R4473:4473 Kcert.Spec.ir.FloatingResult <> f:40 var
+R4475:4483 Kcert.Spec.ir.FloatingResult <> reference:41 var
+R4485:4490 Kcert.Spec.ir.FloatingResult <> actual:42 var
+R4507:4527 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+prf 4547:4567 <> floating_zero_not_nan
+binder 4578:4578 <> f:43
+R4586:4589 Corelib.Init.Datatypes <> bool ind
+binder 4581:4584 <> sign:44
+R4595:4596 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R4597:4611 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R4613:4613 Kcert.Spec.ir.FloatingResult <> f:43 var
+R4619:4622 Kcert.Spec.ir.FloatingResult <> sign:44 var
+R4629:4647 Kcert.Spec.ir.FloatingBits <> floating_sign_place def
+R4649:4649 Kcert.Spec.ir.FloatingResult <> f:43 var
+prf 4721:4752 <> floating_result_equiv_zero_exact
+binder 4763:4763 <> f:45
+R4771:4774 Corelib.Init.Datatypes <> bool ind
+binder 4766:4769 <> sign:46
+binder 4777:4782 <> actual:47
+R4861:4866 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4787:4807 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R4809:4809 Kcert.Spec.ir.FloatingResult <> f:45 var
+R4815:4818 Kcert.Spec.ir.FloatingResult <> sign:46 var
+R4825:4843 Kcert.Spec.ir.FloatingBits <> floating_sign_place def
+R4845:4845 Kcert.Spec.ir.FloatingResult <> f:45 var
+R4855:4860 Kcert.Spec.ir.FloatingResult <> actual:47 var
+R4873:4874 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4916:4916 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4867:4872 Kcert.Spec.ir.FloatingResult <> actual:47 var
+R4878:4881 Kcert.Spec.ir.FloatingResult <> sign:46 var
+R4888:4906 Kcert.Spec.ir.FloatingBits <> floating_sign_place def
+R4908:4908 Kcert.Spec.ir.FloatingResult <> f:45 var
+R4949:4983 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_non_nan_exact thm
+R5000:5020 Kcert.Spec.ir.FloatingResult <> floating_zero_not_nan thm
+R4949:4983 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_non_nan_exact thm
+R5000:5020 Kcert.Spec.ir.FloatingResult <> floating_zero_not_nan thm

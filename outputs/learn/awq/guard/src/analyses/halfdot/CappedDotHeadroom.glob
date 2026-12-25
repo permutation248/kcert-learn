@@ -1,0 +1,232 @@
+DIGEST dede664cb03cd7f032da861bafd9c570
+FKcert.Analyses.halfdot.CappedDotHeadroom
+R108:117 Stdlib.Lists.List <> <> lib
+R119:131 Stdlib.ZArith.ZArith <> <> lib
+R133:141 Stdlib.Bool.Bool <> <> lib
+R143:145 Stdlib.micromega.Lia <> <> lib
+R182:193 Kcert.Spec.ir.FloatingBits <> <> lib
+R195:207 Kcert.Spec.ir.FloatingValue <> <> lib
+R209:226 Kcert.Spec.ir.AccumulationBudget <> <> lib
+R268:284 Kcert.Spec.problem.NumericalProfiles <> <> lib
+R327:339 Kcert.Spec.numerics.HalfDotGuards <> <> lib
+R377:401 Kcert.Analyses.base.RoundedReductionTree <> <> lib
+R411:423 Stdlib.Lists.List ListNotations <> mod
+prf 452:484 <> accumulation_budget_norm_monotone
+binder 495:499 <> steps:1
+binder 501:511 <> denominator:2
+binder 513:517 <> noise:3
+binder 519:523 <> first:4
+binder 525:530 <> second:5
+R548:551 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R536:536 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R537:547 Kcert.Analyses.halfdot.CappedDotHeadroom <> denominator:2 var
+R565:570 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R557:558 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R552:556 Kcert.Analyses.halfdot.CappedDotHeadroom <> first:4 var
+R559:564 Kcert.Analyses.halfdot.CappedDotHeadroom <> second:5 var
+R626:630 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R571:595 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R597:601 Kcert.Analyses.halfdot.CappedDotHeadroom <> steps:1 var
+R603:613 Kcert.Analyses.halfdot.CappedDotHeadroom <> denominator:2 var
+R615:619 Kcert.Analyses.halfdot.CappedDotHeadroom <> noise:3 var
+R621:625 Kcert.Analyses.halfdot.CappedDotHeadroom <> first:4 var
+R631:655 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R657:661 Kcert.Analyses.halfdot.CappedDotHeadroom <> steps:1 var
+R663:673 Kcert.Analyses.halfdot.CappedDotHeadroom <> denominator:2 var
+R675:679 Kcert.Analyses.halfdot.CappedDotHeadroom <> noise:3 var
+R681:686 Kcert.Analyses.halfdot.CappedDotHeadroom <> second:5 var
+R726:750 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R835:850 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_mono thm
+R862:862 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R863:887 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R931:931 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R932:956 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R835:850 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_mono thm
+R862:862 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R863:887 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R931:931 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R932:956 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+prf 1032:1055 <> dot_budget_norm_monotone
+binder 1066:1072 <> profile:6
+binder 1074:1078 <> steps:7
+binder 1080:1084 <> first:8
+binder 1086:1091 <> second:9
+R1108:1111 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1100:1101 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1095:1099 Kcert.Analyses.halfdot.CappedDotHeadroom <> first:8 var
+R1102:1107 Kcert.Analyses.halfdot.CappedDotHeadroom <> second:9 var
+R1155:1156 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1112:1134 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1136:1142 Kcert.Analyses.halfdot.CappedDotHeadroom <> profile:6 var
+R1144:1148 Kcert.Analyses.halfdot.CappedDotHeadroom <> steps:7 var
+R1150:1154 Kcert.Analyses.halfdot.CappedDotHeadroom <> first:8 var
+R1157:1179 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1181:1187 Kcert.Analyses.halfdot.CappedDotHeadroom <> profile:6 var
+R1189:1193 Kcert.Analyses.halfdot.CappedDotHeadroom <> steps:7 var
+R1195:1200 Kcert.Analyses.halfdot.CappedDotHeadroom <> second:9 var
+R1225:1247 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1255:1287 Kcert.Analyses.halfdot.CappedDotHeadroom <> accumulation_budget_norm_monotone thm
+R1255:1287 Kcert.Analyses.halfdot.CappedDotHeadroom <> accumulation_budget_norm_monotone thm
+prf 1341:1363 <> capped_terms_norm_bound
+binder 1374:1378 <> terms:10
+binder 1380:1382 <> cap:11
+R1426:1430 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1386:1391 Corelib.Lists.ListDef <> Forall ind
+R1421:1425 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:10 var
+binder 1398:1401 <> term:12
+R1414:1415 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1404:1408 Stdlib.ZArith.BinInt Z abs def
+R1410:1413 Kcert.Analyses.halfdot.CappedDotHeadroom <> term:12 var
+R1416:1418 Kcert.Analyses.halfdot.CappedDotHeadroom <> cap:11 var
+R1457:1458 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1431:1450 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R1452:1456 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:10 var
+R1482:1482 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1459:1466 Stdlib.ZArith.BinInt Z of_nat def
+R1469:1474 Corelib.Init.Datatypes <> length def
+R1476:1480 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:10 var
+R1483:1485 Kcert.Analyses.halfdot.CappedDotHeadroom <> cap:11 var
+R1542:1561 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R1563:1568 Corelib.Init.Datatypes <> length def
+R1588:1601 Stdlib.ZArith.Znat Nat2Z inj_succ thm
+R1588:1601 Stdlib.ZArith.Znat Nat2Z inj_succ thm
+R1588:1601 Stdlib.ZArith.Znat Nat2Z inj_succ thm
+def 1624:1647 <> capped_dot_product_units
+R1651:1651 Corelib.Numbers.BinNums <> Z ind
+R1658:1658 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1660:1660 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+def 1676:1698 <> capped_dot_maximum_norm
+R1702:1702 Corelib.Numbers.BinNums <> Z ind
+R1709:1709 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1710:1733 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_product_units def
+prf 1742:1771 <> capped_dot_four_maximum_guards
+R1842:1846 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1837:1837 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1776:1791 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R1793:1800 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R1802:1808 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R1814:1836 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R1838:1841 Corelib.Init.Datatypes <> true constr
+R1913:1917 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1908:1908 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1847:1862 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R1864:1871 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1873:1879 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R1885:1907 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R1909:1912 Corelib.Init.Datatypes <> true constr
+R1984:1988 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1979:1979 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1918:1933 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R1935:1942 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R1944:1950 Kcert.Spec.problem.NumericalProfiles <> DotFP16 constr
+R1956:1978 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R1980:1983 Corelib.Init.Datatypes <> true constr
+R2050:2050 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1989:2004 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R2006:2013 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2015:2021 Kcert.Spec.problem.NumericalProfiles <> DotFP16 constr
+R2027:2049 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R2051:2054 Corelib.Init.Datatypes <> true constr
+prf 2114:2137 <> dot_trace_guard_downward
+binder 2148:2153 <> format:13
+binder 2155:2161 <> profile:14
+binder 2163:2167 <> count:15
+binder 2169:2175 <> maximum:16
+binder 2177:2180 <> norm:17
+binder 2182:2186 <> bound:18
+R2210:2213 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2196:2197 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R2191:2195 Kcert.Analyses.halfdot.CappedDotHeadroom <> count:15 var
+R2198:2204 Kcert.Analyses.halfdot.CappedDotHeadroom <> maximum:16 var
+R2221:2224 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2215:2216 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2217:2220 Kcert.Analyses.halfdot.CappedDotHeadroom <> norm:17 var
+R2236:2240 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2229:2230 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2225:2228 Kcert.Analyses.halfdot.CappedDotHeadroom <> norm:17 var
+R2231:2235 Kcert.Analyses.halfdot.CappedDotHeadroom <> bound:18 var
+R2291:2295 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2286:2286 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2241:2256 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R2258:2263 Kcert.Analyses.halfdot.CappedDotHeadroom <> format:13 var
+R2265:2271 Kcert.Analyses.halfdot.CappedDotHeadroom <> profile:14 var
+R2273:2279 Kcert.Analyses.halfdot.CappedDotHeadroom <> maximum:16 var
+R2281:2285 Kcert.Analyses.halfdot.CappedDotHeadroom <> bound:18 var
+R2287:2290 Corelib.Init.Datatypes <> true constr
+R2338:2338 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2296:2311 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R2313:2318 Kcert.Analyses.halfdot.CappedDotHeadroom <> format:13 var
+R2320:2326 Kcert.Analyses.halfdot.CappedDotHeadroom <> profile:14 var
+R2328:2332 Kcert.Analyses.halfdot.CappedDotHeadroom <> count:15 var
+R2334:2337 Kcert.Analyses.halfdot.CappedDotHeadroom <> norm:17 var
+R2339:2342 Corelib.Init.Datatypes <> true constr
+R2432:2447 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R2460:2472 Stdlib.Bool.Bool <> andb_true_iff thm
+R2460:2472 Stdlib.Bool.Bool <> andb_true_iff thm
+R2514:2521 Stdlib.ZArith.BinInt Z leb_le thm
+R2538:2550 Stdlib.Bool.Bool <> andb_true_iff thm
+R2564:2571 Stdlib.ZArith.BinInt Z leb_le thm
+R2514:2521 Stdlib.ZArith.BinInt Z leb_le thm
+R2538:2550 Stdlib.Bool.Bool <> andb_true_iff thm
+R2564:2571 Stdlib.ZArith.BinInt Z leb_le thm
+R2564:2571 Stdlib.ZArith.BinInt Z leb_le thm
+R2601:2624 Kcert.Analyses.halfdot.CappedDotHeadroom <> dot_budget_norm_monotone thm
+R2601:2624 Kcert.Analyses.halfdot.CappedDotHeadroom <> dot_budget_norm_monotone thm
+R2672:2709 Kcert.Spec.numerics.HalfDotGuards <> dot_accumulation_budget_count_monotone thm
+R2672:2709 Kcert.Spec.numerics.HalfDotGuards <> dot_accumulation_budget_count_monotone thm
+prf 2775:2799 <> capped_dot_terms_headroom
+binder 2810:2814 <> terms:19
+binder 2816:2821 <> format:20
+R2834:2859 Kcert.Spec.ir.FloatingValue <> floating_arithmetic_format class
+R2861:2866 Kcert.Analyses.halfdot.CappedDotHeadroom <> format:20 var
+binder 2825:2830 <> Harith:21
+binder 2869:2875 <> profile:22
+R2902:2906 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2892:2893 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R2880:2885 Corelib.Init.Datatypes <> length def
+R2887:2891 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:19 var
+R2968:2972 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2907:2912 Corelib.Lists.ListDef <> Forall ind
+R2963:2967 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:19 var
+binder 2919:2922 <> term:23
+R2935:2936 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2925:2929 Stdlib.ZArith.BinInt Z abs def
+R2931:2934 Kcert.Analyses.halfdot.CappedDotHeadroom <> term:23 var
+R2937:2960 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_product_units def
+R3048:3048 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2973:2988 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R2990:2995 Kcert.Analyses.halfdot.CappedDotHeadroom <> format:20 var
+R2997:3003 Kcert.Analyses.halfdot.CappedDotHeadroom <> profile:22 var
+R3006:3011 Corelib.Init.Datatypes <> length def
+R3013:3017 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:19 var
+R3021:3040 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3042:3046 Kcert.Analyses.halfdot.CappedDotHeadroom <> terms:19 var
+R3049:3052 Corelib.Init.Datatypes <> true constr
+R3151:3152 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3125:3144 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3153:3175 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R3151:3152 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3125:3144 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R3153:3175 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R3194:3216 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_terms_norm_bound thm
+R3194:3216 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_terms_norm_bound thm
+R3239:3261 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_maximum_norm def
+R3298:3299 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3275:3282 Stdlib.ZArith.BinInt Z of_nat def
+R3285:3290 Corelib.Init.Datatypes <> length def
+R3315:3326 Stdlib.ZArith.Znat Nat2Z inj_le thm
+R3298:3299 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3275:3282 Stdlib.ZArith.BinInt Z of_nat def
+R3285:3290 Corelib.Init.Datatypes <> length def
+R3315:3326 Stdlib.ZArith.Znat Nat2Z inj_le thm
+R3363:3364 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3365:3388 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_product_units def
+R3404:3405 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3363:3364 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3365:3388 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_product_units def
+R3404:3405 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3449:3472 Kcert.Analyses.halfdot.CappedDotHeadroom <> dot_trace_guard_downward thm
+R3493:3524 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R3449:3472 Kcert.Analyses.halfdot.CappedDotHeadroom <> dot_trace_guard_downward thm
+R3493:3524 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R3551:3580 Kcert.Analyses.halfdot.CappedDotHeadroom <> capped_dot_four_maximum_guards thm

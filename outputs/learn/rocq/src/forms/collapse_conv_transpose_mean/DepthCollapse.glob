@@ -1,0 +1,1641 @@
+DIGEST 97b540300b3ce93591dec54df3a632b4
+FKcert.Forms.collapse_conv_transpose_mean.DepthCollapse
+R1455:1465 Stdlib.Reals.Reals <> <> lib
+R1467:1475 Stdlib.Bool.Bool <> <> lib
+R1477:1490 Stdlib.Arith.PeanoNat <> <> lib
+R1492:1494 Stdlib.micromega.Lia <> <> lib
+R1496:1498 Stdlib.micromega.Lra <> <> lib
+R1500:1504 Stdlib.micromega.Psatz <> <> lib
+R1547:1556 Kcert.Spec.numerics.PolicySums <> <> lib
+rec 1739:1745 <> ct_axis
+proj 1754:1758 <> ax_in
+proj 1769:1777 <> ax_stride
+proj 1788:1793 <> ax_pad
+proj 1804:1809 <> ax_dil
+R1762:1764 Corelib.Init.Datatypes <> nat ind
+R1781:1783 Corelib.Init.Datatypes <> nat ind
+R1797:1799 Corelib.Init.Datatypes <> nat ind
+R1813:1815 Corelib.Init.Datatypes <> nat ind
+def 1968:1975 <> ct_reach
+R1980:1986 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 1978:1978 <> a:6
+R1994:1996 Corelib.Init.Datatypes <> nat ind
+binder 1990:1990 <> k:7
+binder 1992:1992 <> i:8
+R2001:2003 Corelib.Init.Datatypes <> nat ind
+R2022:2022 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2010:2010 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R2009:2009 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:8 var
+R2011:2019 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_stride proj
+R2021:2021 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:6 var
+R2024:2024 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R2023:2023 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:7 var
+R2025:2030 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_dil proj
+R2032:2032 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:6 var
+def 2205:2210 <> ct_tap
+R2215:2221 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 2213:2213 <> a:9
+R2229:2231 Corelib.Init.Datatypes <> nat ind
+binder 2225:2225 <> k:10
+binder 2227:2227 <> o:11
+R2240:2241 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2237:2239 Corelib.Init.Datatypes <> nat ind
+R2242:2242 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2235:2235 <> f:12
+R2247:2247 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2254:2263 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2266:2270 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R2272:2272 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:9 var
+binder 2280:2280 <> i:13
+R2286:2292 Stdlib.Arith.PeanoNat Nat eqb def
+R2295:2302 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_reach def
+R2304:2304 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:9 var
+R2306:2306 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:10 var
+R2308:2308 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:13 var
+R2313:2313 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2312:2312 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:11 var
+R2314:2319 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_pad proj
+R2321:2321 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:9 var
+R2329:2329 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:12 var
+R2331:2331 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:13 var
+def 2449:2459 <> ct_in_range
+R2464:2470 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 2462:2462 <> a:14
+R2480:2482 Corelib.Init.Datatypes <> nat ind
+binder 2474:2474 <> O:15
+binder 2476:2476 <> k:16
+binder 2478:2478 <> i:17
+R2487:2490 Corelib.Init.Datatypes <> bool ind
+R2498:2498 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2526:2531 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2560:2560 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2507:2511 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R2499:2504 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_pad proj
+R2506:2506 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:14 var
+R2512:2519 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_reach def
+R2521:2521 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:14 var
+R2523:2523 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:16 var
+R2525:2525 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:17 var
+R2546:2549 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2532:2539 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_reach def
+R2541:2541 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:14 var
+R2543:2543 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:16 var
+R2545:2545 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:17 var
+R2551:2551 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2550:2550 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:15 var
+R2552:2557 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_pad proj
+R2559:2559 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:14 var
+def 2579:2586 <> ct_plane
+R2591:2597 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 2589:2589 <> a:18
+R2605:2607 Corelib.Init.Datatypes <> nat ind
+binder 2601:2601 <> O:19
+binder 2603:2603 <> k:20
+R2616:2617 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2613:2615 Corelib.Init.Datatypes <> nat ind
+R2618:2618 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2611:2611 <> f:21
+R2623:2623 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2630:2639 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2642:2646 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R2648:2648 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:18 var
+binder 2656:2656 <> i:22
+R2662:2672 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_in_range def
+R2674:2674 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:18 var
+R2676:2676 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:19 var
+R2678:2678 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:20 var
+R2680:2680 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:22 var
+R2687:2687 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:21 var
+R2689:2689 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:22 var
+R2761:2765 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R2761:2765 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R2824:2827 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2824:2827 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R2883:2889 Stdlib.Arith.PeanoNat Nat eqb def
+R2883:2889 Stdlib.Arith.PeanoNat Nat eqb def
+R2911:2922 Stdlib.Arith.PeanoNat Nat eqb_spec thm
+R2850:2861 Stdlib.Arith.PeanoNat Nat ltb_spec thm
+R2788:2799 Stdlib.Arith.PeanoNat Nat leb_spec thm
+R2941:2944 Corelib.Init.Datatypes <> andb def
+R2946:2948 Corelib.Init.Datatypes <> orb def
+R2950:2953 Corelib.Init.Datatypes <> negb def
+prf 2964:2978 <> policy_sum_zero
+binder 2989:2989 <> n:23
+R3014:3014 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2991:3000 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3002:3002 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> n:23 var
+R3042:3057 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R3042:3057 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R3042:3057 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+prf 3180:3195 <> ct_indicator_sum
+binder 3206:3206 <> O:24
+binder 3208:3208 <> c:25
+binder 3210:3210 <> p:26
+R3215:3215 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3213:3213 <> v:27
+R3275:3278 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3221:3230 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3232:3232 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:24 var
+binder 3239:3239 <> o:28
+R3245:3251 Stdlib.Arith.PeanoNat Nat eqb def
+R3253:3253 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:25 var
+R3257:3257 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3256:3256 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:28 var
+R3258:3258 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> p:26 var
+R3266:3266 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:27 var
+R3283:3283 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3291:3296 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3305:3305 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3285:3289 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<=?'_x not
+R3284:3284 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> p:26 var
+R3290:3290 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:25 var
+R3298:3301 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R3297:3297 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:25 var
+R3303:3303 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3302:3302 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:24 var
+R3304:3304 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> p:26 var
+R3317:3317 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:27 var
+R3377:3386 Kcert.Spec.numerics.PolicySums <> policy_sum def
+prf 3496:3507 <> ct_depth_sum
+binder 3518:3518 <> a:29
+binder 3520:3520 <> O:30
+binder 3522:3522 <> k:31
+binder 3524:3524 <> f:32
+R3565:3565 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3529:3538 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3540:3540 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:30 var
+binder 3547:3547 <> o:33
+R3550:3555 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R3557:3557 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:29 var
+R3559:3559 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:31 var
+R3561:3561 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:33 var
+R3563:3563 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:32 var
+R3566:3573 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R3575:3575 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:29 var
+R3577:3577 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:30 var
+R3579:3579 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:31 var
+R3581:3581 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:32 var
+R3615:3620 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R3622:3629 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R3642:3656 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R3664:3677 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R3642:3656 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R3642:3656 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R3664:3677 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R3699:3714 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_indicator_sum thm
+R3699:3714 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_indicator_sum thm
+prf 3773:3787 <> masked_sum_swap
+binder 3798:3798 <> n:34
+binder 3800:3800 <> m:35
+R3809:3810 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3806:3808 Corelib.Init.Datatypes <> nat ind
+R3811:3814 Corelib.Init.Datatypes <> bool ind
+binder 3803:3804 <> b1:36
+R3824:3825 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3821:3823 Corelib.Init.Datatypes <> nat ind
+R3826:3829 Corelib.Init.Datatypes <> bool ind
+binder 3818:3819 <> b2:37
+R3838:3839 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3835:3837 Corelib.Init.Datatypes <> nat ind
+R3843:3844 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3840:3842 Corelib.Init.Datatypes <> nat ind
+R3845:3845 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3833:3833 <> F:38
+R3940:3943 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3851:3860 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3862:3862 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> n:34 var
+binder 3869:3869 <> i:39
+R3875:3876 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> b1:36 var
+R3878:3878 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:39 var
+R3885:3894 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3896:3896 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> m:35 var
+binder 3903:3903 <> j:40
+R3909:3910 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> b2:37 var
+R3912:3912 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:40 var
+R3919:3919 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> F:38 var
+R3923:3923 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:40 var
+R3921:3921 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:39 var
+R3944:3953 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3955:3955 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> m:35 var
+binder 3962:3962 <> j:41
+R3968:3969 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> b2:37 var
+R3971:3971 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:41 var
+R3978:3987 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3989:3989 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> n:34 var
+binder 3996:3996 <> i:42
+R4002:4003 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> b1:36 var
+R4005:4005 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:42 var
+R4012:4012 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> F:38 var
+R4016:4016 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:41 var
+R4014:4014 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:42 var
+R4080:4089 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 4098:4098 <> i:43
+R4101:4110 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 4119:4119 <> j:44
+R4128:4128 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:43 var
+R4141:4141 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:44 var
+R4150:4150 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:43 var
+R4152:4152 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:44 var
+R4080:4089 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 4098:4098 <> i:45
+R4101:4110 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 4119:4119 <> j:46
+R4128:4128 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:45 var
+R4141:4141 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:46 var
+R4150:4150 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:45 var
+R4152:4152 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:46 var
+R4182:4195 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4252:4266 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> policy_sum_zero thm
+R4182:4195 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4252:4266 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> policy_sum_zero thm
+R4282:4296 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R4304:4317 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4282:4296 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R4282:4296 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R4304:4317 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4358:4371 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4358:4371 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4433:4442 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R4465:4478 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4433:4442 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R4465:4478 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4532:4546 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> policy_sum_zero thm
+R4532:4546 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> policy_sum_zero thm
+prf 4561:4572 <> ct_plane_tap
+binder 4583:4584 <> ad:47
+binder 4586:4586 <> O:48
+binder 4588:4589 <> kd:49
+binder 4591:4592 <> ah:50
+binder 4594:4595 <> kh:51
+binder 4597:4598 <> oh:52
+R4606:4607 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4603:4605 Corelib.Init.Datatypes <> nat ind
+R4611:4612 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4608:4610 Corelib.Init.Datatypes <> nat ind
+R4613:4613 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 4601:4601 <> F:53
+R4675:4678 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4619:4626 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R4628:4629 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:47 var
+R4631:4631 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:48 var
+R4633:4634 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:49 var
+binder 4641:4641 <> d:54
+R4644:4649 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R4651:4652 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:50 var
+R4654:4655 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:51 var
+R4657:4658 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:52 var
+binder 4665:4665 <> h:55
+R4668:4668 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> F:53 var
+R4672:4672 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:55 var
+R4670:4670 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:54 var
+R4679:4684 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R4686:4687 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:50 var
+R4689:4690 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:51 var
+R4692:4693 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:52 var
+binder 4700:4700 <> h:56
+R4703:4710 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R4712:4713 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:47 var
+R4715:4715 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:48 var
+R4717:4718 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:49 var
+binder 4725:4725 <> d:57
+R4728:4728 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> F:53 var
+R4732:4732 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:56 var
+R4730:4730 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:57 var
+R4758:4765 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R4767:4772 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R4780:4794 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> masked_sum_swap thm
+R4780:4794 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> masked_sum_swap thm
+prf 4809:4820 <> ct_tap_scale
+binder 4831:4831 <> a:58
+binder 4833:4833 <> k:59
+binder 4835:4835 <> o:60
+binder 4837:4837 <> c:61
+binder 4839:4839 <> f:62
+R4868:4868 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4841:4846 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R4848:4848 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:58 var
+R4850:4850 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:59 var
+R4852:4852 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:60 var
+binder 4859:4859 <> i:63
+R4863:4863 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4862:4862 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:61 var
+R4864:4864 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:62 var
+R4866:4866 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:63 var
+R4870:4870 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4869:4869 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:61 var
+R4871:4876 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R4878:4878 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:58 var
+R4880:4880 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:59 var
+R4882:4882 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:60 var
+R4884:4884 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:62 var
+R4910:4915 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R4927:4942 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R4950:4963 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4927:4942 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R4927:4942 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R4950:4963 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R4989:4995 Stdlib.Arith.PeanoNat Nat eqb def
+R4989:4995 Stdlib.Arith.PeanoNat Nat eqb def
+prf 5020:5031 <> ct_plane_ext
+binder 5042:5042 <> a:64
+binder 5044:5044 <> O:65
+binder 5046:5046 <> k:66
+binder 5048:5048 <> f:67
+binder 5050:5050 <> g:68
+R5052:5052 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5088:5094 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 5060:5060 <> i:69
+R5077:5080 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5064:5064 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5063:5063 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:69 var
+R5065:5069 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R5071:5071 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:64 var
+R5084:5084 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5081:5081 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:67 var
+R5083:5083 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:69 var
+R5085:5085 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> g:68 var
+R5087:5087 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:69 var
+R5111:5111 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5095:5102 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R5104:5104 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:64 var
+R5106:5106 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:65 var
+R5108:5108 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:66 var
+R5110:5110 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:67 var
+R5112:5119 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R5121:5121 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:64 var
+R5123:5123 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:65 var
+R5125:5125 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:66 var
+R5127:5127 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> g:68 var
+R5168:5175 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R5183:5196 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R5183:5196 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+prf 5258:5267 <> ct_tap_ext
+binder 5278:5278 <> a:70
+binder 5280:5280 <> k:71
+binder 5282:5282 <> o:72
+binder 5284:5284 <> f:73
+binder 5286:5286 <> g:74
+R5288:5288 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5324:5330 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 5296:5296 <> i:75
+R5313:5316 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5300:5300 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5299:5299 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:75 var
+R5301:5305 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R5307:5307 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:70 var
+R5320:5320 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5317:5317 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:73 var
+R5319:5319 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:75 var
+R5321:5321 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> g:74 var
+R5323:5323 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:75 var
+R5345:5345 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5331:5336 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R5338:5338 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:70 var
+R5340:5340 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:71 var
+R5342:5342 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:72 var
+R5344:5344 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:73 var
+R5346:5351 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R5353:5353 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:70 var
+R5355:5355 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:71 var
+R5357:5357 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:72 var
+R5359:5359 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> g:74 var
+R5400:5405 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R5413:5426 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R5413:5426 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+def 5705:5714 <> ct3_output
+R5729:5731 Corelib.Init.Datatypes <> nat ind
+binder 5717:5718 <> IC:76
+binder 5720:5721 <> KD:77
+binder 5723:5724 <> KH:78
+binder 5726:5727 <> KW:79
+R5744:5750 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 5735:5736 <> ad:80
+binder 5738:5739 <> ah:81
+binder 5741:5742 <> aw:82
+R5761:5762 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5758:5760 Corelib.Init.Datatypes <> nat ind
+R5766:5767 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5763:5765 Corelib.Init.Datatypes <> nat ind
+R5771:5772 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5768:5770 Corelib.Init.Datatypes <> nat ind
+R5776:5777 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5773:5775 Corelib.Init.Datatypes <> nat ind
+R5778:5778 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5756:5756 <> x:83
+R5787:5788 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5784:5786 Corelib.Init.Datatypes <> nat ind
+R5792:5793 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5789:5791 Corelib.Init.Datatypes <> nat ind
+R5797:5798 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5794:5796 Corelib.Init.Datatypes <> nat ind
+R5802:5803 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5799:5801 Corelib.Init.Datatypes <> nat ind
+R5804:5804 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5782:5782 <> w:84
+R5813:5813 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5808:5811 <> bias:85
+R5826:5828 Corelib.Init.Datatypes <> nat ind
+binder 5817:5818 <> od:86
+binder 5820:5821 <> oh:87
+binder 5823:5824 <> ow:88
+R5833:5833 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R5844:5844 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R5840:5843 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:85 var
+R5845:5854 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R5856:5857 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:76 var
+binder 5864:5864 <> c:89
+R5867:5876 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R5878:5879 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:77 var
+binder 5886:5887 <> kd:90
+R5890:5899 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R5901:5902 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:78 var
+binder 5909:5910 <> kh:91
+R5913:5922 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R5924:5925 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:79 var
+binder 5932:5933 <> kw:92
+R5953:5953 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5941:5941 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:84 var
+R5951:5952 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:92 var
+R5948:5949 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:91 var
+R5945:5946 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:90 var
+R5943:5943 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:89 var
+R5954:5959 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R5961:5962 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:80 var
+R5964:5965 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:90 var
+R5967:5968 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:86 var
+binder 5975:5975 <> d:93
+R5978:5983 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R5985:5986 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:81 var
+R5988:5989 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:91 var
+R5991:5992 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:87 var
+binder 5999:5999 <> h:94
+R6002:6007 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R6009:6010 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:82 var
+R6012:6013 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:92 var
+R6015:6016 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:88 var
+binder 6023:6023 <> v:95
+R6026:6026 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:83 var
+R6034:6034 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:95 var
+R6032:6032 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:94 var
+R6030:6030 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:93 var
+R6028:6028 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:89 var
+def 6103:6116 <> ct3_depth_mean
+binder 6118:6119 <> IC:96
+binder 6121:6122 <> KD:97
+binder 6124:6125 <> KH:98
+binder 6127:6128 <> KW:99
+binder 6130:6131 <> ad:100
+binder 6133:6134 <> ah:101
+binder 6136:6137 <> aw:102
+binder 6139:6139 <> x:103
+binder 6141:6141 <> w:104
+binder 6143:6146 <> bias:105
+R6157:6159 Corelib.Init.Datatypes <> nat ind
+binder 6149:6149 <> O:106
+binder 6151:6152 <> oh:107
+binder 6154:6155 <> ow:108
+R6164:6164 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R6243:6243 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R6171:6180 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R6182:6182 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:106 var
+binder 6189:6190 <> od:109
+R6193:6202 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_output def
+R6204:6205 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:96 var
+R6207:6208 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:97 var
+R6210:6211 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:98 var
+R6213:6214 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:99 var
+R6216:6217 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:100 var
+R6219:6220 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:101 var
+R6222:6223 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:102 var
+R6225:6225 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:103 var
+R6227:6227 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:104 var
+R6229:6232 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:105 var
+R6234:6235 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:109 var
+R6237:6238 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:107 var
+R6240:6241 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:108 var
+R6244:6246 Stdlib.Reals.Raxioms <> INR def
+R6248:6248 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:106 var
+def 6324:6333 <> ct2_output
+R6345:6347 Corelib.Init.Datatypes <> nat ind
+binder 6336:6337 <> IC:110
+binder 6339:6340 <> KH:111
+binder 6342:6343 <> KW:112
+R6357:6363 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 6351:6352 <> ah:113
+binder 6354:6355 <> aw:114
+R6374:6375 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6371:6373 Corelib.Init.Datatypes <> nat ind
+R6379:6380 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6376:6378 Corelib.Init.Datatypes <> nat ind
+R6384:6385 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6381:6383 Corelib.Init.Datatypes <> nat ind
+R6386:6386 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6369:6369 <> x:115
+R6395:6396 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6392:6394 Corelib.Init.Datatypes <> nat ind
+R6400:6401 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6397:6399 Corelib.Init.Datatypes <> nat ind
+R6405:6406 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6402:6404 Corelib.Init.Datatypes <> nat ind
+R6407:6407 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6390:6390 <> w:116
+R6416:6416 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6411:6414 <> bias:117
+R6426:6428 Corelib.Init.Datatypes <> nat ind
+binder 6420:6421 <> oh:118
+binder 6423:6424 <> ow:119
+R6433:6433 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R6444:6444 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R6440:6443 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:117 var
+R6445:6454 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R6456:6457 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:110 var
+binder 6464:6464 <> c:120
+R6467:6476 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R6478:6479 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:111 var
+binder 6486:6487 <> kh:121
+R6490:6499 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R6501:6502 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:112 var
+binder 6509:6510 <> kw:122
+R6527:6527 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R6518:6518 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:116 var
+R6525:6526 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:122 var
+R6522:6523 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:121 var
+R6520:6520 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:120 var
+R6528:6533 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R6535:6536 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:113 var
+R6538:6539 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:121 var
+R6541:6542 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:118 var
+binder 6549:6549 <> h:123
+R6552:6557 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R6559:6560 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:114 var
+R6562:6563 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:122 var
+R6565:6566 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:119 var
+binder 6573:6573 <> v:124
+R6576:6576 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:115 var
+R6582:6582 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:124 var
+R6580:6580 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:123 var
+R6578:6578 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:120 var
+def 6675:6688 <> collapse_input
+binder 6690:6691 <> KD:125
+binder 6693:6694 <> ad:126
+binder 6696:6696 <> O:127
+R6704:6705 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6701:6703 Corelib.Init.Datatypes <> nat ind
+R6709:6710 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6706:6708 Corelib.Init.Datatypes <> nat ind
+R6714:6715 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6711:6713 Corelib.Init.Datatypes <> nat ind
+R6719:6720 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6716:6718 Corelib.Init.Datatypes <> nat ind
+R6721:6721 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6699:6699 <> x:128
+R6729:6730 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6726:6728 Corelib.Init.Datatypes <> nat ind
+R6734:6735 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6731:6733 Corelib.Init.Datatypes <> nat ind
+R6739:6740 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6736:6738 Corelib.Init.Datatypes <> nat ind
+R6741:6741 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6752:6753 <> ch:129
+binder 6755:6755 <> h:130
+binder 6757:6757 <> v:131
+R6760:6767 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R6769:6770 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:126 var
+R6772:6772 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:127 var
+R6777:6781 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R6775:6776 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ch:129 var
+R6782:6783 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:125 var
+binder 6791:6791 <> d:132
+R6794:6794 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:128 var
+R6812:6812 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:131 var
+R6810:6810 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:130 var
+R6808:6808 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:132 var
+R6799:6799 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R6797:6798 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ch:129 var
+R6800:6801 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:125 var
+def 6827:6841 <> collapse_weight
+binder 6843:6844 <> KD:133
+R6852:6853 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6849:6851 Corelib.Init.Datatypes <> nat ind
+R6857:6858 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6854:6856 Corelib.Init.Datatypes <> nat ind
+R6862:6863 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6859:6861 Corelib.Init.Datatypes <> nat ind
+R6867:6868 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6864:6866 Corelib.Init.Datatypes <> nat ind
+R6869:6869 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6847:6847 <> w:134
+R6877:6878 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6874:6876 Corelib.Init.Datatypes <> nat ind
+R6882:6883 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6879:6881 Corelib.Init.Datatypes <> nat ind
+R6887:6888 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6884:6886 Corelib.Init.Datatypes <> nat ind
+R6889:6889 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6900:6901 <> ch:135
+binder 6903:6904 <> kh:136
+binder 6906:6907 <> kw:137
+R6910:6910 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:134 var
+R6939:6940 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:137 var
+R6936:6937 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:136 var
+R6927:6931 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R6925:6926 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ch:135 var
+R6932:6933 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:133 var
+R6915:6915 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R6913:6914 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ch:135 var
+R6916:6917 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:133 var
+prf 6977:6998 <> ct3_depth_sum_unbiased
+binder 7009:7010 <> IC:138
+binder 7012:7013 <> KD:139
+binder 7015:7016 <> KH:140
+binder 7018:7019 <> KW:141
+binder 7021:7022 <> ad:142
+binder 7024:7025 <> ah:143
+binder 7027:7028 <> aw:144
+binder 7030:7030 <> x:145
+binder 7032:7032 <> w:146
+binder 7034:7034 <> O:147
+binder 7036:7037 <> oh:148
+binder 7039:7040 <> ow:149
+R7114:7117 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7045:7054 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R7056:7056 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:147 var
+binder 7063:7064 <> od:150
+R7067:7076 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_output def
+R7078:7079 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:138 var
+R7081:7082 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:139 var
+R7084:7085 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:140 var
+R7087:7088 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:141 var
+R7090:7091 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:142 var
+R7093:7094 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:143 var
+R7096:7097 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:144 var
+R7099:7099 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:145 var
+R7101:7101 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:146 var
+R7105:7106 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:150 var
+R7108:7109 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:148 var
+R7111:7112 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:149 var
+R7118:7127 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R7129:7130 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:138 var
+binder 7137:7137 <> c:151
+R7140:7149 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R7151:7152 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:139 var
+binder 7159:7160 <> kd:152
+R7163:7172 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R7174:7175 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:140 var
+binder 7182:7183 <> kh:153
+R7186:7195 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R7197:7198 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:141 var
+binder 7205:7206 <> kw:154
+R7226:7226 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R7214:7214 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:146 var
+R7216:7216 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:151 var
+R7218:7219 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:152 var
+R7221:7222 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:153 var
+R7224:7225 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:154 var
+R7227:7232 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7234:7235 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:143 var
+R7237:7238 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:153 var
+R7240:7241 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:148 var
+binder 7248:7248 <> h:155
+R7251:7256 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7258:7259 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:144 var
+R7261:7262 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:154 var
+R7264:7265 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:149 var
+binder 7272:7272 <> v:156
+R7282:7289 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R7291:7292 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:142 var
+R7294:7294 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:147 var
+R7296:7297 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:152 var
+binder 7304:7304 <> d:157
+R7307:7307 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:145 var
+R7309:7309 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:151 var
+R7311:7311 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:157 var
+R7313:7313 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:155 var
+R7315:7315 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:156 var
+R7381:7390 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_output def
+R7409:7418 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7427:7428 <> od:158
+R7431:7440 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7450:7450 <> c:159
+R7453:7462 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7472:7473 <> kd:160
+R7476:7485 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7495:7496 <> kh:161
+R7504:7513 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7523:7524 <> kw:162
+R7539:7539 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R7529:7529 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:159 var
+R7531:7532 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:160 var
+R7534:7535 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:161 var
+R7537:7538 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:162 var
+R7540:7545 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7550:7551 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:160 var
+R7553:7554 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:158 var
+binder 7561:7561 <> d:163
+R7564:7569 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7574:7575 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:161 var
+binder 7585:7585 <> h:164
+R7595:7600 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7605:7606 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:162 var
+binder 7616:7616 <> v:165
+R7621:7621 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:159 var
+R7623:7623 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:163 var
+R7625:7625 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:164 var
+R7627:7627 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:165 var
+R7649:7662 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7409:7418 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7427:7428 <> od:166
+R7431:7440 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7450:7450 <> c:167
+R7453:7462 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7472:7473 <> kd:168
+R7476:7485 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7495:7496 <> kh:169
+R7504:7513 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 7523:7524 <> kw:170
+R7539:7539 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R7529:7529 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:167 var
+R7531:7532 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:168 var
+R7534:7535 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:169 var
+R7537:7538 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:170 var
+R7540:7545 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7550:7551 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:168 var
+R7553:7554 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:166 var
+binder 7561:7561 <> d:171
+R7564:7569 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7574:7575 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:169 var
+binder 7585:7585 <> h:172
+R7595:7600 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R7605:7606 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:170 var
+binder 7616:7616 <> v:173
+R7621:7621 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:167 var
+R7623:7623 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:171 var
+R7625:7625 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:172 var
+R7627:7627 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:173 var
+R7649:7662 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7689:7703 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7711:7724 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7689:7703 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7689:7703 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7711:7724 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7748:7762 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7770:7783 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7748:7762 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7748:7762 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7770:7783 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7808:7822 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7830:7843 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7808:7822 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7808:7822 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7830:7843 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7868:7882 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7890:7903 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7868:7882 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7868:7882 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R7890:7903 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R7928:7943 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R7945:7956 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_depth_sum thm
+R7928:7943 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R7928:7943 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R7945:7956 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_depth_sum thm
+R7945:7956 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_depth_sum thm
+R7977:7988 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_tap thm
+R7996:8005 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap_ext thm
+R7977:7988 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_tap thm
+R7977:7988 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_tap thm
+R7996:8005 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap_ext thm
+R8027:8038 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_tap thm
+R8027:8038 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_tap thm
+prf 8053:8070 <> ct3_depth_sum_bias
+binder 8081:8082 <> IC:174
+binder 8084:8085 <> KD:175
+binder 8087:8088 <> KH:176
+binder 8090:8091 <> KW:177
+binder 8093:8094 <> ad:178
+binder 8096:8097 <> ah:179
+binder 8099:8100 <> aw:180
+binder 8102:8102 <> x:181
+binder 8104:8104 <> w:182
+binder 8106:8109 <> bias:183
+binder 8111:8111 <> O:184
+binder 8113:8114 <> oh:185
+binder 8116:8117 <> ow:186
+R8194:8197 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8122:8131 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R8133:8133 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:184 var
+binder 8140:8141 <> od:187
+R8144:8153 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_output def
+R8155:8156 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:174 var
+R8158:8159 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:175 var
+R8161:8162 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:176 var
+R8164:8165 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:177 var
+R8167:8168 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:178 var
+R8170:8171 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:179 var
+R8173:8174 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:180 var
+R8176:8176 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:181 var
+R8178:8178 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:182 var
+R8180:8183 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:183 var
+R8185:8186 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:187 var
+R8188:8189 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:185 var
+R8191:8192 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:186 var
+R8208:8208 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R8203:8203 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R8198:8200 Stdlib.Reals.Raxioms <> INR def
+R8202:8202 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:184 var
+R8204:8207 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:183 var
+R8209:8218 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R8220:8220 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:184 var
+binder 8227:8228 <> od:188
+R8231:8240 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_output def
+R8242:8243 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:174 var
+R8245:8246 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:175 var
+R8248:8249 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:176 var
+R8251:8252 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:177 var
+R8254:8255 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:178 var
+R8257:8258 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:179 var
+R8260:8261 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:180 var
+R8263:8263 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:181 var
+R8265:8265 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:182 var
+R8269:8270 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> od:188 var
+R8272:8273 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:185 var
+R8275:8276 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:186 var
+R8303:8312 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_output def
+R8323:8337 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R8340:8355 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R8323:8337 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R8323:8337 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R8323:8337 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R8323:8337 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R8340:8355 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R8340:8355 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R8340:8355 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R8340:8355 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+prf 8504:8519 <> ct_collapse_mean
+binder 8530:8531 <> IC:189
+binder 8533:8534 <> KD:190
+binder 8536:8537 <> KH:191
+binder 8539:8540 <> KW:192
+binder 8542:8543 <> ad:193
+binder 8545:8546 <> ah:194
+binder 8548:8549 <> aw:195
+binder 8551:8551 <> x:196
+binder 8553:8553 <> w:197
+binder 8555:8558 <> bias:198
+binder 8560:8560 <> O:199
+binder 8562:8563 <> oh:200
+binder 8565:8566 <> ow:201
+R8580:8583 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8573:8573 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R8574:8574 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:199 var
+R8594:8599 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8586:8586 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R8587:8588 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:190 var
+R8652:8655 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8600:8613 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_mean def
+R8615:8616 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:189 var
+R8618:8619 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:190 var
+R8621:8622 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:191 var
+R8624:8625 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:192 var
+R8627:8628 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:193 var
+R8630:8631 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:194 var
+R8633:8634 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:195 var
+R8636:8636 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:196 var
+R8638:8638 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:197 var
+R8640:8643 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:198 var
+R8645:8645 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:199 var
+R8647:8648 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:200 var
+R8650:8651 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:201 var
+R8660:8660 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R8656:8659 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:198 var
+R8749:8749 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R8661:8670 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R8675:8675 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R8673:8674 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:189 var
+R8676:8677 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:190 var
+R8680:8681 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:191 var
+R8683:8684 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:192 var
+R8686:8687 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:194 var
+R8689:8690 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:195 var
+R8693:8706 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_input def
+R8708:8709 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:190 var
+R8711:8712 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:193 var
+R8714:8714 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:199 var
+R8716:8716 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:196 var
+R8720:8734 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_weight def
+R8736:8737 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:190 var
+R8739:8739 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:197 var
+R8744:8745 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:200 var
+R8747:8748 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:201 var
+R8750:8752 Stdlib.Reals.Raxioms <> INR def
+R8754:8754 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:199 var
+R8825:8838 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_mean def
+R8851:8868 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_bias thm
+R8870:8891 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_unbiased thm
+R8851:8868 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_bias thm
+R8851:8868 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_bias thm
+R8870:8891 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_unbiased thm
+R8870:8891 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_unbiased thm
+R8997:9002 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8909:8918 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R8923:8923 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R8941:8954 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_input def
+R8968:8982 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_weight def
+R9003:9012 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9022:9022 <> c:202
+R9025:9034 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9044:9045 <> kd:203
+R9048:9057 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9067:9068 <> kh:204
+R9071:9080 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9090:9091 <> kw:205
+R9113:9113 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9103:9103 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:202 var
+R9105:9106 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:203 var
+R9108:9109 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:204 var
+R9111:9112 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:205 var
+R9114:9119 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R9124:9125 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:204 var
+binder 9135:9135 <> h:206
+R9138:9143 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R9148:9149 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:205 var
+binder 9159:9159 <> v:207
+R9171:9178 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R9185:9186 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:203 var
+binder 9193:9193 <> d:208
+R9198:9198 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:202 var
+R9200:9200 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:208 var
+R9202:9202 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:206 var
+R9204:9204 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:207 var
+R8997:9002 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8909:8918 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R8923:8923 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R8941:8954 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_input def
+R8968:8982 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_weight def
+R9003:9012 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9022:9022 <> c:209
+R9025:9034 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9044:9045 <> kd:210
+R9048:9057 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9067:9068 <> kh:211
+R9071:9080 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 9090:9091 <> kw:212
+R9113:9113 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R9103:9103 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:209 var
+R9105:9106 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:210 var
+R9108:9109 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:211 var
+R9111:9112 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:212 var
+R9114:9119 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R9124:9125 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:211 var
+binder 9135:9135 <> h:213
+R9138:9143 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R9148:9149 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:212 var
+binder 9159:9159 <> v:214
+R9171:9178 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R9185:9186 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:210 var
+binder 9193:9193 <> d:215
+R9198:9198 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:209 var
+R9200:9200 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:215 var
+R9202:9202 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:213 var
+R9204:9204 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:214 var
+R9226:9235 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R9245:9253 Stdlib.Reals.Raxioms <> Rplus_0_l thm
+R9255:9270 Kcert.Spec.numerics.PolicySums <> policy_sum_split thm
+R9245:9253 Stdlib.Reals.Raxioms <> Rplus_0_l thm
+R9245:9253 Stdlib.Reals.Raxioms <> Rplus_0_l thm
+R9255:9270 Kcert.Spec.numerics.PolicySums <> policy_sum_split thm
+R9255:9270 Kcert.Spec.numerics.PolicySums <> policy_sum_split thm
+R9283:9296 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R9315:9328 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R9283:9296 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R9315:9328 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R9355:9368 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_input def
+R9370:9384 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> collapse_weight def
+R9414:9414 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9402:9402 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R9410:9411 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R9407:9407 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R9404:9404 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R9435:9447 Stdlib.Arith.PeanoNat Nat div_add_l def
+R9464:9476 Stdlib.Arith.PeanoNat Nat div_small def
+R9414:9414 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9402:9402 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R9410:9411 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R9407:9407 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R9404:9404 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R9435:9447 Stdlib.Arith.PeanoNat Nat div_add_l def
+R9435:9447 Stdlib.Arith.PeanoNat Nat div_add_l def
+R9464:9476 Stdlib.Arith.PeanoNat Nat div_small def
+R9464:9476 Stdlib.Arith.PeanoNat Nat div_small def
+R9522:9522 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9506:9506 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R9514:9519 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R9511:9511 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R9508:9508 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R9522:9522 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9506:9506 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R9514:9519 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R9511:9511 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R9508:9508 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R9547:9558 Stdlib.Arith.PeanoNat Nat add_comm thm
+R9560:9575 Stdlib.Arith.PeanoNat Nat.Div0 mod_add thm
+R9583:9595 Stdlib.Arith.PeanoNat Nat mod_small def
+R9547:9558 Stdlib.Arith.PeanoNat Nat add_comm thm
+R9547:9558 Stdlib.Arith.PeanoNat Nat add_comm thm
+R9560:9575 Stdlib.Arith.PeanoNat Nat.Div0 mod_add thm
+R9560:9575 Stdlib.Arith.PeanoNat Nat.Div0 mod_add thm
+R9583:9595 Stdlib.Arith.PeanoNat Nat mod_small def
+R9669:9670 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R9664:9666 Stdlib.Reals.Raxioms <> INR def
+R9684:9692 Stdlib.Reals.RIneq <> not_0_INR thm
+R9669:9670 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R9664:9666 Stdlib.Reals.Raxioms <> INR def
+R9684:9692 Stdlib.Reals.RIneq <> not_0_INR thm
+def 9806:9814 <> ct_covers
+R9819:9825 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 9817:9817 <> a:216
+R9834:9836 Corelib.Init.Datatypes <> nat ind
+binder 9829:9829 <> O:217
+binder 9831:9832 <> KD:218
+binder 9858:9858 <> k:219
+binder 9860:9860 <> i:220
+R9872:9875 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9864:9864 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R9863:9863 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:219 var
+R9865:9866 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:218 var
+R9891:9894 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9878:9878 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R9877:9877 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:220 var
+R9879:9883 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R9885:9885 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:216 var
+R9914:9914 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9895:9905 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_in_range def
+R9907:9907 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:216 var
+R9909:9909 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:217 var
+R9911:9911 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:219 var
+R9913:9913 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:220 var
+R9915:9918 Corelib.Init.Datatypes <> true constr
+def 10190:10201 <> ct_no_crop_b
+R10206:10212 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_axis rec
+binder 10204:10204 <> a:221
+R10221:10223 Corelib.Init.Datatypes <> nat ind
+binder 10216:10216 <> O:222
+binder 10218:10219 <> KD:223
+R10228:10231 Corelib.Init.Datatypes <> bool ind
+R10259:10263 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10308:10308 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10239:10245 Stdlib.Arith.PeanoNat Nat eqb def
+R10248:10253 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_pad proj
+R10255:10255 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:221 var
+R10303:10306 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R10287:10287 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R10264:10264 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10274:10275 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10272:10272 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R10265:10269 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R10271:10271 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:221 var
+R10276:10284 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_stride proj
+R10286:10286 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:221 var
+R10288:10288 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10293:10294 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10291:10291 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R10289:10290 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:223 var
+R10295:10300 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_dil proj
+R10302:10302 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:221 var
+R10307:10307 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:222 var
+prf 10323:10339 <> ct_no_crop_covers
+binder 10350:10350 <> a:224
+binder 10352:10352 <> O:225
+binder 10354:10355 <> KD:226
+R10381:10384 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10376:10376 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10357:10368 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_no_crop_b def
+R10370:10370 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:224 var
+R10372:10372 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:225 var
+R10374:10375 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:226 var
+R10377:10380 Corelib.Init.Datatypes <> true constr
+R10385:10393 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_covers def
+R10395:10395 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:224 var
+R10397:10397 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:225 var
+R10399:10400 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:226 var
+R10443:10454 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_no_crop_b def
+R10467:10479 Stdlib.Bool.Bool <> andb_true_iff thm
+R10467:10479 Stdlib.Bool.Bool <> andb_true_iff thm
+R10504:10513 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R10526:10535 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R10504:10513 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R10526:10535 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R10552:10562 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_in_range def
+R10564:10571 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_reach def
+R10610:10611 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R10598:10598 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10599:10607 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_stride proj
+R10612:10612 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10622:10623 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10620:10620 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R10613:10617 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R10624:10632 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_stride proj
+R10652:10668 Stdlib.Arith.PeanoNat Nat mul_le_mono_r thm
+R10610:10611 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R10598:10598 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10599:10607 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_stride proj
+R10612:10612 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10622:10623 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10620:10620 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R10613:10617 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R10624:10632 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_stride proj
+R10652:10668 Stdlib.Arith.PeanoNat Nat mul_le_mono_r thm
+R10699:10700 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R10690:10690 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10691:10696 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_dil proj
+R10701:10701 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10706:10707 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10704:10704 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R10708:10713 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_dil proj
+R10733:10749 Stdlib.Arith.PeanoNat Nat mul_le_mono_r thm
+R10699:10700 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R10690:10690 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10691:10696 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_dil proj
+R10701:10701 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10706:10707 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R10704:10704 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R10708:10713 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_dil proj
+R10733:10749 Stdlib.Arith.PeanoNat Nat mul_le_mono_r thm
+prf 10801:10813 <> ct_plane_full
+binder 10824:10824 <> a:227
+binder 10826:10826 <> O:228
+binder 10828:10828 <> k:229
+binder 10830:10830 <> f:230
+R10832:10832 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10885:10891 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 10840:10840 <> i:231
+R10857:10860 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10844:10844 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R10843:10843 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:231 var
+R10845:10849 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R10851:10851 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:227 var
+R10880:10880 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10861:10871 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_in_range def
+R10873:10873 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:227 var
+R10875:10875 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:228 var
+R10877:10877 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:229 var
+R10879:10879 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:231 var
+R10881:10884 Corelib.Init.Datatypes <> true constr
+R10908:10908 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10892:10899 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R10901:10901 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:227 var
+R10903:10903 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:228 var
+R10905:10905 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:229 var
+R10907:10907 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:230 var
+R10909:10918 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R10921:10925 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R10927:10927 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:227 var
+R10930:10930 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:230 var
+R10968:10975 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R10983:10996 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R10983:10996 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+prf 11057:11067 <> ct_tap_plus
+binder 11078:11078 <> a:232
+binder 11080:11080 <> k:233
+binder 11082:11082 <> o:234
+binder 11084:11084 <> f:235
+binder 11086:11086 <> g:236
+R11117:11117 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11088:11093 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11095:11095 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:232 var
+R11097:11097 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:233 var
+R11099:11099 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:234 var
+binder 11106:11106 <> i:237
+R11112:11112 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R11109:11109 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:235 var
+R11111:11111 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:237 var
+R11113:11113 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> g:236 var
+R11115:11115 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:237 var
+R11132:11132 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R11118:11123 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11125:11125 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:232 var
+R11127:11127 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:233 var
+R11129:11129 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:234 var
+R11131:11131 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> f:235 var
+R11133:11138 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11140:11140 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:232 var
+R11142:11142 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:233 var
+R11144:11144 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:234 var
+R11146:11146 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> g:236 var
+R11172:11177 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11189:11203 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R11211:11224 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R11189:11203 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R11189:11203 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R11211:11224 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R11250:11256 Stdlib.Arith.PeanoNat Nat eqb def
+R11250:11256 Stdlib.Arith.PeanoNat Nat eqb def
+prf 11281:11290 <> ct_tap_sum
+binder 11301:11301 <> a:238
+binder 11303:11303 <> k:239
+binder 11305:11305 <> o:240
+binder 11307:11307 <> n:241
+R11315:11316 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11312:11314 Corelib.Init.Datatypes <> nat ind
+R11320:11321 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11317:11319 Corelib.Init.Datatypes <> nat ind
+R11322:11322 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11310:11310 <> F:242
+R11377:11377 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11328:11333 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11335:11335 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:238 var
+R11337:11337 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:239 var
+R11339:11339 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:240 var
+binder 11346:11346 <> i:243
+R11349:11358 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R11360:11360 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> n:241 var
+binder 11367:11367 <> j:244
+R11370:11370 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> F:242 var
+R11374:11374 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:243 var
+R11372:11372 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:244 var
+R11378:11387 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R11389:11389 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> n:241 var
+binder 11396:11396 <> j:245
+R11399:11404 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11406:11406 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> a:238 var
+R11408:11408 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> k:239 var
+R11410:11410 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> o:240 var
+binder 11417:11417 <> i:246
+R11420:11420 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> F:242 var
+R11424:11424 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:246 var
+R11422:11422 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:245 var
+R11462:11467 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R11486:11495 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R11498:11502 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+binder 11512:11512 <> i:247
+R11515:11524 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 11533:11533 <> j:248
+R11544:11550 Stdlib.Arith.PeanoNat Nat eqb def
+R11553:11560 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_reach def
+R11566:11566 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:247 var
+R11571:11571 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R11572:11577 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_pad proj
+R11589:11589 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:248 var
+R11591:11591 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:247 var
+R11486:11495 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R11498:11502 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+binder 11512:11512 <> i:249
+R11515:11524 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 11533:11533 <> j:250
+R11544:11550 Stdlib.Arith.PeanoNat Nat eqb def
+R11553:11560 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_reach def
+R11566:11566 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:249 var
+R11571:11571 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R11572:11577 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_pad proj
+R11589:11589 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> j:250 var
+R11591:11591 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> i:249 var
+R11614:11627 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R11650:11656 Stdlib.Arith.PeanoNat Nat eqb def
+R11691:11705 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> policy_sum_zero thm
+R11614:11627 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R11650:11656 Stdlib.Arith.PeanoNat Nat eqb def
+R11691:11705 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> policy_sum_zero thm
+R11719:11733 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R11719:11733 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+def 11866:11880 <> depth_sum_input
+R11885:11887 Corelib.Init.Datatypes <> nat ind
+binder 11883:11883 <> n:251
+R11896:11897 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11893:11895 Corelib.Init.Datatypes <> nat ind
+R11901:11902 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11898:11900 Corelib.Init.Datatypes <> nat ind
+R11906:11907 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11903:11905 Corelib.Init.Datatypes <> nat ind
+R11911:11912 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11908:11910 Corelib.Init.Datatypes <> nat ind
+R11913:11913 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11891:11891 <> x:252
+R11921:11922 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11918:11920 Corelib.Init.Datatypes <> nat ind
+R11926:11927 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11923:11925 Corelib.Init.Datatypes <> nat ind
+R11931:11932 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11928:11930 Corelib.Init.Datatypes <> nat ind
+R11933:11933 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11944:11944 <> c:253
+binder 11946:11946 <> h:254
+binder 11948:11948 <> v:255
+R11951:11960 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R11962:11962 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> n:251 var
+binder 11969:11969 <> d:256
+R11972:11972 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:252 var
+R11980:11980 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:255 var
+R11978:11978 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:254 var
+R11976:11976 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:256 var
+R11974:11974 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:253 var
+def 11995:12008 <> tap_sum_weight
+R12014:12016 Corelib.Init.Datatypes <> nat ind
+binder 12011:12012 <> KD:257
+R12025:12026 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12022:12024 Corelib.Init.Datatypes <> nat ind
+R12030:12031 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12027:12029 Corelib.Init.Datatypes <> nat ind
+R12035:12036 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12032:12034 Corelib.Init.Datatypes <> nat ind
+R12040:12041 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12037:12039 Corelib.Init.Datatypes <> nat ind
+R12042:12042 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12020:12020 <> w:258
+R12050:12051 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12047:12049 Corelib.Init.Datatypes <> nat ind
+R12055:12056 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12052:12054 Corelib.Init.Datatypes <> nat ind
+R12060:12061 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12057:12059 Corelib.Init.Datatypes <> nat ind
+R12062:12062 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12073:12073 <> c:259
+binder 12075:12076 <> kh:260
+binder 12078:12079 <> kw:261
+R12082:12091 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R12093:12094 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:257 var
+binder 12101:12102 <> kd:262
+R12105:12105 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:258 var
+R12115:12116 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:261 var
+R12112:12113 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:260 var
+R12109:12110 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:262 var
+R12107:12107 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:259 var
+prf 12129:12152 <> ct_collapse_mean_no_crop
+binder 12163:12164 <> IC:263
+binder 12166:12167 <> KD:264
+binder 12169:12170 <> KH:265
+binder 12172:12173 <> KW:266
+binder 12175:12176 <> ad:267
+binder 12178:12179 <> ah:268
+binder 12181:12182 <> aw:269
+binder 12184:12184 <> x:270
+binder 12186:12186 <> w:271
+binder 12188:12191 <> bias:272
+binder 12193:12193 <> O:273
+binder 12195:12196 <> oh:274
+binder 12198:12199 <> ow:275
+R12213:12216 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12206:12206 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R12207:12207 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:273 var
+R12234:12239 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12217:12225 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_covers def
+R12227:12228 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:267 var
+R12230:12230 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:273 var
+R12232:12233 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:264 var
+R12292:12295 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12240:12253 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_mean def
+R12255:12256 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:263 var
+R12258:12259 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:264 var
+R12261:12262 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:265 var
+R12264:12265 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:266 var
+R12267:12268 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:267 var
+R12270:12271 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:268 var
+R12273:12274 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:269 var
+R12276:12276 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:270 var
+R12278:12278 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:271 var
+R12280:12283 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:272 var
+R12285:12285 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:273 var
+R12287:12288 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:274 var
+R12290:12291 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:275 var
+R12300:12300 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R12296:12299 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:272 var
+R12387:12387 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R12301:12310 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R12312:12313 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:263 var
+R12315:12316 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:265 var
+R12318:12319 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:266 var
+R12321:12322 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:268 var
+R12324:12325 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:269 var
+R12328:12342 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> depth_sum_input def
+R12345:12349 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R12351:12352 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:267 var
+R12355:12355 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:270 var
+R12359:12372 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> tap_sum_weight def
+R12374:12375 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:264 var
+R12377:12377 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:271 var
+R12382:12383 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:274 var
+R12385:12386 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:275 var
+R12388:12390 Stdlib.Reals.Raxioms <> INR def
+R12392:12392 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:273 var
+R12463:12476 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_mean def
+R12489:12506 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_bias thm
+R12508:12529 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_unbiased thm
+R12489:12506 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_bias thm
+R12489:12506 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_bias thm
+R12508:12529 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_unbiased thm
+R12508:12529 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_sum_unbiased thm
+R12756:12761 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12547:12556 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12566:12566 <> c:276
+R12569:12578 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12588:12589 <> kd:277
+R12592:12601 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12611:12612 <> kh:278
+R12615:12624 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12634:12635 <> kw:279
+R12657:12657 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R12647:12647 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:276 var
+R12649:12650 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:277 var
+R12652:12653 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:278 var
+R12655:12656 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:279 var
+R12658:12663 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R12668:12669 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:278 var
+binder 12679:12679 <> h:280
+R12682:12687 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R12692:12693 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:279 var
+binder 12703:12703 <> v:281
+R12715:12722 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R12729:12730 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:277 var
+binder 12737:12737 <> d:282
+R12742:12742 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:276 var
+R12744:12744 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:282 var
+R12746:12746 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:280 var
+R12748:12748 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:281 var
+R12762:12771 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R12789:12803 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> depth_sum_input def
+R12806:12810 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R12820:12833 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> tap_sum_weight def
+R12756:12761 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12547:12556 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12566:12566 <> c:283
+R12569:12578 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12588:12589 <> kd:284
+R12592:12601 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12611:12612 <> kh:285
+R12615:12624 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12634:12635 <> kw:286
+R12657:12657 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R12647:12647 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:283 var
+R12649:12650 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:284 var
+R12652:12653 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:285 var
+R12655:12656 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:286 var
+R12658:12663 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R12668:12669 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:285 var
+binder 12679:12679 <> h:287
+R12682:12687 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R12692:12693 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:286 var
+binder 12703:12703 <> v:288
+R12715:12722 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane def
+R12729:12730 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:284 var
+binder 12737:12737 <> d:289
+R12742:12742 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> c:283 var
+R12744:12744 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> d:289 var
+R12746:12746 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:287 var
+R12748:12748 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:288 var
+R12762:12771 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R12789:12803 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> depth_sum_input def
+R12806:12810 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R12820:12833 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> tap_sum_weight def
+R12862:12871 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R12881:12889 Stdlib.Reals.Raxioms <> Rplus_0_l thm
+R12897:12910 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R12881:12889 Stdlib.Reals.Raxioms <> Rplus_0_l thm
+R12881:12889 Stdlib.Reals.Raxioms <> Rplus_0_l thm
+R12897:12910 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R12942:12951 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12961:12962 <> kd:290
+R12965:12974 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12984:12985 <> kh:291
+R12988:12997 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 13007:13008 <> kw:292
+R13030:13030 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R13022:13023 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:290 var
+R13025:13026 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:291 var
+R13028:13029 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:292 var
+R13031:13036 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R13041:13042 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:291 var
+binder 13052:13052 <> h:293
+R13055:13060 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R13065:13066 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:292 var
+binder 13076:13076 <> v:294
+R13079:13093 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> depth_sum_input def
+R13096:13100 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R13110:13110 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:293 var
+R13112:13112 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:294 var
+R12942:12951 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12961:12962 <> kd:295
+R12965:12974 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 12984:12985 <> kh:296
+R12988:12997 Kcert.Spec.numerics.PolicySums <> policy_sum def
+binder 13007:13008 <> kw:297
+R13030:13030 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R13022:13023 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kd:295 var
+R13025:13026 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:296 var
+R13028:13029 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:297 var
+R13031:13036 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R13041:13042 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kh:296 var
+binder 13052:13052 <> h:298
+R13055:13060 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap def
+R13065:13066 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> kw:297 var
+binder 13076:13076 <> v:299
+R13079:13093 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> depth_sum_input def
+R13096:13100 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R13110:13110 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> h:298 var
+R13112:13112 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> v:299 var
+R13133:13146 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13167:13180 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13200:13213 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13133:13146 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13167:13180 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13200:13213 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13248:13257 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap_ext thm
+R13276:13285 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap_ext thm
+R13248:13257 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap_ext thm
+R13276:13285 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_tap_ext thm
+R13311:13323 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_full thm
+R13311:13323 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_plane_full thm
+R13372:13386 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R13394:13407 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13372:13386 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R13372:13386 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R13394:13407 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13434:13448 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R13456:13469 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13434:13448 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R13434:13448 Kcert.Spec.numerics.PolicySums <> policy_sum_swap thm
+R13456:13469 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13495:13508 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> tap_sum_weight def
+R13535:13535 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13552:13552 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R13536:13545 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R13535:13535 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13552:13552 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R13536:13545 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R13566:13575 Stdlib.Reals.Raxioms <> Rmult_comm thm
+R13578:13587 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R13601:13616 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R13566:13575 Stdlib.Reals.Raxioms <> Rmult_comm thm
+R13578:13587 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R13566:13575 Stdlib.Reals.Raxioms <> Rmult_comm thm
+R13578:13587 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R13601:13616 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R13601:13616 Kcert.Spec.numerics.PolicySums <> policy_sum_scale thm
+R13641:13654 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13641:13654 Kcert.Spec.numerics.PolicySums <> policy_sum_ext thm
+R13705:13706 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R13700:13702 Stdlib.Reals.Raxioms <> INR def
+R13720:13728 Stdlib.Reals.RIneq <> not_0_INR thm
+R13705:13706 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R13700:13702 Stdlib.Reals.Raxioms <> INR def
+R13720:13728 Stdlib.Reals.RIneq <> not_0_INR thm
+prf 13827:13852 <> ct_collapse_mean_no_crop_b
+binder 13863:13864 <> IC:300
+binder 13866:13867 <> KD:301
+binder 13869:13870 <> KH:302
+binder 13872:13873 <> KW:303
+binder 13875:13876 <> ad:304
+binder 13878:13879 <> ah:305
+binder 13881:13882 <> aw:306
+binder 13884:13884 <> x:307
+binder 13886:13886 <> w:308
+binder 13888:13891 <> bias:309
+binder 13893:13893 <> O:310
+binder 13895:13896 <> oh:311
+binder 13898:13899 <> ow:312
+R13913:13916 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13906:13906 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R13907:13907 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:310 var
+R13942:13947 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13937:13937 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13917:13928 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_no_crop_b def
+R13930:13931 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:304 var
+R13933:13933 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:310 var
+R13935:13936 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:301 var
+R13938:13941 Corelib.Init.Datatypes <> true constr
+R14000:14003 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13948:13961 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct3_depth_mean def
+R13963:13964 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:300 var
+R13966:13967 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:301 var
+R13969:13970 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:302 var
+R13972:13973 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:303 var
+R13975:13976 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:304 var
+R13978:13979 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:305 var
+R13981:13982 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:306 var
+R13984:13984 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:307 var
+R13986:13986 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:308 var
+R13988:13991 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:309 var
+R13993:13993 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:310 var
+R13995:13996 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:311 var
+R13998:13999 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:312 var
+R14008:14008 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R14004:14007 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> bias:309 var
+R14095:14095 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R14009:14018 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct2_output def
+R14020:14021 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> IC:300 var
+R14023:14024 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KH:302 var
+R14026:14027 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KW:303 var
+R14029:14030 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ah:305 var
+R14032:14033 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> aw:306 var
+R14036:14050 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> depth_sum_input def
+R14053:14057 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ax_in proj
+R14059:14060 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ad:304 var
+R14063:14063 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> x:307 var
+R14067:14080 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> tap_sum_weight def
+R14082:14083 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> KD:301 var
+R14085:14085 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> w:308 var
+R14090:14091 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> oh:311 var
+R14093:14094 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ow:312 var
+R14096:14098 Stdlib.Reals.Raxioms <> INR def
+R14100:14100 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> O:310 var
+R14171:14194 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_collapse_mean_no_crop thm
+R14212:14228 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_no_crop_covers thm
+R14171:14194 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_collapse_mean_no_crop thm
+R14212:14228 Kcert.Forms.collapse_conv_transpose_mean.DepthCollapse <> ct_no_crop_covers thm

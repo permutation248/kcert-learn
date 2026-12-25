@@ -1,0 +1,228 @@
+{
+  "argument_metadata": "contract-facts",
+  "buffers": [
+    {
+      "elem": "i32",
+      "extent": 2097152,
+      "kind": "public",
+      "name": "qweight",
+      "param": 0
+    },
+    {
+      "elem": "i32",
+      "extent": 16384,
+      "kind": "public",
+      "name": "qzeros",
+      "param": 1
+    },
+    {
+      "elem": "f16",
+      "extent": 131072,
+      "kind": "public",
+      "name": "scales",
+      "param": 2
+    },
+    {
+      "elem": "f16",
+      "extent": 4096,
+      "kind": "public",
+      "name": "activations",
+      "param": 3
+    },
+    {
+      "elem": "f16",
+      "extent": 4096,
+      "kind": "public",
+      "name": "output",
+      "param": 4
+    }
+  ],
+  "candidate_identity": "20aa3095aec4a8250f697abf07375e05ce699fc934f1b9c0131cadf5df5b1bd3",
+  "compiler_sha256": "106a2dc24138e088fea33e7e3efdce4cf9b2c00b8f7dbd3bd766fc52a66e6114",
+  "contract": {
+    "buffers": [
+      {
+        "alignment": 4,
+        "argument": 0,
+        "readable": true,
+        "writable": false
+      },
+      {
+        "alignment": 4,
+        "argument": 1,
+        "readable": true,
+        "writable": false
+      },
+      {
+        "alignment": 2,
+        "argument": 2,
+        "readable": true,
+        "writable": false
+      },
+      {
+        "alignment": 2,
+        "argument": 3,
+        "readable": true,
+        "writable": false
+      },
+      {
+        "alignment": 2,
+        "argument": 4,
+        "readable": false,
+        "writable": true
+      }
+    ],
+    "scalars": [
+      {
+        "argument": 5,
+        "lower": 0,
+        "upper": 4096
+      },
+      {
+        "argument": 6,
+        "lower": 0,
+        "upper": 1
+      }
+    ],
+    "separations": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "values": []
+  },
+  "pins_sha256": "52bbf10e6661ce2e6e969dc235c9caee92da697b02786c5796927cb8d33854f8",
+  "problem_identity": "a3e92e1431c426157855abaada0f8318",
+  "public_params": [
+    {
+      "elem": "i32",
+      "extent": 2097152,
+      "kind": "memref",
+      "name": "qweight",
+      "param": 0
+    },
+    {
+      "elem": "i32",
+      "extent": 16384,
+      "kind": "memref",
+      "name": "qzeros",
+      "param": 1
+    },
+    {
+      "elem": "f16",
+      "extent": 131072,
+      "kind": "memref",
+      "name": "scales",
+      "param": 2
+    },
+    {
+      "elem": "f16",
+      "extent": 4096,
+      "kind": "memref",
+      "name": "activations",
+      "param": 3
+    },
+    {
+      "elem": "f16",
+      "extent": 4096,
+      "kind": "memref",
+      "name": "output",
+      "param": 4
+    },
+    {
+      "kind": "index",
+      "name": "rows",
+      "param": 5
+    },
+    {
+      "kind": "index",
+      "name": "vectors",
+      "param": 6
+    }
+  ],
+  "schema": "kcert.build-receipt/v1",
+  "schema_version": 1,
+  "stages": [
+    {
+      "args": [
+        {
+          "buf": 0,
+          "kind": "buffer"
+        },
+        {
+          "buf": 1,
+          "kind": "buffer"
+        },
+        {
+          "buf": 2,
+          "kind": "buffer"
+        },
+        {
+          "buf": 3,
+          "kind": "buffer"
+        },
+        {
+          "buf": 4,
+          "kind": "buffer"
+        },
+        {
+          "index_kind": "arg",
+          "kind": "index",
+          "param": 5
+        },
+        {
+          "index_kind": "arg",
+          "kind": "index",
+          "param": 6
+        }
+      ],
+      "argument_abi": [
+        "pointer",
+        "pointer",
+        "pointer",
+        "pointer",
+        "pointer",
+        "index64",
+        "index64"
+      ],
+      "artifact": "/data/home/wupeihan/projects/kcert/outputs/learn/awq/gpu/group8/build/awq_gemv.mlir",
+      "cached": false,
+      "emission_assurance": {
+        "label": "general"
+      },
+      "id": "awq_gemv",
+      "kind": "stage_launch",
+      "launch": {
+        "block": [
+          1024,
+          1,
+          1
+        ],
+        "dynamic_smem": 0,
+        "grid": [
+          64,
+          1,
+          1
+        ]
+      },
+      "policy": "fp16-rounded-dot/v1",
+      "stage_identity": "d0cdec76d89e00115bd5125204d2932f",
+      "state": "lowered",
+      "symbol": "awq_gemv"
+    }
+  ],
+  "target": "a100@v0"
+}

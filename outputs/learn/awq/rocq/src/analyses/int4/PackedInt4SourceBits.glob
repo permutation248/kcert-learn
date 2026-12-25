@@ -1,0 +1,315 @@
+DIGEST c1a96f2fa586999dc750dd591a5e735c
+FKcert.Analyses.int4.PackedInt4SourceBits
+R106:115 Stdlib.Lists.List <> <> lib
+R117:129 Stdlib.ZArith.ZArith <> <> lib
+R131:139 Stdlib.Bool.Bool <> <> lib
+R141:143 Stdlib.micromega.Lia <> <> lib
+R180:185 Kcert.Spec.ir.Scalar <> <> lib
+R187:195 Kcert.Spec.ir.ScalarOps <> <> lib
+R197:211 Kcert.Spec.ir.ScalarSemantics <> <> lib
+R213:225 Kcert.Spec.ir.FloatingValue <> <> lib
+R227:241 Kcert.Spec.ir.FloatingCompute <> <> lib
+R243:261 Kcert.Spec.ir.FloatingConversions <> <> lib
+R263:278 Kcert.Spec.ir.ExecutionOutcome <> <> lib
+R316:336 Kcert.Analyses.int4.PackedInt4Decode <> <> lib
+R338:364 Kcert.Analyses.vector.PackedHalfArithmetic <> <> lib
+R374:386 Stdlib.Lists.List ListNotations <> mod
+prf 417:438 <> int4_source_mask_exact
+binder 447:451 <> value:1
+R468:468 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R453:458 Stdlib.ZArith.BinInt Z land def
+R460:464 Kcert.Analyses.int4.PackedInt4SourceBits <> value:1 var
+R474:478 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R469:473 Kcert.Analyses.int4.PackedInt4SourceBits <> value:1 var
+R514:519 Stdlib.ZArith.BinInt Z ones def
+R544:554 Stdlib.ZArith.BinInt Z land_ones thm
+R514:519 Stdlib.ZArith.BinInt Z ones def
+R544:554 Stdlib.ZArith.BinInt Z land_ones thm
+prf 574:594 <> int4_source_shift_raw
+binder 603:604 <> iw:2
+binder 606:609 <> word:3
+binder 611:615 <> shift:4
+R662:663 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R619:635 Kcert.Spec.ir.Scalar <> value_well_formed def
+R637:638 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:2 var
+R640:643 Kcert.Spec.ir.Scalar <> Bits constr
+R645:651 Kcert.Spec.ir.Scalar <> Integer constr
+R653:655 Kcert.Spec.ir.Scalar <> W32 constr
+R657:660 Kcert.Analyses.int4.PackedInt4SourceBits <> word:3 var
+R672:675 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R665:666 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R667:671 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:4 var
+R722:722 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R676:684 Kcert.Spec.ir.Scalar <> make_bits def
+R686:687 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:2 var
+R689:695 Kcert.Spec.ir.Scalar <> Integer constr
+R697:699 Kcert.Spec.ir.Scalar <> W32 constr
+R702:709 Stdlib.ZArith.BinInt Z shiftr def
+R711:714 Kcert.Analyses.int4.PackedInt4SourceBits <> word:3 var
+R716:720 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:4 var
+R723:726 Kcert.Spec.ir.Scalar <> Bits constr
+R728:734 Kcert.Spec.ir.Scalar <> Integer constr
+R736:738 Kcert.Spec.ir.Scalar <> W32 constr
+R741:748 Stdlib.ZArith.BinInt Z shiftr def
+R750:753 Kcert.Analyses.int4.PackedInt4SourceBits <> word:3 var
+R755:759 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:4 var
+R811:819 Kcert.Spec.ir.Scalar <> make_bits def
+R829:848 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R829:848 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R829:848 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R829:848 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R875:876 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R881:881 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R875:876 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R881:881 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R912:913 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R933:933 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R914:921 Stdlib.ZArith.BinInt Z shiftr def
+R914:921 Stdlib.ZArith.BinInt Z shiftr def
+R912:913 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R933:933 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R914:921 Stdlib.ZArith.BinInt Z shiftr def
+R914:921 Stdlib.ZArith.BinInt Z shiftr def
+R956:972 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R956:972 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R956:972 Stdlib.ZArith.BinInt Z shiftr_div_pow2 thm
+R1000:1000 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1002:1002 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1018:1033 Stdlib.ZArith.BinInt Z pow_pos_nonneg thm
+R1000:1000 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1002:1002 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1018:1033 Stdlib.ZArith.BinInt Z pow_pos_nonneg thm
+R1055:1063 Stdlib.ZArith.BinInt Z div_pos thm
+R1075:1094 Stdlib.ZArith.BinInt Z div_lt_upper_bound thm
+R1055:1063 Stdlib.ZArith.BinInt Z div_pos thm
+R1075:1094 Stdlib.ZArith.BinInt Z div_lt_upper_bound thm
+prf 1115:1136 <> int4_source_nibble_raw
+binder 1145:1146 <> iw:5
+binder 1148:1151 <> word:6
+binder 1153:1157 <> shift:7
+R1210:1210 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1161:1169 Kcert.Spec.ir.Scalar <> make_bits def
+R1171:1172 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:5 var
+R1174:1180 Kcert.Spec.ir.Scalar <> Integer constr
+R1182:1184 Kcert.Spec.ir.Scalar <> W32 constr
+R1187:1197 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1199:1202 Kcert.Analyses.int4.PackedInt4SourceBits <> word:6 var
+R1204:1208 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:7 var
+R1211:1214 Kcert.Spec.ir.Scalar <> Bits constr
+R1216:1222 Kcert.Spec.ir.Scalar <> Integer constr
+R1224:1226 Kcert.Spec.ir.Scalar <> W32 constr
+R1229:1239 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1241:1244 Kcert.Analyses.int4.PackedInt4SourceBits <> word:6 var
+R1246:1250 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:7 var
+R1276:1284 Kcert.Spec.ir.Scalar <> make_bits def
+R1294:1313 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R1294:1313 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R1294:1313 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R1294:1313 Kcert.Spec.ir.Scalar <> normalize_bits_small thm
+R1340:1341 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1364:1364 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1342:1352 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1342:1352 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1384:1394 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1407:1421 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R1423:1430 Stdlib.ZArith.BinInt Z shiftr def
+R1340:1341 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1364:1364 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1342:1352 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1342:1352 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R1407:1421 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R1423:1430 Stdlib.ZArith.BinInt Z shiftr def
+def 1479:1513 <> int4_source_signed_difference_check
+R1516:1522 Stdlib.Lists.List <> forallb def
+R1699:1701 Corelib.Lists.ListDef <> seq def
+binder 1528:1531 <> left:8
+R1534:1540 Stdlib.Lists.List <> forallb def
+R1688:1690 Corelib.Lists.ListDef <> seq def
+binder 1546:1550 <> right:9
+R1654:1655 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R1555:1565 Kcert.Spec.ir.Scalar <> signed_bits def
+R1567:1573 Kcert.Spec.ir.Scalar <> Index64 constr
+R1575:1581 Kcert.Spec.ir.Scalar <> Integer constr
+R1583:1585 Kcert.Spec.ir.Scalar <> W32 constr
+R1588:1601 Kcert.Spec.ir.Scalar <> normalize_bits def
+R1603:1609 Kcert.Spec.ir.Scalar <> Index64 constr
+R1611:1617 Kcert.Spec.ir.Scalar <> Integer constr
+R1619:1621 Kcert.Spec.ir.Scalar <> W32 constr
+R1637:1637 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1624:1631 Stdlib.ZArith.BinInt Z of_nat def
+R1633:1636 Kcert.Analyses.int4.PackedInt4SourceBits <> left:8 var
+R1638:1645 Stdlib.ZArith.BinInt Z of_nat def
+R1647:1651 Kcert.Analyses.int4.PackedInt4SourceBits <> right:9 var
+R1669:1669 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1656:1663 Stdlib.ZArith.BinInt Z of_nat def
+R1665:1668 Kcert.Analyses.int4.PackedInt4SourceBits <> left:8 var
+R1670:1677 Stdlib.ZArith.BinInt Z of_nat def
+R1679:1683 Kcert.Analyses.int4.PackedInt4SourceBits <> right:9 var
+prf 1716:1752 <> int4_source_signed_difference_checked
+R1789:1789 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1754:1788 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference_check def
+R1790:1793 Corelib.Init.Datatypes <> true constr
+prf 1840:1868 <> int4_source_signed_difference
+binder 1877:1878 <> iw:10
+binder 1880:1883 <> left:11
+binder 1885:1889 <> right:12
+R1903:1904 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1894:1895 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1900:1900 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1896:1899 Kcert.Analyses.int4.PackedInt4SourceBits <> left:11 var
+R1896:1899 Kcert.Analyses.int4.PackedInt4SourceBits <> left:11 var
+R1916:1917 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1906:1907 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1913:1913 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1908:1912 Kcert.Analyses.int4.PackedInt4SourceBits <> right:12 var
+R1908:1912 Kcert.Analyses.int4.PackedInt4SourceBits <> right:12 var
+R1989:1989 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1918:1928 Kcert.Spec.ir.Scalar <> signed_bits def
+R1930:1931 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:10 var
+R1933:1939 Kcert.Spec.ir.Scalar <> Integer constr
+R1941:1943 Kcert.Spec.ir.Scalar <> W32 constr
+R1946:1959 Kcert.Spec.ir.Scalar <> normalize_bits def
+R1961:1962 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:10 var
+R1964:1970 Kcert.Spec.ir.Scalar <> Integer constr
+R1972:1974 Kcert.Spec.ir.Scalar <> W32 constr
+R1981:1981 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1977:1980 Kcert.Analyses.int4.PackedInt4SourceBits <> left:11 var
+R1982:1986 Kcert.Analyses.int4.PackedInt4SourceBits <> right:12 var
+R1994:1994 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1990:1993 Kcert.Analyses.int4.PackedInt4SourceBits <> left:11 var
+R1995:1999 Kcert.Analyses.int4.PackedInt4SourceBits <> right:12 var
+R2132:2132 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2051:2061 Kcert.Spec.ir.Scalar <> signed_bits def
+R2063:2069 Kcert.Spec.ir.Scalar <> Index64 constr
+R2071:2077 Kcert.Spec.ir.Scalar <> Integer constr
+R2079:2081 Kcert.Spec.ir.Scalar <> W32 constr
+R2084:2097 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2099:2105 Kcert.Spec.ir.Scalar <> Index64 constr
+R2107:2113 Kcert.Spec.ir.Scalar <> Integer constr
+R2115:2117 Kcert.Spec.ir.Scalar <> W32 constr
+R2124:2124 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2137:2137 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2132:2132 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2051:2061 Kcert.Spec.ir.Scalar <> signed_bits def
+R2063:2069 Kcert.Spec.ir.Scalar <> Index64 constr
+R2071:2077 Kcert.Spec.ir.Scalar <> Integer constr
+R2079:2081 Kcert.Spec.ir.Scalar <> W32 constr
+R2084:2097 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2099:2105 Kcert.Spec.ir.Scalar <> Index64 constr
+R2107:2113 Kcert.Spec.ir.Scalar <> Integer constr
+R2115:2117 Kcert.Spec.ir.Scalar <> W32 constr
+R2124:2124 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2137:2137 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2158:2194 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference_checked thm
+R2214:2248 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference_check def
+R2158:2194 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference_checked thm
+R2292:2299 Stdlib.ZArith.BinInt Z to_nat def
+R2269:2282 Stdlib.Lists.List <> forallb_forall thm
+R2325:2330 Stdlib.Lists.List <> in_seq thm
+R2292:2299 Stdlib.ZArith.BinInt Z to_nat def
+R2269:2282 Stdlib.Lists.List <> forallb_forall thm
+R2325:2330 Stdlib.Lists.List <> in_seq thm
+R2368:2375 Stdlib.ZArith.BinInt Z to_nat def
+R2345:2358 Stdlib.Lists.List <> forallb_forall thm
+R2402:2407 Stdlib.Lists.List <> in_seq thm
+R2368:2375 Stdlib.ZArith.BinInt Z to_nat def
+R2345:2358 Stdlib.Lists.List <> forallb_forall thm
+R2402:2407 Stdlib.Lists.List <> in_seq thm
+R2425:2432 Stdlib.ZArith.Znat Z2Nat id thm
+R2458:2465 Stdlib.ZArith.BinInt Z eqb_eq thm
+R2425:2432 Stdlib.ZArith.Znat Z2Nat id thm
+R2425:2432 Stdlib.ZArith.Znat Z2Nat id thm
+R2425:2432 Stdlib.ZArith.Znat Z2Nat id thm
+R2425:2432 Stdlib.ZArith.Znat Z2Nat id thm
+R2458:2465 Stdlib.ZArith.BinInt Z eqb_eq thm
+def 2498:2520 <> int4_source_signed_half
+binder 2522:2523 <> iw:13
+binder 2525:2528 <> word:14
+binder 2530:2533 <> zero:15
+binder 2535:2539 <> shift:16
+R2544:2572 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R2574:2581 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2583:2593 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R2595:2605 Kcert.Spec.ir.Scalar <> signed_bits def
+R2607:2608 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:13 var
+R2610:2616 Kcert.Spec.ir.Scalar <> Integer constr
+R2618:2620 Kcert.Spec.ir.Scalar <> W32 constr
+R2625:2638 Kcert.Spec.ir.Scalar <> normalize_bits def
+R2640:2641 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:13 var
+R2643:2649 Kcert.Spec.ir.Scalar <> Integer constr
+R2651:2653 Kcert.Spec.ir.Scalar <> W32 constr
+R2678:2678 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2656:2666 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R2668:2671 Kcert.Analyses.int4.PackedInt4SourceBits <> word:14 var
+R2673:2677 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:16 var
+R2679:2689 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R2691:2694 Kcert.Analyses.int4.PackedInt4SourceBits <> zero:15 var
+R2696:2700 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:16 var
+prf 2714:2742 <> int4_source_signed_half_exact
+binder 2751:2752 <> iw:17
+binder 2754:2757 <> word:18
+binder 2759:2762 <> zero:19
+binder 2764:2768 <> shift:20
+R2814:2814 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2772:2794 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half def
+R2796:2797 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:17 var
+R2799:2802 Kcert.Analyses.int4.PackedInt4SourceBits <> word:18 var
+R2804:2807 Kcert.Analyses.int4.PackedInt4SourceBits <> zero:19 var
+R2809:2813 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:20 var
+R2815:2843 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R2845:2852 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2854:2864 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R2888:2888 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2866:2876 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R2878:2881 Kcert.Analyses.int4.PackedInt4SourceBits <> word:18 var
+R2883:2887 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:20 var
+R2889:2899 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R2901:2904 Kcert.Analyses.int4.PackedInt4SourceBits <> zero:19 var
+R2906:2910 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:20 var
+R2936:2958 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half def
+R2968:2996 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference thm
+R3022:3032 Kcert.Analyses.int4.PackedInt4Decode <> int4_nibble def
+R3040:3054 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R2968:2996 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference thm
+R2968:2996 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference thm
+R2968:2996 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference thm
+R2968:2996 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_difference thm
+R3040:3054 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R3040:3054 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+prf 3074:3116 <> int4_native_pair_matches_source_conversions
+binder 3125:3126 <> iw:21
+binder 3128:3131 <> word:22
+binder 3133:3136 <> zero:23
+binder 3138:3142 <> shift:24
+R3254:3256 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3146:3157 Kcert.Spec.target.PackedHalfLanes <> half2_binary def
+R3159:3169 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3171:3180 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3182:3199 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3201:3205 Corelib.Init.Datatypes <> false constr
+R3207:3210 Kcert.Analyses.int4.PackedInt4SourceBits <> word:22 var
+R3212:3216 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:24 var
+R3219:3236 Kcert.Analyses.int4.PackedInt4Decode <> int4_biased_packet def
+R3238:3241 Corelib.Init.Datatypes <> true constr
+R3243:3246 Kcert.Analyses.int4.PackedInt4SourceBits <> zero:23 var
+R3248:3252 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:24 var
+R3257:3260 Corelib.Init.Datatypes <> Some constr
+R3262:3271 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R3273:3295 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half def
+R3297:3298 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:21 var
+R3300:3303 Kcert.Analyses.int4.PackedInt4SourceBits <> word:22 var
+R3305:3308 Kcert.Analyses.int4.PackedInt4SourceBits <> zero:23 var
+R3310:3314 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:24 var
+R3317:3339 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half def
+R3341:3342 Kcert.Analyses.int4.PackedInt4SourceBits <> iw:21 var
+R3344:3347 Kcert.Analyses.int4.PackedInt4SourceBits <> word:22 var
+R3349:3352 Kcert.Analyses.int4.PackedInt4SourceBits <> zero:23 var
+R3359:3359 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3354:3358 Kcert.Analyses.int4.PackedInt4SourceBits <> shift:24 var
+R3389:3417 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half_exact thm
+R3425:3452 Kcert.Analyses.int4.PackedInt4Decode <> int4_packed_difference_exact thm
+R3389:3417 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half_exact thm
+R3389:3417 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half_exact thm
+R3389:3417 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half_exact thm
+R3389:3417 Kcert.Analyses.int4.PackedInt4SourceBits <> int4_source_signed_half_exact thm
+R3425:3452 Kcert.Analyses.int4.PackedInt4Decode <> int4_packed_difference_exact thm

@@ -1,0 +1,1117 @@
+DIGEST df977720405041ba43353eb60abef890
+FKcert.Spec.machine.AccessEvents
+R251:264 Stdlib.Strings.String <> <> lib
+R266:275 Stdlib.Lists.List <> <> lib
+R277:289 Stdlib.ZArith.ZArith <> <> lib
+R291:299 Stdlib.Bool.Bool <> <> lib
+R301:303 Stdlib.micromega.Lia <> <> lib
+R340:345 Kcert.Spec.ir.Scalar <> <> lib
+R347:362 Kcert.Spec.ir.ExecutionOutcome <> <> lib
+R404:415 Kcert.Spec.machine.ByteEncoding <> <> lib
+R417:426 Kcert.Spec.machine.ByteMemory <> <> lib
+R428:433 Kcert.Spec.machine.Memref <> <> lib
+R443:455 Stdlib.Lists.List ListNotations <> mod
+rec 511:527 <> byte_access_event
+proj 536:546 <> event_owner
+proj 568:577 <> event_mode
+proj 596:611 <> event_allocation
+proj 622:633 <> event_domain
+proj 654:663 <> event_base
+proj 672:683 <> event_offset
+proj 692:702 <> event_width
+proj 723:733 <> event_value
+proj 753:763 <> event_bytes
+R550:563 Kcert.Spec.machine.ByteMemory <> access_context rec
+R581:591 Kcert.Spec.machine.ByteMemory <> access_mode ind
+R615:617 Corelib.Init.Datatypes <> nat ind
+R637:649 Kcert.Spec.machine.ByteMemory <> memory_domain ind
+R667:667 Corelib.Numbers.BinNums <> Z ind
+R687:687 Corelib.Numbers.BinNums <> Z ind
+R706:718 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+R737:748 Kcert.Spec.ir.Scalar <> scalar_value ind
+R767:770 Corelib.Init.Datatypes <> list ind
+R772:772 Corelib.Numbers.BinNums <> Z ind
+def 789:801 <> event_address
+R808:824 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+binder 804:804 <> e:11
+R842:844 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R830:839 Kcert.Spec.machine.AccessEvents <> event_base proj
+R841:841 Kcert.Spec.machine.AccessEvents <> e:11 var
+R845:856 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R858:858 Kcert.Spec.machine.AccessEvents <> e:11 var
+def 872:880 <> event_end
+R887:903 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+binder 883:883 <> e:12
+R924:926 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R909:921 Kcert.Spec.machine.AccessEvents <> event_address def
+R923:923 Kcert.Spec.machine.AccessEvents <> e:12 var
+R927:934 Stdlib.ZArith.BinInt Z of_nat def
+R937:949 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R952:962 Kcert.Spec.machine.AccessEvents <> event_width proj
+R964:964 Kcert.Spec.machine.AccessEvents <> e:12 var
+def 980:991 <> access_event
+R1000:1013 Kcert.Spec.machine.ByteMemory <> access_context rec
+binder 994:996 <> ctx:13
+R1024:1034 Kcert.Spec.machine.ByteMemory <> access_mode ind
+binder 1017:1020 <> mode:14
+R1043:1045 Corelib.Init.Datatypes <> nat ind
+binder 1038:1039 <> id:15
+R1057:1071 Kcert.Spec.machine.ByteMemory <> byte_allocation rec
+binder 1053:1053 <> a:16
+R1084:1084 Corelib.Numbers.BinNums <> Z ind
+binder 1075:1080 <> offset:17
+R1092:1104 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+binder 1088:1088 <> w:18
+R1112:1123 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 1108:1108 <> v:19
+R1132:1135 Corelib.Init.Datatypes <> list ind
+R1137:1137 Corelib.Numbers.BinNums <> Z ind
+binder 1127:1128 <> bs:20
+R1148:1158 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R1148:1158 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R1148:1158 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R1168:1177 Kcert.Spec.machine.AccessEvents <> event_mode proj
+R1168:1177 Kcert.Spec.machine.AccessEvents <> event_mode proj
+R1188:1203 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R1188:1203 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R1217:1228 Kcert.Spec.machine.AccessEvents <> event_domain proj
+R1217:1228 Kcert.Spec.machine.AccessEvents <> event_domain proj
+R1254:1263 Kcert.Spec.machine.AccessEvents <> event_base proj
+R1254:1263 Kcert.Spec.machine.AccessEvents <> event_base proj
+R1292:1303 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R1292:1303 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R1316:1326 Kcert.Spec.machine.AccessEvents <> event_width proj
+R1316:1326 Kcert.Spec.machine.AccessEvents <> event_width proj
+R1334:1344 Kcert.Spec.machine.AccessEvents <> event_value proj
+R1334:1344 Kcert.Spec.machine.AccessEvents <> event_value proj
+R1352:1362 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R1352:1362 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R1163:1165 Kcert.Spec.machine.AccessEvents <> ctx:13 var
+R1182:1185 Kcert.Spec.machine.AccessEvents <> mode:14 var
+R1208:1209 Kcert.Spec.machine.AccessEvents <> id:15 var
+R1233:1249 Kcert.Spec.machine.ByteMemory <> allocation_domain proj
+R1251:1251 Kcert.Spec.machine.AccessEvents <> a:16 var
+R1268:1282 Kcert.Spec.machine.ByteMemory <> allocation_base proj
+R1284:1284 Kcert.Spec.machine.AccessEvents <> a:16 var
+R1308:1313 Kcert.Spec.machine.AccessEvents <> offset:17 var
+R1331:1331 Kcert.Spec.machine.AccessEvents <> w:18 var
+R1349:1349 Kcert.Spec.machine.AccessEvents <> v:19 var
+R1367:1368 Kcert.Spec.machine.AccessEvents <> bs:20 var
+def 1386:1396 <> record_load
+R1405:1422 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 1399:1401 <> cfg:21
+R1432:1445 Kcert.Spec.machine.ByteMemory <> access_context rec
+binder 1426:1428 <> ctx:22
+R1453:1463 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 1449:1449 <> m:23
+R1476:1478 Corelib.Init.Datatypes <> nat ind
+binder 1471:1472 <> id:24
+R1491:1491 Corelib.Numbers.BinNums <> Z ind
+binder 1482:1487 <> offset:25
+R1499:1511 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+binder 1495:1495 <> w:26
+R1519:1530 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 1515:1515 <> v:27
+R1535:1551 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R1553:1569 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+R1582:1582 Kcert.Spec.machine.AccessEvents <> m:23 var
+R1584:1585 Kcert.Spec.machine.AccessEvents <> id:24 var
+R1596:1599 Corelib.Init.Datatypes <> Some constr
+R1606:1619 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 1691:1692 <> bs:28
+R1697:1704 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R1707:1718 Kcert.Spec.machine.AccessEvents <> access_event def
+R1720:1722 Kcert.Spec.machine.AccessEvents <> ctx:22 var
+R1724:1733 Kcert.Spec.machine.ByteMemory <> ReadAccess constr
+R1735:1736 Kcert.Spec.machine.AccessEvents <> id:24 var
+R1740:1745 Kcert.Spec.machine.AccessEvents <> offset:25 var
+R1747:1747 Kcert.Spec.machine.AccessEvents <> w:26 var
+R1749:1749 Kcert.Spec.machine.AccessEvents <> v:27 var
+R1751:1752 Kcert.Spec.machine.AccessEvents <> bs:28 var
+R1622:1631 Kcert.Spec.machine.ByteMemory <> read_bytes def
+R1634:1649 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R1654:1659 Kcert.Spec.machine.AccessEvents <> offset:25 var
+R1662:1674 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R1676:1676 Kcert.Spec.machine.AccessEvents <> w:26 var
+R1760:1763 Corelib.Init.Datatypes <> None constr
+R1768:1778 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+def 1833:1844 <> record_store
+R1853:1870 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 1847:1849 <> cfg:29
+R1880:1893 Kcert.Spec.machine.ByteMemory <> access_context rec
+binder 1874:1876 <> ctx:30
+R1901:1911 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 1897:1897 <> m:31
+R1924:1926 Corelib.Init.Datatypes <> nat ind
+binder 1919:1920 <> id:32
+R1939:1939 Corelib.Numbers.BinNums <> Z ind
+binder 1930:1935 <> offset:33
+R1947:1959 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+binder 1943:1943 <> w:34
+R1967:1978 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 1963:1963 <> v:35
+R1983:1999 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R2001:2017 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+R2036:2036 Kcert.Spec.machine.AccessEvents <> v:35 var
+R2030:2030 Kcert.Spec.machine.AccessEvents <> m:31 var
+R2032:2033 Kcert.Spec.machine.AccessEvents <> id:32 var
+R2047:2050 Corelib.Init.Datatypes <> Some constr
+R2055:2058 Kcert.Spec.ir.Scalar <> Bits constr
+R2067:2074 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2077:2088 Kcert.Spec.machine.AccessEvents <> access_event def
+R2090:2092 Kcert.Spec.machine.AccessEvents <> ctx:30 var
+R2094:2104 Kcert.Spec.machine.ByteMemory <> WriteAccess constr
+R2106:2107 Kcert.Spec.machine.AccessEvents <> id:32 var
+R2111:2116 Kcert.Spec.machine.AccessEvents <> offset:33 var
+R2118:2118 Kcert.Spec.machine.AccessEvents <> w:34 var
+R2120:2120 Kcert.Spec.machine.AccessEvents <> v:35 var
+R2129:2142 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R2145:2161 Kcert.Spec.machine.ByteMemory <> config_byte_order proj
+R2163:2165 Kcert.Spec.machine.AccessEvents <> cfg:29 var
+R2168:2168 Kcert.Spec.machine.AccessEvents <> w:34 var
+R2186:2196 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+def 2262:2279 <> traced_memref_load
+binder 2281:2282 <> iw:37
+binder 2284:2286 <> cfg:38
+binder 2288:2290 <> ctx:39
+binder 2292:2292 <> m:40
+binder 2294:2294 <> d:41
+binder 2296:2299 <> args:42
+R2306:2319 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 2365:2365 <> v:43
+R2374:2387 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 2428:2433 <> offset:44
+R2444:2457 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 2542:2546 <> event:45
+R2551:2558 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2560:2560 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2562:2563 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2569:2569 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2561:2561 Kcert.Spec.machine.AccessEvents <> v:43 var
+R2564:2568 Kcert.Spec.machine.AccessEvents <> event:45 var
+R2460:2470 Kcert.Spec.machine.AccessEvents <> record_load def
+R2472:2474 Kcert.Spec.machine.AccessEvents <> cfg:38 var
+R2476:2478 Kcert.Spec.machine.AccessEvents <> ctx:39 var
+R2480:2480 Kcert.Spec.machine.AccessEvents <> m:40 var
+R2483:2497 Kcert.Spec.machine.Memref <> view_allocation proj
+R2499:2499 Kcert.Spec.machine.AccessEvents <> d:41 var
+R2502:2507 Kcert.Spec.machine.AccessEvents <> offset:44 var
+R2510:2521 Kcert.Spec.machine.Memref <> view_element proj
+R2523:2523 Kcert.Spec.machine.AccessEvents <> d:41 var
+R2526:2526 Kcert.Spec.machine.AccessEvents <> v:43 var
+R2390:2410 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R2412:2413 Kcert.Spec.machine.AccessEvents <> iw:37 var
+R2415:2415 Kcert.Spec.machine.AccessEvents <> d:41 var
+R2417:2420 Kcert.Spec.machine.AccessEvents <> args:42 var
+R2322:2337 Kcert.Spec.machine.Memref <> eval_memref_load def
+R2339:2340 Kcert.Spec.machine.AccessEvents <> iw:37 var
+R2342:2344 Kcert.Spec.machine.AccessEvents <> cfg:38 var
+R2346:2348 Kcert.Spec.machine.AccessEvents <> ctx:39 var
+R2350:2350 Kcert.Spec.machine.AccessEvents <> m:40 var
+R2352:2352 Kcert.Spec.machine.AccessEvents <> d:41 var
+R2354:2357 Kcert.Spec.machine.AccessEvents <> args:42 var
+def 2586:2604 <> traced_memref_store
+binder 2606:2607 <> iw:46
+binder 2609:2611 <> cfg:47
+binder 2613:2615 <> ctx:48
+binder 2617:2617 <> m:49
+binder 2619:2619 <> d:50
+binder 2621:2624 <> args:51
+binder 2626:2626 <> v:52
+R2633:2646 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 2695:2698 <> next:53
+R2707:2720 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 2761:2766 <> offset:54
+R2777:2790 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 2876:2880 <> event:55
+R2885:2892 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R2894:2894 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2899:2900 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2906:2906 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2895:2898 Kcert.Spec.machine.AccessEvents <> next:53 var
+R2901:2905 Kcert.Spec.machine.AccessEvents <> event:55 var
+R2793:2804 Kcert.Spec.machine.AccessEvents <> record_store def
+R2806:2808 Kcert.Spec.machine.AccessEvents <> cfg:47 var
+R2810:2812 Kcert.Spec.machine.AccessEvents <> ctx:48 var
+R2814:2814 Kcert.Spec.machine.AccessEvents <> m:49 var
+R2817:2831 Kcert.Spec.machine.Memref <> view_allocation proj
+R2833:2833 Kcert.Spec.machine.AccessEvents <> d:50 var
+R2836:2841 Kcert.Spec.machine.AccessEvents <> offset:54 var
+R2844:2855 Kcert.Spec.machine.Memref <> view_element proj
+R2857:2857 Kcert.Spec.machine.AccessEvents <> d:50 var
+R2860:2860 Kcert.Spec.machine.AccessEvents <> v:52 var
+R2723:2743 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R2745:2746 Kcert.Spec.machine.AccessEvents <> iw:46 var
+R2748:2748 Kcert.Spec.machine.AccessEvents <> d:50 var
+R2750:2753 Kcert.Spec.machine.AccessEvents <> args:51 var
+R2649:2665 Kcert.Spec.machine.Memref <> eval_memref_store def
+R2667:2668 Kcert.Spec.machine.AccessEvents <> iw:46 var
+R2670:2672 Kcert.Spec.machine.AccessEvents <> cfg:47 var
+R2674:2676 Kcert.Spec.machine.AccessEvents <> ctx:48 var
+R2678:2678 Kcert.Spec.machine.AccessEvents <> m:49 var
+R2680:2680 Kcert.Spec.machine.AccessEvents <> d:50 var
+R2682:2685 Kcert.Spec.machine.AccessEvents <> args:51 var
+R2687:2687 Kcert.Spec.machine.AccessEvents <> v:52 var
+def 2923:2934 <> erase_access
+binder 2937:2937 <> A:56
+R2945:2961 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R2965:2967 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R2964:2964 Kcert.Spec.machine.AccessEvents <> A:56 var
+R2968:2984 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+binder 2941:2941 <> o:57
+R2990:3006 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R3008:3008 Kcert.Spec.machine.AccessEvents <> A:56 var
+R3015:3028 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R3038:3038 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3044:3045 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3047:3047 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+binder 3039:3043 <> value:58
+binder 3038:3047 <> pat:59
+R3052:3059 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3061:3065 Kcert.Spec.machine.AccessEvents <> value:58 var
+R3030:3030 Kcert.Spec.machine.AccessEvents <> o:57 var
+prf 3076:3094 <> memref_load_success
+binder 3105:3106 <> iw:60
+binder 3108:3110 <> cfg:61
+binder 3112:3114 <> ctx:62
+binder 3116:3116 <> m:63
+binder 3118:3118 <> d:64
+binder 3120:3123 <> args:65
+binder 3125:3125 <> v:66
+R3179:3182 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3166:3168 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3130:3145 Kcert.Spec.machine.Memref <> eval_memref_load def
+R3147:3148 Kcert.Spec.machine.AccessEvents <> iw:60 var
+R3150:3152 Kcert.Spec.machine.AccessEvents <> cfg:61 var
+R3154:3156 Kcert.Spec.machine.AccessEvents <> ctx:62 var
+R3158:3158 Kcert.Spec.machine.AccessEvents <> m:63 var
+R3160:3160 Kcert.Spec.machine.AccessEvents <> d:64 var
+R3162:3165 Kcert.Spec.machine.AccessEvents <> args:65 var
+R3169:3176 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3178:3178 Kcert.Spec.machine.AccessEvents <> v:66 var
+R3183:3189 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3196:3201 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3190:3195 <> offset:67
+R3251:3258 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3233:3235 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3202:3222 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R3224:3225 Kcert.Spec.machine.AccessEvents <> iw:60 var
+R3227:3227 Kcert.Spec.machine.AccessEvents <> d:64 var
+R3229:3232 Kcert.Spec.machine.AccessEvents <> args:65 var
+R3236:3243 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3245:3250 Kcert.Spec.machine.AccessEvents <> offset:67 var
+R3330:3332 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3259:3272 Kcert.Spec.machine.ByteMemory <> eval_byte_load def
+R3274:3275 Kcert.Spec.machine.AccessEvents <> iw:60 var
+R3277:3279 Kcert.Spec.machine.AccessEvents <> cfg:61 var
+R3281:3283 Kcert.Spec.machine.AccessEvents <> ctx:62 var
+R3285:3285 Kcert.Spec.machine.AccessEvents <> m:63 var
+R3288:3302 Kcert.Spec.machine.Memref <> view_allocation proj
+R3304:3304 Kcert.Spec.machine.AccessEvents <> d:64 var
+R3307:3312 Kcert.Spec.machine.AccessEvents <> offset:67 var
+R3315:3326 Kcert.Spec.machine.Memref <> view_element proj
+R3328:3328 Kcert.Spec.machine.AccessEvents <> d:64 var
+R3333:3340 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3342:3342 Kcert.Spec.machine.AccessEvents <> v:66 var
+R3369:3384 Kcert.Spec.machine.Memref <> eval_memref_load def
+R3404:3419 Kcert.Spec.machine.Memref <> admit_descriptor def
+R3404:3419 Kcert.Spec.machine.Memref <> admit_descriptor def
+R3487:3507 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R3487:3507 Kcert.Spec.machine.Memref <> resolve_memref_access def
+prf 3605:3624 <> memref_store_success
+binder 3635:3636 <> iw:68
+binder 3638:3640 <> cfg:69
+binder 3642:3644 <> ctx:70
+binder 3646:3646 <> m:71
+binder 3648:3648 <> d:72
+binder 3650:3653 <> args:73
+binder 3655:3655 <> v:74
+binder 3657:3660 <> next:75
+R3720:3723 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3704:3706 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3665:3681 Kcert.Spec.machine.Memref <> eval_memref_store def
+R3683:3684 Kcert.Spec.machine.AccessEvents <> iw:68 var
+R3686:3688 Kcert.Spec.machine.AccessEvents <> cfg:69 var
+R3690:3692 Kcert.Spec.machine.AccessEvents <> ctx:70 var
+R3694:3694 Kcert.Spec.machine.AccessEvents <> m:71 var
+R3696:3696 Kcert.Spec.machine.AccessEvents <> d:72 var
+R3698:3701 Kcert.Spec.machine.AccessEvents <> args:73 var
+R3703:3703 Kcert.Spec.machine.AccessEvents <> v:74 var
+R3707:3714 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3716:3719 Kcert.Spec.machine.AccessEvents <> next:75 var
+R3724:3730 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3737:3742 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3731:3736 <> offset:76
+R3792:3799 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3774:3776 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3743:3763 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R3765:3766 Kcert.Spec.machine.AccessEvents <> iw:68 var
+R3768:3768 Kcert.Spec.machine.AccessEvents <> d:72 var
+R3770:3773 Kcert.Spec.machine.AccessEvents <> args:73 var
+R3777:3784 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3786:3791 Kcert.Spec.machine.AccessEvents <> offset:76 var
+R3874:3876 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3800:3814 Kcert.Spec.machine.ByteMemory <> eval_byte_store def
+R3816:3817 Kcert.Spec.machine.AccessEvents <> iw:68 var
+R3819:3821 Kcert.Spec.machine.AccessEvents <> cfg:69 var
+R3823:3825 Kcert.Spec.machine.AccessEvents <> ctx:70 var
+R3827:3827 Kcert.Spec.machine.AccessEvents <> m:71 var
+R3830:3844 Kcert.Spec.machine.Memref <> view_allocation proj
+R3846:3846 Kcert.Spec.machine.AccessEvents <> d:72 var
+R3849:3854 Kcert.Spec.machine.AccessEvents <> offset:76 var
+R3857:3868 Kcert.Spec.machine.Memref <> view_element proj
+R3870:3870 Kcert.Spec.machine.AccessEvents <> d:72 var
+R3873:3873 Kcert.Spec.machine.AccessEvents <> v:74 var
+R3877:3884 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R3886:3889 Kcert.Spec.machine.AccessEvents <> next:75 var
+R3916:3932 Kcert.Spec.machine.Memref <> eval_memref_store def
+R3952:3967 Kcert.Spec.machine.Memref <> admit_descriptor def
+R3952:3967 Kcert.Spec.machine.Memref <> admit_descriptor def
+R4035:4055 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R4035:4055 Kcert.Spec.machine.Memref <> resolve_memref_access def
+prf 4154:4172 <> record_load_success
+binder 4183:4184 <> iw:77
+binder 4186:4188 <> cfg:78
+binder 4190:4192 <> ctx:79
+binder 4194:4194 <> m:80
+binder 4196:4197 <> id:81
+binder 4199:4204 <> offset:82
+binder 4206:4206 <> w:83
+binder 4208:4208 <> v:84
+R4265:4270 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4252:4254 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4213:4226 Kcert.Spec.machine.ByteMemory <> eval_byte_load def
+R4228:4229 Kcert.Spec.machine.AccessEvents <> iw:77 var
+R4231:4233 Kcert.Spec.machine.AccessEvents <> cfg:78 var
+R4235:4237 Kcert.Spec.machine.AccessEvents <> ctx:79 var
+R4239:4239 Kcert.Spec.machine.AccessEvents <> m:80 var
+R4241:4242 Kcert.Spec.machine.AccessEvents <> id:81 var
+R4244:4249 Kcert.Spec.machine.AccessEvents <> offset:82 var
+R4251:4251 Kcert.Spec.machine.AccessEvents <> w:83 var
+R4255:4262 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4264:4264 Kcert.Spec.machine.AccessEvents <> v:84 var
+R4271:4277 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4279:4280 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4278:4278 <> e:85
+R4316:4318 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4281:4291 Kcert.Spec.machine.AccessEvents <> record_load def
+R4293:4295 Kcert.Spec.machine.AccessEvents <> cfg:78 var
+R4297:4299 Kcert.Spec.machine.AccessEvents <> ctx:79 var
+R4301:4301 Kcert.Spec.machine.AccessEvents <> m:80 var
+R4303:4304 Kcert.Spec.machine.AccessEvents <> id:81 var
+R4306:4311 Kcert.Spec.machine.AccessEvents <> offset:82 var
+R4313:4313 Kcert.Spec.machine.AccessEvents <> w:83 var
+R4315:4315 Kcert.Spec.machine.AccessEvents <> v:84 var
+R4319:4326 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4328:4328 Kcert.Spec.machine.AccessEvents <> e:85 var
+R4358:4376 Kcert.Spec.machine.ByteMemory <> eval_byte_load_safe thm
+R4358:4376 Kcert.Spec.machine.ByteMemory <> eval_byte_load_safe thm
+R4439:4449 Kcert.Spec.machine.AccessEvents <> record_load def
+prf 4506:4525 <> record_store_success
+binder 4536:4537 <> iw:86
+binder 4539:4541 <> cfg:87
+binder 4543:4545 <> ctx:88
+binder 4547:4547 <> m:89
+binder 4549:4550 <> id:90
+binder 4552:4557 <> offset:91
+binder 4559:4559 <> w:92
+binder 4561:4561 <> v:93
+binder 4563:4566 <> next:94
+R4629:4634 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4613:4615 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4571:4585 Kcert.Spec.machine.ByteMemory <> eval_byte_store def
+R4587:4588 Kcert.Spec.machine.AccessEvents <> iw:86 var
+R4590:4592 Kcert.Spec.machine.AccessEvents <> cfg:87 var
+R4594:4596 Kcert.Spec.machine.AccessEvents <> ctx:88 var
+R4598:4598 Kcert.Spec.machine.AccessEvents <> m:89 var
+R4600:4601 Kcert.Spec.machine.AccessEvents <> id:90 var
+R4603:4608 Kcert.Spec.machine.AccessEvents <> offset:91 var
+R4610:4610 Kcert.Spec.machine.AccessEvents <> w:92 var
+R4612:4612 Kcert.Spec.machine.AccessEvents <> v:93 var
+R4616:4623 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4625:4628 Kcert.Spec.machine.AccessEvents <> next:94 var
+R4635:4641 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4643:4644 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4642:4642 <> e:95
+R4681:4683 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4645:4656 Kcert.Spec.machine.AccessEvents <> record_store def
+R4658:4660 Kcert.Spec.machine.AccessEvents <> cfg:87 var
+R4662:4664 Kcert.Spec.machine.AccessEvents <> ctx:88 var
+R4666:4666 Kcert.Spec.machine.AccessEvents <> m:89 var
+R4668:4669 Kcert.Spec.machine.AccessEvents <> id:90 var
+R4671:4676 Kcert.Spec.machine.AccessEvents <> offset:91 var
+R4678:4678 Kcert.Spec.machine.AccessEvents <> w:92 var
+R4680:4680 Kcert.Spec.machine.AccessEvents <> v:93 var
+R4684:4691 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4693:4693 Kcert.Spec.machine.AccessEvents <> e:95 var
+R4723:4742 Kcert.Spec.machine.ByteMemory <> eval_byte_store_safe thm
+R4723:4742 Kcert.Spec.machine.ByteMemory <> eval_byte_store_safe thm
+R4798:4809 Kcert.Spec.machine.AccessEvents <> record_store def
+prf 4863:4888 <> traced_memref_load_erasure
+binder 4899:4900 <> iw:96
+binder 4902:4904 <> cfg:97
+binder 4906:4908 <> ctx:98
+binder 4910:4910 <> m:99
+binder 4912:4912 <> d:100
+binder 4914:4917 <> args:101
+R4975:4977 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4922:4933 Kcert.Spec.machine.AccessEvents <> erase_access def
+R4936:4953 Kcert.Spec.machine.AccessEvents <> traced_memref_load def
+R4955:4956 Kcert.Spec.machine.AccessEvents <> iw:96 var
+R4958:4960 Kcert.Spec.machine.AccessEvents <> cfg:97 var
+R4962:4964 Kcert.Spec.machine.AccessEvents <> ctx:98 var
+R4966:4966 Kcert.Spec.machine.AccessEvents <> m:99 var
+R4968:4968 Kcert.Spec.machine.AccessEvents <> d:100 var
+R4970:4973 Kcert.Spec.machine.AccessEvents <> args:101 var
+R4978:4993 Kcert.Spec.machine.Memref <> eval_memref_load def
+R4995:4996 Kcert.Spec.machine.AccessEvents <> iw:96 var
+R4998:5000 Kcert.Spec.machine.AccessEvents <> cfg:97 var
+R5002:5004 Kcert.Spec.machine.AccessEvents <> ctx:98 var
+R5006:5006 Kcert.Spec.machine.AccessEvents <> m:99 var
+R5008:5008 Kcert.Spec.machine.AccessEvents <> d:100 var
+R5010:5013 Kcert.Spec.machine.AccessEvents <> args:101 var
+R5040:5057 Kcert.Spec.machine.AccessEvents <> traced_memref_load def
+R5060:5071 Kcert.Spec.machine.AccessEvents <> erase_access def
+R5086:5101 Kcert.Spec.machine.Memref <> eval_memref_load def
+R5086:5101 Kcert.Spec.machine.Memref <> eval_memref_load def
+R5172:5190 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R5172:5190 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R5259:5277 Kcert.Spec.machine.AccessEvents <> record_load_success thm
+R5259:5277 Kcert.Spec.machine.AccessEvents <> record_load_success thm
+prf 5352:5378 <> traced_memref_store_erasure
+binder 5389:5390 <> iw:102
+binder 5392:5394 <> cfg:103
+binder 5396:5398 <> ctx:104
+binder 5400:5400 <> m:105
+binder 5402:5402 <> d:106
+binder 5404:5407 <> args:107
+binder 5409:5409 <> v:108
+R5470:5472 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5414:5425 Kcert.Spec.machine.AccessEvents <> erase_access def
+R5428:5446 Kcert.Spec.machine.AccessEvents <> traced_memref_store def
+R5448:5449 Kcert.Spec.machine.AccessEvents <> iw:102 var
+R5451:5453 Kcert.Spec.machine.AccessEvents <> cfg:103 var
+R5455:5457 Kcert.Spec.machine.AccessEvents <> ctx:104 var
+R5459:5459 Kcert.Spec.machine.AccessEvents <> m:105 var
+R5461:5461 Kcert.Spec.machine.AccessEvents <> d:106 var
+R5463:5466 Kcert.Spec.machine.AccessEvents <> args:107 var
+R5468:5468 Kcert.Spec.machine.AccessEvents <> v:108 var
+R5473:5489 Kcert.Spec.machine.Memref <> eval_memref_store def
+R5491:5492 Kcert.Spec.machine.AccessEvents <> iw:102 var
+R5494:5496 Kcert.Spec.machine.AccessEvents <> cfg:103 var
+R5498:5500 Kcert.Spec.machine.AccessEvents <> ctx:104 var
+R5502:5502 Kcert.Spec.machine.AccessEvents <> m:105 var
+R5504:5504 Kcert.Spec.machine.AccessEvents <> d:106 var
+R5506:5509 Kcert.Spec.machine.AccessEvents <> args:107 var
+R5511:5511 Kcert.Spec.machine.AccessEvents <> v:108 var
+R5538:5556 Kcert.Spec.machine.AccessEvents <> traced_memref_store def
+R5559:5570 Kcert.Spec.machine.AccessEvents <> erase_access def
+R5585:5601 Kcert.Spec.machine.Memref <> eval_memref_store def
+R5585:5601 Kcert.Spec.machine.Memref <> eval_memref_store def
+R5677:5696 Kcert.Spec.machine.AccessEvents <> memref_store_success thm
+R5677:5696 Kcert.Spec.machine.AccessEvents <> memref_store_success thm
+R5767:5786 Kcert.Spec.machine.AccessEvents <> record_store_success thm
+R5767:5786 Kcert.Spec.machine.AccessEvents <> record_store_success thm
+prf 5863:5887 <> traced_memref_load_result
+binder 5898:5899 <> iw:109
+binder 5901:5903 <> cfg:110
+binder 5905:5907 <> ctx:111
+binder 5909:5909 <> m:112
+binder 5911:5911 <> d:113
+binder 5913:5916 <> args:114
+binder 5918:5918 <> v:115
+binder 5920:5920 <> e:116
+R5980:5983 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5963:5965 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5925:5942 Kcert.Spec.machine.AccessEvents <> traced_memref_load def
+R5944:5945 Kcert.Spec.machine.AccessEvents <> iw:109 var
+R5947:5949 Kcert.Spec.machine.AccessEvents <> cfg:110 var
+R5951:5953 Kcert.Spec.machine.AccessEvents <> ctx:111 var
+R5955:5955 Kcert.Spec.machine.AccessEvents <> m:112 var
+R5957:5957 Kcert.Spec.machine.AccessEvents <> d:113 var
+R5959:5962 Kcert.Spec.machine.AccessEvents <> args:114 var
+R5966:5973 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R5975:5975 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5977:5977 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5979:5979 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R5976:5976 Kcert.Spec.machine.AccessEvents <> v:115 var
+R5978:5978 Kcert.Spec.machine.AccessEvents <> e:116 var
+R6020:6022 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5984:5999 Kcert.Spec.machine.Memref <> eval_memref_load def
+R6001:6002 Kcert.Spec.machine.AccessEvents <> iw:109 var
+R6004:6006 Kcert.Spec.machine.AccessEvents <> cfg:110 var
+R6008:6010 Kcert.Spec.machine.AccessEvents <> ctx:111 var
+R6012:6012 Kcert.Spec.machine.AccessEvents <> m:112 var
+R6014:6014 Kcert.Spec.machine.AccessEvents <> d:113 var
+R6016:6019 Kcert.Spec.machine.AccessEvents <> args:114 var
+R6023:6030 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6032:6032 Kcert.Spec.machine.AccessEvents <> v:115 var
+R6062:6087 Kcert.Spec.machine.AccessEvents <> traced_memref_load_erasure thm
+R6062:6087 Kcert.Spec.machine.AccessEvents <> traced_memref_load_erasure thm
+R6135:6140 Corelib.Init.Logic <> eq_sym thm
+R6135:6140 Corelib.Init.Logic <> eq_sym thm
+prf 6160:6185 <> traced_memref_store_result
+binder 6196:6197 <> iw:117
+binder 6199:6201 <> cfg:118
+binder 6203:6205 <> ctx:119
+binder 6207:6207 <> m:120
+binder 6209:6209 <> d:121
+binder 6211:6214 <> args:122
+binder 6216:6216 <> v:123
+binder 6218:6221 <> next:124
+binder 6223:6223 <> e:125
+R6289:6292 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6269:6271 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6228:6246 Kcert.Spec.machine.AccessEvents <> traced_memref_store def
+R6248:6249 Kcert.Spec.machine.AccessEvents <> iw:117 var
+R6251:6253 Kcert.Spec.machine.AccessEvents <> cfg:118 var
+R6255:6257 Kcert.Spec.machine.AccessEvents <> ctx:119 var
+R6259:6259 Kcert.Spec.machine.AccessEvents <> m:120 var
+R6261:6261 Kcert.Spec.machine.AccessEvents <> d:121 var
+R6263:6266 Kcert.Spec.machine.AccessEvents <> args:122 var
+R6268:6268 Kcert.Spec.machine.AccessEvents <> v:123 var
+R6272:6279 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6281:6281 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R6286:6286 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R6288:6288 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R6282:6285 Kcert.Spec.machine.AccessEvents <> next:124 var
+R6287:6287 Kcert.Spec.machine.AccessEvents <> e:125 var
+R6332:6334 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6293:6309 Kcert.Spec.machine.Memref <> eval_memref_store def
+R6311:6312 Kcert.Spec.machine.AccessEvents <> iw:117 var
+R6314:6316 Kcert.Spec.machine.AccessEvents <> cfg:118 var
+R6318:6320 Kcert.Spec.machine.AccessEvents <> ctx:119 var
+R6322:6322 Kcert.Spec.machine.AccessEvents <> m:120 var
+R6324:6324 Kcert.Spec.machine.AccessEvents <> d:121 var
+R6326:6329 Kcert.Spec.machine.AccessEvents <> args:122 var
+R6331:6331 Kcert.Spec.machine.AccessEvents <> v:123 var
+R6335:6342 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R6344:6347 Kcert.Spec.machine.AccessEvents <> next:124 var
+R6377:6403 Kcert.Spec.machine.AccessEvents <> traced_memref_store_erasure thm
+R6377:6403 Kcert.Spec.machine.AccessEvents <> traced_memref_store_erasure thm
+R6453:6458 Corelib.Init.Logic <> eq_sym thm
+R6453:6458 Corelib.Init.Logic <> eq_sym thm
+def 6482:6492 <> event_valid
+R6500:6510 Kcert.Spec.ir.Scalar <> index_width ind
+binder 6495:6496 <> iw:126
+R6520:6537 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 6514:6516 <> cfg:127
+R6545:6555 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 6541:6541 <> m:128
+R6563:6579 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+binder 6559:6559 <> e:129
+R6594:6600 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R6602:6603 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 6601:6601 <> a:130
+R6635:6642 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6626:6628 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6604:6604 Kcert.Spec.machine.AccessEvents <> m:128 var
+R6607:6622 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R6624:6624 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6629:6632 Corelib.Init.Datatypes <> Some constr
+R6634:6634 Kcert.Spec.machine.AccessEvents <> a:130 var
+R6679:6682 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6657:6659 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6643:6654 Kcert.Spec.machine.AccessEvents <> event_domain proj
+R6656:6656 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6660:6676 Kcert.Spec.machine.ByteMemory <> allocation_domain proj
+R6678:6678 Kcert.Spec.machine.AccessEvents <> a:130 var
+R6715:6722 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6695:6697 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6683:6692 Kcert.Spec.machine.AccessEvents <> event_base proj
+R6694:6694 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6698:6712 Kcert.Spec.machine.ByteMemory <> allocation_base proj
+R6714:6714 Kcert.Spec.machine.AccessEvents <> a:130 var
+R6745:6748 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6723:6738 Kcert.Spec.machine.ByteMemory <> allocation_valid def
+R6740:6742 Kcert.Spec.machine.AccessEvents <> cfg:127 var
+R6744:6744 Kcert.Spec.machine.AccessEvents <> a:130 var
+R6836:6843 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6749:6765 Kcert.Spec.machine.ByteMemory <> byte_access_valid def
+R6767:6769 Kcert.Spec.machine.AccessEvents <> cfg:127 var
+R6772:6782 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R6784:6784 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6788:6797 Kcert.Spec.machine.AccessEvents <> event_mode proj
+R6799:6799 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6802:6802 Kcert.Spec.machine.AccessEvents <> a:130 var
+R6805:6816 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R6818:6818 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6822:6832 Kcert.Spec.machine.AccessEvents <> event_width proj
+R6834:6834 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6901:6904 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6870:6872 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6844:6853 Kcert.Spec.ir.Scalar <> value_type def
+R6856:6866 Kcert.Spec.machine.AccessEvents <> event_value proj
+R6868:6868 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6873:6884 Kcert.Spec.machine.ByteEncoding <> storage_type def
+R6887:6897 Kcert.Spec.machine.AccessEvents <> event_width proj
+R6899:6899 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6941:6948 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6905:6921 Kcert.Spec.ir.Scalar <> value_well_formed def
+R6923:6924 Kcert.Spec.machine.AccessEvents <> iw:126 var
+R6927:6937 Kcert.Spec.machine.AccessEvents <> event_value proj
+R6939:6939 Kcert.Spec.machine.AccessEvents <> e:129 var
+R7003:7006 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6971:6973 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6949:6954 Stdlib.Lists.List <> length abbrev
+R6957:6967 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R6969:6969 Kcert.Spec.machine.AccessEvents <> e:129 var
+R6974:6986 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R6989:6999 Kcert.Spec.machine.AccessEvents <> event_width proj
+R7001:7001 Kcert.Spec.machine.AccessEvents <> e:129 var
+R7007:7012 Corelib.Lists.ListDef <> Forall ind
+R7026:7036 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R7038:7038 Kcert.Spec.machine.AccessEvents <> e:129 var
+R7014:7023 Kcert.Spec.machine.ByteEncoding <> byte_valid def
+def 7053:7069 <> read_event_effect
+R7077:7087 Kcert.Spec.ir.Scalar <> index_width ind
+binder 7072:7073 <> iw:131
+R7097:7114 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 7091:7093 <> cfg:132
+R7122:7132 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 7118:7118 <> m:133
+R7140:7156 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+binder 7136:7136 <> e:134
+R7196:7199 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7183:7185 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7171:7180 Kcert.Spec.machine.AccessEvents <> event_mode proj
+R7182:7182 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7186:7195 Kcert.Spec.machine.ByteMemory <> ReadAccess constr
+R7200:7206 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R7208:7213 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 7207:7207 <> a:135
+R7245:7252 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7236:7238 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7214:7214 Kcert.Spec.machine.AccessEvents <> m:133 var
+R7217:7232 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R7234:7234 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7239:7242 Corelib.Init.Datatypes <> Some constr
+R7244:7244 Kcert.Spec.machine.AccessEvents <> a:135 var
+R7360:7367 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7333:7335 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7253:7262 Kcert.Spec.machine.ByteMemory <> read_bytes def
+R7265:7280 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R7282:7282 Kcert.Spec.machine.AccessEvents <> a:135 var
+R7286:7297 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R7299:7299 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7303:7315 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R7318:7328 Kcert.Spec.machine.AccessEvents <> event_width proj
+R7330:7330 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7336:7343 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R7346:7356 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R7358:7358 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7381:7383 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7368:7378 Kcert.Spec.machine.AccessEvents <> event_value proj
+R7380:7380 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7384:7392 Kcert.Spec.ir.Scalar <> make_bits def
+R7394:7395 Kcert.Spec.machine.AccessEvents <> iw:131 var
+R7398:7409 Kcert.Spec.machine.ByteEncoding <> storage_type def
+R7412:7422 Kcert.Spec.machine.AccessEvents <> event_width proj
+R7424:7424 Kcert.Spec.machine.AccessEvents <> e:134 var
+R7429:7442 Kcert.Spec.machine.ByteEncoding <> decode_integer def
+R7445:7461 Kcert.Spec.machine.ByteMemory <> config_byte_order proj
+R7463:7465 Kcert.Spec.machine.AccessEvents <> cfg:132 var
+R7469:7479 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R7481:7481 Kcert.Spec.machine.AccessEvents <> e:134 var
+def 7497:7514 <> write_event_effect
+R7523:7540 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 7517:7519 <> cfg:136
+R7553:7563 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 7544:7544 <> m:137
+binder 7546:7549 <> next:138
+R7571:7587 Kcert.Spec.machine.AccessEvents <> byte_access_event rec
+binder 7567:7567 <> e:139
+R7628:7631 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7614:7616 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7602:7611 Kcert.Spec.machine.AccessEvents <> event_mode proj
+R7613:7613 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7617:7627 Kcert.Spec.machine.ByteMemory <> WriteAccess constr
+R7632:7638 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R7642:7647 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 7639:7639 <> a:140
+binder 7641:7641 <> z:141
+R7679:7682 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7670:7672 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7648:7648 Kcert.Spec.machine.AccessEvents <> m:137 var
+R7651:7666 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R7668:7668 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7673:7676 Corelib.Init.Datatypes <> Some constr
+R7678:7678 Kcert.Spec.machine.AccessEvents <> a:140 var
+R7736:7743 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7696:7698 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7683:7693 Kcert.Spec.machine.AccessEvents <> event_value proj
+R7695:7695 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7699:7702 Kcert.Spec.ir.Scalar <> Bits constr
+R7705:7716 Kcert.Spec.machine.ByteEncoding <> storage_type def
+R7719:7729 Kcert.Spec.machine.AccessEvents <> event_width proj
+R7731:7731 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7735:7735 Kcert.Spec.machine.AccessEvents <> z:141 var
+R7816:7823 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7757:7759 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7744:7754 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R7756:7756 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7760:7773 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R7776:7792 Kcert.Spec.machine.ByteMemory <> config_byte_order proj
+R7794:7796 Kcert.Spec.machine.AccessEvents <> cfg:136 var
+R7800:7810 Kcert.Spec.machine.AccessEvents <> event_width proj
+R7812:7812 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7815:7815 Kcert.Spec.machine.AccessEvents <> z:141 var
+R7828:7830 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7824:7827 Kcert.Spec.machine.AccessEvents <> next:138 var
+R7831:7848 Kcert.Spec.machine.ByteMemory <> replace_allocation def
+R7850:7850 Kcert.Spec.machine.AccessEvents <> m:137 var
+R7853:7868 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R7870:7870 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7880:7889 Kcert.Spec.machine.ByteMemory <> with_cells def
+R7891:7891 Kcert.Spec.machine.AccessEvents <> a:140 var
+R7894:7904 Kcert.Spec.machine.ByteMemory <> write_bytes def
+R7907:7922 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R7924:7924 Kcert.Spec.machine.AccessEvents <> a:140 var
+R7928:7939 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R7941:7941 Kcert.Spec.machine.AccessEvents <> e:139 var
+R7945:7955 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R7957:7957 Kcert.Spec.machine.AccessEvents <> e:139 var
+prf 7972:7998 <> traced_memref_load_faithful
+binder 8009:8010 <> iw:142
+binder 8012:8014 <> cfg:143
+binder 8016:8018 <> ctx:144
+binder 8020:8020 <> m:145
+binder 8022:8022 <> d:146
+binder 8024:8027 <> args:147
+binder 8029:8029 <> v:148
+binder 8031:8031 <> e:149
+R8091:8096 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8074:8076 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8036:8053 Kcert.Spec.machine.AccessEvents <> traced_memref_load def
+R8055:8056 Kcert.Spec.machine.AccessEvents <> iw:142 var
+R8058:8060 Kcert.Spec.machine.AccessEvents <> cfg:143 var
+R8062:8064 Kcert.Spec.machine.AccessEvents <> ctx:144 var
+R8066:8066 Kcert.Spec.machine.AccessEvents <> m:145 var
+R8068:8068 Kcert.Spec.machine.AccessEvents <> d:146 var
+R8070:8073 Kcert.Spec.machine.AccessEvents <> args:147 var
+R8077:8084 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R8086:8086 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8088:8088 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8090:8090 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R8087:8087 Kcert.Spec.machine.AccessEvents <> v:148 var
+R8089:8089 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8119:8122 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8097:8107 Kcert.Spec.machine.AccessEvents <> event_valid def
+R8109:8110 Kcert.Spec.machine.AccessEvents <> iw:142 var
+R8112:8114 Kcert.Spec.machine.AccessEvents <> cfg:143 var
+R8116:8116 Kcert.Spec.machine.AccessEvents <> m:145 var
+R8118:8118 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8151:8154 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8123:8139 Kcert.Spec.machine.AccessEvents <> read_event_effect def
+R8141:8142 Kcert.Spec.machine.AccessEvents <> iw:142 var
+R8144:8146 Kcert.Spec.machine.AccessEvents <> cfg:143 var
+R8148:8148 Kcert.Spec.machine.AccessEvents <> m:145 var
+R8150:8150 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8174:8179 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8168:8170 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8155:8165 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R8167:8167 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8171:8173 Kcert.Spec.machine.AccessEvents <> ctx:144 var
+R8218:8221 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8198:8200 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8180:8195 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R8197:8197 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8201:8215 Kcert.Spec.machine.Memref <> view_allocation proj
+R8217:8217 Kcert.Spec.machine.AccessEvents <> d:146 var
+R8252:8255 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8235:8237 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8222:8232 Kcert.Spec.machine.AccessEvents <> event_width proj
+R8234:8234 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8238:8249 Kcert.Spec.machine.Memref <> view_element proj
+R8251:8251 Kcert.Spec.machine.AccessEvents <> d:146 var
+R8273:8278 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8269:8271 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8256:8266 Kcert.Spec.machine.AccessEvents <> event_value proj
+R8268:8268 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8272:8272 Kcert.Spec.machine.AccessEvents <> v:148 var
+R8310:8312 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8279:8299 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R8301:8302 Kcert.Spec.machine.AccessEvents <> iw:142 var
+R8304:8304 Kcert.Spec.machine.AccessEvents <> d:146 var
+R8306:8309 Kcert.Spec.machine.AccessEvents <> args:147 var
+R8313:8320 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R8323:8334 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R8336:8336 Kcert.Spec.machine.AccessEvents <> e:149 var
+R8364:8381 Kcert.Spec.machine.AccessEvents <> traced_memref_load def
+R8401:8416 Kcert.Spec.machine.Memref <> eval_memref_load def
+R8401:8416 Kcert.Spec.machine.Memref <> eval_memref_load def
+R8498:8516 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R8498:8516 Kcert.Spec.machine.AccessEvents <> memref_load_success thm
+R8593:8603 Kcert.Spec.machine.AccessEvents <> record_load def
+R8618:8631 Kcert.Spec.machine.ByteMemory <> eval_byte_load def
+R8655:8669 Kcert.Spec.machine.Memref <> view_allocation proj
+R8655:8669 Kcert.Spec.machine.Memref <> view_allocation proj
+R8720:8736 Kcert.Spec.machine.ByteMemory <> allocation_validb def
+R8720:8736 Kcert.Spec.machine.ByteMemory <> allocation_validb def
+R8782:8798 Kcert.Spec.machine.ByteMemory <> byte_access_check def
+R8808:8817 Kcert.Spec.machine.ByteMemory <> ReadAccess constr
+R8829:8840 Kcert.Spec.machine.Memref <> view_element proj
+R8782:8798 Kcert.Spec.machine.ByteMemory <> byte_access_check def
+R8808:8817 Kcert.Spec.machine.ByteMemory <> ReadAccess constr
+R8829:8840 Kcert.Spec.machine.Memref <> view_element proj
+R8883:8892 Kcert.Spec.machine.ByteMemory <> read_bytes def
+R8883:8892 Kcert.Spec.machine.ByteMemory <> read_bytes def
+R9042:9057 Kcert.Spec.machine.ByteMemory <> read_bytes_valid thm
+R9042:9057 Kcert.Spec.machine.ByteMemory <> read_bytes_valid thm
+R9108:9118 Kcert.Spec.machine.AccessEvents <> event_valid def
+R9220:9241 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R9220:9241 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R9270:9291 Kcert.Spec.machine.ByteMemory <> byte_access_check_spec thm
+R9270:9291 Kcert.Spec.machine.ByteMemory <> byte_access_check_spec thm
+R9347:9367 Kcert.Spec.ir.Scalar <> make_bits_well_formed thm
+R9347:9367 Kcert.Spec.ir.Scalar <> make_bits_well_formed thm
+R9415:9431 Kcert.Spec.machine.AccessEvents <> read_event_effect def
+prf 9574:9601 <> traced_memref_store_faithful
+binder 9612:9613 <> iw:150
+binder 9615:9617 <> cfg:151
+binder 9619:9621 <> ctx:152
+binder 9623:9623 <> m:153
+binder 9625:9625 <> d:154
+binder 9627:9630 <> args:155
+binder 9632:9632 <> v:156
+binder 9634:9637 <> next:157
+binder 9639:9639 <> e:158
+R9705:9710 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9685:9687 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9644:9662 Kcert.Spec.machine.AccessEvents <> traced_memref_store def
+R9664:9665 Kcert.Spec.machine.AccessEvents <> iw:150 var
+R9667:9669 Kcert.Spec.machine.AccessEvents <> cfg:151 var
+R9671:9673 Kcert.Spec.machine.AccessEvents <> ctx:152 var
+R9675:9675 Kcert.Spec.machine.AccessEvents <> m:153 var
+R9677:9677 Kcert.Spec.machine.AccessEvents <> d:154 var
+R9679:9682 Kcert.Spec.machine.AccessEvents <> args:155 var
+R9684:9684 Kcert.Spec.machine.AccessEvents <> v:156 var
+R9688:9695 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R9697:9697 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9702:9702 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9704:9704 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R9698:9701 Kcert.Spec.machine.AccessEvents <> next:157 var
+R9703:9703 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9733:9736 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9711:9721 Kcert.Spec.machine.AccessEvents <> event_valid def
+R9723:9724 Kcert.Spec.machine.AccessEvents <> iw:150 var
+R9726:9728 Kcert.Spec.machine.AccessEvents <> cfg:151 var
+R9730:9730 Kcert.Spec.machine.AccessEvents <> m:153 var
+R9732:9732 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9768:9771 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9737:9754 Kcert.Spec.machine.AccessEvents <> write_event_effect def
+R9756:9758 Kcert.Spec.machine.AccessEvents <> cfg:151 var
+R9760:9760 Kcert.Spec.machine.AccessEvents <> m:153 var
+R9762:9765 Kcert.Spec.machine.AccessEvents <> next:157 var
+R9767:9767 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9791:9796 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9785:9787 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9772:9782 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R9784:9784 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9788:9790 Kcert.Spec.machine.AccessEvents <> ctx:152 var
+R9835:9838 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9815:9817 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9797:9812 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R9814:9814 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9818:9832 Kcert.Spec.machine.Memref <> view_allocation proj
+R9834:9834 Kcert.Spec.machine.AccessEvents <> d:154 var
+R9869:9872 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9852:9854 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9839:9849 Kcert.Spec.machine.AccessEvents <> event_width proj
+R9851:9851 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9855:9866 Kcert.Spec.machine.Memref <> view_element proj
+R9868:9868 Kcert.Spec.machine.AccessEvents <> d:154 var
+R9890:9895 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R9886:9888 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9873:9883 Kcert.Spec.machine.AccessEvents <> event_value proj
+R9885:9885 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9889:9889 Kcert.Spec.machine.AccessEvents <> v:156 var
+R9927:9929 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9896:9916 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R9918:9919 Kcert.Spec.machine.AccessEvents <> iw:150 var
+R9921:9921 Kcert.Spec.machine.AccessEvents <> d:154 var
+R9923:9926 Kcert.Spec.machine.AccessEvents <> args:155 var
+R9930:9937 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R9940:9951 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R9953:9953 Kcert.Spec.machine.AccessEvents <> e:158 var
+R9981:9999 Kcert.Spec.machine.AccessEvents <> traced_memref_store def
+R10019:10035 Kcert.Spec.machine.Memref <> eval_memref_store def
+R10019:10035 Kcert.Spec.machine.Memref <> eval_memref_store def
+R10119:10138 Kcert.Spec.machine.AccessEvents <> memref_store_success thm
+R10119:10138 Kcert.Spec.machine.AccessEvents <> memref_store_success thm
+R10220:10239 Kcert.Spec.machine.ByteMemory <> eval_byte_store_safe thm
+R10220:10239 Kcert.Spec.machine.ByteMemory <> eval_byte_store_safe thm
+R10321:10332 Kcert.Spec.machine.AccessEvents <> record_store def
+R10414:10416 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10417:10434 Kcert.Spec.machine.ByteMemory <> replace_allocation def
+R10439:10453 Kcert.Spec.machine.Memref <> view_allocation proj
+R10465:10474 Kcert.Spec.machine.ByteMemory <> with_cells def
+R10479:10489 Kcert.Spec.machine.ByteMemory <> write_bytes def
+R10492:10507 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R10520:10533 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R10536:10552 Kcert.Spec.machine.ByteMemory <> config_byte_order proj
+R10560:10571 Kcert.Spec.machine.Memref <> view_element proj
+R10414:10416 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10417:10434 Kcert.Spec.machine.ByteMemory <> replace_allocation def
+R10439:10453 Kcert.Spec.machine.Memref <> view_allocation proj
+R10465:10474 Kcert.Spec.machine.ByteMemory <> with_cells def
+R10479:10489 Kcert.Spec.machine.ByteMemory <> write_bytes def
+R10492:10507 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R10520:10533 Kcert.Spec.machine.ByteEncoding <> encode_integer def
+R10536:10552 Kcert.Spec.machine.ByteMemory <> config_byte_order proj
+R10560:10571 Kcert.Spec.machine.Memref <> view_element proj
+R10594:10608 Kcert.Spec.machine.ByteMemory <> eval_byte_store def
+R10630:10634 Corelib.Init.Logic <> proj2 thm
+R10663:10669 Corelib.Init.Logic <> eq_refl constr
+R10637:10656 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R10674:10678 Corelib.Init.Logic <> proj2 thm
+R10681:10694 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R10630:10634 Corelib.Init.Logic <> proj2 thm
+R10663:10669 Corelib.Init.Logic <> eq_refl constr
+R10637:10656 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R10630:10634 Corelib.Init.Logic <> proj2 thm
+R10663:10669 Corelib.Init.Logic <> eq_refl constr
+R10637:10656 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R10674:10678 Corelib.Init.Logic <> proj2 thm
+R10681:10694 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R10674:10678 Corelib.Init.Logic <> proj2 thm
+R10681:10694 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R10740:10744 Corelib.Init.Logic <> proj2 thm
+R10747:10768 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R10781:10785 Corelib.Init.Logic <> proj2 thm
+R10788:10809 Kcert.Spec.machine.ByteMemory <> byte_access_check_spec thm
+R10740:10744 Corelib.Init.Logic <> proj2 thm
+R10747:10768 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R10740:10744 Corelib.Init.Logic <> proj2 thm
+R10747:10768 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R10781:10785 Corelib.Init.Logic <> proj2 thm
+R10788:10809 Kcert.Spec.machine.ByteMemory <> byte_access_check_spec thm
+R10781:10785 Corelib.Init.Logic <> proj2 thm
+R10788:10809 Kcert.Spec.machine.ByteMemory <> byte_access_check_spec thm
+R10893:10903 Kcert.Spec.machine.AccessEvents <> event_valid def
+R11097:11117 Kcert.Spec.machine.ByteEncoding <> encode_integer_length thm
+R11125:11144 Kcert.Spec.machine.ByteEncoding <> encode_integer_valid thm
+R11097:11117 Kcert.Spec.machine.ByteEncoding <> encode_integer_length thm
+R11125:11144 Kcert.Spec.machine.ByteEncoding <> encode_integer_valid thm
+R11172:11189 Kcert.Spec.machine.AccessEvents <> write_event_effect def
+prf 11339:11357 <> event_interval_safe
+binder 11368:11369 <> iw:159
+binder 11371:11373 <> cfg:160
+binder 11375:11375 <> m:161
+binder 11377:11377 <> e:162
+R11404:11409 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11382:11392 Kcert.Spec.machine.AccessEvents <> event_valid def
+R11394:11395 Kcert.Spec.machine.AccessEvents <> iw:159 var
+R11397:11399 Kcert.Spec.machine.AccessEvents <> cfg:160 var
+R11401:11401 Kcert.Spec.machine.AccessEvents <> m:161 var
+R11403:11403 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11430:11433 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R11411:11414 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R11415:11427 Kcert.Spec.machine.AccessEvents <> event_address def
+R11429:11429 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11463:11468 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R11449:11451 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R11434:11446 Kcert.Spec.machine.AccessEvents <> event_address def
+R11448:11448 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11452:11460 Kcert.Spec.machine.AccessEvents <> event_end def
+R11462:11462 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11521:11524 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R11480:11483 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R11469:11477 Kcert.Spec.machine.AccessEvents <> event_end def
+R11479:11479 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11484:11499 Kcert.Spec.machine.ByteMemory <> address_capacity def
+R11501:11503 Kcert.Spec.machine.AccessEvents <> cfg:160 var
+R11506:11517 Kcert.Spec.machine.AccessEvents <> event_domain proj
+R11519:11519 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11525:11538 Kcert.Spec.machine.ByteMemory <> domain_visible def
+R11541:11551 Kcert.Spec.machine.AccessEvents <> event_owner proj
+R11553:11553 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11557:11568 Kcert.Spec.machine.AccessEvents <> event_domain proj
+R11570:11570 Kcert.Spec.machine.AccessEvents <> e:162 var
+R11642:11657 Kcert.Spec.machine.ByteMemory <> allocation_valid def
+R11673:11689 Kcert.Spec.machine.ByteMemory <> byte_access_valid def
+R11801:11809 Kcert.Spec.machine.AccessEvents <> event_end def
+R11812:11824 Kcert.Spec.machine.AccessEvents <> event_address def
+R11879:11889 Kcert.Spec.machine.AccessEvents <> event_width proj
+R11879:11889 Kcert.Spec.machine.AccessEvents <> event_width proj
+prf 11950:11972 <> write_event_frame_other
+binder 11983:11985 <> cfg:163
+binder 11987:11987 <> m:164
+binder 11989:11992 <> next:165
+binder 11994:11994 <> e:166
+binder 11996:12000 <> other:167
+R12036:12039 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12005:12022 Kcert.Spec.machine.AccessEvents <> write_event_effect def
+R12024:12026 Kcert.Spec.machine.AccessEvents <> cfg:163 var
+R12028:12028 Kcert.Spec.machine.AccessEvents <> m:164 var
+R12030:12033 Kcert.Spec.machine.AccessEvents <> next:165 var
+R12035:12035 Kcert.Spec.machine.AccessEvents <> e:166 var
+R12067:12070 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12045:12048 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R12040:12044 Kcert.Spec.machine.AccessEvents <> other:167 var
+R12049:12064 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R12066:12066 Kcert.Spec.machine.AccessEvents <> e:166 var
+R12081:12083 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12071:12074 Kcert.Spec.machine.AccessEvents <> next:165 var
+R12076:12080 Kcert.Spec.machine.AccessEvents <> other:167 var
+R12084:12084 Kcert.Spec.machine.AccessEvents <> m:164 var
+R12086:12090 Kcert.Spec.machine.AccessEvents <> other:167 var
+R12179:12202 Kcert.Spec.machine.ByteMemory <> replace_allocation_other thm
+R12179:12202 Kcert.Spec.machine.ByteMemory <> replace_allocation_other thm
+prf 12232:12253 <> write_event_frame_byte
+binder 12264:12266 <> cfg:168
+binder 12268:12268 <> m:169
+binder 12270:12273 <> next:170
+binder 12275:12275 <> e:171
+binder 12277:12277 <> a:172
+binder 12279:12285 <> address:173
+R12321:12324 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12290:12307 Kcert.Spec.machine.AccessEvents <> write_event_effect def
+R12309:12311 Kcert.Spec.machine.AccessEvents <> cfg:168 var
+R12313:12313 Kcert.Spec.machine.AccessEvents <> m:169 var
+R12315:12318 Kcert.Spec.machine.AccessEvents <> next:170 var
+R12320:12320 Kcert.Spec.machine.AccessEvents <> e:171 var
+R12356:12361 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12347:12349 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12325:12325 Kcert.Spec.machine.AccessEvents <> m:169 var
+R12328:12343 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R12345:12345 Kcert.Spec.machine.AccessEvents <> e:171 var
+R12350:12353 Corelib.Init.Datatypes <> Some constr
+R12355:12355 Kcert.Spec.machine.AccessEvents <> a:172 var
+R12451:12456 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12386:12389 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R12369:12371 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R12362:12368 Kcert.Spec.machine.AccessEvents <> address:173 var
+R12372:12383 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R12385:12385 Kcert.Spec.machine.AccessEvents <> e:171 var
+R12440:12443 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R12404:12406 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R12390:12401 Kcert.Spec.machine.AccessEvents <> event_offset proj
+R12403:12403 Kcert.Spec.machine.AccessEvents <> e:171 var
+R12407:12414 Stdlib.ZArith.BinInt Z of_nat def
+R12417:12422 Stdlib.Lists.List <> length abbrev
+R12425:12435 Kcert.Spec.machine.AccessEvents <> event_bytes proj
+R12437:12437 Kcert.Spec.machine.AccessEvents <> e:171 var
+R12444:12450 Kcert.Spec.machine.AccessEvents <> address:173 var
+R12457:12463 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R12469:12470 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 12464:12468 <> after:174
+R12509:12512 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R12496:12498 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12471:12474 Kcert.Spec.machine.AccessEvents <> next:170 var
+R12477:12492 Kcert.Spec.machine.AccessEvents <> event_allocation proj
+R12494:12494 Kcert.Spec.machine.AccessEvents <> e:171 var
+R12499:12502 Corelib.Init.Datatypes <> Some constr
+R12504:12508 Kcert.Spec.machine.AccessEvents <> after:174 var
+R12543:12545 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12513:12528 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R12530:12534 Kcert.Spec.machine.AccessEvents <> after:174 var
+R12536:12542 Kcert.Spec.machine.AccessEvents <> address:173 var
+R12546:12561 Kcert.Spec.machine.ByteMemory <> allocation_cells proj
+R12563:12563 Kcert.Spec.machine.AccessEvents <> a:172 var
+R12565:12571 Kcert.Spec.machine.AccessEvents <> address:173 var
+R12717:12739 Kcert.Spec.machine.ByteMemory <> replace_allocation_same thm
+R12717:12739 Kcert.Spec.machine.ByteMemory <> replace_allocation_same thm
+R12717:12739 Kcert.Spec.machine.ByteMemory <> replace_allocation_same thm
+R12787:12803 Kcert.Spec.machine.ByteMemory <> write_bytes_frame thm
+R12787:12803 Kcert.Spec.machine.ByteMemory <> write_bytes_frame thm

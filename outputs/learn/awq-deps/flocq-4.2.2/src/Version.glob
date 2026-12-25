@@ -1,0 +1,35 @@
+DIGEST 95891882b3b548bb2eea2aee955aa012
+FFlocq.Version
+R758:763 Stdlib.NArith.BinNat <> <> lib
+R790:794 Stdlib.Strings.Ascii <> <> lib
+R796:801 Stdlib.Strings.String <> <> lib
+def 816:828 <> Flocq_version
+binder 868:868 <> s:1
+binder 870:874 <> major:2
+binder 876:880 <> minor:3
+R895:895 Flocq.Version <> s:1 var
+R908:913 Stdlib.Strings.String <> String constr
+R929:933 Flocq.Version <> parse:4 var
+R961:962 Corelib.Numbers.BinNums <> N0 constr
+R949:951 Stdlib.NArith.BinNat <> ::N_scope:x_'+'_x not
+R943:945 Stdlib.NArith.BinNat <> ::N_scope:x_'*'_x not
+R938:942 Flocq.Version <> major:2 var
+R952:956 Flocq.Version <> minor:3 var
+R970:975 Stdlib.Strings.String <> String constr
+R990:994 Flocq.Version <> parse:4 var
+R1030:1032 Stdlib.NArith.BinNat <> ::N_scope:x_'-'_x not
+R1015:1017 Stdlib.NArith.BinNat <> ::N_scope:x_'+'_x not
+R1010:1012 Stdlib.NArith.BinNat <> ::N_scope:x_'*'_x not
+R1005:1009 Flocq.Version <> minor:3 var
+R1018:1027 Stdlib.Strings.Ascii <> N_of_ascii def
+R1033:1042 Stdlib.Strings.Ascii <> N_of_ascii def
+R998:1002 Flocq.Version <> major:2 var
+R1062:1072 Stdlib.Strings.String <> EmptyString constr
+R1089:1091 Stdlib.NArith.BinNat <> ::N_scope:x_'+'_x not
+R1083:1085 Stdlib.NArith.BinNat <> ::N_scope:x_'*'_x not
+R1078:1082 Flocq.Version <> major:2 var
+R1092:1096 Flocq.Version <> minor:3 var
+binder 862:866 <> parse:6
+R1114:1118 Flocq.Version <> parse:6 var
+R1138:1139 Corelib.Numbers.BinNums <> N0 constr
+R1135:1136 Corelib.Numbers.BinNums <> N0 constr

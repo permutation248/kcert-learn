@@ -1,0 +1,733 @@
+DIGEST be036da5a58cc9e023702196b545ccc3
+FKcert.Spec.ir.FloatingLogSoftware
+R453:465 Stdlib.ZArith.ZArith <> <> lib
+R467:475 Stdlib.Bool.Bool <> <> lib
+R477:479 Stdlib.micromega.Lia <> <> lib
+R516:527 Kcert.Spec.ir.FloatingBits <> <> lib
+R529:543 Kcert.Spec.ir.FloatingCompute <> <> lib
+R545:558 Kcert.Spec.ir.FloatingResult <> <> lib
+R560:580 Kcert.Spec.ir.FloatingScalarChoices <> <> lib
+R583:601 Kcert.Spec.ir.FloatingChoicePatch <> <> lib
+R603:621 Kcert.Spec.ir.FloatingExpSoftware <> <> lib
+R623:647 Kcert.Spec.ir.FloatingExpExpansionTrace <> <> lib
+R649:670 Kcert.Spec.ir.FloatingApproxSoftware <> <> lib
+def 780:795 <> fp32_signed_word
+binder 797:800 <> word:1
+R818:822 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R823:826 Kcert.Spec.ir.FloatingLogSoftware <> word:1 var
+R854:857 Kcert.Spec.ir.FloatingLogSoftware <> word:1 var
+R837:837 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R833:836 Kcert.Spec.ir.FloatingLogSoftware <> word:1 var
+def 912:928 <> fp32_log_exponent
+binder 930:933 <> word:2
+R939:952 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap def
+R955:962 Stdlib.ZArith.BinInt Z shiftr def
+R965:980 Kcert.Spec.ir.FloatingLogSoftware <> fp32_signed_word def
+R983:996 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap def
+R1003:1003 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R999:1002 Kcert.Spec.ir.FloatingLogSoftware <> word:2 var
+def 1116:1132 <> fp32_log_mantissa
+binder 1134:1137 <> word:3
+R1143:1156 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap def
+R1163:1163 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R1159:1162 Kcert.Spec.ir.FloatingLogSoftware <> word:3 var
+R1164:1177 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap def
+R1180:1187 Stdlib.ZArith.BinInt Z shiftl def
+R1190:1206 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent def
+R1208:1211 Kcert.Spec.ir.FloatingLogSoftware <> word:3 var
+def 1277:1298 <> fp32_log_exponent_word
+binder 1300:1303 <> word:4
+R1308:1321 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap def
+R1346:1346 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1324:1340 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent def
+R1342:1345 Kcert.Spec.ir.FloatingLogSoftware <> word:4 var
+def 1580:1592 <> fp32_log_poly
+R1603:1625 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+binder 1595:1601 <> choices:5
+R1634:1636 Corelib.Init.Datatypes <> nat ind
+binder 1629:1632 <> site:6
+R1644:1644 Corelib.Numbers.BinNums <> Z ind
+binder 1640:1640 <> f:7
+binder 1642:1642 <> s:8
+R1649:1649 Corelib.Numbers.BinNums <> Z ind
+R1663:1677 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R1679:1685 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R1687:1690 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R1703:1703 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 1659:1660 <> q6:9
+R1728:1742 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R1744:1750 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R1757:1757 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1753:1756 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R1761:1762 Kcert.Spec.ir.FloatingLogSoftware <> q6:9 var
+R1764:1764 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 1724:1725 <> q5:10
+R1789:1803 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R1805:1811 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R1818:1818 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1814:1817 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R1822:1823 Kcert.Spec.ir.FloatingLogSoftware <> q5:10 var
+R1825:1825 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 1785:1786 <> q4:11
+R1850:1864 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R1866:1872 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R1879:1879 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1875:1878 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R1883:1884 Kcert.Spec.ir.FloatingLogSoftware <> q4:11 var
+R1886:1886 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 1846:1847 <> q3:12
+R1911:1925 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R1927:1933 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R1940:1940 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1936:1939 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R1944:1945 Kcert.Spec.ir.FloatingLogSoftware <> q3:12 var
+R1947:1947 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 1907:1908 <> q2:13
+R1972:1986 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R1988:1994 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R2001:2001 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1997:2000 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R2006:2007 Kcert.Spec.ir.FloatingLogSoftware <> q2:13 var
+R2009:2009 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 1968:1969 <> q1:14
+R2034:2048 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2050:2056 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R2063:2063 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2059:2062 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R2068:2069 Kcert.Spec.ir.FloatingLogSoftware <> q1:14 var
+R2071:2071 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+binder 2030:2031 <> q0:15
+R2088:2102 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R2104:2110 Kcert.Spec.ir.FloatingLogSoftware <> choices:5 var
+R2117:2117 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2113:2116 Kcert.Spec.ir.FloatingLogSoftware <> site:6 var
+R2122:2123 Kcert.Spec.ir.FloatingLogSoftware <> q0:15 var
+R2125:2125 Kcert.Spec.ir.FloatingLogSoftware <> s:8 var
+R2127:2127 Kcert.Spec.ir.FloatingLogSoftware <> f:7 var
+def 2387:2407 <> fp32_log_approx_graph
+R2418:2440 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+binder 2410:2416 <> choices:16
+binder 2443:2445 <> raw:17
+R2449:2449 Corelib.Numbers.BinNums <> Z ind
+R2473:2476 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R2470:2472 Kcert.Spec.ir.FloatingLogSoftware <> raw:17 var
+binder 2459:2467 <> subnormal:18
+R2501:2518 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2520:2526 Kcert.Spec.ir.FloatingLogSoftware <> choices:16 var
+R2530:2544 Kcert.Spec.ir.FloatingCompute <> ComputeMultiply constr
+R2546:2548 Kcert.Spec.ir.FloatingLogSoftware <> raw:17 var
+binder 2493:2498 <> scaled:19
+R2579:2587 Kcert.Spec.ir.FloatingLogSoftware <> subnormal:18 var
+R2606:2608 Kcert.Spec.ir.FloatingLogSoftware <> raw:17 var
+R2594:2599 Kcert.Spec.ir.FloatingLogSoftware <> scaled:19 var
+binder 2569:2573 <> input:20
+R2627:2635 Kcert.Spec.ir.FloatingLogSoftware <> subnormal:18 var
+binder 2618:2621 <> bias:21
+R2687:2704 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2706:2712 Kcert.Spec.ir.FloatingLogSoftware <> choices:16 var
+R2717:2726 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R2729:2750 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent_word def
+R2752:2756 Kcert.Spec.ir.FloatingLogSoftware <> input:20 var
+R2759:2762 Kcert.Spec.ir.FloatingLogSoftware <> bias:21 var
+binder 2677:2684 <> exponent:22
+R2781:2798 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2800:2806 Kcert.Spec.ir.FloatingLogSoftware <> choices:16 var
+R2811:2820 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R2823:2839 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_mantissa def
+R2841:2845 Kcert.Spec.ir.FloatingLogSoftware <> input:20 var
+binder 2772:2778 <> reduced:23
+R2875:2892 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R2894:2900 Kcert.Spec.ir.FloatingLogSoftware <> choices:16 var
+R2905:2919 Kcert.Spec.ir.FloatingCompute <> ComputeMultiply constr
+R2921:2927 Kcert.Spec.ir.FloatingLogSoftware <> reduced:23 var
+R2929:2935 Kcert.Spec.ir.FloatingLogSoftware <> reduced:23 var
+binder 2867:2872 <> square:24
+R2957:2969 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_poly def
+R2971:2977 Kcert.Spec.ir.FloatingLogSoftware <> choices:16 var
+R2982:2988 Kcert.Spec.ir.FloatingLogSoftware <> reduced:23 var
+R2990:2995 Kcert.Spec.ir.FloatingLogSoftware <> square:24 var
+binder 2945:2954 <> polynomial:25
+R3013:3027 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R3029:3035 Kcert.Spec.ir.FloatingLogSoftware <> choices:16 var
+R3040:3047 Kcert.Spec.ir.FloatingLogSoftware <> exponent:22 var
+R3060:3069 Kcert.Spec.ir.FloatingLogSoftware <> polynomial:25 var
+binder 3005:3010 <> result:26
+R3096:3099 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R3081:3085 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R3078:3080 Kcert.Spec.ir.FloatingLogSoftware <> raw:17 var
+R3137:3140 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R3141:3143 Kcert.Spec.ir.FloatingLogSoftware <> raw:17 var
+R3173:3176 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R3170:3172 Kcert.Spec.ir.FloatingLogSoftware <> raw:17 var
+R3209:3214 Kcert.Spec.ir.FloatingLogSoftware <> result:26 var
+def 3228:3242 <> fp32_log_approx
+binder 3244:3246 <> raw:27
+R3250:3255 Corelib.Init.Datatypes <> option ind
+R3257:3257 Corelib.Numbers.BinNums <> Z ind
+R3266:3284 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R3286:3293 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R3295:3297 Kcert.Spec.ir.FloatingLogSoftware <> raw:27 var
+R3365:3368 Corelib.Init.Datatypes <> None constr
+R3304:3307 Corelib.Init.Datatypes <> Some constr
+R3310:3330 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph def
+R3332:3353 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_choices def
+R3355:3357 Kcert.Spec.ir.FloatingLogSoftware <> raw:27 var
+def 3620:3642 <> fp32_log1p_approx_graph
+R3653:3675 Kcert.Spec.ir.FloatingScalarChoices <> fp32_arithmetic_choices rec
+binder 3645:3651 <> choices:28
+binder 3678:3680 <> raw:29
+R3684:3684 Corelib.Numbers.BinNums <> Z ind
+R3699:3716 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3718:3724 Kcert.Spec.ir.FloatingLogSoftware <> choices:28 var
+R3728:3737 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3739:3741 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+binder 3694:3696 <> sum:30
+R3772:3789 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3791:3797 Kcert.Spec.ir.FloatingLogSoftware <> choices:28 var
+R3802:3811 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3814:3835 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent_word def
+R3837:3839 Kcert.Spec.ir.FloatingLogSoftware <> sum:30 var
+binder 3762:3769 <> exponent:31
+R3870:3887 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R3889:3895 Kcert.Spec.ir.FloatingLogSoftware <> choices:28 var
+R3900:3909 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3912:3928 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_mantissa def
+R3930:3932 Kcert.Spec.ir.FloatingLogSoftware <> sum:30 var
+binder 3861:3867 <> shifted:32
+R3987:3990 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R3966:3982 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent def
+R3984:3986 Kcert.Spec.ir.FloatingLogSoftware <> sum:30 var
+R4007:4013 Kcert.Spec.ir.FloatingLogSoftware <> shifted:32 var
+R3998:4000 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+binder 3954:3960 <> reduced:33
+R4031:4048 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary proj
+R4050:4056 Kcert.Spec.ir.FloatingLogSoftware <> choices:28 var
+R4061:4075 Kcert.Spec.ir.FloatingCompute <> ComputeMultiply constr
+R4077:4083 Kcert.Spec.ir.FloatingLogSoftware <> reduced:33 var
+R4085:4091 Kcert.Spec.ir.FloatingLogSoftware <> reduced:33 var
+binder 4023:4028 <> square:34
+R4113:4125 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_poly def
+R4127:4133 Kcert.Spec.ir.FloatingLogSoftware <> choices:28 var
+R4138:4144 Kcert.Spec.ir.FloatingLogSoftware <> reduced:33 var
+R4146:4151 Kcert.Spec.ir.FloatingLogSoftware <> square:34 var
+binder 4101:4110 <> polynomial:35
+R4169:4183 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma proj
+R4185:4191 Kcert.Spec.ir.FloatingLogSoftware <> choices:28 var
+R4196:4203 Kcert.Spec.ir.FloatingLogSoftware <> exponent:31 var
+R4216:4225 Kcert.Spec.ir.FloatingLogSoftware <> polynomial:35 var
+binder 4161:4166 <> result:36
+R4237:4240 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R4234:4236 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+R4280:4283 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R4287:4291 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R4284:4286 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+R4338:4341 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R4342:4344 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+R4374:4377 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R4371:4373 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+R4417:4420 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R4414:4416 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+R4453:4458 Kcert.Spec.ir.FloatingLogSoftware <> result:36 var
+R4257:4259 Kcert.Spec.ir.FloatingLogSoftware <> raw:29 var
+def 4472:4488 <> fp32_log1p_approx
+binder 4490:4492 <> raw:37
+R4496:4501 Corelib.Init.Datatypes <> option ind
+R4503:4503 Corelib.Numbers.BinNums <> Z ind
+R4512:4530 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R4532:4539 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R4541:4543 Kcert.Spec.ir.FloatingLogSoftware <> raw:37 var
+R4613:4616 Corelib.Init.Datatypes <> None constr
+R4550:4553 Corelib.Init.Datatypes <> Some constr
+R4556:4578 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph def
+R4580:4601 Kcert.Spec.ir.FloatingChoicePatch <> fp32_reference_choices def
+R4603:4605 Kcert.Spec.ir.FloatingLogSoftware <> raw:37 var
+prf 4626:4648 <> fp32_log_exponent_valid
+binder 4659:4662 <> word:38
+R4664:4681 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4683:4690 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R4693:4709 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent def
+R4711:4714 Kcert.Spec.ir.FloatingLogSoftware <> word:38 var
+R4738:4757 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+R4738:4757 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+prf 4771:4793 <> fp32_log_mantissa_valid
+binder 4804:4807 <> word:39
+R4809:4826 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4828:4835 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R4838:4854 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_mantissa def
+R4856:4859 Kcert.Spec.ir.FloatingLogSoftware <> word:39 var
+R4883:4902 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+R4883:4902 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+prf 4916:4943 <> fp32_log_exponent_word_valid
+binder 4954:4957 <> word:40
+R4959:4976 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R4978:4985 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R4988:5009 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent_word def
+R5011:5014 Kcert.Spec.ir.FloatingLogSoftware <> word:40 var
+R5038:5057 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+R5038:5057 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+prf 5071:5089 <> fp32_log_poly_valid
+binder 5100:5106 <> choices:41
+binder 5108:5111 <> site:42
+binder 5113:5113 <> f:43
+binder 5115:5115 <> s:44
+R5148:5151 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5119:5136 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R5138:5145 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R5147:5147 Kcert.Spec.ir.FloatingLogSoftware <> f:43 var
+R5181:5185 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5152:5169 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R5171:5178 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R5180:5180 Kcert.Spec.ir.FloatingLogSoftware <> s:44 var
+R5186:5203 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R5205:5212 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R5215:5227 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_poly def
+R5229:5235 Kcert.Spec.ir.FloatingLogSoftware <> choices:41 var
+R5237:5240 Kcert.Spec.ir.FloatingLogSoftware <> site:42 var
+R5242:5242 Kcert.Spec.ir.FloatingLogSoftware <> f:43 var
+R5244:5244 Kcert.Spec.ir.FloatingLogSoftware <> s:44 var
+R5291:5303 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_poly def
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5321:5341 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5369:5387 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+R5454:5472 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_poly_valid thm
+R5480:5500 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_fma_valid thm
+R5508:5531 Kcert.Spec.ir.FloatingScalarChoices <> fp32_choice_binary_valid thm
+R5542:5564 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_mantissa_valid thm
+R5572:5599 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_exponent_word_valid thm
+R5607:5626 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_word_wrap_valid thm
+R5637:5655 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_constant_valid thm
+prf 5671:5697 <> fp32_log_approx_graph_valid
+binder 5708:5714 <> choices:45
+binder 5716:5718 <> raw:46
+R5753:5756 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5722:5739 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R5741:5748 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R5750:5752 Kcert.Spec.ir.FloatingLogSoftware <> raw:46 var
+R5757:5774 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R5776:5783 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R5786:5806 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph def
+R5808:5814 Kcert.Spec.ir.FloatingLogSoftware <> choices:45 var
+R5816:5818 Kcert.Spec.ir.FloatingLogSoftware <> raw:46 var
+R5862:5882 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph def
+prf 6013:6041 <> fp32_log1p_approx_graph_valid
+binder 6052:6058 <> choices:47
+binder 6060:6062 <> raw:48
+R6097:6100 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6066:6083 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R6085:6092 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R6094:6096 Kcert.Spec.ir.FloatingLogSoftware <> raw:48 var
+R6101:6118 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R6120:6127 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R6130:6152 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph def
+R6154:6160 Kcert.Spec.ir.FloatingLogSoftware <> choices:47 var
+R6162:6164 Kcert.Spec.ir.FloatingLogSoftware <> raw:48 var
+R6208:6230 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph def
+prf 6362:6384 <> fp32_log_approx_defined
+binder 6395:6397 <> raw:49
+R6430:6434 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6399:6416 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R6418:6425 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R6427:6429 Kcert.Spec.ir.FloatingLogSoftware <> raw:49 var
+R6435:6441 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R6448:6448 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 6442:6447 <> result:50
+R6480:6483 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6468:6468 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6449:6463 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R6465:6467 Kcert.Spec.ir.FloatingLogSoftware <> raw:49 var
+R6469:6472 Corelib.Init.Datatypes <> Some constr
+R6474:6479 Kcert.Spec.ir.FloatingLogSoftware <> result:50 var
+R6484:6501 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R6503:6510 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R6512:6517 Kcert.Spec.ir.FloatingLogSoftware <> result:50 var
+R6552:6566 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R6577:6581 Corelib.Init.Logic <> proj2 thm
+R6584:6607 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R6577:6581 Corelib.Init.Logic <> proj2 thm
+R6584:6607 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R6577:6581 Corelib.Init.Logic <> proj2 thm
+R6584:6607 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R6656:6682 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph_valid thm
+R6656:6682 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph_valid thm
+prf 6711:6735 <> fp32_log1p_approx_defined
+binder 6746:6748 <> raw:51
+R6781:6785 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6750:6767 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R6769:6776 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R6778:6780 Kcert.Spec.ir.FloatingLogSoftware <> raw:51 var
+R6786:6792 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R6799:6799 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 6793:6798 <> result:52
+R6833:6836 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R6821:6821 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6800:6816 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R6818:6820 Kcert.Spec.ir.FloatingLogSoftware <> raw:51 var
+R6822:6825 Corelib.Init.Datatypes <> Some constr
+R6827:6832 Kcert.Spec.ir.FloatingLogSoftware <> result:52 var
+R6837:6854 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R6856:6863 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R6865:6870 Kcert.Spec.ir.FloatingLogSoftware <> result:52 var
+R6905:6921 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R6932:6936 Corelib.Init.Logic <> proj2 thm
+R6939:6962 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R6932:6936 Corelib.Init.Logic <> proj2 thm
+R6939:6962 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R6932:6936 Corelib.Init.Logic <> proj2 thm
+R6939:6962 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R7011:7039 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph_valid thm
+R7011:7039 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph_valid thm
+prf 7068:7088 <> fp32_log_approx_valid
+binder 7099:7101 <> raw:53
+binder 7103:7108 <> result:54
+R7143:7146 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7131:7131 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7112:7126 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R7128:7130 Kcert.Spec.ir.FloatingLogSoftware <> raw:53 var
+R7132:7135 Corelib.Init.Datatypes <> Some constr
+R7137:7142 Kcert.Spec.ir.FloatingLogSoftware <> result:54 var
+R7147:7164 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R7166:7173 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7175:7180 Kcert.Spec.ir.FloatingLogSoftware <> result:54 var
+R7225:7239 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R7265:7283 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7285:7292 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7265:7283 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7285:7292 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7333:7356 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R7333:7356 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R7400:7426 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph_valid thm
+R7400:7426 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph_valid thm
+prf 7454:7476 <> fp32_log1p_approx_valid
+binder 7487:7489 <> raw:55
+binder 7491:7496 <> result:56
+R7533:7536 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7521:7521 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7500:7516 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R7518:7520 Kcert.Spec.ir.FloatingLogSoftware <> raw:55 var
+R7522:7525 Corelib.Init.Datatypes <> Some constr
+R7527:7532 Kcert.Spec.ir.FloatingLogSoftware <> result:56 var
+R7537:7554 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R7556:7563 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7565:7570 Kcert.Spec.ir.FloatingLogSoftware <> result:56 var
+R7615:7631 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R7657:7675 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7677:7684 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7657:7675 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R7677:7684 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7725:7748 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R7725:7748 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R7792:7820 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph_valid thm
+R7792:7820 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph_valid thm
+prf 7848:7870 <> fp32_log_approx_invalid
+binder 7881:7883 <> raw:57
+R7917:7920 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7885:7885 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R7886:7903 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R7905:7912 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R7914:7916 Kcert.Spec.ir.FloatingLogSoftware <> raw:57 var
+R7940:7940 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7921:7935 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R7937:7939 Kcert.Spec.ir.FloatingLogSoftware <> raw:57 var
+R7941:7944 Corelib.Init.Datatypes <> None constr
+R7981:7995 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R8009:8027 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8029:8036 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8060:8083 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R8009:8027 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8029:8036 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8060:8083 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+prf 8135:8159 <> fp32_log1p_approx_invalid
+binder 8170:8172 <> raw:58
+R8206:8209 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8174:8174 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R8175:8192 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R8194:8201 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8203:8205 Kcert.Spec.ir.FloatingLogSoftware <> raw:58 var
+R8231:8231 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8210:8226 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R8228:8230 Kcert.Spec.ir.FloatingLogSoftware <> raw:58 var
+R8232:8235 Corelib.Init.Datatypes <> None constr
+R8272:8288 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R8302:8320 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8322:8329 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8353:8376 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R8302:8320 Kcert.Spec.ir.FloatingBits <> floating_raw_validb def
+R8322:8329 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8353:8376 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+prf 8471:8489 <> fp32_log_approx_nan
+binder 8500:8502 <> raw:59
+R8537:8540 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8506:8523 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R8525:8532 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8534:8536 Kcert.Spec.ir.FloatingLogSoftware <> raw:59 var
+R8569:8573 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8541:8555 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R8557:8564 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8566:8568 Kcert.Spec.ir.FloatingLogSoftware <> raw:59 var
+R8593:8593 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8574:8588 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R8590:8592 Kcert.Spec.ir.FloatingLogSoftware <> raw:59 var
+R8594:8597 Corelib.Init.Datatypes <> Some constr
+R8600:8619 Kcert.Spec.ir.FloatingCompute <> floating_compute_nan def
+R8621:8628 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R8667:8684 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R8701:8724 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_nan_guard_magnitude thm
+R8667:8684 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R8701:8724 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_nan_guard_magnitude thm
+R8701:8724 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_nan_guard_magnitude thm
+R8755:8762 Stdlib.ZArith.BinInt Z ltb_lt thm
+R8755:8762 Stdlib.ZArith.BinInt Z ltb_lt thm
+R8780:8794 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R8796:8816 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph def
+R8827:8831 Corelib.Init.Logic <> proj2 thm
+R8834:8857 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R8827:8831 Corelib.Init.Logic <> proj2 thm
+R8834:8857 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R8827:8831 Corelib.Init.Logic <> proj2 thm
+R8834:8857 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R8901:8915 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R8901:8915 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R8978:8979 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R8963:8967 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R8995:9002 Stdlib.ZArith.BinInt Z mod_le thm
+R9011:9028 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R8978:8979 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R8963:8967 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R8995:9002 Stdlib.ZArith.BinInt Z mod_le thm
+R9068:9072 Corelib.Init.Logic <> proj2 thm
+R9075:9083 Stdlib.ZArith.BinInt Z eqb_neq thm
+R9089:9093 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R9122:9126 Corelib.Init.Logic <> proj2 thm
+R9129:9136 Stdlib.ZArith.BinInt Z ltb_lt thm
+R9068:9072 Corelib.Init.Logic <> proj2 thm
+R9075:9083 Stdlib.ZArith.BinInt Z eqb_neq thm
+R9089:9093 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R9068:9072 Corelib.Init.Logic <> proj2 thm
+R9075:9083 Stdlib.ZArith.BinInt Z eqb_neq thm
+R9089:9093 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R9122:9126 Corelib.Init.Logic <> proj2 thm
+R9129:9136 Stdlib.ZArith.BinInt Z ltb_lt thm
+R9122:9126 Corelib.Init.Logic <> proj2 thm
+R9129:9136 Stdlib.ZArith.BinInt Z ltb_lt thm
+prf 9194:9214 <> fp32_log1p_approx_nan
+binder 9225:9227 <> raw:60
+R9262:9265 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9231:9248 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R9250:9257 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R9259:9261 Kcert.Spec.ir.FloatingLogSoftware <> raw:60 var
+R9294:9298 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9266:9280 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R9282:9289 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R9291:9293 Kcert.Spec.ir.FloatingLogSoftware <> raw:60 var
+R9320:9320 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9299:9315 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R9317:9319 Kcert.Spec.ir.FloatingLogSoftware <> raw:60 var
+R9321:9324 Corelib.Init.Datatypes <> Some constr
+R9327:9346 Kcert.Spec.ir.FloatingCompute <> floating_compute_nan def
+R9348:9355 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R9394:9411 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R9428:9451 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_nan_guard_magnitude thm
+R9394:9411 Kcert.Spec.ir.FloatingResult <> floating_nanb_spec thm
+R9428:9451 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_nan_guard_magnitude thm
+R9428:9451 Kcert.Spec.ir.FloatingApproxSoftware <> fp32_nan_guard_magnitude thm
+R9483:9499 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R9501:9523 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph def
+R9534:9538 Corelib.Init.Logic <> proj2 thm
+R9541:9564 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R9534:9538 Corelib.Init.Logic <> proj2 thm
+R9541:9564 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R9534:9538 Corelib.Init.Logic <> proj2 thm
+R9541:9564 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R9616:9619 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R9616:9619 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R9664:9671 Stdlib.ZArith.BinInt Z eqb_eq thm
+R9664:9671 Stdlib.ZArith.BinInt Z eqb_eq thm
+prf 9718:9742 <> fp32_log_approx_congruent
+binder 9753:9757 <> first:61
+binder 9759:9764 <> second:62
+R9811:9814 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9768:9788 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R9790:9797 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R9799:9803 Kcert.Spec.ir.FloatingLogSoftware <> first:61 var
+R9805:9810 Kcert.Spec.ir.FloatingLogSoftware <> second:62 var
+R9836:9836 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9815:9829 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R9831:9835 Kcert.Spec.ir.FloatingLogSoftware <> first:61 var
+R9837:9851 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R9853:9858 Kcert.Spec.ir.FloatingLogSoftware <> second:62 var
+R9966:9984 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_nan thm
+R9986:10004 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_nan thm
+R9966:9984 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_nan thm
+R9966:9984 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_nan thm
+R9986:10004 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_nan thm
+R9986:10004 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_nan thm
+prf 10046:10072 <> fp32_log1p_approx_congruent
+binder 10083:10087 <> first:63
+binder 10089:10094 <> second:64
+R10141:10144 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10098:10118 Kcert.Spec.ir.FloatingResult <> floating_result_equiv def
+R10120:10127 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R10129:10133 Kcert.Spec.ir.FloatingLogSoftware <> first:63 var
+R10135:10140 Kcert.Spec.ir.FloatingLogSoftware <> second:64 var
+R10168:10168 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10145:10161 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R10163:10167 Kcert.Spec.ir.FloatingLogSoftware <> first:63 var
+R10169:10185 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R10187:10192 Kcert.Spec.ir.FloatingLogSoftware <> second:64 var
+R10300:10320 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_nan thm
+R10322:10342 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_nan thm
+R10300:10320 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_nan thm
+R10300:10320 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_nan thm
+R10322:10342 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_nan thm
+R10322:10342 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_nan thm
+prf 10414:10446 <> fp32_log_approx_positive_infinity
+R10476:10476 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10450:10464 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R10477:10480 Corelib.Init.Datatypes <> Some constr
+prf 10538:10564 <> fp32_log_approx_signed_zero
+R10585:10588 Corelib.Init.Datatypes <> bool ind
+binder 10576:10583 <> negative:65
+R10645:10645 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10593:10607 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R10613:10620 Kcert.Spec.ir.FloatingLogSoftware <> negative:65 var
+R10646:10649 Corelib.Init.Datatypes <> Some constr
+prf 10717:10735 <> fp32_log_approx_one
+R10765:10765 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10739:10753 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R10766:10769 Corelib.Init.Datatypes <> Some constr
+prf 10818:10841 <> fp32_log_approx_negative
+binder 10852:10854 <> raw:66
+R10881:10885 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10866:10866 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R10870:10870 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R10867:10869 Kcert.Spec.ir.FloatingLogSoftware <> raw:66 var
+R10867:10869 Kcert.Spec.ir.FloatingLogSoftware <> raw:66 var
+R10905:10905 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10886:10900 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R10902:10904 Kcert.Spec.ir.FloatingLogSoftware <> raw:66 var
+R10906:10909 Corelib.Init.Datatypes <> Some constr
+R10955:10969 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx def
+R10971:10991 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log_approx_graph def
+R11004:11008 Corelib.Init.Logic <> proj2 thm
+R11063:11080 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R11011:11034 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R11036:11043 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R11004:11008 Corelib.Init.Logic <> proj2 thm
+R11063:11080 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R11011:11034 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R11036:11043 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R11004:11008 Corelib.Init.Logic <> proj2 thm
+R11063:11080 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R11011:11034 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R11036:11043 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R11139:11139 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11124:11128 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R11143:11143 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11139:11139 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11124:11128 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R11143:11143 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11168:11175 Stdlib.ZArith.BinInt Z mod_eq thm
+R11208:11208 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11197:11197 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R11253:11253 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11231:11242 Stdlib.ZArith.BinInt Z div_unique thm
+R11168:11175 Stdlib.ZArith.BinInt Z mod_eq thm
+R11168:11175 Stdlib.ZArith.BinInt Z mod_eq thm
+R11208:11208 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11197:11197 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R11253:11253 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11231:11242 Stdlib.ZArith.BinInt Z div_unique thm
+R11312:11316 Corelib.Init.Logic <> proj2 thm
+R11319:11327 Stdlib.ZArith.BinInt Z eqb_neq thm
+R11333:11333 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11362:11366 Corelib.Init.Logic <> proj2 thm
+R11369:11376 Stdlib.ZArith.BinInt Z ltb_lt thm
+R11312:11316 Corelib.Init.Logic <> proj2 thm
+R11319:11327 Stdlib.ZArith.BinInt Z eqb_neq thm
+R11333:11333 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11312:11316 Corelib.Init.Logic <> proj2 thm
+R11319:11327 Stdlib.ZArith.BinInt Z eqb_neq thm
+R11333:11333 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R11362:11366 Corelib.Init.Logic <> proj2 thm
+R11369:11376 Stdlib.ZArith.BinInt Z ltb_lt thm
+R11362:11366 Corelib.Init.Logic <> proj2 thm
+R11369:11376 Stdlib.ZArith.BinInt Z ltb_lt thm
+prf 11434:11468 <> fp32_log1p_approx_positive_infinity
+R11500:11500 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11472:11488 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R11501:11504 Corelib.Init.Datatypes <> Some constr
+prf 11562:11588 <> fp32_log1p_approx_minus_one
+R11620:11620 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11592:11608 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R11621:11624 Corelib.Init.Datatypes <> Some constr
+prf 11682:11710 <> fp32_log1p_approx_signed_zero
+R11731:11734 Corelib.Init.Datatypes <> bool ind
+binder 11722:11729 <> negative:67
+R11793:11793 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11739:11755 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R11761:11768 Kcert.Spec.ir.FloatingLogSoftware <> negative:67 var
+R11794:11797 Corelib.Init.Datatypes <> Some constr
+R11803:11810 Kcert.Spec.ir.FloatingLogSoftware <> negative:67 var
+prf 11891:11923 <> fp32_log1p_approx_below_minus_one
+binder 11934:11936 <> raw:68
+R11963:11967 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11948:11948 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R11952:11952 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x_'<'_x not
+R11949:11951 Kcert.Spec.ir.FloatingLogSoftware <> raw:68 var
+R11949:11951 Kcert.Spec.ir.FloatingLogSoftware <> raw:68 var
+R11989:11989 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11968:11984 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R11986:11988 Kcert.Spec.ir.FloatingLogSoftware <> raw:68 var
+R11990:11993 Corelib.Init.Datatypes <> Some constr
+R12039:12055 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx def
+R12057:12079 Kcert.Spec.ir.FloatingLogSoftware <> fp32_log1p_approx_graph def
+R12092:12096 Corelib.Init.Logic <> proj2 thm
+R12151:12168 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R12099:12122 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R12124:12131 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R12092:12096 Corelib.Init.Logic <> proj2 thm
+R12151:12168 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R12099:12122 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R12124:12131 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R12092:12096 Corelib.Init.Logic <> proj2 thm
+R12151:12168 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R12099:12122 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R12124:12131 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R12200:12204 Corelib.Init.Logic <> proj2 thm
+R12207:12215 Stdlib.ZArith.BinInt Z eqb_neq thm
+R12200:12204 Corelib.Init.Logic <> proj2 thm
+R12207:12215 Stdlib.ZArith.BinInt Z eqb_neq thm
+R12200:12204 Corelib.Init.Logic <> proj2 thm
+R12207:12215 Stdlib.ZArith.BinInt Z eqb_neq thm
+R12267:12270 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R12274:12278 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R12267:12270 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R12274:12278 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R12317:12321 Corelib.Init.Logic <> proj2 thm
+R12324:12331 Stdlib.ZArith.BinInt Z ltb_lt thm
+R12317:12321 Corelib.Init.Logic <> proj2 thm
+R12324:12331 Stdlib.ZArith.BinInt Z ltb_lt thm
+R12317:12321 Corelib.Init.Logic <> proj2 thm
+R12324:12331 Stdlib.ZArith.BinInt Z ltb_lt thm

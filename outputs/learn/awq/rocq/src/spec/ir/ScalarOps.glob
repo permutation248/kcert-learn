@@ -1,0 +1,578 @@
+DIGEST 20da835016339632521f834e4ed295e7
+FKcert.Spec.ir.ScalarOps
+R209:222 Stdlib.Strings.String <> <> lib
+R224:233 Stdlib.Lists.List <> <> lib
+R235:247 Stdlib.ZArith.ZArith <> <> lib
+R249:257 Stdlib.Bool.Bool <> <> lib
+R259:272 Stdlib.Arith.PeanoNat <> <> lib
+R274:276 Stdlib.micromega.Lia <> <> lib
+R313:318 Kcert.Spec.ir.Scalar <> <> lib
+R328:340 Stdlib.Lists.List ListNotations <> mod
+ind 354:366 <> binary_opcode
+constr 375:377 <> Add
+constr 381:383 <> Sub
+constr 387:389 <> Mul
+constr 393:396 <> DivS
+constr 400:403 <> DivU
+constr 407:410 <> RemS
+constr 414:417 <> RemU
+constr 423:425 <> And
+constr 429:430 <> Or
+constr 434:436 <> Xor
+constr 440:448 <> ShiftLeft
+constr 452:462 <> ShiftRightS
+constr 466:476 <> ShiftRightU
+scheme 354:366 <> binary_opcode_rect
+scheme 354:366 <> binary_opcode_ind
+scheme 354:366 <> binary_opcode_rec
+scheme 354:366 <> binary_opcode_sind
+ind 490:506 <> integer_predicate
+constr 515:516 <> Eq
+constr 520:521 <> Ne
+constr 525:527 <> SLt
+constr 531:533 <> SLe
+constr 537:539 <> SGt
+constr 543:545 <> SGe
+constr 549:551 <> ULt
+constr 555:557 <> ULe
+constr 561:563 <> UGt
+constr 567:569 <> UGe
+scheme 490:506 <> integer_predicate_rect
+scheme 490:506 <> integer_predicate_ind
+scheme 490:506 <> integer_predicate_rec
+scheme 490:506 <> integer_predicate_sind
+ind 583:593 <> cast_opcode
+constr 598:604 <> ExtendS
+constr 608:614 <> ExtendU
+constr 618:625 <> Truncate
+constr 629:638 <> IndexCastS
+constr 642:651 <> IndexCastU
+scheme 583:593 <> cast_opcode_rect
+scheme 583:593 <> cast_opcode_ind
+scheme 583:593 <> cast_opcode_rec
+scheme 583:593 <> cast_opcode_sind
+ind 665:677 <> scalar_opcode
+constr 686:693 <> Constant
+constr 710:715 <> Binary
+constr 746:752 <> Compare
+constr 790:793 <> Cast
+constr 822:827 <> Select
+constr 833:845 <> UnknownScalar
+R703:703 Corelib.Numbers.BinNums <> Z ind
+binder 696:699 <> bits:9
+R727:739 Kcert.Spec.ir.ScalarOps <> binary_opcode ind
+binder 718:723 <> opcode:10
+R767:783 Kcert.Spec.ir.ScalarOps <> integer_predicate ind
+binder 755:763 <> predicate:11
+R805:815 Kcert.Spec.ir.ScalarOps <> cast_opcode ind
+binder 796:801 <> opcode:12
+R855:860 Stdlib.Strings.String <> string ind
+binder 848:851 <> name:13
+scheme 665:677 <> scalar_opcode_rect
+scheme 665:677 <> scalar_opcode_ind
+scheme 665:677 <> scalar_opcode_rec
+scheme 665:677 <> scalar_opcode_sind
+ind 875:889 <> scalar_property
+constr 898:910 <> OverflowFlags
+constr 933:941 <> ExactFlag
+constr 947:961 <> UnknownProperty
+R923:926 Corelib.Init.Datatypes <> bool ind
+binder 913:915 <> nsw:16
+binder 917:919 <> nuw:17
+R971:976 Stdlib.Strings.String <> string ind
+binder 964:967 <> name:18
+scheme 875:889 <> scalar_property_rect
+scheme 875:889 <> scalar_property_ind
+scheme 875:889 <> scalar_property_rec
+scheme 875:889 <> scalar_property_sind
+rec 988:1003 <> scalar_operation
+proj 1012:1029 <> scalar_instruction
+proj 1050:1064 <> scalar_operands
+proj 1088:1100 <> scalar_result
+proj 1119:1135 <> scalar_properties
+R1033:1045 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+R1068:1071 Corelib.Init.Datatypes <> list ind
+R1073:1083 Kcert.Spec.ir.Scalar <> scalar_type ind
+R1104:1114 Kcert.Spec.ir.Scalar <> scalar_type ind
+R1139:1142 Corelib.Init.Datatypes <> list ind
+R1144:1158 Kcert.Spec.ir.ScalarOps <> scalar_property ind
+def 1176:1198 <> supports_overflow_flags
+R1205:1217 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 1201:1201 <> i:24
+R1222:1225 Corelib.Init.Datatypes <> bool ind
+R1238:1238 Kcert.Spec.ir.ScalarOps <> i:24 var
+R1249:1254 Kcert.Spec.ir.ScalarOps <> Binary constr
+R1256:1258 Kcert.Spec.ir.ScalarOps <> Add constr
+R1262:1267 Kcert.Spec.ir.ScalarOps <> Binary constr
+R1269:1271 Kcert.Spec.ir.ScalarOps <> Sub constr
+R1275:1280 Kcert.Spec.ir.ScalarOps <> Binary constr
+R1282:1284 Kcert.Spec.ir.ScalarOps <> Mul constr
+R1288:1293 Kcert.Spec.ir.ScalarOps <> Binary constr
+R1295:1303 Kcert.Spec.ir.ScalarOps <> ShiftLeft constr
+R1307:1310 Kcert.Spec.ir.ScalarOps <> Cast constr
+R1312:1319 Kcert.Spec.ir.ScalarOps <> Truncate constr
+R1324:1327 Corelib.Init.Datatypes <> true constr
+R1324:1327 Corelib.Init.Datatypes <> true constr
+R1324:1327 Corelib.Init.Datatypes <> true constr
+R1324:1327 Corelib.Init.Datatypes <> true constr
+R1324:1327 Corelib.Init.Datatypes <> true constr
+R1338:1342 Corelib.Init.Datatypes <> false constr
+ind 1362:1379 <> properties_allowed
+constr 1439:1454 <> PropertiesAbsent
+constr 1486:1497 <> OverflowNone
+R1386:1398 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 1382:1382 <> i:26
+R1423:1426 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1403:1406 Corelib.Init.Datatypes <> list ind
+R1408:1422 Kcert.Spec.ir.ScalarOps <> scalar_property ind
+R1458:1475 Kcert.Spec.ir.ScalarOps <> properties_allowed:27 ind
+R1479:1480 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R1477:1477 Kcert.Spec.ir.ScalarOps <> i:26 var
+R1533:1542 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1526:1528 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1501:1523 Kcert.Spec.ir.ScalarOps <> supports_overflow_flags def
+R1525:1525 Kcert.Spec.ir.ScalarOps <> i:26 var
+R1529:1532 Corelib.Init.Datatypes <> true constr
+R1543:1560 Kcert.Spec.ir.ScalarOps <> properties_allowed:27 ind
+R1564:1564 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1590:1590 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1565:1577 Kcert.Spec.ir.ScalarOps <> OverflowFlags constr
+R1579:1583 Corelib.Init.Datatypes <> false constr
+R1585:1589 Corelib.Init.Datatypes <> false constr
+R1562:1562 Kcert.Spec.ir.ScalarOps <> i:26 var
+scheme 1362:1379 <> properties_allowed_ind
+scheme 1362:1379 <> properties_allowed_sind
+def 1605:1620 <> properties_check
+R1627:1639 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 1623:1623 <> i:29
+R1648:1651 Corelib.Init.Datatypes <> list ind
+R1653:1667 Kcert.Spec.ir.ScalarOps <> scalar_property ind
+binder 1643:1644 <> ps:30
+R1672:1675 Corelib.Init.Datatypes <> bool ind
+R1688:1689 Kcert.Spec.ir.ScalarOps <> ps:30 var
+R1700:1701 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R1706:1709 Corelib.Init.Datatypes <> true constr
+R1715:1715 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1741:1741 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R1716:1728 Kcert.Spec.ir.ScalarOps <> OverflowFlags constr
+R1736:1740 Corelib.Init.Datatypes <> false constr
+R1730:1734 Corelib.Init.Datatypes <> false constr
+R1746:1768 Kcert.Spec.ir.ScalarOps <> supports_overflow_flags def
+R1770:1770 Kcert.Spec.ir.ScalarOps <> i:29 var
+R1781:1785 Corelib.Init.Datatypes <> false constr
+prf 1803:1824 <> properties_check_sound
+binder 1835:1835 <> i:32
+binder 1837:1838 <> ps:33
+R1871:1874 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1864:1866 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1843:1858 Kcert.Spec.ir.ScalarOps <> properties_check def
+R1860:1860 Kcert.Spec.ir.ScalarOps <> i:32 var
+R1862:1863 Kcert.Spec.ir.ScalarOps <> ps:33 var
+R1867:1870 Corelib.Init.Datatypes <> true constr
+R1875:1892 Kcert.Spec.ir.ScalarOps <> properties_allowed ind
+R1894:1894 Kcert.Spec.ir.ScalarOps <> i:32 var
+R1896:1897 Kcert.Spec.ir.ScalarOps <> ps:33 var
+def 2141:2152 <> cast_allowed
+R2159:2169 Kcert.Spec.ir.ScalarOps <> cast_opcode ind
+binder 2155:2155 <> c:34
+R2183:2193 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 2173:2175 <> src:35
+binder 2177:2179 <> dst:36
+R2222:2224 Kcert.Spec.ir.ScalarOps <> dst:36 var
+R2217:2219 Kcert.Spec.ir.ScalarOps <> src:35 var
+R2214:2214 Kcert.Spec.ir.ScalarOps <> c:34 var
+R2235:2241 Kcert.Spec.ir.ScalarOps <> ExtendS constr
+R2244:2250 Kcert.Spec.ir.Scalar <> Integer constr
+R2255:2261 Kcert.Spec.ir.Scalar <> Integer constr
+R2267:2273 Kcert.Spec.ir.ScalarOps <> ExtendU constr
+R2276:2282 Kcert.Spec.ir.Scalar <> Integer constr
+R2287:2293 Kcert.Spec.ir.Scalar <> Integer constr
+R2321:2323 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2307:2318 Kcert.Spec.ir.Scalar <> integer_bits def
+R2324:2335 Kcert.Spec.ir.Scalar <> integer_bits def
+R2321:2323 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2307:2318 Kcert.Spec.ir.Scalar <> integer_bits def
+R2324:2335 Kcert.Spec.ir.Scalar <> integer_bits def
+R2348:2355 Kcert.Spec.ir.ScalarOps <> Truncate constr
+R2358:2364 Kcert.Spec.ir.Scalar <> Integer constr
+R2369:2375 Kcert.Spec.ir.Scalar <> Integer constr
+R2397:2399 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2383:2394 Kcert.Spec.ir.Scalar <> integer_bits def
+R2400:2411 Kcert.Spec.ir.Scalar <> integer_bits def
+R2424:2433 Kcert.Spec.ir.ScalarOps <> IndexCastS constr
+R2436:2442 Kcert.Spec.ir.Scalar <> Integer constr
+R2447:2451 Kcert.Spec.ir.Scalar <> Index constr
+R2455:2464 Kcert.Spec.ir.ScalarOps <> IndexCastU constr
+R2467:2473 Kcert.Spec.ir.Scalar <> Integer constr
+R2478:2482 Kcert.Spec.ir.Scalar <> Index constr
+R2488:2497 Kcert.Spec.ir.ScalarOps <> IndexCastS constr
+R2500:2504 Kcert.Spec.ir.Scalar <> Index constr
+R2507:2513 Kcert.Spec.ir.Scalar <> Integer constr
+R2519:2528 Kcert.Spec.ir.ScalarOps <> IndexCastU constr
+R2531:2535 Kcert.Spec.ir.Scalar <> Index constr
+R2538:2544 Kcert.Spec.ir.Scalar <> Integer constr
+R2551:2554 Corelib.Init.Logic <> True ind
+R2551:2554 Corelib.Init.Logic <> True ind
+R2551:2554 Corelib.Init.Logic <> True ind
+R2551:2554 Corelib.Init.Logic <> True ind
+R2571:2575 Corelib.Init.Logic <> False ind
+def 2596:2605 <> cast_check
+R2612:2622 Kcert.Spec.ir.ScalarOps <> cast_opcode ind
+binder 2608:2608 <> c:40
+R2636:2646 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 2626:2628 <> src:41
+binder 2630:2632 <> dst:42
+R2651:2654 Corelib.Init.Datatypes <> bool ind
+R2675:2677 Kcert.Spec.ir.ScalarOps <> dst:42 var
+R2670:2672 Kcert.Spec.ir.ScalarOps <> src:41 var
+R2667:2667 Kcert.Spec.ir.ScalarOps <> c:40 var
+R2688:2694 Kcert.Spec.ir.ScalarOps <> ExtendS constr
+R2697:2703 Kcert.Spec.ir.Scalar <> Integer constr
+R2708:2714 Kcert.Spec.ir.Scalar <> Integer constr
+R2720:2726 Kcert.Spec.ir.ScalarOps <> ExtendU constr
+R2729:2735 Kcert.Spec.ir.Scalar <> Integer constr
+R2740:2746 Kcert.Spec.ir.Scalar <> Integer constr
+R2759:2765 Stdlib.Arith.PeanoNat Nat ltb def
+R2768:2779 Kcert.Spec.ir.Scalar <> integer_bits def
+R2785:2796 Kcert.Spec.ir.Scalar <> integer_bits def
+R2759:2765 Stdlib.Arith.PeanoNat Nat ltb def
+R2768:2779 Kcert.Spec.ir.Scalar <> integer_bits def
+R2785:2796 Kcert.Spec.ir.Scalar <> integer_bits def
+R2805:2812 Kcert.Spec.ir.ScalarOps <> Truncate constr
+R2815:2821 Kcert.Spec.ir.Scalar <> Integer constr
+R2826:2832 Kcert.Spec.ir.Scalar <> Integer constr
+R2839:2845 Stdlib.Arith.PeanoNat Nat ltb def
+R2848:2859 Kcert.Spec.ir.Scalar <> integer_bits def
+R2865:2876 Kcert.Spec.ir.Scalar <> integer_bits def
+R2885:2894 Kcert.Spec.ir.ScalarOps <> IndexCastS constr
+R2897:2903 Kcert.Spec.ir.Scalar <> Integer constr
+R2908:2912 Kcert.Spec.ir.Scalar <> Index constr
+R2916:2925 Kcert.Spec.ir.ScalarOps <> IndexCastU constr
+R2928:2934 Kcert.Spec.ir.Scalar <> Integer constr
+R2939:2943 Kcert.Spec.ir.Scalar <> Index constr
+R2949:2958 Kcert.Spec.ir.ScalarOps <> IndexCastS constr
+R2961:2965 Kcert.Spec.ir.Scalar <> Index constr
+R2968:2974 Kcert.Spec.ir.Scalar <> Integer constr
+R2980:2989 Kcert.Spec.ir.ScalarOps <> IndexCastU constr
+R2992:2996 Kcert.Spec.ir.Scalar <> Index constr
+R2999:3005 Kcert.Spec.ir.Scalar <> Integer constr
+R3012:3015 Corelib.Init.Datatypes <> true constr
+R3012:3015 Corelib.Init.Datatypes <> true constr
+R3012:3015 Corelib.Init.Datatypes <> true constr
+R3012:3015 Corelib.Init.Datatypes <> true constr
+R3032:3036 Corelib.Init.Datatypes <> false constr
+prf 3052:3066 <> cast_check_spec
+binder 3077:3077 <> c:46
+binder 3079:3081 <> src:47
+binder 3083:3085 <> dst:48
+R3117:3121 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3110:3112 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3090:3099 Kcert.Spec.ir.ScalarOps <> cast_check def
+R3101:3101 Kcert.Spec.ir.ScalarOps <> c:46 var
+R3103:3105 Kcert.Spec.ir.ScalarOps <> src:47 var
+R3107:3109 Kcert.Spec.ir.ScalarOps <> dst:48 var
+R3113:3116 Corelib.Init.Datatypes <> true constr
+R3122:3133 Kcert.Spec.ir.ScalarOps <> cast_allowed def
+R3135:3135 Kcert.Spec.ir.ScalarOps <> c:46 var
+R3137:3139 Kcert.Spec.ir.ScalarOps <> src:47 var
+R3141:3143 Kcert.Spec.ir.ScalarOps <> dst:48 var
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R3206:3215 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+def 3289:3300 <> scalar_shape
+R3307:3319 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 3303:3303 <> i:49
+R3332:3335 Corelib.Init.Datatypes <> list ind
+R3337:3347 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 3323:3328 <> inputs:50
+R3364:3374 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 3355:3360 <> result:51
+R3395:3395 Kcert.Spec.ir.ScalarOps <> i:49 var
+R3406:3413 Kcert.Spec.ir.ScalarOps <> Constant constr
+R3426:3428 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3420:3425 Kcert.Spec.ir.ScalarOps <> inputs:50 var
+R3429:3430 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3436:3441 Kcert.Spec.ir.ScalarOps <> Binary constr
+R3448:3454 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3456:3457 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3455:3455 <> t:53
+R3473:3476 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3464:3466 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3458:3463 Kcert.Spec.ir.ScalarOps <> inputs:50 var
+R3467:3467 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3469:3470 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3472:3472 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3468:3468 Kcert.Spec.ir.ScalarOps <> t:53 var
+R3471:3471 Kcert.Spec.ir.ScalarOps <> t:53 var
+R3483:3485 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3477:3482 Kcert.Spec.ir.ScalarOps <> result:51 var
+R3486:3486 Kcert.Spec.ir.ScalarOps <> t:53 var
+R3492:3498 Kcert.Spec.ir.ScalarOps <> Compare constr
+R3505:3511 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3513:3514 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3512:3512 <> t:54
+R3530:3533 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3521:3523 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3515:3520 Kcert.Spec.ir.ScalarOps <> inputs:50 var
+R3524:3524 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3526:3527 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3529:3529 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3525:3525 Kcert.Spec.ir.ScalarOps <> t:54 var
+R3528:3528 Kcert.Spec.ir.ScalarOps <> t:54 var
+R3540:3542 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3534:3539 Kcert.Spec.ir.ScalarOps <> result:51 var
+R3543:3549 Kcert.Spec.ir.Scalar <> Integer constr
+R3551:3552 Kcert.Spec.ir.Scalar <> W1 constr
+R3558:3561 Kcert.Spec.ir.ScalarOps <> Cast constr
+R3568:3574 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R3578:3579 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 3575:3577 <> src:55
+R3594:3597 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3586:3588 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3580:3585 Kcert.Spec.ir.ScalarOps <> inputs:50 var
+R3589:3589 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3593:3593 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R3590:3592 Kcert.Spec.ir.ScalarOps <> src:55 var
+R3598:3609 Kcert.Spec.ir.ScalarOps <> cast_allowed def
+R3613:3615 Kcert.Spec.ir.ScalarOps <> src:55 var
+R3617:3622 Kcert.Spec.ir.ScalarOps <> result:51 var
+R3628:3633 Kcert.Spec.ir.ScalarOps <> Select constr
+R3644:3646 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3638:3643 Kcert.Spec.ir.ScalarOps <> inputs:50 var
+R3647:3647 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3658:3659 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3666:3667 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3674:3674 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3648:3654 Kcert.Spec.ir.Scalar <> Integer constr
+R3656:3657 Kcert.Spec.ir.Scalar <> W1 constr
+R3660:3665 Kcert.Spec.ir.ScalarOps <> result:51 var
+R3668:3673 Kcert.Spec.ir.ScalarOps <> result:51 var
+R3680:3692 Kcert.Spec.ir.ScalarOps <> UnknownScalar constr
+R3699:3703 Corelib.Init.Logic <> False ind
+def 3724:3741 <> scalar_shape_check
+R3748:3760 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 3744:3744 <> i:56
+R3773:3776 Corelib.Init.Datatypes <> list ind
+R3778:3788 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 3764:3769 <> inputs:57
+R3805:3815 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 3796:3801 <> result:58
+R3820:3823 Corelib.Init.Datatypes <> bool ind
+R3839:3844 Kcert.Spec.ir.ScalarOps <> inputs:57 var
+R3836:3836 Kcert.Spec.ir.ScalarOps <> i:56 var
+R3855:3862 Kcert.Spec.ir.ScalarOps <> Constant constr
+R3867:3868 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3873:3876 Corelib.Init.Datatypes <> true constr
+R3882:3887 Kcert.Spec.ir.ScalarOps <> Binary constr
+R3892:3892 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3894:3895 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3897:3897 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3921:3924 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3902:3916 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R3925:3939 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R3941:3946 Kcert.Spec.ir.ScalarOps <> result:58 var
+R3954:3960 Kcert.Spec.ir.ScalarOps <> Compare constr
+R3965:3965 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3967:3968 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3970:3970 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R3994:3997 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R3975:3989 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R3998:4012 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R4014:4019 Kcert.Spec.ir.ScalarOps <> result:58 var
+R4022:4028 Kcert.Spec.ir.Scalar <> Integer constr
+R4030:4031 Kcert.Spec.ir.Scalar <> W1 constr
+R4038:4041 Kcert.Spec.ir.ScalarOps <> Cast constr
+R4046:4046 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4050:4050 Stdlib.Lists.List ListNotations ::list_scope:'['_x_']' not
+R4055:4064 Kcert.Spec.ir.ScalarOps <> cast_check def
+R4072:4077 Kcert.Spec.ir.ScalarOps <> result:58 var
+R4083:4088 Kcert.Spec.ir.ScalarOps <> Select constr
+R4091:4091 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4093:4094 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4096:4097 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4099:4099 Stdlib.Lists.List ListNotations ::list_scope:'['_x_';'_x_';'_'..'_';'_x_']' not
+R4168:4171 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4140:4143 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4110:4124 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R4129:4135 Kcert.Spec.ir.Scalar <> Integer constr
+R4137:4138 Kcert.Spec.ir.Scalar <> W1 constr
+R4144:4158 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R4162:4167 Kcert.Spec.ir.ScalarOps <> result:58 var
+R4172:4186 Kcert.Spec.ir.Scalar <> scalar_type_eqb def
+R4190:4195 Kcert.Spec.ir.ScalarOps <> result:58 var
+R4209:4213 Corelib.Init.Datatypes <> false constr
+prf 4231:4254 <> scalar_shape_check_sound
+binder 4265:4265 <> i:61
+binder 4267:4272 <> inputs:62
+binder 4274:4279 <> result:63
+R4325:4328 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4318:4320 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4284:4301 Kcert.Spec.ir.ScalarOps <> scalar_shape_check def
+R4303:4303 Kcert.Spec.ir.ScalarOps <> i:61 var
+R4305:4310 Kcert.Spec.ir.ScalarOps <> inputs:62 var
+R4312:4317 Kcert.Spec.ir.ScalarOps <> result:63 var
+R4321:4324 Corelib.Init.Datatypes <> true constr
+R4329:4340 Kcert.Spec.ir.ScalarOps <> scalar_shape def
+R4342:4342 Kcert.Spec.ir.ScalarOps <> i:61 var
+R4344:4349 Kcert.Spec.ir.ScalarOps <> inputs:62 var
+R4351:4356 Kcert.Spec.ir.ScalarOps <> result:63 var
+R4537:4554 Stdlib.Bool.Bool <> andb_true_iff thm
+R4537:4554 Stdlib.Bool.Bool <> andb_true_iff thm
+R4584:4603 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4584:4603 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4619:4638 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4619:4638 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4746:4763 Stdlib.Bool.Bool <> andb_true_iff thm
+R4746:4763 Stdlib.Bool.Bool <> andb_true_iff thm
+R4793:4812 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4793:4812 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4828:4847 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4828:4847 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R4987:5001 Kcert.Spec.ir.ScalarOps <> cast_check_spec thm
+R4987:5001 Kcert.Spec.ir.ScalarOps <> cast_check_spec thm
+R5099:5116 Stdlib.Bool.Bool <> andb_true_iff thm
+R5099:5116 Stdlib.Bool.Bool <> andb_true_iff thm
+R5099:5116 Stdlib.Bool.Bool <> andb_true_iff thm
+R5099:5116 Stdlib.Bool.Bool <> andb_true_iff thm
+R5099:5116 Stdlib.Bool.Bool <> andb_true_iff thm
+R5099:5116 Stdlib.Bool.Bool <> andb_true_iff thm
+R5166:5185 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5166:5185 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5200:5219 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5200:5219 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5238:5257 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R5238:5257 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+def 5321:5335 <> literal_allowed
+R5343:5353 Kcert.Spec.ir.Scalar <> index_width ind
+binder 5338:5339 <> iw:64
+R5361:5373 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 5357:5357 <> i:65
+R5381:5391 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 5377:5377 <> t:66
+R5412:5412 Kcert.Spec.ir.ScalarOps <> i:65 var
+R5423:5430 Kcert.Spec.ir.ScalarOps <> Constant constr
+R5437:5453 Kcert.Spec.ir.Scalar <> value_well_formed def
+R5455:5456 Kcert.Spec.ir.ScalarOps <> iw:64 var
+R5459:5462 Kcert.Spec.ir.Scalar <> Bits constr
+R5464:5464 Kcert.Spec.ir.ScalarOps <> t:66 var
+R5478:5481 Corelib.Init.Logic <> True ind
+def 5502:5514 <> literal_check
+R5522:5532 Kcert.Spec.ir.Scalar <> index_width ind
+binder 5517:5518 <> iw:68
+R5540:5552 Kcert.Spec.ir.ScalarOps <> scalar_opcode ind
+binder 5536:5536 <> i:69
+R5560:5570 Kcert.Spec.ir.Scalar <> scalar_type ind
+binder 5556:5556 <> t:70
+R5575:5578 Corelib.Init.Datatypes <> bool ind
+R5591:5591 Kcert.Spec.ir.ScalarOps <> i:69 var
+R5602:5609 Kcert.Spec.ir.ScalarOps <> Constant constr
+R5616:5624 Kcert.Spec.ir.Scalar <> value_wfb def
+R5626:5627 Kcert.Spec.ir.ScalarOps <> iw:68 var
+R5630:5633 Kcert.Spec.ir.Scalar <> Bits constr
+R5635:5635 Kcert.Spec.ir.ScalarOps <> t:70 var
+R5649:5652 Corelib.Init.Datatypes <> true constr
+def 5673:5700 <> scalar_operation_well_formed
+R5708:5718 Kcert.Spec.ir.Scalar <> index_width ind
+binder 5703:5704 <> iw:72
+R5726:5741 Kcert.Spec.ir.ScalarOps <> scalar_operation rec
+binder 5722:5722 <> o:73
+R5829:5834 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5756:5767 Kcert.Spec.ir.ScalarOps <> scalar_shape def
+R5770:5787 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R5789:5789 Kcert.Spec.ir.ScalarOps <> o:73 var
+R5793:5807 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R5809:5809 Kcert.Spec.ir.ScalarOps <> o:73 var
+R5813:5825 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R5827:5827 Kcert.Spec.ir.ScalarOps <> o:73 var
+R5898:5903 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5835:5852 Kcert.Spec.ir.ScalarOps <> properties_allowed ind
+R5855:5872 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R5874:5874 Kcert.Spec.ir.ScalarOps <> o:73 var
+R5878:5894 Kcert.Spec.ir.ScalarOps <> scalar_properties proj
+R5896:5896 Kcert.Spec.ir.ScalarOps <> o:73 var
+R5904:5918 Kcert.Spec.ir.ScalarOps <> literal_allowed def
+R5920:5921 Kcert.Spec.ir.ScalarOps <> iw:72 var
+R5924:5941 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R5943:5943 Kcert.Spec.ir.ScalarOps <> o:73 var
+R5947:5959 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R5961:5961 Kcert.Spec.ir.ScalarOps <> o:73 var
+def 5977:6001 <> validate_scalar_operation
+R6009:6019 Kcert.Spec.ir.Scalar <> index_width ind
+binder 6004:6005 <> iw:74
+R6027:6042 Kcert.Spec.ir.ScalarOps <> scalar_operation rec
+binder 6023:6023 <> o:75
+R6047:6050 Corelib.Init.Datatypes <> bool ind
+R6203:6208 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6136:6141 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6057:6074 Kcert.Spec.ir.ScalarOps <> scalar_shape_check def
+R6077:6094 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R6096:6096 Kcert.Spec.ir.ScalarOps <> o:75 var
+R6100:6114 Kcert.Spec.ir.ScalarOps <> scalar_operands proj
+R6116:6116 Kcert.Spec.ir.ScalarOps <> o:75 var
+R6120:6132 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R6134:6134 Kcert.Spec.ir.ScalarOps <> o:75 var
+R6142:6157 Kcert.Spec.ir.ScalarOps <> properties_check def
+R6160:6177 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R6179:6179 Kcert.Spec.ir.ScalarOps <> o:75 var
+R6183:6199 Kcert.Spec.ir.ScalarOps <> scalar_properties proj
+R6201:6201 Kcert.Spec.ir.ScalarOps <> o:75 var
+R6209:6221 Kcert.Spec.ir.ScalarOps <> literal_check def
+R6223:6224 Kcert.Spec.ir.ScalarOps <> iw:74 var
+R6227:6244 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R6246:6246 Kcert.Spec.ir.ScalarOps <> o:75 var
+R6250:6262 Kcert.Spec.ir.ScalarOps <> scalar_result proj
+R6264:6264 Kcert.Spec.ir.ScalarOps <> o:75 var
+prf 6277:6307 <> validate_scalar_operation_sound
+binder 6318:6319 <> iw:76
+binder 6321:6321 <> o:77
+R6363:6366 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6356:6358 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6326:6350 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R6352:6353 Kcert.Spec.ir.ScalarOps <> iw:76 var
+R6355:6355 Kcert.Spec.ir.ScalarOps <> o:77 var
+R6359:6362 Corelib.Init.Datatypes <> true constr
+R6367:6394 Kcert.Spec.ir.ScalarOps <> scalar_operation_well_formed def
+R6396:6397 Kcert.Spec.ir.ScalarOps <> iw:76 var
+R6399:6399 Kcert.Spec.ir.ScalarOps <> o:77 var
+R6433:6457 Kcert.Spec.ir.ScalarOps <> validate_scalar_operation def
+R6482:6499 Stdlib.Bool.Bool <> andb_true_iff thm
+R6482:6499 Stdlib.Bool.Bool <> andb_true_iff thm
+R6482:6499 Stdlib.Bool.Bool <> andb_true_iff thm
+R6482:6499 Stdlib.Bool.Bool <> andb_true_iff thm
+R6482:6499 Stdlib.Bool.Bool <> andb_true_iff thm
+R6482:6499 Stdlib.Bool.Bool <> andb_true_iff thm
+R6551:6574 Kcert.Spec.ir.ScalarOps <> scalar_shape_check_sound thm
+R6551:6574 Kcert.Spec.ir.ScalarOps <> scalar_shape_check_sound thm
+R6605:6626 Kcert.Spec.ir.ScalarOps <> properties_check_sound thm
+R6605:6626 Kcert.Spec.ir.ScalarOps <> properties_check_sound thm
+R6650:6662 Kcert.Spec.ir.ScalarOps <> literal_check def
+R6665:6679 Kcert.Spec.ir.ScalarOps <> literal_allowed def
+R6699:6716 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R6732:6732 Corelib.Init.Logic <> I constr
+R6699:6716 Kcert.Spec.ir.ScalarOps <> scalar_instruction proj
+R6732:6732 Corelib.Init.Logic <> I constr
+R6732:6732 Corelib.Init.Logic <> I constr
+R6732:6732 Corelib.Init.Logic <> I constr
+R6732:6732 Corelib.Init.Logic <> I constr
+R6732:6732 Corelib.Init.Logic <> I constr
+R6732:6732 Corelib.Init.Logic <> I constr
+R6743:6756 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R6743:6756 Kcert.Spec.ir.Scalar <> value_wfb_spec thm

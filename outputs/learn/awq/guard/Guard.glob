@@ -1,0 +1,69 @@
+DIGEST 38f9081cd9b09d99af63a6dabbe4fb5f
+FGuard
+R27:36 Stdlib.Lists.List <> <> lib
+R38:50 Stdlib.ZArith.ZArith <> <> lib
+R87:98 Kcert.Spec.ir.FloatingBits <> <> lib
+R141:166 Kcert.Spec.numerics.ParameterizedProductGuards <> <> lib
+R168:180 Kcert.Spec.numerics.HalfDotGuards <> <> lib
+R222:238 Kcert.Spec.problem.NumericalProfiles <> <> lib
+R276:302 Kcert.Analyses.halfdot.CapacityDotHeadroom <> <> lib
+R304:328 Kcert.Analyses.base.RoundedReductionTree <> <> lib
+def 360:371 <> cap_selected
+R407:409 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R375:401 Kcert.Analyses.halfdot.CapacityDotHeadroom <> select_capacity_product_cap def
+R410:413 Corelib.Init.Datatypes <> Some constr
+R415:425 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap8 constr
+def 473:486 <> cap_16_refused
+R531:533 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R490:512 Kcert.Analyses.halfdot.CapacityDotHeadroom <> capacity_product_guardb def
+R514:525 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap16 constr
+R534:538 Corelib.Init.Datatypes <> false constr
+prf 586:597 <> awq_headroom
+R613:616 Corelib.Init.Datatypes <> list ind
+R618:618 Corelib.Numbers.BinNums <> Z ind
+binder 608:609 <> ts:1
+R644:649 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R631:634 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R622:627 Corelib.Init.Datatypes <> length def
+R629:630 Guard <> ts:1 var
+R715:720 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R650:655 Corelib.Lists.ListDef <> Forall ind
+R713:714 Guard <> ts:1 var
+binder 662:662 <> t:2
+R674:677 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R667:671 Stdlib.ZArith.BinInt Z abs def
+R673:673 Guard <> t:2 var
+R678:698 Kcert.Spec.numerics.ParameterizedProductGuards <> bounded_product_units def
+R700:710 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap8 constr
+R799:804 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R792:794 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R721:736 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R738:745 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R747:753 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R756:761 Corelib.Init.Datatypes <> length def
+R763:764 Guard <> ts:1 var
+R768:787 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R789:790 Guard <> ts:1 var
+R795:798 Corelib.Init.Datatypes <> true constr
+R876:878 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R805:820 Kcert.Spec.numerics.HalfDotGuards <> dot_trace_guardb def
+R822:829 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R831:837 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R840:845 Corelib.Init.Datatypes <> length def
+R847:848 Guard <> ts:1 var
+R852:871 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R873:874 Guard <> ts:1 var
+R879:882 Corelib.Init.Datatypes <> true constr
+R927:957 Kcert.Analyses.halfdot.CapacityDotHeadroom <> capacity_product_terms_headroom thm
+R959:969 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap8 constr
+R984:1020 Kcert.Analyses.halfdot.CapacityDotHeadroom <> selected_capacity_product_cap_checked thm
+R1027:1037 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap8 constr
+R1039:1050 Guard <> cap_selected ex
+R927:957 Kcert.Analyses.halfdot.CapacityDotHeadroom <> capacity_product_terms_headroom thm
+R959:969 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap8 constr
+R984:1020 Kcert.Analyses.halfdot.CapacityDotHeadroom <> selected_capacity_product_cap_checked thm
+R1027:1037 Kcert.Spec.numerics.ParameterizedProductGuards <> ProductCap8 constr
+R1039:1050 Guard <> cap_selected ex
+R1091:1102 Guard <> cap_selected ex
+R1123:1136 Guard <> cap_16_refused ex
+R1157:1168 Guard <> awq_headroom thm

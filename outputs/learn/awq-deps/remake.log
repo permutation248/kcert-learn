@@ -1,0 +1,615 @@
+Building tools/vdep.ml
+68 states, 984 transitions, table size 4344 bytes
+3358 additional bytes used for bindings
+Finished tools/vdep.ml
+Building tools/vdep.exe
+Finished tools/vdep.exe
+Building src/Version.vo
+Building src/Core/Raux.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Raux.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Version.v", line 21, characters 0-31:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Version.v", line 22, characters 0-37:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+Finished src/Version.vo
+Building src/Core/Zaux.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Zaux.v", line 20, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Raux.v", line 24, characters 15-19:
+Error: Unable to locate library Zaux (while searching for a .vos file).
+
+Failed to build src/Core/Raux.vo
+Building src/Core/Defs.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Defs.v", line 22, characters 0-37:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Zaux.v", line 21, characters 0-27:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Zaux.v", line 147, characters 48-56:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Defs.v", line 24, characters 15-19:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Defs.vo
+Building src/Core/Digits.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Zaux.v", line 332, characters 35-43:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 332, characters 35-43:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 332, characters 35-43:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 332, characters 35-43:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 332, characters 35-43:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 370, characters 28-36:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 370, characters 28-36:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 370, characters 28-36:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 370, characters 28-36:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 370, characters 28-36:
+Warning: Reference Zmod_0_r is deprecated since 9.1. Use Z.mod_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 371, characters 26-34:
+Warning: Reference Zdiv_0_r is deprecated since 9.1. Use Z.div_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 371, characters 26-34:
+Warning: Reference Zdiv_0_r is deprecated since 9.1. Use Z.div_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 371, characters 26-34:
+Warning: Reference Zdiv_0_r is deprecated since 9.1. Use Z.div_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 371, characters 26-34:
+Warning: Reference Zdiv_0_r is deprecated since 9.1. Use Z.div_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 371, characters 26-34:
+Warning: Reference Zdiv_0_r is deprecated since 9.1. Use Z.div_0_r instead.
+[deprecated-reference-since-9.1,deprecated-since-9.1,deprecated-reference,deprecated,default]
+File "./src/Core/Digits.v", line 20, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Zaux.v", line 507, characters 33-41:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 510, characters 12-26:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 510, characters 12-26:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 511, characters 6-14:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 511, characters 6-14:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 519, characters 23-31:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 522, characters 9-23:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 522, characters 9-23:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 526, characters 24-32:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 529, characters 19-33:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 529, characters 19-33:
+Warning: Reference Zeq_is_eq_bool is deprecated since 9.0.
+Use Z.eqb_eq instead.
+[deprecated-reference-since-9.0,deprecated-since-9.0,deprecated-reference,deprecated,default]
+File "./src/Core/Zaux.v", line 530, characters 5-13:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 530, characters 5-13:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 538, characters 12-20:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 546, characters 2-10:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 546, characters 25-33:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 563, characters 2-10:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 563, characters 33-41:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 579, characters 33-41:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 583, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 583, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 592, characters 16-24:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 600, characters 15-23:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 604, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 604, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 612, characters 2-10:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 612, characters 25-33:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 621, characters 2-10:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 621, characters 33-41:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 629, characters 2-10:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 629, characters 25-33:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 645, characters 33-41:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 649, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 649, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 658, characters 15-23:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 666, characters 16-24:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 670, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 670, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 678, characters 8-16:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 678, characters 24-32:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 688, characters 8-16:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 688, characters 24-32:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 698, characters 2-10:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 698, characters 25-33:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 707, characters 2-10:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 707, characters 25-33:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 716, characters 2-10:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 716, characters 33-41:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 801, characters 13-21:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 813, characters 2-10:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Zaux.v", line 813, characters 31-39:
+Warning: Notation Zeq_bool is deprecated since 9.0. Use Z.eqb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+Finished src/Core/Zaux.vo
+Building src/Core/Float_prop.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Float_prop.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Digits.v", line 21, characters 0-27:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Float_prop.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Float_prop.vo
+Building src/Core/FIX.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Digits.v", line 446, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 466, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 466, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FIX.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Digits.v", line 527, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 561, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 561, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 573, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 573, characters 5-13:
+Warning: Notation Zle_bool is deprecated since 9.0. Use Z.leb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 731, characters 14-22:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 851, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/Digits.v", line 851, characters 5-13:
+Warning: Notation Zlt_bool is deprecated since 9.0. Use Z.ltb instead.
+[deprecated-syntactic-definition-since-9.0,deprecated-since-9.0,deprecated-syntactic-definition,deprecated,default]
+File "./src/Core/FIX.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/FIX.vo
+Building src/Core/FLT.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/FLT.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/FLT.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/FLT.vo
+Building src/Core/FLX.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/FLX.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+Finished src/Core/Digits.vo
+Building src/Core/FTZ.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/FTZ.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/FLX.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/FLX.vo
+Building src/Core/Generic_fmt.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Generic_fmt.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/FTZ.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/FTZ.vo
+Building src/Core/Round_pred.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Round_pred.v", line 22, characters 0-30:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Generic_fmt.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Generic_fmt.vo
+Building src/Core/Round_NE.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Round_NE.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Round_pred.v", line 24, characters 15-19:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Round_pred.vo
+Building src/Core/Ulp.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Ulp.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Round_NE.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Round_NE.vo
+Building src/Core/Core.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Core/Core.v", line 21, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Core.vo
+Building src/Calc/Bracket.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Calc/Bracket.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Core/Ulp.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Core/Ulp.vo
+Building src/Calc/Div.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Calc/Div.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Bracket.v", line 23, characters 0-27:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Bracket.v", line 25, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Calc/Bracket.vo
+Building src/Calc/Operations.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Calc/Operations.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Div.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Calc/Div.vo
+Building src/Calc/Plus.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Calc/Plus.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Operations.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Calc/Operations.vo
+Building src/Calc/Round.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Calc/Round.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Plus.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Calc/Plus.vo
+Building src/Calc/Sqrt.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Calc/Sqrt.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Round.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Calc/Round.vo
+Building src/Prop/Div_sqrt_error.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Div_sqrt_error.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Calc/Sqrt.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Calc/Sqrt.vo
+Building src/Prop/Mult_error.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Mult_error.v", line 22, characters 0-41:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Div_sqrt_error.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Prop/Div_sqrt_error.vo
+Building src/Prop/Plus_error.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Plus_error.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Mult_error.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Prop/Mult_error.vo
+Building src/Prop/Relative.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Relative.v", line 22, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Plus_error.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Prop/Plus_error.vo
+Building src/Prop/Sterbenz.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Sterbenz.v", line 22, characters 0-37:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Relative.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Prop/Relative.vo
+Building src/Prop/Round_odd.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Round_odd.v", line 23, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Sterbenz.v", line 24, characters 20-24:
+Error: Unable to locate library Raux (while searching for a .vos file).
+
+Failed to build src/Prop/Sterbenz.vo
+Building src/Prop/Double_rounding.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Prop/Double_rounding.v", line 24, characters 0-43:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Round_odd.v", line 25, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Prop/Round_odd.vo
+Building src/IEEE754/BinarySingleNaN.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/IEEE754/BinarySingleNaN.v", line 22, characters 0-53:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Prop/Double_rounding.v", line 26, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Prop/Double_rounding.vo
+Building src/IEEE754/Binary.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/IEEE754/Binary.v", line 22, characters 0-53:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/BinarySingleNaN.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/IEEE754/BinarySingleNaN.vo
+Building src/IEEE754/Bits.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/IEEE754/Bits.v", line 22, characters 0-51:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/Binary.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/IEEE754/Binary.vo
+Building src/IEEE754/PrimFloat.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/IEEE754/PrimFloat.v", line 24, characters 0-31:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/Bits.v", line 24, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/IEEE754/Bits.vo
+Building src/Pff/Pff.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Pff/Pff.v", line 8, characters 15-20:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require Reals" or the deprecated "From Coq Require Reals"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/PrimFloat.v", line 25, characters 0-54:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/IEEE754/PrimFloat.v", line 26, characters 20-35:
+Error: Unable to locate library
+BinarySingleNaN (while searching for a .vos file).
+
+Failed to build src/IEEE754/PrimFloat.vo
+Building src/Pff/Pff2FlocqAux.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Pff/Pff2FlocqAux.v", line 22, characters 0-28:
+Warning: "From Coq" has been replaced by "From Stdlib".
+[deprecated-from-Coq,deprecated-since-9.0,deprecated,default]
+File "./src/Pff/Pff.v", line 9, characters 15-21:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require ZArith" or the deprecated "From Coq Require ZArith"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./src/Pff/Pff.v", line 10, characters 15-19:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require List" or the deprecated "From Coq Require List"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./src/Pff/Pff.v", line 11, characters 15-23:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require PeanoNat"
+or the deprecated "From Coq Require PeanoNat"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./src/Pff/Pff.v", line 12, characters 15-20:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require Psatz" or the deprecated "From Coq Require Psatz"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./src/Pff/Pff2FlocqAux.v", line 23, characters 15-18:
+Error: Unable to locate library Pff (while searching for a .vos file).
+
+Failed to build src/Pff/Pff2FlocqAux.vo
+Building src/Pff/Pff2Flocq.vo
+sh: line 1: tools/vdep.exe: cannot execute: required file not found
+File "./src/Pff/Pff.v", line 68, characters 30-45:
+Warning: Notation Rinv_mult_distr is deprecated since 8.16. Use Rinv_mult.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 69, characters 24-33:
+Warning: Notation Rabs_Rinv is deprecated since 8.16. Use Rabs_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 70, characters 23-31:
+Warning: Notation Rinv_pow is deprecated since 8.16. Use pow_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 71, characters 30-45:
+Warning: Notation Rinv_involutive is deprecated since 8.16. Use Rinv_inv.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 72, characters 25-35:
+Warning: Notation Rlt_Rminus is deprecated since 8.19.
+Use the bidirectional version Rlt_0_minus instead.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 73, characters 26-37:
+Warning: Notation powerRZ_inv is deprecated since 8.16. Use powerRZ_inv'.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 74, characters 26-37:
+Warning: Notation powerRZ_neg is deprecated since 8.16.
+Use powerRZ_neg' and powerRZ_inv'.
+[deprecated-syntactic-definition-since-8.16,deprecated-since-8.16,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff.v", line 80, characters 22-29:
+Warning: Notation IZR_neq is deprecated since 8.19.
+Use eq_IZR_contrapositive.
+[deprecated-syntactic-definition-since-8.19,deprecated-since-8.19,deprecated-syntactic-definition,deprecated,default]
+File "./src/Pff/Pff2Flocq.v", line 20, characters 15-20:
+Warning: Loading Stdlib without prefix is deprecated.
+Use "From Stdlib Require Psatz" or the deprecated "From Coq Require Psatz"
+for compatibility with older Coq versions.
+[deprecated-missing-stdlib,deprecated-since-9.0,deprecated,default]
+File "./src/Pff/Pff2Flocq.v", line 22, characters 15-19:
+Error: Unable to locate library Core (while searching for a .vos file).
+
+Failed to build src/Pff/Pff2Flocq.vo
+Failed to build all
+Finished src/Pff/Pff.vo

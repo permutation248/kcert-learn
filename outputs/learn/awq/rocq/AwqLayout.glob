@@ -1,0 +1,398 @@
+DIGEST 93fda52a61014a809d71fdfea7293f89
+FAwqLayout
+R268:280 Stdlib.ZArith.ZArith <> <> lib
+R282:284 Stdlib.micromega.Lia <> <> lib
+def 325:328 <> addr
+R342:342 Corelib.Numbers.BinNums <> Z ind
+binder 331:334 <> base:1
+binder 336:338 <> col:2
+R352:354 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R348:351 AwqLayout <> base:1 var
+R358:360 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R355:357 AwqLayout <> col:2 var
+def 375:379 <> shift
+R392:392 Corelib.Numbers.BinNums <> Z ind
+binder 382:384 <> gap:3
+binder 386:388 <> col:4
+R415:419 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R412:414 AwqLayout <> col:4 var
+binder 404:407 <> lane:5
+R445:447 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R427:427 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R438:441 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R432:436 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R428:431 AwqLayout <> lane:5 var
+R442:444 AwqLayout <> gap:3 var
+R448:448 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R457:460 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R453:455 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R449:452 AwqLayout <> lane:5 var
+prf 622:633 <> pair_indices
+R649:649 Corelib.Numbers.BinNums <> Z ind
+binder 636:636 <> p:6
+binder 638:641 <> base:7
+binder 643:645 <> gap:8
+R684:689 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R671:673 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R656:659 AwqLayout <> addr def
+R661:664 AwqLayout <> base:7 var
+R668:668 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R669:669 AwqLayout <> p:6 var
+R678:680 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R674:677 AwqLayout <> base:7 var
+R682:682 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R681:681 AwqLayout <> p:6 var
+R720:725 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R707:709 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R690:693 AwqLayout <> addr def
+R695:698 AwqLayout <> base:7 var
+R704:704 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R702:702 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R703:703 AwqLayout <> p:6 var
+R714:716 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R710:713 AwqLayout <> base:7 var
+R718:718 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R717:717 AwqLayout <> p:6 var
+R755:760 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R741:743 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R726:730 AwqLayout <> shift def
+R732:734 AwqLayout <> gap:8 var
+R738:738 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R739:739 AwqLayout <> p:6 var
+R744:744 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R752:753 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R746:750 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R745:745 AwqLayout <> p:6 var
+R778:780 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R761:765 AwqLayout <> shift def
+R767:769 AwqLayout <> gap:8 var
+R775:775 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R773:773 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R774:774 AwqLayout <> p:6 var
+R792:794 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R781:781 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R789:790 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R783:787 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R782:782 AwqLayout <> p:6 var
+R795:797 AwqLayout <> gap:8 var
+R821:829 Stdlib.ZArith.BinInt Z div_mod thm
+R821:829 Stdlib.ZArith.BinInt Z div_mod thm
+R867:881 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R867:881 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R930:932 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R919:919 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R923:928 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R921:921 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R934:935 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R943:943 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R937:941 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R993:993 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R970:981 Stdlib.ZArith.BinInt Z mod_unique thm
+R930:932 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R919:919 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R923:928 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R921:921 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R934:935 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R943:943 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R937:941 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R993:993 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R970:981 Stdlib.ZArith.BinInt Z mod_unique thm
+R1031:1033 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1018:1018 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1024:1029 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1022:1022 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1020:1020 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1045:1045 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1035:1036 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1044:1044 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1038:1042 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1096:1096 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R1073:1084 Stdlib.ZArith.BinInt Z mod_unique thm
+R1031:1033 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1018:1018 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1024:1029 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1022:1022 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1020:1020 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1045:1045 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1035:1036 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1044:1044 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1038:1042 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1096:1096 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R1073:1084 Stdlib.ZArith.BinInt Z mod_unique thm
+R1141:1143 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1122:1122 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1134:1139 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1124:1125 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1133:1133 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1127:1131 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1194:1198 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1171:1182 Stdlib.ZArith.BinInt Z mod_unique thm
+R1141:1143 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1122:1122 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1134:1139 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1124:1125 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1133:1133 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1127:1131 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1194:1198 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1171:1182 Stdlib.ZArith.BinInt Z mod_unique thm
+R1245:1247 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1224:1224 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1238:1243 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1236:1236 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1226:1227 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1235:1235 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1229:1233 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1298:1302 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1275:1286 Stdlib.ZArith.BinInt Z mod_unique thm
+R1245:1247 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1224:1224 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1238:1243 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1236:1236 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1226:1227 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1235:1235 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1229:1233 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1298:1302 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1275:1286 Stdlib.ZArith.BinInt Z mod_unique thm
+R1322:1325 AwqLayout <> addr def
+R1328:1332 AwqLayout <> shift def
+R1373:1381 Stdlib.ZArith.BinInt Z div_mod thm
+R1385:1385 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1373:1381 Stdlib.ZArith.BinInt Z div_mod thm
+R1385:1385 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1418:1426 Stdlib.ZArith.BinInt Z div_mod thm
+R1432:1432 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1430:1430 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1418:1426 Stdlib.ZArith.BinInt Z div_mod thm
+R1432:1432 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1430:1430 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1465:1473 Stdlib.ZArith.BinInt Z div_mod thm
+R1477:1478 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1486:1486 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1480:1484 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1465:1473 Stdlib.ZArith.BinInt Z div_mod thm
+R1477:1478 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1486:1486 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1480:1484 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1518:1526 Stdlib.ZArith.BinInt Z div_mod thm
+R1540:1540 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1530:1531 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1539:1539 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1533:1537 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R1518:1526 Stdlib.ZArith.BinInt Z div_mod thm
+R1540:1540 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1530:1531 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1539:1539 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1533:1537 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+prf 1684:1693 <> awq_layout
+R1704:1704 Corelib.Numbers.BinNums <> Z ind
+binder 1696:1698 <> row:9
+binder 1700:1700 <> p:10
+R1726:1729 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1712:1715 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1719:1721 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1716:1718 AwqLayout <> row:9 var
+R1716:1718 AwqLayout <> row:9 var
+R1743:1748 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1731:1734 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1736:1738 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1735:1735 AwqLayout <> p:10 var
+R1735:1735 AwqLayout <> p:10 var
+R1759:1759 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1760:1760 AwqLayout <> p:10 var
+binder 1753:1753 <> e:11
+R1775:1775 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1774:1774 AwqLayout <> e:11 var
+binder 1769:1769 <> o:12
+R1795:1795 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1792:1794 AwqLayout <> row:9 var
+binder 1787:1787 <> w:13
+R1812:1812 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1820:1821 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R1816:1816 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R1813:1815 AwqLayout <> row:9 var
+binder 1807:1807 <> z:14
+R1837:1840 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1832:1835 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1836:1836 AwqLayout <> e:11 var
+R1849:1854 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1842:1844 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1841:1841 AwqLayout <> o:12 var
+R1874:1877 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1863:1865 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1855:1858 AwqLayout <> addr def
+R1860:1860 AwqLayout <> w:13 var
+R1862:1862 AwqLayout <> e:11 var
+R1866:1869 AwqLayout <> addr def
+R1871:1871 AwqLayout <> w:13 var
+R1873:1873 AwqLayout <> o:12 var
+R1901:1906 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1879:1882 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1891:1893 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1883:1886 AwqLayout <> addr def
+R1888:1888 AwqLayout <> w:13 var
+R1890:1890 AwqLayout <> e:11 var
+R1883:1886 AwqLayout <> addr def
+R1888:1888 AwqLayout <> w:13 var
+R1890:1890 AwqLayout <> e:11 var
+R1926:1929 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1915:1917 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1907:1910 AwqLayout <> addr def
+R1912:1912 AwqLayout <> z:14 var
+R1914:1914 AwqLayout <> e:11 var
+R1918:1921 AwqLayout <> addr def
+R1923:1923 AwqLayout <> z:14 var
+R1925:1925 AwqLayout <> o:12 var
+R1951:1956 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1931:1934 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1943:1945 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1935:1938 AwqLayout <> addr def
+R1940:1940 AwqLayout <> z:14 var
+R1942:1942 AwqLayout <> e:11 var
+R1935:1938 AwqLayout <> addr def
+R1940:1940 AwqLayout <> z:14 var
+R1942:1942 AwqLayout <> e:11 var
+R1977:1980 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1958:1961 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1972:1974 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1962:1966 AwqLayout <> shift def
+R1971:1971 AwqLayout <> e:11 var
+R1962:1966 AwqLayout <> shift def
+R1971:1971 AwqLayout <> e:11 var
+R2009:2014 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1991:1993 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1981:1985 AwqLayout <> shift def
+R1990:1990 AwqLayout <> o:12 var
+R2004:2006 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1994:1998 AwqLayout <> shift def
+R2003:2003 AwqLayout <> e:11 var
+R2035:2038 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2029:2032 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2025:2027 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2015:2019 AwqLayout <> shift def
+R2024:2024 AwqLayout <> e:11 var
+R2053:2056 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2049:2051 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2039:2043 AwqLayout <> shift def
+R2048:2048 AwqLayout <> o:12 var
+R2104:2115 AwqLayout <> pair_indices thm
+R2104:2115 AwqLayout <> pair_indices thm
+R2159:2170 AwqLayout <> pair_indices thm
+R2159:2170 AwqLayout <> pair_indices thm
+R2210:2218 Stdlib.ZArith.BinInt Z div_mod thm
+R2210:2218 Stdlib.ZArith.BinInt Z div_mod thm
+R2251:2265 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R2251:2265 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R2298:2306 Stdlib.ZArith.BinInt Z div_mod thm
+R2298:2306 Stdlib.ZArith.BinInt Z div_mod thm
+R2343:2357 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R2343:2357 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+def 2627:2632 <> nibble
+R2644:2644 Corelib.Numbers.BinNums <> Z ind
+binder 2635:2638 <> word:15
+binder 2640:2640 <> s:16
+R2650:2650 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2661:2666 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R2655:2657 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R2651:2654 AwqLayout <> word:15 var
+R2659:2659 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R2660:2660 AwqLayout <> s:16 var
+def 2682:2686 <> diff4
+R2705:2705 Corelib.Numbers.BinNums <> Z ind
+binder 2689:2694 <> weight:17
+binder 2696:2699 <> zero:18
+binder 2701:2701 <> s:19
+R2726:2728 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2711:2716 AwqLayout <> nibble def
+R2718:2723 AwqLayout <> weight:17 var
+R2725:2725 AwqLayout <> s:19 var
+R2729:2734 AwqLayout <> nibble def
+R2736:2739 AwqLayout <> zero:18 var
+R2741:2741 AwqLayout <> s:19 var
+def 2755:2765 <> scalar_pair
+R2788:2788 Corelib.Numbers.BinNums <> Z ind
+binder 2768:2770 <> gap:20
+binder 2772:2772 <> p:21
+binder 2774:2779 <> weight:22
+binder 2781:2784 <> zero:23
+R2796:2796 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2832:2833 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2871:2871 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2797:2801 AwqLayout <> diff4 def
+R2803:2808 AwqLayout <> weight:22 var
+R2810:2813 AwqLayout <> zero:23 var
+R2816:2820 AwqLayout <> shift def
+R2822:2824 AwqLayout <> gap:20 var
+R2828:2828 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2829:2829 AwqLayout <> p:21 var
+R2834:2838 AwqLayout <> diff4 def
+R2840:2845 AwqLayout <> weight:22 var
+R2847:2850 AwqLayout <> zero:23 var
+R2853:2857 AwqLayout <> shift def
+R2859:2861 AwqLayout <> gap:20 var
+R2867:2867 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2865:2865 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2866:2866 AwqLayout <> p:21 var
+def 2885:2890 <> paired
+R2909:2909 Corelib.Numbers.BinNums <> Z ind
+binder 2893:2893 <> p:24
+binder 2895:2900 <> weight:25
+binder 2902:2905 <> zero:26
+R2926:2930 AwqLayout <> shift def
+R2937:2937 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2938:2938 AwqLayout <> p:24 var
+binder 2921:2921 <> s:27
+R2944:2944 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2964:2965 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2990:2990 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R2945:2949 AwqLayout <> diff4 def
+R2951:2956 AwqLayout <> weight:25 var
+R2958:2961 AwqLayout <> zero:26 var
+R2963:2963 AwqLayout <> s:27 var
+R2966:2970 AwqLayout <> diff4 def
+R2972:2977 AwqLayout <> weight:25 var
+R2979:2982 AwqLayout <> zero:26 var
+R2986:2986 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2985:2985 AwqLayout <> s:27 var
+prf 3002:3013 <> decode_equiv
+R3032:3032 Corelib.Numbers.BinNums <> Z ind
+binder 3016:3016 <> p:28
+binder 3018:3023 <> weight:29
+binder 3025:3028 <> zero:30
+R3067:3069 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3039:3049 AwqLayout <> scalar_pair def
+R3054:3054 AwqLayout <> p:28 var
+R3056:3061 AwqLayout <> weight:29 var
+R3063:3066 AwqLayout <> zero:30 var
+R3070:3075 AwqLayout <> paired def
+R3077:3077 AwqLayout <> p:28 var
+R3079:3084 AwqLayout <> weight:29 var
+R3086:3089 AwqLayout <> zero:30 var
+R3111:3122 AwqLayout <> pair_indices thm
+R3111:3122 AwqLayout <> pair_indices thm
+R3161:3171 AwqLayout <> scalar_pair def
+R3174:3179 AwqLayout <> paired def
+def 3367:3391 <> repeated_nibbles_hide_bug
+R3425:3427 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3397:3407 AwqLayout <> scalar_pair def
+R3428:3433 AwqLayout <> paired def
+def 3484:3503 <> gap12_counterexample
+R3538:3543 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3519:3522 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R3509:3513 AwqLayout <> shift def
+R3533:3535 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3523:3527 AwqLayout <> shift def
+R3577:3580 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R3568:3570 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3544:3554 AwqLayout <> scalar_pair def
+R3571:3571 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3573:3574 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3576:3576 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3597:3599 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3581:3586 AwqLayout <> paired def
+R3600:3600 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3602:3603 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3605:3605 Corelib.Init.Datatypes <> ::core_scope:'('_x_','_x_','_'..'_','_x_')' not
+R3683:3692 AwqLayout <> awq_layout thm
+R3713:3724 AwqLayout <> decode_equiv thm
+R3745:3769 AwqLayout <> repeated_nibbles_hide_bug ex
+R3790:3809 AwqLayout <> gap12_counterexample ex

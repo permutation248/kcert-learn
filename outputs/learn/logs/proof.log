@@ -1,0 +1,45 @@
+The Rocq Prover, version 9.1.1
+compiled with OCaml 4.14.1
+Checking src/spec/numerics/PolicySums.v
+Checking src/forms/collapse_conv_transpose_mean/DepthCollapse.v
+Checking learn/CheckCollapse.v
+ct_depth_sum
+     : forall (a : ct_axis) (O k : nat)
+         (f : nat -> Rdefinitions.RbaseSymbolsImpl.R),
+       PolicySums.policy_sum O (fun o : nat => ct_tap a k o f) =
+       ct_plane a O k f
+ct_collapse_mean
+     : forall (IC KD KH KW : nat) (ad ah aw : ct_axis)
+         (x w : nat -> nat -> nat -> nat -> Rdefinitions.RbaseSymbolsImpl.R)
+         (bias : Rdefinitions.RbaseSymbolsImpl.R) 
+         (O0 oh ow : nat),
+       0 < O0 ->
+       0 < KD ->
+       ct3_depth_mean IC KD KH KW ad ah aw x w bias O0 oh ow =
+       Rdefinitions.RbaseSymbolsImpl.Rplus bias
+         (Rdefinitions.Rdiv
+            (ct2_output (IC * KD) KH KW ah aw (collapse_input KD ad O0 x)
+               (collapse_weight KD w) (Rdefinitions.IZR BinNums.Z0) oh ow)
+            (Raxioms.INR O0))
+ct_collapse_mean_no_crop
+     : forall (IC KD KH KW : nat) (ad ah aw : ct_axis)
+         (x w : nat -> nat -> nat -> nat -> Rdefinitions.RbaseSymbolsImpl.R)
+         (bias : Rdefinitions.RbaseSymbolsImpl.R) 
+         (O0 oh ow : nat),
+       0 < O0 ->
+       ct_covers ad O0 KD ->
+       ct3_depth_mean IC KD KH KW ad ah aw x w bias O0 oh ow =
+       Rdefinitions.RbaseSymbolsImpl.Rplus bias
+         (Rdefinitions.Rdiv
+            (ct2_output IC KH KW ah aw (depth_sum_input (ax_in ad) x)
+               (tap_sum_weight KD w) (Rdefinitions.IZR BinNums.Z0) oh ow)
+            (Raxioms.INR O0))
+Axioms:
+ClassicalDedekindReals.sig_forall_dec :
+  forall P : nat -> Prop,
+  (forall n : nat, {P n} + {~ P n}) ->
+  {n : nat | ~ P n} + {forall n : nat, P n}
+FunctionalExtensionality.functional_extensionality_dep :
+  forall (A : Type) (B : A -> Type) (f g : forall x : A, B x),
+  (forall x : A, f x = g x) -> f = g
+PASS  Rocq compiled PolicySums, DepthCollapse and checked ct_collapse_mean

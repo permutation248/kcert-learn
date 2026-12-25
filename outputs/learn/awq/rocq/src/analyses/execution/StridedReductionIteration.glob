@@ -1,0 +1,314 @@
+DIGEST aab55d4fe43d9454ec6e3fd41a748c0a
+FKcert.Analyses.execution.StridedReductionIteration
+R100:109 Stdlib.Lists.List <> <> lib
+R111:124 Stdlib.Sorting.Sorted <> <> lib
+R126:139 Stdlib.Arith.PeanoNat <> <> lib
+R141:143 Stdlib.micromega.Lia <> <> lib
+R181:210 Kcert.Analyses.base.StridedReductionPartition <> <> lib
+R220:232 Stdlib.Lists.List ListNotations <> mod
+def 267:289 <> strided_runtime_indices
+binder 291:294 <> fuel:1
+binder 296:300 <> start:2
+binder 302:306 <> upper:3
+binder 308:313 <> stride:4
+R326:329 Kcert.Analyses.execution.StridedReductionIteration <> fuel:1 var
+R340:340 Corelib.Init.Datatypes <> O constr
+R345:346 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R352:352 Corelib.Init.Datatypes <> S constr
+R370:373 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R365:369 Kcert.Analyses.execution.StridedReductionIteration <> start:2 var
+R374:378 Kcert.Analyses.execution.StridedReductionIteration <> upper:3 var
+R452:453 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R390:391 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R385:389 Kcert.Analyses.execution.StridedReductionIteration <> start:2 var
+R392:414 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices:5 def
+R440:445 Kcert.Analyses.execution.StridedReductionIteration <> stride:4 var
+R434:438 Kcert.Analyses.execution.StridedReductionIteration <> upper:3 var
+R426:426 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R421:425 Kcert.Analyses.execution.StridedReductionIteration <> start:2 var
+R427:432 Kcert.Analyses.execution.StridedReductionIteration <> stride:4 var
+R416:419 Kcert.Analyses.execution.StridedReductionIteration <> fuel:1 var
+prf 469:497 <> strided_runtime_indices_lower
+binder 508:511 <> fuel:7
+binder 513:517 <> start:8
+binder 519:523 <> upper:9
+binder 525:530 <> stride:10
+binder 532:536 <> index:11
+R598:600 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R541:542 Stdlib.Lists.List <> In def
+R550:572 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R574:577 Kcert.Analyses.execution.StridedReductionIteration <> fuel:7 var
+R579:583 Kcert.Analyses.execution.StridedReductionIteration <> start:8 var
+R585:589 Kcert.Analyses.execution.StridedReductionIteration <> upper:9 var
+R591:596 Kcert.Analyses.execution.StridedReductionIteration <> stride:10 var
+R544:548 Kcert.Analyses.execution.StridedReductionIteration <> index:11 var
+R606:607 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R601:605 Kcert.Analyses.execution.StridedReductionIteration <> start:8 var
+R608:612 Kcert.Analyses.execution.StridedReductionIteration <> index:11 var
+R683:705 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R752:753 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R752:753 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+prf 871:900 <> strided_runtime_indices_sorted
+binder 911:914 <> fuel:12
+binder 916:920 <> start:13
+binder 922:926 <> upper:14
+binder 928:933 <> stride:15
+R946:948 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R939:939 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R940:945 Kcert.Analyses.execution.StridedReductionIteration <> stride:15 var
+R949:962 Stdlib.Sorting.Sorted <> StronglySorted ind
+R971:993 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R995:998 Kcert.Analyses.execution.StridedReductionIteration <> fuel:12 var
+R1000:1004 Kcert.Analyses.execution.StridedReductionIteration <> start:13 var
+R1006:1010 Kcert.Analyses.execution.StridedReductionIteration <> upper:14 var
+R1012:1017 Kcert.Analyses.execution.StridedReductionIteration <> stride:15 var
+R964:969 Stdlib.Arith.PeanoNat Nat lt def
+R1085:1107 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R1142:1143 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R1142:1143 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R1222:1234 Stdlib.Lists.List <> Forall_forall thm
+R1222:1234 Stdlib.Lists.List <> Forall_forall thm
+R1272:1300 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_lower thm
+R1312:1312 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1272:1300 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_lower thm
+R1312:1312 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+prf 1366:1395 <> strided_runtime_indices_member
+binder 1406:1409 <> fuel:16
+binder 1411:1415 <> start:17
+binder 1417:1421 <> upper:18
+binder 1423:1428 <> stride:19
+binder 1430:1434 <> index:20
+R1447:1449 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1440:1440 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R1441:1446 Kcert.Analyses.execution.StridedReductionIteration <> stride:19 var
+R1474:1480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1605:1605 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1455:1456 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R1450:1454 Kcert.Analyses.execution.StridedReductionIteration <> upper:18 var
+R1462:1462 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1457:1461 Kcert.Analyses.execution.StridedReductionIteration <> start:17 var
+R1467:1467 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R1463:1466 Kcert.Analyses.execution.StridedReductionIteration <> fuel:16 var
+R1468:1473 Kcert.Analyses.execution.StridedReductionIteration <> stride:19 var
+R1538:1546 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1481:1482 Stdlib.Lists.List <> In def
+R1490:1512 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R1514:1517 Kcert.Analyses.execution.StridedReductionIteration <> fuel:16 var
+R1519:1523 Kcert.Analyses.execution.StridedReductionIteration <> start:17 var
+R1525:1529 Kcert.Analyses.execution.StridedReductionIteration <> upper:18 var
+R1531:1536 Kcert.Analyses.execution.StridedReductionIteration <> stride:19 var
+R1484:1488 Kcert.Analyses.execution.StridedReductionIteration <> index:20 var
+R1565:1567 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1552:1553 Corelib.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R1559:1559 Corelib.Init.Peano <> ::nat_scope:x_'<='_x_'<'_x not
+R1547:1551 Kcert.Analyses.execution.StridedReductionIteration <> start:17 var
+R1554:1558 Kcert.Analyses.execution.StridedReductionIteration <> index:20 var
+R1554:1558 Kcert.Analyses.execution.StridedReductionIteration <> index:20 var
+R1560:1564 Kcert.Analyses.execution.StridedReductionIteration <> upper:18 var
+R1568:1574 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R1580:1580 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 1575:1579 <> round:21
+R1586:1586 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1581:1585 Kcert.Analyses.execution.StridedReductionIteration <> index:20 var
+R1592:1592 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R1587:1591 Kcert.Analyses.execution.StridedReductionIteration <> start:17 var
+R1598:1598 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R1593:1597 Kcert.Analyses.execution.StridedReductionIteration <> round:21 var
+R1599:1604 Kcert.Analyses.execution.StridedReductionIteration <> stride:19 var
+R1685:1707 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R1784:1785 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R1784:1785 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'<?'_x not
+R1816:1825 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R1842:1843 Stdlib.Lists.List <> In def
+R1816:1825 Stdlib.Arith.PeanoNat Nat ltb_lt thm
+R1994:1994 Corelib.Init.Datatypes <> S constr
+R1994:1994 Corelib.Init.Datatypes <> S constr
+R2165:2174 Stdlib.Arith.PeanoNat Nat ltb_ge thm
+R2165:2174 Stdlib.Arith.PeanoNat Nat ltb_ge thm
+prf 2249:2275 <> strongly_sorted_natural_seq
+binder 2286:2290 <> count:22
+binder 2292:2296 <> start:23
+R2301:2314 Stdlib.Sorting.Sorted <> StronglySorted ind
+R2323:2325 Corelib.Lists.ListDef <> seq def
+R2333:2337 Kcert.Analyses.execution.StridedReductionIteration <> count:22 var
+R2327:2331 Kcert.Analyses.execution.StridedReductionIteration <> start:23 var
+R2316:2321 Stdlib.Arith.PeanoNat Nat lt def
+R2425:2437 Stdlib.Lists.List <> Forall_forall thm
+R2465:2470 Stdlib.Lists.List <> in_seq thm
+R2425:2437 Stdlib.Lists.List <> Forall_forall thm
+R2465:2470 Stdlib.Lists.List <> in_seq thm
+prf 2499:2528 <> strongly_sorted_natural_filter
+binder 2539:2547 <> predicate:24
+binder 2549:2553 <> items:25
+R2585:2587 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2558:2571 Stdlib.Sorting.Sorted <> StronglySorted ind
+R2580:2584 Kcert.Analyses.execution.StridedReductionIteration <> items:25 var
+R2573:2578 Stdlib.Arith.PeanoNat Nat lt def
+R2588:2601 Stdlib.Sorting.Sorted <> StronglySorted ind
+R2610:2615 Stdlib.Lists.List <> filter def
+R2627:2631 Kcert.Analyses.execution.StridedReductionIteration <> items:25 var
+R2617:2625 Kcert.Analyses.execution.StridedReductionIteration <> predicate:24 var
+R2603:2608 Stdlib.Arith.PeanoNat Nat lt def
+R2818:2830 Stdlib.Lists.List <> Forall_forall thm
+R2858:2866 Stdlib.Lists.List <> filter_In thm
+R2818:2830 Stdlib.Lists.List <> Forall_forall thm
+R2858:2866 Stdlib.Lists.List <> filter_In thm
+R2905:2909 Corelib.Init.Logic <> proj1 thm
+R2911:2923 Stdlib.Lists.List <> Forall_forall thm
+R2905:2909 Corelib.Init.Logic <> proj1 thm
+R2911:2923 Stdlib.Lists.List <> Forall_forall thm
+prf 2962:2997 <> strongly_sorted_natural_same_members
+binder 3008:3011 <> left:26
+binder 3013:3017 <> right:27
+R3048:3050 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3022:3035 Stdlib.Sorting.Sorted <> StronglySorted ind
+R3044:3047 Kcert.Analyses.execution.StridedReductionIteration <> left:26 var
+R3037:3042 Stdlib.Arith.PeanoNat Nat lt def
+R3078:3083 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3051:3064 Stdlib.Sorting.Sorted <> StronglySorted ind
+R3073:3077 Kcert.Analyses.execution.StridedReductionIteration <> right:27 var
+R3066:3071 Stdlib.Arith.PeanoNat Nat lt def
+R3084:3084 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3126:3129 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 3092:3095 <> item:28
+R3109:3112 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R3097:3098 Stdlib.Lists.List <> In def
+R3105:3108 Kcert.Analyses.execution.StridedReductionIteration <> left:26 var
+R3100:3103 Kcert.Analyses.execution.StridedReductionIteration <> item:28 var
+R3113:3114 Stdlib.Lists.List <> In def
+R3121:3125 Kcert.Analyses.execution.StridedReductionIteration <> right:27 var
+R3116:3119 Kcert.Analyses.execution.StridedReductionIteration <> item:28 var
+R3134:3134 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3130:3133 Kcert.Analyses.execution.StridedReductionIteration <> left:26 var
+R3135:3139 Kcert.Analyses.execution.StridedReductionIteration <> right:27 var
+R3539:3539 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3539:3539 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3561:3570 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R3561:3570 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R3629:3630 Stdlib.Lists.List <> In def
+R3629:3630 Stdlib.Lists.List <> In def
+R3663:3667 Corelib.Init.Logic <> proj1 thm
+R3677:3685 Corelib.Init.Logic <> or_introl constr
+R3687:3693 Corelib.Init.Logic <> eq_refl constr
+R3663:3667 Corelib.Init.Logic <> proj1 thm
+R3677:3685 Corelib.Init.Logic <> or_introl constr
+R3687:3693 Corelib.Init.Logic <> eq_refl constr
+R3785:3786 Stdlib.Lists.List <> In def
+R3785:3786 Stdlib.Lists.List <> In def
+R3818:3822 Corelib.Init.Logic <> proj2 thm
+R3832:3840 Corelib.Init.Logic <> or_introl constr
+R3842:3848 Corelib.Init.Logic <> eq_refl constr
+R3818:3822 Corelib.Init.Logic <> proj2 thm
+R3832:3840 Corelib.Init.Logic <> or_introl constr
+R3842:3848 Corelib.Init.Logic <> eq_refl constr
+R3942:3946 Corelib.Init.Logic <> proj1 thm
+R3948:3960 Stdlib.Lists.List <> Forall_forall thm
+R3942:3946 Corelib.Init.Logic <> proj1 thm
+R3948:3960 Stdlib.Lists.List <> Forall_forall thm
+R4001:4005 Corelib.Init.Logic <> proj1 thm
+R4007:4019 Stdlib.Lists.List <> Forall_forall thm
+R4001:4005 Corelib.Init.Logic <> proj1 thm
+R4007:4019 Stdlib.Lists.List <> Forall_forall thm
+R4216:4217 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R4216:4217 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R4243:4247 Corelib.Init.Logic <> proj1 thm
+R4249:4261 Stdlib.Lists.List <> Forall_forall thm
+R4243:4247 Corelib.Init.Logic <> proj1 thm
+R4249:4261 Stdlib.Lists.List <> Forall_forall thm
+R4314:4318 Corelib.Init.Logic <> proj1 thm
+R4325:4333 Corelib.Init.Logic <> or_intror constr
+R4314:4318 Corelib.Init.Logic <> proj1 thm
+R4325:4333 Corelib.Init.Logic <> or_intror constr
+R4414:4415 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R4414:4415 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R4441:4445 Corelib.Init.Logic <> proj1 thm
+R4447:4459 Stdlib.Lists.List <> Forall_forall thm
+R4441:4445 Corelib.Init.Logic <> proj1 thm
+R4447:4459 Stdlib.Lists.List <> Forall_forall thm
+R4513:4517 Corelib.Init.Logic <> proj2 thm
+R4524:4532 Corelib.Init.Logic <> or_intror constr
+R4513:4517 Corelib.Init.Logic <> proj2 thm
+R4524:4532 Corelib.Init.Logic <> or_intror constr
+prf 4598:4636 <> strided_runtime_indices_are_source_lane
+binder 4647:4650 <> fuel:29
+binder 4652:4656 <> lanes:30
+binder 4658:4662 <> count:31
+binder 4664:4667 <> lane:32
+R4679:4681 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4673:4673 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4674:4678 Kcert.Analyses.execution.StridedReductionIteration <> lanes:30 var
+R4692:4694 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4686:4686 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4682:4685 Kcert.Analyses.execution.StridedReductionIteration <> lane:32 var
+R4687:4691 Kcert.Analyses.execution.StridedReductionIteration <> lanes:30 var
+R4717:4722 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4700:4701 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R4695:4699 Kcert.Analyses.execution.StridedReductionIteration <> count:31 var
+R4706:4706 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R4702:4705 Kcert.Analyses.execution.StridedReductionIteration <> lane:32 var
+R4711:4711 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R4707:4710 Kcert.Analyses.execution.StridedReductionIteration <> fuel:29 var
+R4712:4716 Kcert.Analyses.execution.StridedReductionIteration <> lanes:30 var
+R4768:4768 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4723:4745 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R4747:4750 Kcert.Analyses.execution.StridedReductionIteration <> fuel:29 var
+R4752:4755 Kcert.Analyses.execution.StridedReductionIteration <> lane:32 var
+R4757:4761 Kcert.Analyses.execution.StridedReductionIteration <> count:31 var
+R4763:4767 Kcert.Analyses.execution.StridedReductionIteration <> lanes:30 var
+R4769:4771 Corelib.Lists.ListDef <> nth def
+R4816:4817 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R4778:4802 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R4804:4808 Kcert.Analyses.execution.StridedReductionIteration <> lanes:30 var
+R4810:4814 Kcert.Analyses.execution.StridedReductionIteration <> count:31 var
+R4773:4776 Kcert.Analyses.execution.StridedReductionIteration <> lane:32 var
+R4888:4923 Kcert.Analyses.execution.StridedReductionIteration <> strongly_sorted_natural_same_members thm
+R4888:4923 Kcert.Analyses.execution.StridedReductionIteration <> strongly_sorted_natural_same_members thm
+R4936:4965 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_sorted thm
+R4936:4965 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_sorted thm
+R4995:5023 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_filter thm
+R4995:5023 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_filter thm
+R4995:5023 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_filter thm
+R5050:5079 Kcert.Analyses.execution.StridedReductionIteration <> strongly_sorted_natural_filter thm
+R5087:5113 Kcert.Analyses.execution.StridedReductionIteration <> strongly_sorted_natural_seq thm
+R5050:5079 Kcert.Analyses.execution.StridedReductionIteration <> strongly_sorted_natural_filter thm
+R5087:5113 Kcert.Analyses.execution.StridedReductionIteration <> strongly_sorted_natural_seq thm
+R5141:5170 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_member thm
+R5141:5170 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_member thm
+R5141:5170 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_member thm
+R5199:5226 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_index thm
+R5199:5226 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_index thm
+R5199:5226 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_index thm
+R5328:5338 Stdlib.Arith.PeanoNat Nat mod_add abbrev
+R5353:5365 Stdlib.Arith.PeanoNat Nat mod_small def
+R5328:5338 Stdlib.Arith.PeanoNat Nat mod_add abbrev
+R5328:5338 Stdlib.Arith.PeanoNat Nat mod_add abbrev
+R5353:5365 Stdlib.Arith.PeanoNat Nat mod_small def
+R5426:5436 Stdlib.Arith.PeanoNat Nat div_mod thm
+R5426:5436 Stdlib.Arith.PeanoNat Nat div_mod thm
+R5533:5533 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+R5533:5533 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'/'_x not
+prf 5561:5593 <> strided_runtime_source_count_fuel
+binder 5604:5608 <> lanes:33
+binder 5610:5614 <> count:34
+binder 5616:5619 <> lane:35
+R5631:5633 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5625:5625 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5626:5630 Kcert.Analyses.execution.StridedReductionIteration <> lanes:33 var
+R5644:5649 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5638:5638 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5634:5637 Kcert.Analyses.execution.StridedReductionIteration <> lane:35 var
+R5639:5643 Kcert.Analyses.execution.StridedReductionIteration <> lanes:33 var
+R5696:5696 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5650:5672 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices def
+R5674:5678 Kcert.Analyses.execution.StridedReductionIteration <> count:34 var
+R5680:5683 Kcert.Analyses.execution.StridedReductionIteration <> lane:35 var
+R5685:5689 Kcert.Analyses.execution.StridedReductionIteration <> count:34 var
+R5691:5695 Kcert.Analyses.execution.StridedReductionIteration <> lanes:33 var
+R5697:5699 Corelib.Lists.ListDef <> nth def
+R5744:5745 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R5706:5730 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R5732:5736 Kcert.Analyses.execution.StridedReductionIteration <> lanes:33 var
+R5738:5742 Kcert.Analyses.execution.StridedReductionIteration <> count:34 var
+R5701:5704 Kcert.Analyses.execution.StridedReductionIteration <> lane:35 var
+R5768:5806 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_are_source_lane thm
+R5768:5806 Kcert.Analyses.execution.StridedReductionIteration <> strided_runtime_indices_are_source_lane thm

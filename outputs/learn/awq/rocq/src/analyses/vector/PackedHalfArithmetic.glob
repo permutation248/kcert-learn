@@ -1,0 +1,444 @@
+DIGEST 6db82905397ee87117b1730c887317c2
+FKcert.Analyses.vector.PackedHalfArithmetic
+R243:252 Stdlib.Lists.List <> <> lib
+R254:266 Stdlib.ZArith.ZArith <> <> lib
+R268:276 Stdlib.Bool.Bool <> <> lib
+R278:280 Stdlib.micromega.Lia <> <> lib
+R317:328 Kcert.Spec.ir.FloatingBits <> <> lib
+R330:344 Kcert.Spec.ir.FloatingCompute <> <> lib
+R346:364 Kcert.Spec.ir.FloatingConversions <> <> lib
+R366:379 Kcert.Spec.ir.FloatingResult <> <> lib
+R420:434 Kcert.Spec.target.PackedHalfLanes <> <> lib
+R444:456 Stdlib.Lists.List ListNotations <> mod
+prf 488:504 <> half2_pack_unpack
+binder 515:520 <> packet:1
+R573:573 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R524:533 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R536:544 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R546:551 Kcert.Analyses.vector.PackedHalfArithmetic <> packet:1 var
+R555:564 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R566:571 Kcert.Analyses.vector.PackedHalfArithmetic <> packet:1 var
+R574:579 Kcert.Analyses.vector.PackedHalfArithmetic <> packet:1 var
+R603:612 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R614:622 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R624:633 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R647:655 Stdlib.ZArith.BinInt Z div_mod thm
+R647:655 Stdlib.ZArith.BinInt Z div_mod thm
+prf 700:716 <> half2_lanes_valid
+binder 727:732 <> packet:2
+R754:758 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R736:746 Kcert.Spec.target.PackedHalfLanes <> half2_valid def
+R748:753 Kcert.Analyses.vector.PackedHalfArithmetic <> packet:2 var
+R805:808 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R759:776 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R778:785 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R788:796 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R798:803 Kcert.Analyses.vector.PackedHalfArithmetic <> packet:2 var
+R809:826 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R828:835 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R838:847 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R849:854 Kcert.Analyses.vector.PackedHalfArithmetic <> packet:2 var
+R893:903 Kcert.Spec.target.PackedHalfLanes <> half2_valid def
+R953:956 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R925:928 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R945:947 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R935:939 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R935:939 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R958:961 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R976:978 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R968:970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R968:970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R953:956 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R925:928 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R945:947 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R935:939 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R935:939 Stdlib.ZArith.BinInt <> ::Z_scope:x_'mod'_x not
+R958:961 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R976:978 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R968:970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R968:970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R1001:1015 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R1036:1044 Stdlib.ZArith.BinInt Z div_pos thm
+R1056:1075 Stdlib.ZArith.BinInt Z div_lt_upper_bound thm
+R1001:1015 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R1036:1044 Stdlib.ZArith.BinInt Z div_pos thm
+R1056:1075 Stdlib.ZArith.BinInt Z div_lt_upper_bound thm
+prf 1096:1115 <> half2_pack_injective
+binder 1126:1134 <> first_low:3
+binder 1136:1145 <> first_high:4
+binder 1147:1156 <> second_low:5
+binder 1158:1168 <> second_high:6
+R1209:1212 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1172:1189 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1191:1198 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1200:1208 Kcert.Analyses.vector.PackedHalfArithmetic <> first_low:3 var
+R1251:1255 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1213:1230 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1232:1239 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1241:1250 Kcert.Analyses.vector.PackedHalfArithmetic <> second_low:5 var
+R1321:1325 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1287:1287 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1256:1265 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R1267:1275 Kcert.Analyses.vector.PackedHalfArithmetic <> first_low:3 var
+R1277:1286 Kcert.Analyses.vector.PackedHalfArithmetic <> first_high:4 var
+R1288:1297 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R1299:1308 Kcert.Analyses.vector.PackedHalfArithmetic <> second_low:5 var
+R1310:1320 Kcert.Analyses.vector.PackedHalfArithmetic <> second_high:6 var
+R1346:1349 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1335:1335 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1326:1334 Kcert.Analyses.vector.PackedHalfArithmetic <> first_low:3 var
+R1336:1345 Kcert.Analyses.vector.PackedHalfArithmetic <> second_low:5 var
+R1360:1360 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1350:1359 Kcert.Analyses.vector.PackedHalfArithmetic <> first_high:4 var
+R1361:1371 Kcert.Analyses.vector.PackedHalfArithmetic <> second_high:6 var
+R1464:1480 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R1464:1480 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R1531:1547 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R1531:1547 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+prf 1644:1678 <> half2_binary_inputs_are_independent
+binder 1689:1696 <> rounding:7
+binder 1698:1706 <> operation:8
+binder 1708:1716 <> first_low:9
+binder 1718:1727 <> first_high:10
+binder 1729:1738 <> second_low:11
+binder 1740:1750 <> second_high:12
+binder 1752:1754 <> low:13
+binder 1756:1759 <> high:14
+R1800:1803 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1763:1780 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1782:1789 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1791:1799 Kcert.Analyses.vector.PackedHalfArithmetic <> first_low:9 var
+R1842:1846 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1804:1821 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1823:1830 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1832:1841 Kcert.Analyses.vector.PackedHalfArithmetic <> first_high:10 var
+R1885:1888 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1847:1864 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1866:1873 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1875:1884 Kcert.Analyses.vector.PackedHalfArithmetic <> second_low:11 var
+R1928:1932 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1889:1906 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R1908:1915 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1917:1927 Kcert.Analyses.vector.PackedHalfArithmetic <> second_high:12 var
+R2014:2018 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2005:2005 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1933:1955 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R1957:1964 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R1966:1973 Kcert.Analyses.vector.PackedHalfArithmetic <> rounding:7 var
+R1975:1983 Kcert.Analyses.vector.PackedHalfArithmetic <> operation:8 var
+R1985:1993 Kcert.Analyses.vector.PackedHalfArithmetic <> first_low:9 var
+R1995:2004 Kcert.Analyses.vector.PackedHalfArithmetic <> second_low:11 var
+R2006:2009 Corelib.Init.Datatypes <> Some constr
+R2011:2013 Kcert.Analyses.vector.PackedHalfArithmetic <> low:13 var
+R2103:2107 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2093:2093 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2019:2041 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R2043:2050 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2052:2059 Kcert.Analyses.vector.PackedHalfArithmetic <> rounding:7 var
+R2061:2069 Kcert.Analyses.vector.PackedHalfArithmetic <> operation:8 var
+R2071:2080 Kcert.Analyses.vector.PackedHalfArithmetic <> first_high:10 var
+R2082:2092 Kcert.Analyses.vector.PackedHalfArithmetic <> second_high:12 var
+R2094:2097 Corelib.Init.Datatypes <> Some constr
+R2099:2102 Kcert.Analyses.vector.PackedHalfArithmetic <> high:14 var
+R2209:2211 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2108:2119 Kcert.Spec.target.PackedHalfLanes <> half2_binary def
+R2121:2128 Kcert.Analyses.vector.PackedHalfArithmetic <> rounding:7 var
+R2130:2138 Kcert.Analyses.vector.PackedHalfArithmetic <> operation:8 var
+R2141:2150 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R2152:2160 Kcert.Analyses.vector.PackedHalfArithmetic <> first_low:9 var
+R2162:2171 Kcert.Analyses.vector.PackedHalfArithmetic <> first_high:10 var
+R2175:2184 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R2186:2195 Kcert.Analyses.vector.PackedHalfArithmetic <> second_low:11 var
+R2197:2207 Kcert.Analyses.vector.PackedHalfArithmetic <> second_high:12 var
+R2212:2215 Corelib.Init.Datatypes <> Some constr
+R2218:2227 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R2229:2231 Kcert.Analyses.vector.PackedHalfArithmetic <> low:13 var
+R2233:2236 Kcert.Analyses.vector.PackedHalfArithmetic <> high:14 var
+R2360:2376 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R2360:2376 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R2424:2440 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R2424:2440 Kcert.Spec.target.PackedHalfLanes <> half2_unpack_pack thm
+R2487:2498 Kcert.Spec.target.PackedHalfLanes <> half2_binary def
+def 2842:2867 <> half_bias_difference_check
+R2873:2879 Stdlib.Lists.List <> forallb def
+R3168:3170 Corelib.Lists.ListDef <> seq def
+binder 2886:2889 <> left:15
+R2892:2898 Stdlib.Lists.List <> forallb def
+R3156:3158 Corelib.Lists.ListDef <> seq def
+binder 2905:2909 <> right:16
+R2920:2942 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R2944:2951 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2953:2963 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R2965:2974 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R2983:2985 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2986:2993 Stdlib.ZArith.BinInt Z of_nat def
+R2995:2998 Kcert.Analyses.vector.PackedHalfArithmetic <> left:15 var
+R3007:3009 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3010:3017 Stdlib.ZArith.BinInt Z of_nat def
+R3019:3023 Kcert.Analyses.vector.PackedHalfArithmetic <> right:16 var
+R3034:3037 Corelib.Init.Datatypes <> Some constr
+R3047:3050 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R3051:3079 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R3081:3088 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R3090:3100 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3116:3118 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3103:3110 Stdlib.ZArith.BinInt Z of_nat def
+R3112:3115 Kcert.Analyses.vector.PackedHalfArithmetic <> left:15 var
+R3119:3126 Stdlib.ZArith.BinInt Z of_nat def
+R3128:3132 Kcert.Analyses.vector.PackedHalfArithmetic <> right:16 var
+R3138:3141 Corelib.Init.Datatypes <> None constr
+R3144:3148 Corelib.Init.Datatypes <> false constr
+prf 3185:3212 <> half_bias_difference_checked
+R3242:3242 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3216:3241 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_check def
+R3243:3246 Corelib.Init.Datatypes <> true constr
+prf 3293:3318 <> half_bias_difference_exact
+binder 3329:3332 <> left:17
+binder 3334:3338 <> right:18
+R3356:3359 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3343:3346 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3351:3353 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3347:3350 Kcert.Analyses.vector.PackedHalfArithmetic <> left:17 var
+R3347:3350 Kcert.Analyses.vector.PackedHalfArithmetic <> left:17 var
+R3375:3379 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3361:3364 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3370:3372 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R3365:3369 Kcert.Analyses.vector.PackedHalfArithmetic <> right:18 var
+R3365:3369 Kcert.Analyses.vector.PackedHalfArithmetic <> right:18 var
+R3466:3468 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3380:3402 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R3404:3411 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R3413:3423 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3425:3434 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3442:3444 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3445:3448 Kcert.Analyses.vector.PackedHalfArithmetic <> left:17 var
+R3457:3459 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3460:3464 Kcert.Analyses.vector.PackedHalfArithmetic <> right:18 var
+R3469:3472 Corelib.Init.Datatypes <> Some constr
+R3475:3503 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R3505:3512 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R3514:3524 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3531:3533 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3527:3530 Kcert.Analyses.vector.PackedHalfArithmetic <> left:17 var
+R3534:3538 Kcert.Analyses.vector.PackedHalfArithmetic <> right:18 var
+R3593:3620 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_checked thm
+R3640:3665 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_check def
+R3593:3620 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_checked thm
+R3710:3717 Stdlib.ZArith.BinInt Z to_nat def
+R3686:3699 Stdlib.Lists.List <> forallb_forall thm
+R3744:3749 Stdlib.Lists.List <> in_seq thm
+R3710:3717 Stdlib.ZArith.BinInt Z to_nat def
+R3686:3699 Stdlib.Lists.List <> forallb_forall thm
+R3744:3749 Stdlib.Lists.List <> in_seq thm
+R3788:3795 Stdlib.ZArith.BinInt Z to_nat def
+R3764:3777 Stdlib.Lists.List <> forallb_forall thm
+R3823:3828 Stdlib.Lists.List <> in_seq thm
+R3788:3795 Stdlib.ZArith.BinInt Z to_nat def
+R3764:3777 Stdlib.Lists.List <> forallb_forall thm
+R3823:3828 Stdlib.Lists.List <> in_seq thm
+R3846:3853 Stdlib.ZArith.Znat Z2Nat id thm
+R3846:3853 Stdlib.ZArith.Znat Z2Nat id thm
+R3846:3853 Stdlib.ZArith.Znat Z2Nat id thm
+R3846:3853 Stdlib.ZArith.Znat Z2Nat id thm
+R3846:3853 Stdlib.ZArith.Znat Z2Nat id thm
+R3885:3907 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R3909:3916 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R3918:3928 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3930:3939 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3947:3949 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3962:3964 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3885:3907 Kcert.Spec.ir.FloatingCompute <> floating_compute_binary def
+R3909:3916 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R3918:3928 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R3930:3939 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R3947:3949 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3962:3964 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4015:4022 Stdlib.ZArith.BinInt Z eqb_eq thm
+R4015:4022 Stdlib.ZArith.BinInt Z eqb_eq thm
+prf 4071:4097 <> half2_bias_difference_exact
+binder 4108:4115 <> left_low:19
+binder 4117:4125 <> left_high:20
+binder 4127:4135 <> right_low:21
+binder 4137:4146 <> right_high:22
+R4168:4171 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4151:4154 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4163:4165 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4155:4162 Kcert.Analyses.vector.PackedHalfArithmetic <> left_low:19 var
+R4155:4162 Kcert.Analyses.vector.PackedHalfArithmetic <> left_low:19 var
+R4191:4195 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4173:4176 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4186:4188 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4177:4185 Kcert.Analyses.vector.PackedHalfArithmetic <> left_high:20 var
+R4177:4185 Kcert.Analyses.vector.PackedHalfArithmetic <> left_high:20 var
+R4215:4218 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4197:4200 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4210:4212 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4201:4209 Kcert.Analyses.vector.PackedHalfArithmetic <> right_low:21 var
+R4201:4209 Kcert.Analyses.vector.PackedHalfArithmetic <> right_low:21 var
+R4239:4243 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4220:4223 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4234:4236 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4224:4233 Kcert.Analyses.vector.PackedHalfArithmetic <> right_high:22 var
+R4224:4233 Kcert.Analyses.vector.PackedHalfArithmetic <> right_high:22 var
+R4387:4389 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4244:4255 Kcert.Spec.target.PackedHalfLanes <> half2_binary def
+R4257:4267 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R4269:4278 Kcert.Spec.ir.FloatingCompute <> ComputeAdd constr
+R4282:4291 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R4299:4301 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4302:4309 Kcert.Analyses.vector.PackedHalfArithmetic <> left_low:19 var
+R4318:4320 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4321:4329 Kcert.Analyses.vector.PackedHalfArithmetic <> left_high:20 var
+R4335:4344 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R4352:4354 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4355:4363 Kcert.Analyses.vector.PackedHalfArithmetic <> right_low:21 var
+R4372:4374 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4375:4384 Kcert.Analyses.vector.PackedHalfArithmetic <> right_high:22 var
+R4390:4393 Corelib.Init.Datatypes <> Some constr
+R4396:4405 Kcert.Spec.target.PackedHalfLanes <> half2_pack def
+R4409:4437 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R4439:4446 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R4448:4458 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R4469:4471 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4461:4468 Kcert.Analyses.vector.PackedHalfArithmetic <> left_low:19 var
+R4472:4480 Kcert.Analyses.vector.PackedHalfArithmetic <> right_low:21 var
+R4486:4514 Kcert.Spec.ir.FloatingConversions <> floating_compute_from_integer def
+R4516:4523 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R4525:4535 Kcert.Spec.ir.FloatingMode <> NearestEven constr
+R4547:4549 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4538:4546 Kcert.Analyses.vector.PackedHalfArithmetic <> left_high:20 var
+R4550:4559 Kcert.Analyses.vector.PackedHalfArithmetic <> right_high:22 var
+R4640:4674 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_binary_inputs_are_independent thm
+R4640:4674 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_binary_inputs_are_independent thm
+R4689:4692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4709:4711 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4698:4700 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4698:4700 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4689:4692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4709:4711 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4698:4700 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4698:4700 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4736:4739 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4757:4759 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4745:4747 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4745:4747 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4736:4739 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4757:4759 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4745:4747 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4745:4747 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4784:4787 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4805:4807 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4793:4795 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4793:4795 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4784:4787 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4805:4807 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4793:4795 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4793:4795 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4832:4835 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4854:4856 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4841:4843 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4841:4843 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4832:4835 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4854:4856 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R4841:4843 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4841:4843 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4878:4903 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_exact thm
+R4878:4903 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_exact thm
+R4926:4951 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_exact thm
+R4926:4951 Kcert.Analyses.vector.PackedHalfArithmetic <> half_bias_difference_exact thm
+def 5112:5130 <> half2_result_equivb
+binder 5132:5140 <> reference:23
+binder 5142:5147 <> actual:24
+R5225:5229 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R5153:5174 Kcert.Spec.ir.FloatingResult <> floating_result_equivb def
+R5176:5183 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R5186:5194 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R5196:5204 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:23 var
+R5208:5216 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R5218:5223 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:24 var
+R5230:5251 Kcert.Spec.ir.FloatingResult <> floating_result_equivb def
+R5253:5260 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R5263:5272 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R5274:5282 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:23 var
+R5286:5295 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R5297:5302 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:24 var
+prf 5314:5337 <> half2_result_equivb_spec
+binder 5348:5356 <> reference:25
+binder 5358:5363 <> actual:26
+R5408:5412 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R5403:5403 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5367:5385 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_result_equivb def
+R5387:5395 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:25 var
+R5397:5402 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:26 var
+R5404:5407 Corelib.Init.Datatypes <> true constr
+R5413:5430 Kcert.Spec.target.PackedHalfLanes <> half2_result_equiv def
+R5432:5440 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:25 var
+R5442:5447 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:26 var
+R5471:5489 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_result_equivb def
+R5491:5508 Kcert.Spec.target.PackedHalfLanes <> half2_result_equiv def
+R5518:5530 Stdlib.Bool.Bool <> andb_true_iff thm
+R5533:5559 Kcert.Spec.ir.FloatingResult <> floating_result_equivb_spec thm
+R5518:5530 Stdlib.Bool.Bool <> andb_true_iff thm
+R5518:5530 Stdlib.Bool.Bool <> andb_true_iff thm
+R5533:5559 Kcert.Spec.ir.FloatingResult <> floating_result_equivb_spec thm
+R5533:5559 Kcert.Spec.ir.FloatingResult <> floating_result_equivb_spec thm
+R5533:5559 Kcert.Spec.ir.FloatingResult <> floating_result_equivb_spec thm
+R5533:5559 Kcert.Spec.ir.FloatingResult <> floating_result_equivb_spec thm
+prf 5581:5604 <> half2_result_equiv_valid
+binder 5615:5623 <> reference:27
+binder 5625:5630 <> actual:28
+R5669:5672 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5634:5651 Kcert.Spec.target.PackedHalfLanes <> half2_result_equiv def
+R5653:5661 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:27 var
+R5663:5668 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:28 var
+R5694:5697 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5673:5683 Kcert.Spec.target.PackedHalfLanes <> half2_valid def
+R5685:5693 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:27 var
+R5698:5708 Kcert.Spec.target.PackedHalfLanes <> half2_valid def
+R5710:5715 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:28 var
+R5773:5799 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_valid thm
+R5773:5799 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_valid thm
+R5835:5861 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_valid thm
+R5835:5861 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_valid thm
+R5948:5964 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5905:5921 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5982:5997 Kcert.Spec.target.PackedHalfLanes <> half2_pack_valid thm
+R5905:5921 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5905:5921 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5905:5921 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5948:5964 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5948:5964 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R5982:5997 Kcert.Spec.target.PackedHalfLanes <> half2_pack_valid thm
+R5982:5997 Kcert.Spec.target.PackedHalfLanes <> half2_pack_valid thm
+prf 6024:6055 <> half2_result_equiv_non_nan_exact
+binder 6066:6074 <> reference:29
+binder 6076:6081 <> actual:30
+R6120:6124 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6085:6102 Kcert.Spec.target.PackedHalfLanes <> half2_result_equiv def
+R6104:6112 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:29 var
+R6114:6119 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:30 var
+R6172:6176 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6125:6125 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R6126:6140 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R6142:6149 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R6152:6160 Kcert.Spec.target.PackedHalfLanes <> half2_low def
+R6162:6170 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:29 var
+R6225:6228 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6177:6177 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R6178:6192 Kcert.Spec.ir.FloatingResult <> floating_is_nan def
+R6194:6201 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R6204:6213 Kcert.Spec.target.PackedHalfLanes <> half2_high def
+R6215:6223 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:29 var
+R6238:6238 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6229:6237 Kcert.Analyses.vector.PackedHalfArithmetic <> reference:29 var
+R6239:6244 Kcert.Analyses.vector.PackedHalfArithmetic <> actual:30 var
+R6319:6353 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_non_nan_exact thm
+R6319:6353 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_non_nan_exact thm
+R6398:6432 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_non_nan_exact thm
+R6398:6432 Kcert.Spec.ir.FloatingResult <> floating_result_equiv_non_nan_exact thm
+R6479:6495 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R6511:6527 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R6479:6495 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R6479:6495 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R6511:6527 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm
+R6511:6527 Kcert.Analyses.vector.PackedHalfArithmetic <> half2_pack_unpack thm

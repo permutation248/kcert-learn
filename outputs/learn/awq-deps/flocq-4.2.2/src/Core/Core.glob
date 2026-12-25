@@ -1,0 +1,14 @@
+DIGEST 104d4878eae7fdf93cc42352d5210f1b
+FFlocq.Core.Core
+R726:729 Flocq.Core.Zaux <> <> lib
+R731:734 Flocq.Core.Raux <> <> lib
+R736:739 Flocq.Core.Defs <> <> lib
+R741:746 Flocq.Core.Digits <> <> lib
+R748:757 Flocq.Core.Float_prop <> <> lib
+R759:768 Flocq.Core.Round_pred <> <> lib
+R770:780 Flocq.Core.Generic_fmt <> <> lib
+R782:789 Flocq.Core.Round_NE <> <> lib
+R791:793 Flocq.Core.FIX <> <> lib
+R795:797 Flocq.Core.FLX <> <> lib
+R799:801 Flocq.Core.FLT <> <> lib
+R803:805 Flocq.Core.Ulp <> <> lib

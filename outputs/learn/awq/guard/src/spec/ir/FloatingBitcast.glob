@@ -1,0 +1,144 @@
+DIGEST 4a5ae6ac9eebc657885d324ab5caf250
+FKcert.Spec.ir.FloatingBitcast
+R112:124 Stdlib.ZArith.ZArith <> <> lib
+R126:134 Stdlib.Bool.Bool <> <> lib
+R171:176 Kcert.Spec.ir.Scalar <> <> lib
+R178:189 Kcert.Spec.ir.FloatingBits <> <> lib
+R191:203 Kcert.Spec.ir.FloatingValue <> <> lib
+R205:218 Kcert.Spec.ir.RuntimeBinding <> <> lib
+R220:231 Kcert.Spec.ir.RuntimeTypes <> <> lib
+def 265:286 <> floating_bitcast_width
+binder 288:293 <> format:1
+R304:309 Kcert.Spec.ir.FloatingBitcast <> format:1 var
+R316:325 Kcert.Spec.ir.FloatingBits <> Float8E5M2 constr
+R329:340 Kcert.Spec.ir.FloatingBits <> Float8E4M3FN constr
+R343:344 Kcert.Spec.ir.Scalar <> W8 constr
+R343:344 Kcert.Spec.ir.Scalar <> W8 constr
+R346:353 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R357:364 Kcert.Spec.ir.FloatingBits <> BFloat16 constr
+R367:369 Kcert.Spec.ir.Scalar <> W16 constr
+R367:369 Kcert.Spec.ir.Scalar <> W16 constr
+R371:378 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R381:383 Kcert.Spec.ir.Scalar <> W32 constr
+prf 396:420 <> floating_bitcast_capacity
+binder 431:432 <> iw:3
+binder 434:439 <> format:4
+R502:502 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R443:456 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R458:459 Kcert.Spec.ir.FloatingBitcast <> iw:3 var
+R462:468 Kcert.Spec.ir.Scalar <> Integer constr
+R471:492 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R494:499 Kcert.Spec.ir.FloatingBitcast <> format:4 var
+R503:519 Kcert.Spec.ir.FloatingBits <> floating_capacity def
+R521:526 Kcert.Spec.ir.FloatingBitcast <> format:4 var
+def 590:616 <> floating_bitcast_to_integer
+binder 618:623 <> format:5
+binder 625:627 <> raw:6
+R633:645 Kcert.Spec.ir.RuntimeBinding <> ScalarBinding constr
+R648:651 Kcert.Spec.ir.Scalar <> Bits constr
+R654:660 Kcert.Spec.ir.Scalar <> Integer constr
+R663:684 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R686:691 Kcert.Spec.ir.FloatingBitcast <> format:5 var
+R695:697 Kcert.Spec.ir.FloatingBitcast <> raw:6 var
+def 712:740 <> floating_bitcast_from_integer
+binder 742:747 <> format:7
+binder 749:751 <> raw:8
+R756:770 Kcert.Spec.ir.RuntimeBinding <> FloatingBinding constr
+R773:781 Kcert.Spec.ir.FloatingValue <> FloatBits constr
+R783:788 Kcert.Spec.ir.FloatingBitcast <> format:7 var
+R790:792 Kcert.Spec.ir.FloatingBitcast <> raw:8 var
+prf 804:838 <> floating_bitcast_to_integer_checked
+binder 849:850 <> iw:9
+binder 852:857 <> format:10
+binder 859:861 <> raw:11
+R894:898 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R865:882 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R884:889 Kcert.Spec.ir.FloatingBitcast <> format:10 var
+R891:893 Kcert.Spec.ir.FloatingBitcast <> raw:11 var
+R1022:1022 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R899:919 Kcert.Spec.ir.RuntimeTypes <> runtime_binding_check def
+R921:922 Kcert.Spec.ir.FloatingBitcast <> iw:9 var
+R925:934 Kcert.Spec.ir.RuntimeBinding <> ScalarType constr
+R937:943 Kcert.Spec.ir.Scalar <> Integer constr
+R946:967 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R969:974 Kcert.Spec.ir.FloatingBitcast <> format:10 var
+R983:1009 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_to_integer def
+R1011:1016 Kcert.Spec.ir.FloatingBitcast <> format:10 var
+R1018:1020 Kcert.Spec.ir.FloatingBitcast <> raw:11 var
+R1023:1026 Corelib.Init.Datatypes <> true constr
+R1073:1099 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_to_integer def
+R1106:1126 Kcert.Spec.ir.RuntimeTypes <> runtime_binding_check def
+R1128:1137 Kcert.Spec.ir.Scalar <> value_type def
+R1151:1155 Corelib.Init.Logic <> proj2 thm
+R1184:1190 Corelib.Init.Logic <> eq_refl constr
+R1158:1177 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R1151:1155 Corelib.Init.Logic <> proj2 thm
+R1184:1190 Corelib.Init.Logic <> eq_refl constr
+R1158:1177 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R1151:1155 Corelib.Init.Logic <> proj2 thm
+R1184:1190 Corelib.Init.Logic <> eq_refl constr
+R1158:1177 Kcert.Spec.ir.Scalar <> scalar_type_eqb_spec thm
+R1201:1214 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R1225:1226 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1230:1230 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1231:1244 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R1250:1256 Kcert.Spec.ir.Scalar <> Integer constr
+R1259:1280 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R1201:1214 Kcert.Spec.ir.Scalar <> value_wfb_spec thm
+R1225:1226 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1230:1230 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1231:1244 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R1250:1256 Kcert.Spec.ir.Scalar <> Integer constr
+R1259:1280 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R1302:1326 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_capacity thm
+R1302:1326 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_capacity thm
+R1302:1326 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_capacity thm
+prf 1353:1389 <> floating_bitcast_from_integer_checked
+binder 1400:1401 <> iw:12
+binder 1403:1408 <> format:13
+binder 1410:1412 <> raw:14
+R1489:1493 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1416:1432 Kcert.Spec.ir.Scalar <> value_well_formed def
+R1434:1435 Kcert.Spec.ir.FloatingBitcast <> iw:12 var
+R1438:1441 Kcert.Spec.ir.Scalar <> Bits constr
+R1444:1450 Kcert.Spec.ir.Scalar <> Integer constr
+R1453:1474 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R1476:1481 Kcert.Spec.ir.FloatingBitcast <> format:13 var
+R1485:1487 Kcert.Spec.ir.FloatingBitcast <> raw:14 var
+R1583:1583 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1494:1514 Kcert.Spec.ir.RuntimeTypes <> runtime_binding_check def
+R1516:1517 Kcert.Spec.ir.FloatingBitcast <> iw:12 var
+R1520:1531 Kcert.Spec.ir.RuntimeBinding <> FloatingType constr
+R1533:1538 Kcert.Spec.ir.FloatingBitcast <> format:13 var
+R1542:1570 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_from_integer def
+R1572:1577 Kcert.Spec.ir.FloatingBitcast <> format:13 var
+R1579:1581 Kcert.Spec.ir.FloatingBitcast <> raw:14 var
+R1584:1587 Corelib.Init.Datatypes <> true constr
+R1636:1637 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1641:1641 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1642:1655 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R1661:1667 Kcert.Spec.ir.Scalar <> Integer constr
+R1670:1691 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R1636:1637 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1641:1641 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1642:1655 Kcert.Spec.ir.Scalar <> scalar_modulus def
+R1661:1667 Kcert.Spec.ir.Scalar <> Integer constr
+R1670:1691 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_width def
+R1722:1746 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_capacity thm
+R1722:1746 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_capacity thm
+R1722:1746 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_capacity thm
+R1766:1794 Kcert.Spec.ir.FloatingBitcast <> floating_bitcast_from_integer def
+R1801:1821 Kcert.Spec.ir.RuntimeTypes <> runtime_binding_check def
+R1823:1843 Kcert.Spec.ir.FloatingValue <> floating_value_format def
+R1845:1865 Kcert.Spec.ir.FloatingValue <> floating_value_validb def
+R1879:1883 Corelib.Init.Logic <> proj2 thm
+R1916:1922 Corelib.Init.Logic <> eq_refl constr
+R1886:1909 Kcert.Spec.ir.FloatingValue <> floating_format_eqb_spec thm
+R1879:1883 Corelib.Init.Logic <> proj2 thm
+R1916:1922 Corelib.Init.Logic <> eq_refl constr
+R1886:1909 Kcert.Spec.ir.FloatingValue <> floating_format_eqb_spec thm
+R1879:1883 Corelib.Init.Logic <> proj2 thm
+R1916:1922 Corelib.Init.Logic <> eq_refl constr
+R1886:1909 Kcert.Spec.ir.FloatingValue <> floating_format_eqb_spec thm
+R1933:1956 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm
+R1933:1956 Kcert.Spec.ir.FloatingBits <> floating_raw_validb_spec thm

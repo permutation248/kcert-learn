@@ -1,0 +1,3123 @@
+DIGEST 6177855f0da2db91cf8eeae1b0f70a77
+FFlocq.Core.Round_pred
+R758:762 Stdlib.Reals.Reals <> <> lib
+R781:784 Flocq.Core.Raux <> <> lib
+R786:789 Flocq.Core.Defs <> <> lib
+sec 801:808 <> RND_prop
+def 844:849 <> Rnd_DN
+R857:860 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R856:856 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 852:852 <> F:1
+R875:878 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R874:874 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R879:879 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 868:870 <> rnd:2
+R898:898 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 894:894 <> x:3
+R901:909 Flocq.Core.Defs <> Rnd_DN_pt def
+R911:911 Flocq.Core.Round_pred <> F:1 var
+R913:913 Flocq.Core.Round_pred <> x:3 var
+R916:918 Flocq.Core.Round_pred <> rnd:2 var
+R920:920 Flocq.Core.Round_pred <> x:3 var
+def 936:941 <> Rnd_UP
+R949:952 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R948:948 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 944:944 <> F:4
+R967:970 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R966:966 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R971:971 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 960:962 <> rnd:5
+R990:990 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 986:986 <> x:6
+R993:1001 Flocq.Core.Defs <> Rnd_UP_pt def
+R1003:1003 Flocq.Core.Round_pred <> F:4 var
+R1005:1005 Flocq.Core.Round_pred <> x:6 var
+R1008:1010 Flocq.Core.Round_pred <> rnd:5 var
+R1012:1012 Flocq.Core.Round_pred <> x:6 var
+def 1028:1033 <> Rnd_ZR
+R1041:1044 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1040:1040 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1036:1036 <> F:7
+R1059:1062 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1058:1058 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1063:1063 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1052:1054 <> rnd:8
+R1082:1082 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1078:1078 <> x:9
+R1085:1093 Flocq.Core.Defs <> Rnd_ZR_pt def
+R1095:1095 Flocq.Core.Round_pred <> F:7 var
+R1097:1097 Flocq.Core.Round_pred <> x:9 var
+R1100:1102 Flocq.Core.Round_pred <> rnd:8 var
+R1104:1104 Flocq.Core.Round_pred <> x:9 var
+def 1120:1124 <> Rnd_N
+R1132:1135 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1131:1131 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1127:1127 <> F:10
+R1150:1153 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1149:1149 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1154:1154 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1143:1145 <> rnd:11
+R1173:1173 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1169:1169 <> x:12
+R1176:1183 Flocq.Core.Defs <> Rnd_N_pt def
+R1185:1185 Flocq.Core.Round_pred <> F:10 var
+R1187:1187 Flocq.Core.Round_pred <> x:12 var
+R1190:1192 Flocq.Core.Round_pred <> rnd:11 var
+R1194:1194 Flocq.Core.Round_pred <> x:12 var
+def 1210:1215 <> Rnd_NG
+R1223:1226 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1222:1222 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1218:1218 <> F:13
+R1239:1242 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1238:1238 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1244:1247 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1243:1243 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1234:1234 <> P:14
+R1262:1265 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1261:1261 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1266:1266 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1255:1257 <> rnd:15
+R1285:1285 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1281:1281 <> x:16
+R1288:1296 Flocq.Core.Defs <> Rnd_NG_pt def
+R1298:1298 Flocq.Core.Round_pred <> F:13 var
+R1300:1300 Flocq.Core.Round_pred <> P:14 var
+R1302:1302 Flocq.Core.Round_pred <> x:16 var
+R1305:1307 Flocq.Core.Round_pred <> rnd:15 var
+R1309:1309 Flocq.Core.Round_pred <> x:16 var
+def 1325:1330 <> Rnd_NA
+R1338:1341 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1337:1337 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1333:1333 <> F:17
+R1356:1359 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1355:1355 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1360:1360 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1349:1351 <> rnd:18
+R1379:1379 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1375:1375 <> x:19
+R1382:1390 Flocq.Core.Defs <> Rnd_NA_pt def
+R1392:1392 Flocq.Core.Round_pred <> F:17 var
+R1394:1394 Flocq.Core.Round_pred <> x:19 var
+R1397:1399 Flocq.Core.Round_pred <> rnd:18 var
+R1401:1401 Flocq.Core.Round_pred <> x:19 var
+def 1417:1422 <> Rnd_N0
+R1430:1433 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1429:1429 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1425:1425 <> F:20
+R1448:1451 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1447:1447 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1452:1452 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1441:1443 <> rnd:21
+R1471:1471 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1467:1467 <> x:22
+R1474:1482 Flocq.Core.Defs <> Rnd_N0_pt def
+R1484:1484 Flocq.Core.Round_pred <> F:20 var
+R1486:1486 Flocq.Core.Round_pred <> x:22 var
+R1489:1491 Flocq.Core.Round_pred <> rnd:21 var
+R1493:1493 Flocq.Core.Round_pred <> x:22 var
+prf 1506:1522 <> round_val_of_pred
+R1542:1545 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1541:1541 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R1547:1550 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1546:1546 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1535:1537 <> rnd:23
+R1573:1578 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1559:1568 Flocq.Core.Defs <> round_pred def
+R1570:1572 Flocq.Core.Round_pred <> rnd:23 var
+binder 1586:1586 <> x:24
+R1589:1590 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R1592:1594 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R1596:1598 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R1606:1607 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R1595:1595 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 1591:1591 <> f:25
+R1599:1601 Flocq.Core.Round_pred <> rnd:23 var
+R1605:1605 Flocq.Core.Round_pred <> f:25 var
+R1603:1603 Flocq.Core.Round_pred <> x:24 var
+R1679:1683 Stdlib.Reals.Raxioms <> bound def
+R1679:1683 Stdlib.Reals.Raxioms <> bound def
+R1766:1773 Stdlib.Reals.RIneq <> Rle_refl thm
+R1766:1773 Stdlib.Reals.RIneq <> Rle_refl thm
+R1795:1803 Corelib.Init.Specif <> proj1_sig def
+R1806:1817 Stdlib.Reals.Raxioms <> completeness thm
+R1795:1803 Corelib.Init.Specif <> proj1_sig def
+R1806:1817 Stdlib.Reals.Raxioms <> completeness thm
+R1839:1850 Stdlib.Reals.Raxioms <> completeness thm
+R1913:1915 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1913:1915 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1927:1937 Stdlib.Reals.RIneq <> Rle_antisym thm
+R1927:1937 Stdlib.Reals.RIneq <> Rle_antisym thm
+R1987:1994 Stdlib.Reals.RIneq <> Rle_refl thm
+R1987:1994 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 2043:2059 <> round_fun_of_pred
+R2079:2082 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2078:2078 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2084:2087 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2083:2083 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2072:2074 <> rnd:26
+R2110:2115 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2096:2105 Flocq.Core.Defs <> round_pred def
+R2107:2109 Flocq.Core.Round_pred <> rnd:26 var
+R2116:2117 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R2119:2121 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R2128:2130 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R2152:2153 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R2123:2126 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2122:2122 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2127:2127 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2118:2118 <> f:27
+binder 2138:2138 <> x:28
+R2141:2143 Flocq.Core.Round_pred <> rnd:26 var
+R2148:2148 Flocq.Core.Round_pred <> f:27 var
+R2150:2150 Flocq.Core.Round_pred <> x:28 var
+R2145:2145 Flocq.Core.Round_pred <> x:28 var
+binder 2189:2189 <> x:29
+R2194:2202 Corelib.Init.Specif <> proj1_sig def
+R2205:2221 Flocq.Core.Round_pred <> round_val_of_pred thm
+R2229:2229 Flocq.Core.Round_pred <> x:29 var
+binder 2189:2189 <> x:30
+R2194:2202 Corelib.Init.Specif <> proj1_sig def
+R2205:2221 Flocq.Core.Round_pred <> round_val_of_pred thm
+R2229:2229 Flocq.Core.Round_pred <> x:30 var
+R2257:2273 Flocq.Core.Round_pred <> round_val_of_pred thm
+prf 2301:2312 <> round_unique
+R2332:2335 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2331:2331 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R2337:2340 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2336:2336 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2325:2327 <> rnd:31
+R2372:2377 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2349:2367 Flocq.Core.Defs <> round_pred_monotone def
+R2369:2371 Flocq.Core.Round_pred <> rnd:31 var
+binder 2385:2385 <> x:32
+binder 2387:2388 <> f1:33
+binder 2390:2391 <> f2:34
+R2404:2409 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2396:2398 Flocq.Core.Round_pred <> rnd:31 var
+R2402:2403 Flocq.Core.Round_pred <> f1:33 var
+R2400:2400 Flocq.Core.Round_pred <> x:32 var
+R2418:2423 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2410:2412 Flocq.Core.Round_pred <> rnd:31 var
+R2416:2417 Flocq.Core.Round_pred <> f2:34 var
+R2414:2414 Flocq.Core.Round_pred <> x:32 var
+R2426:2428 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2424:2425 Flocq.Core.Round_pred <> f1:33 var
+R2429:2430 Flocq.Core.Round_pred <> f2:34 var
+R2475:2485 Stdlib.Reals.RIneq <> Rle_antisym thm
+R2475:2485 Stdlib.Reals.RIneq <> Rle_antisym thm
+R2512:2519 Stdlib.Reals.RIneq <> Rle_refl thm
+R2512:2519 Stdlib.Reals.RIneq <> Rle_refl thm
+R2549:2556 Stdlib.Reals.RIneq <> Rle_refl thm
+R2549:2556 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 2576:2593 <> Rnd_DN_pt_monotone
+R2611:2614 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2610:2610 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2606:2606 <> F:35
+R2623:2641 Flocq.Core.Defs <> round_pred_monotone def
+R2644:2652 Flocq.Core.Defs <> Rnd_DN_pt def
+R2654:2654 Flocq.Core.Round_pred <> F:35 var
+R2747:2755 Stdlib.Reals.RIneq <> Rle_trans thm
+R2747:2755 Stdlib.Reals.RIneq <> Rle_trans thm
+prf 2788:2803 <> Rnd_DN_pt_unique
+R2821:2824 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2820:2820 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2816:2816 <> F:36
+R2850:2850 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 2840:2840 <> x:37
+binder 2842:2843 <> f1:38
+binder 2845:2846 <> f2:39
+R2871:2874 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2855:2863 Flocq.Core.Defs <> Rnd_DN_pt def
+R2865:2865 Flocq.Core.Round_pred <> F:36 var
+R2867:2867 Flocq.Core.Round_pred <> x:37 var
+R2869:2870 Flocq.Core.Round_pred <> f1:38 var
+R2891:2896 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2875:2883 Flocq.Core.Defs <> Rnd_DN_pt def
+R2885:2885 Flocq.Core.Round_pred <> F:36 var
+R2887:2887 Flocq.Core.Round_pred <> x:37 var
+R2889:2890 Flocq.Core.Round_pred <> f2:39 var
+R2899:2901 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2897:2898 Flocq.Core.Round_pred <> f1:38 var
+R2902:2903 Flocq.Core.Round_pred <> f2:39 var
+R2929:2940 Flocq.Core.Round_pred <> round_unique thm
+R2929:2940 Flocq.Core.Round_pred <> round_unique thm
+R2949:2966 Flocq.Core.Round_pred <> Rnd_DN_pt_monotone thm
+R2949:2966 Flocq.Core.Round_pred <> Rnd_DN_pt_monotone thm
+prf 2983:2995 <> Rnd_DN_unique
+R3013:3016 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3012:3012 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3008:3008 <> F:40
+R3045:3048 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3044:3044 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3049:3049 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3032:3035 <> rnd1:41
+binder 3037:3040 <> rnd2:42
+R3067:3070 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3054:3059 Flocq.Core.Round_pred <> Rnd_DN def
+R3061:3061 Flocq.Core.Round_pred <> F:40 var
+R3063:3066 Flocq.Core.Round_pred <> rnd1:41 var
+R3084:3089 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3071:3076 Flocq.Core.Round_pred <> Rnd_DN def
+R3078:3078 Flocq.Core.Round_pred <> F:40 var
+R3080:3083 Flocq.Core.Round_pred <> rnd2:42 var
+binder 3097:3097 <> x:43
+R3106:3108 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3100:3103 Flocq.Core.Round_pred <> rnd1:41 var
+R3105:3105 Flocq.Core.Round_pred <> x:43 var
+R3109:3112 Flocq.Core.Round_pred <> rnd2:42 var
+R3114:3114 Flocq.Core.Round_pred <> x:43 var
+R3163:3178 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R3163:3178 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+prf 3195:3212 <> Rnd_UP_pt_monotone
+R3230:3233 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3229:3229 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3225:3225 <> F:44
+R3242:3260 Flocq.Core.Defs <> round_pred_monotone def
+R3263:3271 Flocq.Core.Defs <> Rnd_UP_pt def
+R3273:3273 Flocq.Core.Round_pred <> F:44 var
+R3366:3374 Stdlib.Reals.RIneq <> Rle_trans thm
+R3366:3374 Stdlib.Reals.RIneq <> Rle_trans thm
+prf 3407:3422 <> Rnd_UP_pt_unique
+R3440:3443 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3439:3439 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3435:3435 <> F:45
+R3469:3469 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3459:3459 <> x:46
+binder 3461:3462 <> f1:47
+binder 3464:3465 <> f2:48
+R3490:3493 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3474:3482 Flocq.Core.Defs <> Rnd_UP_pt def
+R3484:3484 Flocq.Core.Round_pred <> F:45 var
+R3486:3486 Flocq.Core.Round_pred <> x:46 var
+R3488:3489 Flocq.Core.Round_pred <> f1:47 var
+R3510:3515 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3494:3502 Flocq.Core.Defs <> Rnd_UP_pt def
+R3504:3504 Flocq.Core.Round_pred <> F:45 var
+R3506:3506 Flocq.Core.Round_pred <> x:46 var
+R3508:3509 Flocq.Core.Round_pred <> f2:48 var
+R3518:3520 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3516:3517 Flocq.Core.Round_pred <> f1:47 var
+R3521:3522 Flocq.Core.Round_pred <> f2:48 var
+R3548:3559 Flocq.Core.Round_pred <> round_unique thm
+R3548:3559 Flocq.Core.Round_pred <> round_unique thm
+R3568:3585 Flocq.Core.Round_pred <> Rnd_UP_pt_monotone thm
+R3568:3585 Flocq.Core.Round_pred <> Rnd_UP_pt_monotone thm
+prf 3602:3614 <> Rnd_UP_unique
+R3632:3635 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3631:3631 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3627:3627 <> F:49
+R3664:3667 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3663:3663 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R3668:3668 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3651:3654 <> rnd1:50
+binder 3656:3659 <> rnd2:51
+R3686:3689 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3673:3678 Flocq.Core.Round_pred <> Rnd_UP def
+R3680:3680 Flocq.Core.Round_pred <> F:49 var
+R3682:3685 Flocq.Core.Round_pred <> rnd1:50 var
+R3703:3708 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3690:3695 Flocq.Core.Round_pred <> Rnd_UP def
+R3697:3697 Flocq.Core.Round_pred <> F:49 var
+R3699:3702 Flocq.Core.Round_pred <> rnd2:51 var
+binder 3716:3716 <> x:52
+R3725:3727 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3719:3722 Flocq.Core.Round_pred <> rnd1:50 var
+R3724:3724 Flocq.Core.Round_pred <> x:52 var
+R3728:3731 Flocq.Core.Round_pred <> rnd2:51 var
+R3733:3733 Flocq.Core.Round_pred <> x:52 var
+R3782:3797 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R3782:3797 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+prf 3814:3826 <> Rnd_UP_pt_opp
+R3844:3847 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3843:3843 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3839:3839 <> F:53
+R3856:3857 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3882:3889 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 3865:3865 <> x:54
+R3871:3874 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3868:3868 Flocq.Core.Round_pred <> F:53 var
+R3870:3870 Flocq.Core.Round_pred <> x:54 var
+R3875:3875 Flocq.Core.Round_pred <> F:53 var
+R3878:3879 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R3880:3880 Flocq.Core.Round_pred <> x:54 var
+R3903:3903 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3897:3897 <> x:55
+binder 3899:3899 <> f:56
+R3923:3926 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3908:3916 Flocq.Core.Defs <> Rnd_DN_pt def
+R3918:3918 Flocq.Core.Round_pred <> F:53 var
+R3920:3920 Flocq.Core.Round_pred <> x:55 var
+R3922:3922 Flocq.Core.Round_pred <> f:56 var
+R3927:3935 Flocq.Core.Defs <> Rnd_UP_pt def
+R3937:3937 Flocq.Core.Round_pred <> F:53 var
+R3940:3940 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R3941:3941 Flocq.Core.Round_pred <> x:55 var
+R3945:3945 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R3946:3946 Flocq.Core.Round_pred <> f:56 var
+R4015:4031 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4015:4031 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4068:4082 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4068:4082 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4068:4082 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4106:4122 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4106:4122 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4158:4171 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R4158:4171 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+prf 4188:4200 <> Rnd_DN_pt_opp
+R4218:4221 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4217:4217 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 4213:4213 <> F:57
+R4230:4231 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4256:4263 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 4239:4239 <> x:58
+R4245:4248 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4242:4242 Flocq.Core.Round_pred <> F:57 var
+R4244:4244 Flocq.Core.Round_pred <> x:58 var
+R4249:4249 Flocq.Core.Round_pred <> F:57 var
+R4252:4253 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4254:4254 Flocq.Core.Round_pred <> x:58 var
+R4277:4277 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 4271:4271 <> x:59
+binder 4273:4273 <> f:60
+R4297:4300 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4282:4290 Flocq.Core.Defs <> Rnd_UP_pt def
+R4292:4292 Flocq.Core.Round_pred <> F:57 var
+R4294:4294 Flocq.Core.Round_pred <> x:59 var
+R4296:4296 Flocq.Core.Round_pred <> f:60 var
+R4301:4309 Flocq.Core.Defs <> Rnd_DN_pt def
+R4311:4311 Flocq.Core.Round_pred <> F:57 var
+R4314:4314 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4315:4315 Flocq.Core.Round_pred <> x:59 var
+R4319:4319 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4320:4320 Flocq.Core.Round_pred <> f:60 var
+R4389:4405 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4389:4405 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4442:4456 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4442:4456 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4442:4456 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4480:4496 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4480:4496 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R4532:4545 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R4532:4545 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+prf 4562:4571 <> Rnd_DN_opp
+R4589:4592 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4588:4588 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 4584:4584 <> F:61
+R4601:4602 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4627:4634 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 4610:4610 <> x:62
+R4616:4619 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4613:4613 Flocq.Core.Round_pred <> F:61 var
+R4615:4615 Flocq.Core.Round_pred <> x:62 var
+R4620:4620 Flocq.Core.Round_pred <> F:61 var
+R4623:4624 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4625:4625 Flocq.Core.Round_pred <> x:62 var
+R4655:4658 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4654:4654 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R4659:4659 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 4642:4645 <> rnd1:63
+binder 4647:4650 <> rnd2:64
+R4677:4680 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4664:4669 Flocq.Core.Round_pred <> Rnd_DN def
+R4671:4671 Flocq.Core.Round_pred <> F:61 var
+R4673:4676 Flocq.Core.Round_pred <> rnd1:63 var
+R4694:4699 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4681:4686 Flocq.Core.Round_pred <> Rnd_UP def
+R4688:4688 Flocq.Core.Round_pred <> F:61 var
+R4690:4693 Flocq.Core.Round_pred <> rnd2:64 var
+binder 4707:4707 <> x:65
+R4720:4722 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4710:4713 Flocq.Core.Round_pred <> rnd1:63 var
+R4716:4717 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4718:4718 Flocq.Core.Round_pred <> x:65 var
+R4723:4724 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4725:4728 Flocq.Core.Round_pred <> rnd2:64 var
+R4730:4730 Flocq.Core.Round_pred <> x:65 var
+R4783:4797 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4806:4806 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4783:4797 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4806:4806 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4783:4797 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4806:4806 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4819:4825 Corelib.Init.Logic <> f_equal thm
+R4819:4825 Corelib.Init.Logic <> f_equal thm
+R4835:4847 Flocq.Core.Round_pred <> Rnd_UP_unique thm
+binder 4856:4856 <> x:66
+R4861:4862 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4869:4869 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4870:4870 Flocq.Core.Round_pred <> x:66 var
+R4835:4847 Flocq.Core.Round_pred <> Rnd_UP_unique thm
+binder 4856:4856 <> x:67
+R4861:4862 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4869:4869 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R4870:4870 Flocq.Core.Round_pred <> x:67 var
+R4924:4938 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4924:4938 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4924:4938 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R4947:4959 Flocq.Core.Round_pred <> Rnd_UP_pt_opp thm
+R4947:4959 Flocq.Core.Round_pred <> Rnd_UP_pt_opp thm
+prf 4996:5013 <> Rnd_DN_UP_pt_split
+R5031:5034 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5030:5030 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5026:5026 <> F:68
+binder 5050:5050 <> x:69
+binder 5052:5052 <> d:70
+binder 5054:5054 <> u:71
+R5074:5079 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5059:5067 Flocq.Core.Defs <> Rnd_DN_pt def
+R5069:5069 Flocq.Core.Round_pred <> F:68 var
+R5071:5071 Flocq.Core.Round_pred <> x:69 var
+R5073:5073 Flocq.Core.Round_pred <> d:70 var
+R5095:5100 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5080:5088 Flocq.Core.Defs <> Rnd_UP_pt def
+R5090:5090 Flocq.Core.Round_pred <> F:68 var
+R5092:5092 Flocq.Core.Round_pred <> x:69 var
+R5094:5094 Flocq.Core.Round_pred <> u:71 var
+binder 5108:5108 <> f:72
+R5114:5119 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5111:5111 Flocq.Core.Round_pred <> F:68 var
+R5113:5113 Flocq.Core.Round_pred <> f:72 var
+R5120:5120 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R5127:5132 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R5139:5139 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R5122:5125 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5121:5121 Flocq.Core.Round_pred <> f:72 var
+R5126:5126 Flocq.Core.Round_pred <> d:70 var
+R5134:5137 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5133:5133 Flocq.Core.Round_pred <> u:71 var
+R5138:5138 Flocq.Core.Round_pred <> f:72 var
+R5186:5194 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R5186:5194 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R5243:5248 Stdlib.Reals.RIneq <> Rlt_le thm
+R5243:5248 Stdlib.Reals.RIneq <> Rlt_le thm
+prf 5286:5299 <> Rnd_DN_pt_refl
+R5317:5320 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5316:5316 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5312:5312 <> F:73
+R5340:5340 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5336:5336 <> x:74
+R5346:5351 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5343:5343 Flocq.Core.Round_pred <> F:73 var
+R5345:5345 Flocq.Core.Round_pred <> x:74 var
+R5352:5360 Flocq.Core.Defs <> Rnd_DN_pt def
+R5362:5362 Flocq.Core.Round_pred <> F:73 var
+R5364:5364 Flocq.Core.Round_pred <> x:74 var
+R5366:5366 Flocq.Core.Round_pred <> x:74 var
+R5421:5428 Stdlib.Reals.RIneq <> Rle_refl thm
+R5421:5428 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 5457:5476 <> Rnd_DN_pt_idempotent
+R5494:5497 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5493:5493 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5489:5489 <> F:75
+R5519:5519 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5513:5513 <> x:76
+binder 5515:5515 <> f:77
+R5539:5542 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5524:5532 Flocq.Core.Defs <> Rnd_DN_pt def
+R5534:5534 Flocq.Core.Round_pred <> F:75 var
+R5536:5536 Flocq.Core.Round_pred <> x:76 var
+R5538:5538 Flocq.Core.Round_pred <> f:77 var
+R5546:5551 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5543:5543 Flocq.Core.Round_pred <> F:75 var
+R5545:5545 Flocq.Core.Round_pred <> x:76 var
+R5553:5555 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5552:5552 Flocq.Core.Round_pred <> f:77 var
+R5556:5556 Flocq.Core.Round_pred <> x:76 var
+R5603:5613 Stdlib.Reals.RIneq <> Rle_antisym thm
+R5603:5613 Stdlib.Reals.RIneq <> Rle_antisym thm
+R5654:5661 Stdlib.Reals.RIneq <> Rle_refl thm
+R5654:5661 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 5678:5691 <> Rnd_UP_pt_refl
+R5709:5712 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5708:5708 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5704:5704 <> F:78
+R5732:5732 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5728:5728 <> x:79
+R5738:5743 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5735:5735 Flocq.Core.Round_pred <> F:78 var
+R5737:5737 Flocq.Core.Round_pred <> x:79 var
+R5744:5752 Flocq.Core.Defs <> Rnd_UP_pt def
+R5754:5754 Flocq.Core.Round_pred <> F:78 var
+R5756:5756 Flocq.Core.Round_pred <> x:79 var
+R5758:5758 Flocq.Core.Round_pred <> x:79 var
+R5813:5820 Stdlib.Reals.RIneq <> Rle_refl thm
+R5813:5820 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 5849:5868 <> Rnd_UP_pt_idempotent
+R5886:5889 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5885:5885 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5881:5881 <> F:80
+R5911:5911 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 5905:5905 <> x:81
+binder 5907:5907 <> f:82
+R5931:5934 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5916:5924 Flocq.Core.Defs <> Rnd_UP_pt def
+R5926:5926 Flocq.Core.Round_pred <> F:80 var
+R5928:5928 Flocq.Core.Round_pred <> x:81 var
+R5930:5930 Flocq.Core.Round_pred <> f:82 var
+R5938:5943 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5935:5935 Flocq.Core.Round_pred <> F:80 var
+R5937:5937 Flocq.Core.Round_pred <> x:81 var
+R5945:5947 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5944:5944 Flocq.Core.Round_pred <> f:82 var
+R5948:5948 Flocq.Core.Round_pred <> x:81 var
+R5995:6005 Stdlib.Reals.RIneq <> Rle_antisym thm
+R5995:6005 Stdlib.Reals.RIneq <> Rle_antisym thm
+R6035:6042 Stdlib.Reals.RIneq <> Rle_refl thm
+R6035:6042 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 6070:6082 <> Only_DN_or_UP
+R6100:6103 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6099:6099 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6095:6095 <> F:83
+R6131:6131 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6119:6119 <> x:84
+binder 6121:6122 <> fd:85
+binder 6124:6125 <> fu:86
+binder 6127:6127 <> f:87
+R6152:6155 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6136:6144 Flocq.Core.Defs <> Rnd_DN_pt def
+R6146:6146 Flocq.Core.Round_pred <> F:83 var
+R6148:6148 Flocq.Core.Round_pred <> x:84 var
+R6150:6151 Flocq.Core.Round_pred <> fd:85 var
+R6172:6177 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6156:6164 Flocq.Core.Defs <> Rnd_UP_pt def
+R6166:6166 Flocq.Core.Round_pred <> F:83 var
+R6168:6168 Flocq.Core.Round_pred <> x:84 var
+R6170:6171 Flocq.Core.Round_pred <> fu:86 var
+R6181:6184 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6178:6178 Flocq.Core.Round_pred <> F:83 var
+R6180:6180 Flocq.Core.Round_pred <> f:87 var
+R6202:6207 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6188:6191 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R6193:6196 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R6186:6187 Flocq.Core.Round_pred <> fd:85 var
+R6192:6192 Flocq.Core.Round_pred <> f:87 var
+R6192:6192 Flocq.Core.Round_pred <> f:87 var
+R6197:6198 Flocq.Core.Round_pred <> fu:86 var
+R6214:6217 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R6209:6211 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6208:6208 Flocq.Core.Round_pred <> f:87 var
+R6212:6213 Flocq.Core.Round_pred <> fd:85 var
+R6219:6221 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6218:6218 Flocq.Core.Round_pred <> f:87 var
+R6222:6223 Flocq.Core.Round_pred <> fu:86 var
+R6282:6290 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R6282:6290 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R6319:6329 Stdlib.Reals.RIneq <> Rle_antisym thm
+R6319:6329 Stdlib.Reals.RIneq <> Rle_antisym thm
+R6368:6373 Stdlib.Reals.RIneq <> Rlt_le thm
+R6368:6373 Stdlib.Reals.RIneq <> Rlt_le thm
+R6387:6397 Stdlib.Reals.RIneq <> Rle_antisym thm
+R6387:6397 Stdlib.Reals.RIneq <> Rle_antisym thm
+prf 6444:6453 <> Rnd_ZR_abs
+R6472:6475 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6471:6471 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6467:6467 <> F:88
+R6489:6491 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6488:6488 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R6492:6492 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6483:6485 <> rnd:89
+R6510:6515 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6498:6503 Flocq.Core.Round_pred <> Rnd_ZR def
+R6505:6505 Flocq.Core.Round_pred <> F:88 var
+R6507:6509 Flocq.Core.Round_pred <> rnd:89 var
+R6527:6527 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 6523:6523 <> x:90
+R6544:6547 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R6532:6535 Stdlib.Reals.Rbasic_fun <> Rabs def
+R6538:6540 Flocq.Core.Round_pred <> rnd:89 var
+R6542:6542 Flocq.Core.Round_pred <> x:90 var
+R6548:6551 Stdlib.Reals.Rbasic_fun <> Rabs def
+R6553:6553 Flocq.Core.Round_pred <> x:90 var
+R6644:6651 Stdlib.Reals.RIneq <> Rle_refl thm
+R6644:6651 Stdlib.Reals.RIneq <> Rle_refl thm
+R6690:6700 Stdlib.Reals.RIneq <> Rle_antisym thm
+R6690:6700 Stdlib.Reals.RIneq <> Rle_antisym thm
+R6719:6726 Stdlib.Reals.RIneq <> Rle_refl thm
+R6719:6726 Stdlib.Reals.RIneq <> Rle_refl thm
+R6745:6752 Stdlib.Reals.RIneq <> Rle_refl thm
+R6745:6752 Stdlib.Reals.RIneq <> Rle_refl thm
+R6773:6781 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R6773:6781 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R6812:6822 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6812:6822 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6812:6822 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6848:6858 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6848:6858 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6848:6858 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6848:6858 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R6872:6876 Corelib.Init.Logic <> proj1 thm
+R6872:6876 Corelib.Init.Logic <> proj1 thm
+R6897:6901 Corelib.Init.Logic <> proj1 thm
+R6897:6901 Corelib.Init.Logic <> proj1 thm
+R6932:6937 Stdlib.Reals.RIneq <> Rlt_le thm
+R6932:6937 Stdlib.Reals.RIneq <> Rlt_le thm
+R6954:6963 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R6954:6963 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R6954:6963 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R6989:6998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R6989:6998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R6989:6998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R6989:6998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R7007:7023 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R7007:7023 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R7037:7041 Corelib.Init.Logic <> proj2 thm
+R7037:7041 Corelib.Init.Logic <> proj2 thm
+R7062:7066 Corelib.Init.Logic <> proj2 thm
+R7062:7066 Corelib.Init.Logic <> proj2 thm
+prf 7090:7107 <> Rnd_ZR_pt_monotone
+R7125:7128 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7124:7124 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 7120:7120 <> F:91
+R7138:7143 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7135:7135 Flocq.Core.Round_pred <> F:91 var
+R7144:7162 Flocq.Core.Defs <> round_pred_monotone def
+R7165:7173 Flocq.Core.Defs <> Rnd_ZR_pt def
+R7175:7175 Flocq.Core.Round_pred <> F:91 var
+R7243:7251 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R7243:7251 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R7299:7307 Stdlib.Reals.RIneq <> Rle_trans thm
+R7299:7307 Stdlib.Reals.RIneq <> Rle_trans thm
+R7338:7346 Stdlib.Reals.RIneq <> Rle_trans thm
+R7338:7346 Stdlib.Reals.RIneq <> Rle_trans thm
+R7394:7399 Stdlib.Reals.RIneq <> Rlt_le thm
+R7394:7399 Stdlib.Reals.RIneq <> Rlt_le thm
+R7418:7426 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R7418:7426 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R7451:7459 Stdlib.Reals.RIneq <> Rle_trans thm
+R7451:7459 Stdlib.Reals.RIneq <> Rle_trans thm
+R7505:7510 Stdlib.Reals.RIneq <> Rlt_le thm
+R7505:7510 Stdlib.Reals.RIneq <> Rlt_le thm
+R7561:7569 Stdlib.Reals.RIneq <> Rle_trans thm
+R7561:7569 Stdlib.Reals.RIneq <> Rle_trans thm
+prf 7617:7633 <> Rnd_N_pt_DN_or_UP
+R7651:7654 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7650:7650 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 7646:7646 <> F:92
+R7676:7676 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 7670:7670 <> x:93
+binder 7672:7672 <> f:94
+R7695:7700 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7681:7688 Flocq.Core.Defs <> Rnd_N_pt def
+R7690:7690 Flocq.Core.Round_pred <> F:92 var
+R7692:7692 Flocq.Core.Round_pred <> x:93 var
+R7694:7694 Flocq.Core.Round_pred <> f:94 var
+R7716:7719 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R7701:7709 Flocq.Core.Defs <> Rnd_DN_pt def
+R7711:7711 Flocq.Core.Round_pred <> F:92 var
+R7713:7713 Flocq.Core.Round_pred <> x:93 var
+R7715:7715 Flocq.Core.Round_pred <> f:94 var
+R7720:7728 Flocq.Core.Defs <> Rnd_UP_pt def
+R7730:7730 Flocq.Core.Round_pred <> F:92 var
+R7732:7732 Flocq.Core.Round_pred <> x:93 var
+R7734:7734 Flocq.Core.Round_pred <> f:94 var
+R7778:7786 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R7778:7786 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R7903:7913 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R7903:7913 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R7903:7913 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R7903:7913 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R7903:7913 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R7903:7913 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R7954:7954 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R7933:7946 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R7954:7954 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R7933:7946 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R7971:7981 Flocq.Core.Raux <> Rle_0_minus thm
+R7971:7981 Flocq.Core.Raux <> Rle_0_minus thm
+R7994:8004 Flocq.Core.Raux <> Rle_0_minus thm
+R7994:8004 Flocq.Core.Raux <> Rle_0_minus thm
+R8062:8067 Stdlib.Reals.RIneq <> Rlt_le thm
+R8062:8067 Stdlib.Reals.RIneq <> Rlt_le thm
+R8120:8129 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R8120:8129 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R8120:8129 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R8120:8129 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R8120:8129 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R8120:8129 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R8151:8164 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R8151:8164 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R8217:8217 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8196:8209 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R8217:8217 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8196:8209 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R8234:8242 Stdlib.Reals.RIneq <> Rle_minus thm
+R8234:8242 Stdlib.Reals.RIneq <> Rle_minus thm
+R8251:8256 Stdlib.Reals.RIneq <> Rlt_le thm
+R8251:8256 Stdlib.Reals.RIneq <> Rlt_le thm
+R8269:8277 Stdlib.Reals.RIneq <> Rlt_minus thm
+R8269:8277 Stdlib.Reals.RIneq <> Rlt_minus thm
+prf 8294:8313 <> Rnd_N_pt_DN_or_UP_eq
+R8331:8334 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8330:8330 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 8326:8326 <> F:95
+R8362:8362 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 8350:8350 <> x:96
+binder 8352:8353 <> fd:97
+binder 8355:8356 <> fu:98
+binder 8358:8358 <> f:99
+R8383:8386 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8367:8375 Flocq.Core.Defs <> Rnd_DN_pt def
+R8377:8377 Flocq.Core.Round_pred <> F:95 var
+R8379:8379 Flocq.Core.Round_pred <> x:96 var
+R8381:8382 Flocq.Core.Round_pred <> fd:97 var
+R8403:8408 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8387:8395 Flocq.Core.Defs <> Rnd_UP_pt def
+R8397:8397 Flocq.Core.Round_pred <> F:95 var
+R8399:8399 Flocq.Core.Round_pred <> x:96 var
+R8401:8402 Flocq.Core.Round_pred <> fu:98 var
+R8423:8428 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8409:8416 Flocq.Core.Defs <> Rnd_N_pt def
+R8418:8418 Flocq.Core.Round_pred <> F:95 var
+R8420:8420 Flocq.Core.Round_pred <> x:96 var
+R8422:8422 Flocq.Core.Round_pred <> f:99 var
+R8435:8438 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R8430:8432 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8429:8429 Flocq.Core.Round_pred <> f:99 var
+R8433:8434 Flocq.Core.Round_pred <> fd:97 var
+R8440:8442 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8439:8439 Flocq.Core.Round_pred <> f:99 var
+R8443:8444 Flocq.Core.Round_pred <> fu:98 var
+R8493:8509 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R8493:8509 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R8543:8558 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R8543:8558 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R8598:8613 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R8598:8613 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+prf 8654:8669 <> Rnd_N_pt_opp_inv
+R8687:8690 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8686:8686 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 8682:8682 <> F:100
+R8699:8700 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8725:8732 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 8708:8708 <> x:101
+R8714:8717 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8711:8711 Flocq.Core.Round_pred <> F:100 var
+R8713:8713 Flocq.Core.Round_pred <> x:101 var
+R8718:8718 Flocq.Core.Round_pred <> F:100 var
+R8721:8722 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8723:8723 Flocq.Core.Round_pred <> x:101 var
+R8746:8746 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 8740:8740 <> x:102
+binder 8742:8742 <> f:103
+R8771:8774 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8751:8758 Flocq.Core.Defs <> Rnd_N_pt def
+R8760:8760 Flocq.Core.Round_pred <> F:100 var
+R8763:8763 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8764:8764 Flocq.Core.Round_pred <> x:102 var
+R8768:8768 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8769:8769 Flocq.Core.Round_pred <> f:103 var
+R8775:8782 Flocq.Core.Defs <> Rnd_N_pt def
+R8784:8784 Flocq.Core.Round_pred <> F:100 var
+R8786:8786 Flocq.Core.Round_pred <> x:102 var
+R8788:8788 Flocq.Core.Round_pred <> f:103 var
+R8835:8849 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R8835:8849 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R8835:8849 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R8910:8924 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R8910:8924 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R8910:8924 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R8937:8939 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R8951:8952 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8960:8960 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8955:8957 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R8953:8953 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8958:8958 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8937:8939 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R8951:8952 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8960:8960 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8955:8957 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R8953:8953 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8958:8958 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8984:8986 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R8998:8999 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9007:9007 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9002:9004 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R9000:9000 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9005:9005 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R8984:8986 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R8998:8999 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9007:9007 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9002:9004 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R9000:9000 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9005:9005 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R9031:9039 Stdlib.Reals.Rbasic_fun <> Rabs_Ropp thm
+R9031:9039 Stdlib.Reals.Rbasic_fun <> Rabs_Ropp thm
+R9031:9039 Stdlib.Reals.Rbasic_fun <> Rabs_Ropp thm
+R9031:9039 Stdlib.Reals.Rbasic_fun <> Rabs_Ropp thm
+prf 9080:9096 <> Rnd_N_pt_monotone
+R9114:9117 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9113:9113 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 9109:9109 <> F:104
+R9143:9143 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 9133:9133 <> x:105
+binder 9135:9135 <> y:106
+binder 9137:9137 <> f:107
+binder 9139:9139 <> g:108
+R9162:9165 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9148:9155 Flocq.Core.Defs <> Rnd_N_pt def
+R9157:9157 Flocq.Core.Round_pred <> F:104 var
+R9159:9159 Flocq.Core.Round_pred <> x:105 var
+R9161:9161 Flocq.Core.Round_pred <> f:107 var
+R9180:9185 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9166:9173 Flocq.Core.Defs <> Rnd_N_pt def
+R9175:9175 Flocq.Core.Round_pred <> F:104 var
+R9177:9177 Flocq.Core.Round_pred <> y:106 var
+R9179:9179 Flocq.Core.Round_pred <> g:108 var
+R9191:9194 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9187:9189 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R9186:9186 Flocq.Core.Round_pred <> x:105 var
+R9190:9190 Flocq.Core.Round_pred <> y:106 var
+R9196:9199 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R9195:9195 Flocq.Core.Round_pred <> f:107 var
+R9200:9200 Flocq.Core.Round_pred <> g:108 var
+R9254:9263 Stdlib.Reals.RIneq <> Rnot_lt_le thm
+R9254:9263 Stdlib.Reals.RIneq <> Rnot_lt_le thm
+R9361:9369 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R9361:9369 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R9413:9422 Stdlib.Reals.RIneq <> Rle_not_lt thm
+R9413:9422 Stdlib.Reals.RIneq <> Rle_not_lt thm
+R9452:9462 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9452:9462 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9452:9462 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9452:9462 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9452:9462 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9452:9462 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9475:9491 Stdlib.Reals.RIneq <> Rplus_lt_compat_r thm
+R9475:9491 Stdlib.Reals.RIneq <> Rplus_lt_compat_r thm
+R9500:9510 Flocq.Core.Raux <> Rle_0_minus thm
+R9500:9510 Flocq.Core.Raux <> Rle_0_minus thm
+R9519:9524 Stdlib.Reals.RIneq <> Rlt_le thm
+R9519:9524 Stdlib.Reals.RIneq <> Rlt_le thm
+R9537:9548 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+R9537:9548 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+R9577:9587 Flocq.Core.Raux <> Rle_0_minus thm
+R9577:9587 Flocq.Core.Raux <> Rle_0_minus thm
+R9605:9613 Stdlib.Reals.Raxioms <> Rlt_trans thm
+R9605:9613 Stdlib.Reals.Raxioms <> Rlt_trans thm
+R9641:9649 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R9641:9649 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R9693:9702 Stdlib.Reals.RIneq <> Rle_not_lt thm
+R9693:9702 Stdlib.Reals.RIneq <> Rle_not_lt thm
+R9731:9739 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9743:9745 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R9731:9739 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9743:9745 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R9731:9739 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9743:9745 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R9731:9739 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9743:9745 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R9764:9772 Stdlib.Reals.RIneq <> Rlt_minus thm
+R9764:9772 Stdlib.Reals.RIneq <> Rlt_minus thm
+R9783:9792 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R9783:9792 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R9783:9792 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R9783:9792 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R9801:9817 Stdlib.Reals.RIneq <> Ropp_lt_contravar thm
+R9801:9817 Stdlib.Reals.RIneq <> Ropp_lt_contravar thm
+R9830:9846 Stdlib.Reals.RIneq <> Rplus_lt_compat_r thm
+R9830:9846 Stdlib.Reals.RIneq <> Rplus_lt_compat_r thm
+R9859:9867 Stdlib.Reals.RIneq <> Rle_minus thm
+R9859:9867 Stdlib.Reals.RIneq <> Rle_minus thm
+R9898:9906 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9909:9919 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9922:9937 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R9898:9906 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9898:9906 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9898:9906 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9909:9919 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9909:9919 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9909:9919 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9922:9937 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R9922:9937 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R9956:9966 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9969:9977 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9980:9995 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R9956:9966 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9956:9966 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9956:9966 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R9969:9977 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9969:9977 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9969:9977 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R9980:9995 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R9980:9995 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R10034:10048 Stdlib.Reals.RIneq <> Rplus_le_compat thm
+R10012:10021 Stdlib.Reals.RIneq <> Rle_not_lt thm
+R10034:10048 Stdlib.Reals.RIneq <> Rplus_le_compat thm
+R10012:10021 Stdlib.Reals.RIneq <> Rle_not_lt thm
+R10076:10084 Stdlib.Reals.RIneq <> Rminus_lt thm
+R10076:10084 Stdlib.Reals.RIneq <> Rminus_lt thm
+R10108:10116 Stdlib.Reals.RIneq <> Rlt_minus thm
+R10108:10116 Stdlib.Reals.RIneq <> Rlt_minus thm
+R10125:10141 Stdlib.Reals.Raxioms <> Rmult_lt_compat_l thm
+R10125:10141 Stdlib.Reals.Raxioms <> Rmult_lt_compat_l thm
+R10154:10159 Stdlib.Reals.RIneq <> IZR_lt thm
+R10154:10159 Stdlib.Reals.RIneq <> IZR_lt thm
+R10183:10191 Stdlib.Reals.RIneq <> Rlt_minus thm
+R10183:10191 Stdlib.Reals.RIneq <> Rlt_minus thm
+R10200:10210 Flocq.Core.Raux <> Rle_0_minus thm
+R10200:10210 Flocq.Core.Raux <> Rle_0_minus thm
+R10219:10224 Stdlib.Reals.RIneq <> Rlt_le thm
+R10219:10224 Stdlib.Reals.RIneq <> Rlt_le thm
+R10237:10245 Stdlib.Reals.Raxioms <> Rlt_trans thm
+R10237:10245 Stdlib.Reals.Raxioms <> Rlt_trans thm
+R10270:10280 Flocq.Core.Raux <> Rle_0_minus thm
+R10270:10280 Flocq.Core.Raux <> Rle_0_minus thm
+R10293:10298 Stdlib.Reals.RIneq <> Rlt_le thm
+R10293:10298 Stdlib.Reals.RIneq <> Rlt_le thm
+R10311:10319 Stdlib.Reals.RIneq <> Rlt_minus thm
+R10311:10319 Stdlib.Reals.RIneq <> Rlt_minus thm
+prf 10336:10350 <> Rnd_N_pt_unique
+R10368:10371 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10367:10367 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 10363:10363 <> F:109
+R10401:10401 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 10387:10387 <> x:110
+binder 10389:10389 <> d:111
+binder 10391:10391 <> u:112
+binder 10393:10394 <> f1:113
+binder 10396:10397 <> f2:114
+R10421:10426 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10406:10414 Flocq.Core.Defs <> Rnd_DN_pt def
+R10416:10416 Flocq.Core.Round_pred <> F:109 var
+R10418:10418 Flocq.Core.Round_pred <> x:110 var
+R10420:10420 Flocq.Core.Round_pred <> d:111 var
+R10442:10447 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10427:10435 Flocq.Core.Defs <> Rnd_UP_pt def
+R10437:10437 Flocq.Core.Round_pred <> F:109 var
+R10439:10439 Flocq.Core.Round_pred <> x:110 var
+R10441:10441 Flocq.Core.Round_pred <> u:112 var
+R10462:10467 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10453:10456 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R10449:10451 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R10448:10448 Flocq.Core.Round_pred <> x:110 var
+R10452:10452 Flocq.Core.Round_pred <> d:111 var
+R10458:10460 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R10457:10457 Flocq.Core.Round_pred <> u:112 var
+R10461:10461 Flocq.Core.Round_pred <> x:110 var
+R10483:10488 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10468:10475 Flocq.Core.Defs <> Rnd_N_pt def
+R10477:10477 Flocq.Core.Round_pred <> F:109 var
+R10479:10479 Flocq.Core.Round_pred <> x:110 var
+R10481:10482 Flocq.Core.Round_pred <> f1:113 var
+R10504:10509 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10489:10496 Flocq.Core.Defs <> Rnd_N_pt def
+R10498:10498 Flocq.Core.Round_pred <> F:109 var
+R10500:10500 Flocq.Core.Round_pred <> x:110 var
+R10502:10503 Flocq.Core.Round_pred <> f2:114 var
+R10512:10514 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R10510:10511 Flocq.Core.Round_pred <> f1:113 var
+R10515:10516 Flocq.Core.Round_pred <> f2:114 var
+binder 10573:10574 <> f1:115
+binder 10576:10577 <> f2:116
+R10595:10598 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10580:10587 Flocq.Core.Defs <> Rnd_N_pt def
+R10593:10594 Flocq.Core.Round_pred <> f1:115 var
+R10614:10617 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10599:10606 Flocq.Core.Defs <> Rnd_N_pt def
+R10612:10613 Flocq.Core.Round_pred <> f2:116 var
+R10625:10628 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10620:10622 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R10618:10619 Flocq.Core.Round_pred <> f1:115 var
+R10623:10624 Flocq.Core.Round_pred <> f2:116 var
+R10629:10633 Corelib.Init.Logic <> False ind
+binder 10573:10574 <> f1:117
+binder 10576:10577 <> f2:118
+R10595:10598 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10580:10587 Flocq.Core.Defs <> Rnd_N_pt def
+R10593:10594 Flocq.Core.Round_pred <> f1:117 var
+R10614:10617 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10599:10606 Flocq.Core.Defs <> Rnd_N_pt def
+R10612:10613 Flocq.Core.Round_pred <> f2:118 var
+R10625:10628 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R10620:10622 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R10618:10619 Flocq.Core.Round_pred <> f1:117 var
+R10623:10624 Flocq.Core.Round_pred <> f2:118 var
+R10629:10633 Corelib.Init.Logic <> False ind
+R10686:10702 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R10743:10759 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R10686:10702 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R10743:10759 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R10743:10759 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R10793:10802 Stdlib.Reals.RIneq <> Rlt_not_eq thm
+R10793:10802 Stdlib.Reals.RIneq <> Rlt_not_eq thm
+R10831:10846 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R10831:10846 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R10884:10899 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R10884:10899 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R10884:10899 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R10936:10951 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R10936:10951 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R10936:10951 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R10992:11002 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11006:11008 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R10992:11002 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11006:11008 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R10992:11002 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11006:11008 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R10992:11002 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11006:11008 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11027:11037 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11042:11044 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11027:11037 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11042:11044 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11027:11037 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11042:11044 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11027:11037 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R11042:11044 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11058:11071 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R11058:11071 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R11058:11071 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R11080:11090 Stdlib.Reals.RIneq <> Rle_antisym thm
+R11080:11090 Stdlib.Reals.RIneq <> Rle_antisym thm
+R11143:11153 Flocq.Core.Raux <> Rle_0_minus thm
+R11143:11153 Flocq.Core.Raux <> Rle_0_minus thm
+R11173:11183 Flocq.Core.Raux <> Rle_0_minus thm
+R11173:11183 Flocq.Core.Raux <> Rle_0_minus thm
+R11203:11212 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R11203:11212 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R11237:11245 Stdlib.Reals.RIneq <> Rle_trans thm
+R11237:11245 Stdlib.Reals.RIneq <> Rle_trans thm
+R11283:11292 Stdlib.Reals.RIneq <> Rgt_not_eq thm
+R11283:11292 Stdlib.Reals.RIneq <> Rgt_not_eq thm
+R11321:11336 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R11321:11336 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R11381:11391 Stdlib.Reals.RIneq <> Rle_antisym thm
+R11401:11410 Stdlib.Reals.RIneq <> Rnot_lt_le thm
+R11381:11391 Stdlib.Reals.RIneq <> Rle_antisym thm
+R11401:11410 Stdlib.Reals.RIneq <> Rnot_lt_le thm
+R11401:11410 Stdlib.Reals.RIneq <> Rnot_lt_le thm
+prf 11448:11460 <> Rnd_N_pt_refl
+R11478:11481 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11477:11477 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11473:11473 <> F:119
+R11501:11501 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11497:11497 <> x:120
+R11507:11512 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11504:11504 Flocq.Core.Round_pred <> F:119 var
+R11506:11506 Flocq.Core.Round_pred <> x:120 var
+R11513:11520 Flocq.Core.Defs <> Rnd_N_pt def
+R11522:11522 Flocq.Core.Round_pred <> F:119 var
+R11524:11524 Flocq.Core.Round_pred <> x:120 var
+R11526:11526 Flocq.Core.Round_pred <> x:120 var
+R11594:11599 Stdlib.Reals.Rdefinitions <> Rminus def
+R11615:11625 Stdlib.Reals.Raxioms <> Rplus_opp_r thm
+R11628:11634 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R11615:11625 Stdlib.Reals.Raxioms <> Rplus_opp_r thm
+R11615:11625 Stdlib.Reals.Raxioms <> Rplus_opp_r thm
+R11628:11634 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R11628:11634 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R11643:11650 Stdlib.Reals.Rbasic_fun <> Rabs_pos thm
+R11643:11650 Stdlib.Reals.Rbasic_fun <> Rabs_pos thm
+prf 11667:11685 <> Rnd_N_pt_idempotent
+R11703:11706 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11702:11702 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11698:11698 <> F:121
+R11728:11728 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 11722:11722 <> x:122
+binder 11724:11724 <> f:123
+R11747:11750 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11733:11740 Flocq.Core.Defs <> Rnd_N_pt def
+R11742:11742 Flocq.Core.Round_pred <> F:121 var
+R11744:11744 Flocq.Core.Round_pred <> x:122 var
+R11746:11746 Flocq.Core.Round_pred <> f:123 var
+R11754:11759 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R11751:11751 Flocq.Core.Round_pred <> F:121 var
+R11753:11753 Flocq.Core.Round_pred <> x:122 var
+R11761:11763 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R11760:11760 Flocq.Core.Round_pred <> f:123 var
+R11764:11764 Flocq.Core.Round_pred <> x:122 var
+R11804:11819 Stdlib.Reals.RIneq <> Rminus_diag_uniq thm
+R11804:11819 Stdlib.Reals.RIneq <> Rminus_diag_uniq thm
+R11832:11838 Stdlib.Reals.RIneq <> Req_dec thm
+R11842:11844 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11832:11838 Stdlib.Reals.RIneq <> Req_dec thm
+R11842:11844 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11875:11884 Stdlib.Reals.Rbasic_fun <> Rabs_no_R0 thm
+R11875:11884 Stdlib.Reals.Rbasic_fun <> Rabs_no_R0 thm
+R11907:11917 Stdlib.Reals.RIneq <> Rle_antisym thm
+R11907:11917 Stdlib.Reals.RIneq <> Rle_antisym thm
+R11936:11939 Stdlib.Reals.Rbasic_fun <> Rabs def
+R11943:11945 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11936:11939 Stdlib.Reals.Rbasic_fun <> Rabs def
+R11943:11945 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R11972:11977 Stdlib.Reals.Rdefinitions <> Rminus def
+R11988:11998 Stdlib.Reals.Raxioms <> Rplus_opp_r thm
+R11988:11998 Stdlib.Reals.Raxioms <> Rplus_opp_r thm
+R11988:11998 Stdlib.Reals.Raxioms <> Rplus_opp_r thm
+R12007:12013 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R12007:12013 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R12022:12029 Stdlib.Reals.Rbasic_fun <> Rabs_pos thm
+R12022:12029 Stdlib.Reals.Rbasic_fun <> Rabs_pos thm
+prf 12046:12055 <> Rnd_N_pt_0
+R12073:12076 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12072:12072 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12068:12068 <> F:124
+R12088:12093 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12085:12085 Flocq.Core.Round_pred <> F:124 var
+R12094:12101 Flocq.Core.Defs <> Rnd_N_pt def
+R12103:12103 Flocq.Core.Round_pred <> F:124 var
+R12169:12178 Stdlib.Reals.RIneq <> Rminus_0_r thm
+R12181:12187 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R12169:12178 Stdlib.Reals.RIneq <> Rminus_0_r thm
+R12169:12178 Stdlib.Reals.RIneq <> Rminus_0_r thm
+R12169:12178 Stdlib.Reals.RIneq <> Rminus_0_r thm
+R12181:12187 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R12181:12187 Stdlib.Reals.Rbasic_fun <> Rabs_R0 thm
+R12196:12203 Stdlib.Reals.Rbasic_fun <> Rabs_pos thm
+R12196:12203 Stdlib.Reals.Rbasic_fun <> Rabs_pos thm
+prf 12220:12232 <> Rnd_N_pt_ge_0
+R12250:12253 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12249:12249 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12245:12245 <> F:125
+R12263:12268 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12260:12260 Flocq.Core.Round_pred <> F:125 var
+binder 12276:12276 <> x:126
+binder 12278:12278 <> f:127
+R12287:12292 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12282:12285 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R12286:12286 Flocq.Core.Round_pred <> x:126 var
+R12307:12312 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12293:12300 Flocq.Core.Defs <> Rnd_N_pt def
+R12302:12302 Flocq.Core.Round_pred <> F:125 var
+R12304:12304 Flocq.Core.Round_pred <> x:126 var
+R12306:12306 Flocq.Core.Round_pred <> f:127 var
+R12314:12317 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R12318:12318 Flocq.Core.Round_pred <> f:127 var
+R12364:12380 Flocq.Core.Round_pred <> Rnd_N_pt_monotone thm
+R12364:12380 Flocq.Core.Round_pred <> Rnd_N_pt_monotone thm
+R12411:12420 Flocq.Core.Round_pred <> Rnd_N_pt_0 thm
+R12411:12420 Flocq.Core.Round_pred <> Rnd_N_pt_0 thm
+R12436:12441 Corelib.Init.Logic <> sym_eq abbrev
+R12436:12441 Corelib.Init.Logic <> sym_eq abbrev
+R12450:12468 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R12450:12468 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 12518:12530 <> Rnd_N_pt_le_0
+R12548:12551 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12547:12547 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12543:12543 <> F:128
+R12561:12566 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12558:12558 Flocq.Core.Round_pred <> F:128 var
+binder 12574:12574 <> x:129
+binder 12576:12576 <> f:130
+R12585:12590 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12580:12583 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R12579:12579 Flocq.Core.Round_pred <> x:129 var
+R12605:12610 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12591:12598 Flocq.Core.Defs <> Rnd_N_pt def
+R12600:12600 Flocq.Core.Round_pred <> F:128 var
+R12602:12602 Flocq.Core.Round_pred <> x:129 var
+R12604:12604 Flocq.Core.Round_pred <> f:130 var
+R12612:12615 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R12611:12611 Flocq.Core.Round_pred <> f:130 var
+R12662:12678 Flocq.Core.Round_pred <> Rnd_N_pt_monotone thm
+R12662:12678 Flocq.Core.Round_pred <> Rnd_N_pt_monotone thm
+R12709:12718 Flocq.Core.Round_pred <> Rnd_N_pt_0 thm
+R12709:12718 Flocq.Core.Round_pred <> Rnd_N_pt_0 thm
+R12734:12752 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R12734:12752 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 12805:12816 <> Rnd_N_pt_abs
+R12834:12837 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12833:12833 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12829:12829 <> F:131
+R12849:12854 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12846:12846 Flocq.Core.Round_pred <> F:131 var
+R12855:12856 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12881:12888 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 12864:12864 <> x:132
+R12870:12873 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12867:12867 Flocq.Core.Round_pred <> F:131 var
+R12869:12869 Flocq.Core.Round_pred <> x:132 var
+R12874:12874 Flocq.Core.Round_pred <> F:131 var
+R12877:12878 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R12879:12879 Flocq.Core.Round_pred <> x:132 var
+R12902:12902 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 12896:12896 <> x:133
+binder 12898:12898 <> f:134
+R12921:12924 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12907:12914 Flocq.Core.Defs <> Rnd_N_pt def
+R12916:12916 Flocq.Core.Round_pred <> F:131 var
+R12918:12918 Flocq.Core.Round_pred <> x:133 var
+R12920:12920 Flocq.Core.Round_pred <> f:134 var
+R12925:12932 Flocq.Core.Defs <> Rnd_N_pt def
+R12934:12934 Flocq.Core.Round_pred <> F:131 var
+R12937:12940 Stdlib.Reals.Rbasic_fun <> Rabs def
+R12942:12942 Flocq.Core.Round_pred <> x:133 var
+R12946:12949 Stdlib.Reals.Rbasic_fun <> Rabs def
+R12951:12951 Flocq.Core.Round_pred <> f:134 var
+R12994:12997 Stdlib.Reals.Rbasic_fun <> Rabs def
+R13015:13023 Stdlib.Reals.Rbasic_fun <> Rcase_abs thm
+R13015:13023 Stdlib.Reals.Rbasic_fun <> Rcase_abs thm
+R13048:13057 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13048:13057 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13048:13057 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13048:13057 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13066:13081 Flocq.Core.Round_pred <> Rnd_N_pt_opp_inv thm
+R13066:13081 Flocq.Core.Round_pred <> Rnd_N_pt_opp_inv thm
+R13108:13122 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R13108:13122 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R13108:13122 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R13108:13122 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R13131:13143 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R13131:13143 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R13183:13188 Stdlib.Reals.RIneq <> Rlt_le thm
+R13183:13188 Stdlib.Reals.RIneq <> Rlt_le thm
+R13199:13209 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13199:13209 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13199:13209 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13199:13209 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13229:13241 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R13229:13241 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R13281:13286 Stdlib.Reals.RIneq <> Rge_le thm
+R13281:13286 Stdlib.Reals.RIneq <> Rge_le thm
+prf 13303:13316 <> Rnd_N_pt_DN_UP
+R13334:13337 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13333:13333 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 13329:13329 <> F:135
+R13363:13363 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 13353:13353 <> x:136
+binder 13355:13355 <> d:137
+binder 13357:13357 <> u:138
+binder 13359:13359 <> f:139
+R13371:13376 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13368:13368 Flocq.Core.Round_pred <> F:135 var
+R13370:13370 Flocq.Core.Round_pred <> f:139 var
+R13392:13397 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13377:13385 Flocq.Core.Defs <> Rnd_DN_pt def
+R13387:13387 Flocq.Core.Round_pred <> F:135 var
+R13389:13389 Flocq.Core.Round_pred <> x:136 var
+R13391:13391 Flocq.Core.Round_pred <> d:137 var
+R13413:13418 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13398:13406 Flocq.Core.Defs <> Rnd_UP_pt def
+R13408:13408 Flocq.Core.Round_pred <> F:135 var
+R13410:13410 Flocq.Core.Round_pred <> x:136 var
+R13412:13412 Flocq.Core.Round_pred <> u:138 var
+R13444:13449 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13432:13435 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R13420:13423 Stdlib.Reals.Rbasic_fun <> Rabs def
+R13427:13429 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R13426:13426 Flocq.Core.Round_pred <> f:139 var
+R13430:13430 Flocq.Core.Round_pred <> x:136 var
+R13437:13439 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R13436:13436 Flocq.Core.Round_pred <> x:136 var
+R13440:13440 Flocq.Core.Round_pred <> d:137 var
+R13475:13480 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13463:13466 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R13451:13454 Stdlib.Reals.Rbasic_fun <> Rabs def
+R13458:13460 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R13457:13457 Flocq.Core.Round_pred <> f:139 var
+R13461:13461 Flocq.Core.Round_pred <> x:136 var
+R13468:13470 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R13467:13467 Flocq.Core.Round_pred <> u:138 var
+R13471:13471 Flocq.Core.Round_pred <> x:136 var
+R13481:13488 Flocq.Core.Defs <> Rnd_N_pt def
+R13490:13490 Flocq.Core.Round_pred <> F:135 var
+R13492:13492 Flocq.Core.Round_pred <> x:136 var
+R13494:13494 Flocq.Core.Round_pred <> f:139 var
+R13579:13596 Flocq.Core.Round_pred <> Rnd_DN_UP_pt_split thm
+R13579:13596 Flocq.Core.Round_pred <> Rnd_DN_UP_pt_split thm
+R13653:13661 Stdlib.Reals.RIneq <> Rle_trans thm
+R13653:13661 Stdlib.Reals.RIneq <> Rle_trans thm
+R13687:13696 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13687:13696 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13687:13696 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13687:13696 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R13707:13722 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R13707:13722 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R13707:13722 Stdlib.Reals.RIneq <> Ropp_minus_distr thm
+R13731:13747 Stdlib.Reals.RIneq <> Rplus_le_compat_l thm
+R13731:13747 Stdlib.Reals.RIneq <> Rplus_le_compat_l thm
+R13760:13776 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R13760:13776 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R13785:13793 Stdlib.Reals.RIneq <> Rle_minus thm
+R13785:13793 Stdlib.Reals.RIneq <> Rle_minus thm
+R13802:13810 Stdlib.Reals.RIneq <> Rle_trans thm
+R13802:13810 Stdlib.Reals.RIneq <> Rle_trans thm
+R13859:13867 Stdlib.Reals.RIneq <> Rle_trans thm
+R13859:13867 Stdlib.Reals.RIneq <> Rle_trans thm
+R13893:13903 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13893:13903 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13893:13903 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13893:13903 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R13916:13932 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R13916:13932 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R13941:13951 Flocq.Core.Raux <> Rle_0_minus thm
+R13941:13951 Flocq.Core.Raux <> Rle_0_minus thm
+R13960:13968 Stdlib.Reals.RIneq <> Rle_trans thm
+R13960:13968 Stdlib.Reals.RIneq <> Rle_trans thm
+prf 14012:14022 <> Rnd_N_pt_DN
+R14040:14043 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14039:14039 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 14035:14035 <> F:140
+R14067:14067 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 14059:14059 <> x:141
+binder 14061:14061 <> d:142
+binder 14063:14063 <> u:143
+R14087:14092 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14072:14080 Flocq.Core.Defs <> Rnd_DN_pt def
+R14082:14082 Flocq.Core.Round_pred <> F:140 var
+R14084:14084 Flocq.Core.Round_pred <> x:141 var
+R14086:14086 Flocq.Core.Round_pred <> d:142 var
+R14108:14113 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14093:14101 Flocq.Core.Defs <> Rnd_UP_pt def
+R14103:14103 Flocq.Core.Round_pred <> F:140 var
+R14105:14105 Flocq.Core.Round_pred <> x:141 var
+R14107:14107 Flocq.Core.Round_pred <> u:143 var
+R14132:14137 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14120:14123 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R14116:14118 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14115:14115 Flocq.Core.Round_pred <> x:141 var
+R14119:14119 Flocq.Core.Round_pred <> d:142 var
+R14125:14127 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14124:14124 Flocq.Core.Round_pred <> u:143 var
+R14128:14128 Flocq.Core.Round_pred <> x:141 var
+R14138:14145 Flocq.Core.Defs <> Rnd_N_pt def
+R14147:14147 Flocq.Core.Round_pred <> F:140 var
+R14149:14149 Flocq.Core.Round_pred <> x:141 var
+R14151:14151 Flocq.Core.Round_pred <> d:142 var
+R14212:14214 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14200:14203 Stdlib.Reals.Rbasic_fun <> Rabs def
+R14207:14209 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14216:14218 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14212:14214 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14200:14203 Stdlib.Reals.Rbasic_fun <> Rabs def
+R14207:14209 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14216:14218 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14234:14247 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R14234:14247 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R14234:14247 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R14256:14266 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R14256:14266 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R14275:14285 Flocq.Core.Raux <> Rle_0_minus thm
+R14275:14285 Flocq.Core.Raux <> Rle_0_minus thm
+R14304:14317 Flocq.Core.Round_pred <> Rnd_N_pt_DN_UP thm
+R14304:14317 Flocq.Core.Round_pred <> Rnd_N_pt_DN_UP thm
+R14374:14381 Stdlib.Reals.RIneq <> Rle_refl thm
+R14374:14381 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 14415:14425 <> Rnd_N_pt_UP
+R14443:14446 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14442:14442 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 14438:14438 <> F:144
+R14470:14470 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 14462:14462 <> x:145
+binder 14464:14464 <> d:146
+binder 14466:14466 <> u:147
+R14490:14495 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14475:14483 Flocq.Core.Defs <> Rnd_DN_pt def
+R14485:14485 Flocq.Core.Round_pred <> F:144 var
+R14487:14487 Flocq.Core.Round_pred <> x:145 var
+R14489:14489 Flocq.Core.Round_pred <> d:146 var
+R14511:14516 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14496:14504 Flocq.Core.Defs <> Rnd_UP_pt def
+R14506:14506 Flocq.Core.Round_pred <> F:144 var
+R14508:14508 Flocq.Core.Round_pred <> x:145 var
+R14510:14510 Flocq.Core.Round_pred <> u:147 var
+R14535:14540 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14523:14526 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R14519:14521 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14518:14518 Flocq.Core.Round_pred <> u:147 var
+R14522:14522 Flocq.Core.Round_pred <> x:145 var
+R14528:14530 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14527:14527 Flocq.Core.Round_pred <> x:145 var
+R14531:14531 Flocq.Core.Round_pred <> d:146 var
+R14541:14548 Flocq.Core.Defs <> Rnd_N_pt def
+R14550:14550 Flocq.Core.Round_pred <> F:144 var
+R14552:14552 Flocq.Core.Round_pred <> x:145 var
+R14554:14554 Flocq.Core.Round_pred <> u:147 var
+R14615:14617 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14603:14606 Stdlib.Reals.Rbasic_fun <> Rabs def
+R14610:14612 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14619:14621 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14615:14617 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14603:14606 Stdlib.Reals.Rbasic_fun <> Rabs def
+R14610:14612 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14619:14621 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R14635:14645 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R14635:14645 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R14654:14664 Flocq.Core.Raux <> Rle_0_minus thm
+R14654:14664 Flocq.Core.Raux <> Rle_0_minus thm
+R14683:14696 Flocq.Core.Round_pred <> Rnd_N_pt_DN_UP thm
+R14683:14696 Flocq.Core.Round_pred <> Rnd_N_pt_DN_UP thm
+R14770:14777 Stdlib.Reals.RIneq <> Rle_refl thm
+R14770:14777 Stdlib.Reals.RIneq <> Rle_refl thm
+def 14797:14817 <> Rnd_NG_pt_unique_prop
+binder 14819:14819 <> F:148
+binder 14821:14821 <> P:149
+binder 14835:14835 <> x:150
+binder 14837:14837 <> d:151
+binder 14839:14839 <> u:152
+R14859:14862 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14844:14852 Flocq.Core.Defs <> Rnd_DN_pt def
+R14854:14854 Flocq.Core.Round_pred <> F:148 var
+R14856:14856 Flocq.Core.Round_pred <> x:150 var
+R14858:14858 Flocq.Core.Round_pred <> d:151 var
+R14877:14882 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14863:14870 Flocq.Core.Defs <> Rnd_N_pt def
+R14872:14872 Flocq.Core.Round_pred <> F:148 var
+R14874:14874 Flocq.Core.Round_pred <> x:150 var
+R14876:14876 Flocq.Core.Round_pred <> d:151 var
+R14898:14901 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14883:14891 Flocq.Core.Defs <> Rnd_UP_pt def
+R14893:14893 Flocq.Core.Round_pred <> F:148 var
+R14895:14895 Flocq.Core.Round_pred <> x:150 var
+R14897:14897 Flocq.Core.Round_pred <> u:152 var
+R14916:14921 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14902:14909 Flocq.Core.Defs <> Rnd_N_pt def
+R14911:14911 Flocq.Core.Round_pred <> F:148 var
+R14913:14913 Flocq.Core.Round_pred <> x:150 var
+R14915:14915 Flocq.Core.Round_pred <> u:152 var
+R14927:14930 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14922:14922 Flocq.Core.Round_pred <> P:149 var
+R14924:14924 Flocq.Core.Round_pred <> x:150 var
+R14926:14926 Flocq.Core.Round_pred <> d:151 var
+R14936:14939 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14931:14931 Flocq.Core.Round_pred <> P:149 var
+R14933:14933 Flocq.Core.Round_pred <> x:150 var
+R14935:14935 Flocq.Core.Round_pred <> u:152 var
+R14941:14943 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14940:14940 Flocq.Core.Round_pred <> d:151 var
+R14944:14944 Flocq.Core.Round_pred <> u:152 var
+prf 14956:14971 <> Rnd_NG_pt_unique
+R14990:14993 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14989:14989 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 14985:14985 <> F:153
+R15006:15009 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15005:15005 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R15011:15014 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15010:15010 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 15001:15001 <> P:154
+R15049:15054 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15024:15044 Flocq.Core.Round_pred <> Rnd_NG_pt_unique_prop def
+R15046:15046 Flocq.Core.Round_pred <> F:153 var
+R15048:15048 Flocq.Core.Round_pred <> P:154 var
+R15072:15072 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 15062:15062 <> x:155
+binder 15064:15065 <> f1:156
+binder 15067:15068 <> f2:157
+R15095:15098 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15077:15085 Flocq.Core.Defs <> Rnd_NG_pt def
+R15087:15087 Flocq.Core.Round_pred <> F:153 var
+R15089:15089 Flocq.Core.Round_pred <> P:154 var
+R15091:15091 Flocq.Core.Round_pred <> x:155 var
+R15093:15094 Flocq.Core.Round_pred <> f1:156 var
+R15117:15122 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15099:15107 Flocq.Core.Defs <> Rnd_NG_pt def
+R15109:15109 Flocq.Core.Round_pred <> F:153 var
+R15111:15111 Flocq.Core.Round_pred <> P:154 var
+R15113:15113 Flocq.Core.Round_pred <> x:155 var
+R15115:15116 Flocq.Core.Round_pred <> f2:157 var
+R15125:15127 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R15123:15124 Flocq.Core.Round_pred <> f1:156 var
+R15128:15129 Flocq.Core.Round_pred <> f2:157 var
+R15246:15262 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R15302:15318 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R15246:15262 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R15302:15318 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R15302:15318 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R15352:15367 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R15352:15367 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R15414:15419 Corelib.Init.Logic <> sym_eq abbrev
+R15414:15419 Corelib.Init.Logic <> sym_eq abbrev
+R15469:15484 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R15469:15484 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R15522:15527 Corelib.Init.Logic <> sym_eq abbrev
+R15522:15527 Corelib.Init.Logic <> sym_eq abbrev
+prf 15559:15576 <> Rnd_NG_pt_monotone
+R15595:15598 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15594:15594 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 15590:15590 <> F:158
+R15611:15614 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15610:15610 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R15616:15619 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15615:15615 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 15606:15606 <> P:159
+R15654:15659 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15629:15649 Flocq.Core.Round_pred <> Rnd_NG_pt_unique_prop def
+R15651:15651 Flocq.Core.Round_pred <> F:158 var
+R15653:15653 Flocq.Core.Round_pred <> P:159 var
+R15660:15678 Flocq.Core.Defs <> round_pred_monotone def
+R15681:15689 Flocq.Core.Defs <> Rnd_NG_pt def
+R15691:15691 Flocq.Core.Round_pred <> F:158 var
+R15693:15693 Flocq.Core.Round_pred <> P:159 var
+R15763:15779 Flocq.Core.Round_pred <> Rnd_N_pt_monotone thm
+R15763:15779 Flocq.Core.Round_pred <> Rnd_N_pt_monotone thm
+R15799:15804 Stdlib.Reals.RIneq <> Req_le thm
+R15799:15804 Stdlib.Reals.RIneq <> Req_le thm
+R15840:15855 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+R15840:15855 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+prf 15898:15911 <> Rnd_NG_pt_refl
+R15930:15933 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15929:15929 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 15925:15925 <> F:160
+R15946:15949 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15945:15945 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R15951:15954 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15950:15950 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 15941:15941 <> P:161
+binder 15971:15971 <> x:162
+R15977:15980 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R15974:15974 Flocq.Core.Round_pred <> F:160 var
+R15976:15976 Flocq.Core.Round_pred <> x:162 var
+R15981:15989 Flocq.Core.Defs <> Rnd_NG_pt def
+R15991:15991 Flocq.Core.Round_pred <> F:160 var
+R15993:15993 Flocq.Core.Round_pred <> P:161 var
+R15995:15995 Flocq.Core.Round_pred <> x:162 var
+R15997:15997 Flocq.Core.Round_pred <> x:162 var
+R16041:16053 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R16041:16053 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R16088:16106 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R16088:16106 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 16130:16146 <> Rnd_NG_pt_opp_inv
+R16165:16168 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16164:16164 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 16160:16160 <> F:163
+R16181:16184 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16180:16180 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R16186:16189 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16185:16185 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 16176:16176 <> P:164
+R16199:16200 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16224:16231 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 16208:16208 <> x:165
+R16214:16217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16211:16211 Flocq.Core.Round_pred <> F:163 var
+R16213:16213 Flocq.Core.Round_pred <> x:165 var
+R16218:16218 Flocq.Core.Round_pred <> F:163 var
+R16221:16221 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16222:16222 Flocq.Core.Round_pred <> x:165 var
+R16232:16233 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16266:16273 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 16241:16241 <> x:166
+binder 16243:16243 <> f:167
+R16251:16254 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16246:16246 Flocq.Core.Round_pred <> P:164 var
+R16250:16250 Flocq.Core.Round_pred <> f:167 var
+R16248:16248 Flocq.Core.Round_pred <> x:166 var
+R16255:16255 Flocq.Core.Round_pred <> P:164 var
+R16263:16263 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16264:16264 Flocq.Core.Round_pred <> f:167 var
+R16258:16258 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16259:16259 Flocq.Core.Round_pred <> x:166 var
+R16287:16287 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 16281:16281 <> x:168
+binder 16283:16283 <> f:169
+R16315:16318 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16292:16300 Flocq.Core.Defs <> Rnd_NG_pt def
+R16302:16302 Flocq.Core.Round_pred <> F:163 var
+R16304:16304 Flocq.Core.Round_pred <> P:164 var
+R16307:16307 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16308:16308 Flocq.Core.Round_pred <> x:168 var
+R16312:16312 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16313:16313 Flocq.Core.Round_pred <> f:169 var
+R16319:16327 Flocq.Core.Defs <> Rnd_NG_pt def
+R16329:16329 Flocq.Core.Round_pred <> F:163 var
+R16331:16331 Flocq.Core.Round_pred <> P:164 var
+R16333:16333 Flocq.Core.Round_pred <> x:168 var
+R16335:16335 Flocq.Core.Round_pred <> f:169 var
+R16392:16407 Flocq.Core.Round_pred <> Rnd_N_pt_opp_inv thm
+R16392:16407 Flocq.Core.Round_pred <> Rnd_N_pt_opp_inv thm
+R16452:16466 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16476:16490 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16452:16466 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16452:16466 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16476:16490 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16476:16490 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16545:16559 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16545:16559 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16545:16559 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16585:16585 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16585:16585 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16585:16585 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16585:16585 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R16597:16602 Corelib.Init.Logic <> sym_eq abbrev
+R16597:16602 Corelib.Init.Logic <> sym_eq abbrev
+R16611:16625 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16611:16625 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16634:16649 Flocq.Core.Round_pred <> Rnd_N_pt_opp_inv thm
+R16634:16649 Flocq.Core.Round_pred <> Rnd_N_pt_opp_inv thm
+R16676:16690 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16676:16690 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16676:16690 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R16676:16690 Stdlib.Reals.RIneq <> Ropp_involutive thm
+prf 16707:16719 <> Rnd_NG_unique
+R16738:16741 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16737:16737 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 16733:16733 <> F:170
+R16754:16757 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16753:16753 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R16759:16762 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16758:16758 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 16749:16749 <> P:171
+R16797:16802 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16772:16792 Flocq.Core.Round_pred <> Rnd_NG_pt_unique_prop def
+R16794:16794 Flocq.Core.Round_pred <> F:170 var
+R16796:16796 Flocq.Core.Round_pred <> P:171 var
+R16823:16826 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16822:16822 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R16827:16827 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 16810:16813 <> rnd1:172
+binder 16815:16818 <> rnd2:173
+R16847:16850 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16832:16837 Flocq.Core.Round_pred <> Rnd_NG def
+R16839:16839 Flocq.Core.Round_pred <> F:170 var
+R16841:16841 Flocq.Core.Round_pred <> P:171 var
+R16843:16846 Flocq.Core.Round_pred <> rnd1:172 var
+R16866:16871 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16851:16856 Flocq.Core.Round_pred <> Rnd_NG def
+R16858:16858 Flocq.Core.Round_pred <> F:170 var
+R16860:16860 Flocq.Core.Round_pred <> P:171 var
+R16862:16865 Flocq.Core.Round_pred <> rnd2:173 var
+binder 16879:16879 <> x:174
+R16888:16890 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16882:16885 Flocq.Core.Round_pred <> rnd1:172 var
+R16887:16887 Flocq.Core.Round_pred <> x:174 var
+R16891:16894 Flocq.Core.Round_pred <> rnd2:173 var
+R16896:16896 Flocq.Core.Round_pred <> x:174 var
+R16949:16964 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+R16949:16964 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+prf 16992:17003 <> Rnd_NA_NG_pt
+R17021:17024 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17020:17020 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 17016:17016 <> F:175
+R17036:17041 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17033:17033 Flocq.Core.Round_pred <> F:175 var
+binder 17049:17049 <> x:176
+binder 17051:17051 <> f:177
+R17071:17075 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R17056:17064 Flocq.Core.Defs <> Rnd_NA_pt def
+R17066:17066 Flocq.Core.Round_pred <> F:175 var
+R17068:17068 Flocq.Core.Round_pred <> x:176 var
+R17070:17070 Flocq.Core.Round_pred <> f:177 var
+R17076:17084 Flocq.Core.Defs <> Rnd_NG_pt def
+R17086:17086 Flocq.Core.Round_pred <> F:175 var
+binder 17093:17093 <> x:178
+binder 17095:17095 <> f:179
+R17106:17109 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R17100:17103 Stdlib.Reals.Rbasic_fun <> Rabs def
+R17105:17105 Flocq.Core.Round_pred <> x:178 var
+R17110:17113 Stdlib.Reals.Rbasic_fun <> Rabs def
+R17115:17115 Flocq.Core.Round_pred <> f:179 var
+R17118:17118 Flocq.Core.Round_pred <> x:176 var
+R17120:17120 Flocq.Core.Round_pred <> f:177 var
+R17157:17165 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R17157:17165 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R17237:17249 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17237:17249 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17295:17311 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R17295:17311 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R17402:17418 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R17402:17418 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R17451:17466 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R17451:17466 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R17489:17499 Stdlib.Reals.RIneq <> Rle_antisym thm
+R17489:17499 Stdlib.Reals.RIneq <> Rle_antisym thm
+R17510:17520 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17510:17520 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17510:17520 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17552:17562 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17552:17562 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17552:17562 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17552:17562 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17591:17603 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17591:17603 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17621:17629 Stdlib.Reals.RIneq <> Rle_trans thm
+R17621:17629 Stdlib.Reals.RIneq <> Rle_trans thm
+R17683:17693 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17683:17693 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17683:17693 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17719:17729 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17719:17729 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17719:17729 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17836:17848 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17836:17848 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17882:17894 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17882:17894 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R17926:17936 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17926:17936 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17926:17936 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17926:17936 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17926:17936 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17926:17936 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17959:17969 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17959:17969 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17959:17969 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17959:17969 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17959:17969 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17959:17969 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R17998:18014 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R17998:18014 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R18046:18054 Stdlib.Reals.RIneq <> Rle_trans thm
+R18046:18054 Stdlib.Reals.RIneq <> Rle_trans thm
+R18139:18146 Stdlib.Reals.RIneq <> Rle_refl thm
+R18139:18146 Stdlib.Reals.RIneq <> Rle_refl thm
+R18170:18175 Stdlib.Reals.RIneq <> Rlt_le thm
+R18170:18175 Stdlib.Reals.RIneq <> Rlt_le thm
+R18263:18275 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18263:18275 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18321:18337 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R18321:18337 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R18385:18394 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18385:18394 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18385:18394 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18420:18429 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18420:18429 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18420:18429 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18453:18469 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R18453:18469 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R18549:18565 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R18549:18565 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R18597:18607 Stdlib.Reals.RIneq <> Rle_antisym thm
+R18597:18607 Stdlib.Reals.RIneq <> Rle_antisym thm
+R18616:18624 Stdlib.Reals.RIneq <> Rle_trans thm
+R18616:18624 Stdlib.Reals.RIneq <> Rle_trans thm
+R18662:18671 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18662:18671 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18662:18671 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18703:18712 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18703:18712 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18703:18712 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18703:18712 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18731:18744 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R18731:18744 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R18757:18769 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18757:18769 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18788:18803 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R18788:18803 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R18899:18911 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18899:18911 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18945:18957 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18945:18957 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R18989:18998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18989:18998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18989:18998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18989:18998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18989:18998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R18989:18998 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19021:19030 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19021:19030 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19021:19030 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19021:19030 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19021:19030 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19021:19030 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19055:19071 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R19055:19071 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R19080:19093 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R19080:19093 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R19112:19128 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R19112:19128 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R19190:19198 Stdlib.Reals.RIneq <> Rle_trans thm
+R19190:19198 Stdlib.Reals.RIneq <> Rle_trans thm
+R19253:19260 Stdlib.Reals.RIneq <> Rle_refl thm
+R19253:19260 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 19275:19295 <> Rnd_NA_pt_unique_prop
+R19313:19316 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19312:19312 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 19308:19308 <> F:180
+R19328:19333 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19325:19325 Flocq.Core.Round_pred <> F:180 var
+R19334:19354 Flocq.Core.Round_pred <> Rnd_NG_pt_unique_prop def
+R19356:19356 Flocq.Core.Round_pred <> F:180 var
+binder 19363:19363 <> a:181
+binder 19365:19365 <> b:182
+R19377:19380 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R19371:19374 Stdlib.Reals.Rbasic_fun <> Rabs def
+R19376:19376 Flocq.Core.Round_pred <> a:181 var
+R19381:19384 Stdlib.Reals.Rbasic_fun <> Rabs def
+R19386:19386 Flocq.Core.Round_pred <> b:182 var
+R19451:19461 Stdlib.Reals.RIneq <> Rle_antisym thm
+R19451:19461 Stdlib.Reals.RIneq <> Rle_antisym thm
+R19470:19478 Stdlib.Reals.RIneq <> Rle_trans thm
+R19470:19478 Stdlib.Reals.RIneq <> Rle_trans thm
+R19522:19530 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R19522:19530 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R19581:19591 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19581:19591 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19581:19591 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19623:19633 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19623:19633 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19623:19633 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19623:19633 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R19700:19708 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R19700:19708 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R19700:19708 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R19740:19749 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19740:19749 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19740:19749 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19740:19749 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R19768:19781 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R19768:19781 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R19816:19821 Stdlib.Reals.RIneq <> Rlt_le thm
+R19816:19821 Stdlib.Reals.RIneq <> Rlt_le thm
+prf 19838:19853 <> Rnd_NA_pt_unique
+R19871:19874 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19870:19870 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 19866:19866 <> F:183
+R19886:19891 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19883:19883 Flocq.Core.Round_pred <> F:183 var
+R19909:19909 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 19899:19899 <> x:184
+binder 19901:19902 <> f1:185
+binder 19904:19905 <> f2:186
+R19930:19933 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19914:19922 Flocq.Core.Defs <> Rnd_NA_pt def
+R19924:19924 Flocq.Core.Round_pred <> F:183 var
+R19926:19926 Flocq.Core.Round_pred <> x:184 var
+R19928:19929 Flocq.Core.Round_pred <> f1:185 var
+R19950:19955 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19934:19942 Flocq.Core.Defs <> Rnd_NA_pt def
+R19944:19944 Flocq.Core.Round_pred <> F:183 var
+R19946:19946 Flocq.Core.Round_pred <> x:184 var
+R19948:19949 Flocq.Core.Round_pred <> f2:186 var
+R19958:19960 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19956:19957 Flocq.Core.Round_pred <> f1:185 var
+R19961:19962 Flocq.Core.Round_pred <> f2:186 var
+R20006:20021 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+R20028:20048 Flocq.Core.Round_pred <> Rnd_NA_pt_unique_prop thm
+R20006:20021 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+R20028:20048 Flocq.Core.Round_pred <> Rnd_NA_pt_unique_prop thm
+R20073:20084 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R20073:20084 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R20100:20111 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R20100:20111 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+prf 20128:20138 <> Rnd_NA_pt_N
+R20156:20159 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20155:20155 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 20151:20151 <> F:187
+R20171:20176 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20168:20168 Flocq.Core.Round_pred <> F:187 var
+R20190:20190 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 20184:20184 <> x:188
+binder 20186:20186 <> f:189
+R20209:20214 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20195:20202 Flocq.Core.Defs <> Rnd_N_pt def
+R20204:20204 Flocq.Core.Round_pred <> F:187 var
+R20206:20206 Flocq.Core.Round_pred <> x:188 var
+R20208:20208 Flocq.Core.Round_pred <> f:189 var
+R20235:20240 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20222:20225 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R20216:20219 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20221:20221 Flocq.Core.Round_pred <> x:188 var
+R20226:20229 Stdlib.Reals.Rbasic_fun <> Rabs def
+R20231:20231 Flocq.Core.Round_pred <> f:189 var
+R20241:20249 Flocq.Core.Defs <> Rnd_NA_pt def
+R20251:20251 Flocq.Core.Round_pred <> F:187 var
+R20253:20253 Flocq.Core.Round_pred <> x:188 var
+R20255:20255 Flocq.Core.Round_pred <> f:189 var
+R20332:20343 Flocq.Core.Raux <> Rabs_eq_Rabs thm
+R20347:20349 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20355:20357 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20332:20343 Flocq.Core.Raux <> Rabs_eq_Rabs thm
+R20347:20349 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20355:20357 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20378:20388 Stdlib.Reals.RIneq <> Rle_antisym thm
+R20378:20388 Stdlib.Reals.RIneq <> Rle_antisym thm
+R20465:20472 Stdlib.Reals.RIneq <> Rle_refl thm
+R20465:20472 Stdlib.Reals.RIneq <> Rle_refl thm
+R20481:20494 Stdlib.Reals.RIneq <> Rplus_eq_reg_r thm
+R20481:20494 Stdlib.Reals.RIneq <> Rplus_eq_reg_r thm
+R20526:20528 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20534:20536 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20530:20532 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R20526:20528 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20534:20536 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20530:20532 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R20557:20559 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20553:20555 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R20572:20575 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20581:20581 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20577:20579 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20557:20559 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20553:20555 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R20572:20575 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20581:20581 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20577:20579 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R20622:20631 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R20622:20631 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R20678:20688 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20678:20688 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20678:20688 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20716:20726 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20743:20755 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R20716:20726 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20716:20726 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20716:20726 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20716:20726 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20716:20726 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R20743:20755 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R20743:20755 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R20743:20755 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R20811:20824 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R20811:20824 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R20855:20871 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R20855:20871 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R20900:20905 Stdlib.Reals.RIneq <> IZR_le thm
+R20900:20905 Stdlib.Reals.RIneq <> IZR_le thm
+R20934:20939 Stdlib.Reals.RIneq <> Rlt_le thm
+R20934:20939 Stdlib.Reals.RIneq <> Rlt_le thm
+R20956:20965 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20956:20965 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20956:20965 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20993:21002 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R21019:21031 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R20993:21002 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20993:21002 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20993:21002 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20993:21002 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R20993:21002 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R21019:21031 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R21019:21031 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R21019:21031 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R21087:21103 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R21087:21103 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R21112:21125 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R21112:21125 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R21156:21172 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R21156:21172 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R21185:21190 Stdlib.Reals.RIneq <> IZR_le thm
+R21185:21190 Stdlib.Reals.RIneq <> IZR_le thm
+R21203:21216 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R21203:21216 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+prf 21233:21245 <> Rnd_NA_unique
+R21264:21267 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21263:21263 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 21259:21259 <> F:190
+R21280:21285 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21277:21277 Flocq.Core.Round_pred <> F:190 var
+R21306:21309 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21305:21305 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R21310:21310 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 21293:21296 <> rnd1:191
+binder 21298:21301 <> rnd2:192
+R21328:21331 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21315:21320 Flocq.Core.Round_pred <> Rnd_NA def
+R21322:21322 Flocq.Core.Round_pred <> F:190 var
+R21324:21327 Flocq.Core.Round_pred <> rnd1:191 var
+R21345:21350 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21332:21337 Flocq.Core.Round_pred <> Rnd_NA def
+R21339:21339 Flocq.Core.Round_pred <> F:190 var
+R21341:21344 Flocq.Core.Round_pred <> rnd2:192 var
+binder 21358:21358 <> x:193
+R21367:21369 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R21361:21364 Flocq.Core.Round_pred <> rnd1:191 var
+R21366:21366 Flocq.Core.Round_pred <> x:193 var
+R21370:21373 Flocq.Core.Round_pred <> rnd2:192 var
+R21375:21375 Flocq.Core.Round_pred <> x:193 var
+R21426:21441 Flocq.Core.Round_pred <> Rnd_NA_pt_unique thm
+R21426:21441 Flocq.Core.Round_pred <> Rnd_NA_pt_unique thm
+prf 21467:21484 <> Rnd_NA_pt_monotone
+R21502:21505 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21501:21501 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 21497:21497 <> F:194
+R21517:21522 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21514:21514 Flocq.Core.Round_pred <> F:194 var
+R21523:21541 Flocq.Core.Defs <> round_pred_monotone def
+R21544:21552 Flocq.Core.Defs <> Rnd_NA_pt def
+R21554:21554 Flocq.Core.Round_pred <> F:194 var
+R21605:21622 Flocq.Core.Round_pred <> Rnd_NG_pt_monotone thm
+R21629:21649 Flocq.Core.Round_pred <> Rnd_NA_pt_unique_prop thm
+R21605:21622 Flocq.Core.Round_pred <> Rnd_NG_pt_monotone thm
+R21629:21649 Flocq.Core.Round_pred <> Rnd_NA_pt_unique_prop thm
+R21676:21687 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R21676:21687 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R21703:21714 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R21703:21714 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+prf 21742:21755 <> Rnd_NA_pt_refl
+R21773:21776 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21772:21772 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 21768:21768 <> F:195
+R21796:21796 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 21792:21792 <> x:196
+R21802:21807 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R21799:21799 Flocq.Core.Round_pred <> F:195 var
+R21801:21801 Flocq.Core.Round_pred <> x:196 var
+R21808:21816 Flocq.Core.Defs <> Rnd_NA_pt def
+R21818:21818 Flocq.Core.Round_pred <> F:195 var
+R21820:21820 Flocq.Core.Round_pred <> x:196 var
+R21822:21822 Flocq.Core.Round_pred <> x:196 var
+R21864:21876 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R21864:21876 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R21899:21904 Stdlib.Reals.RIneq <> Req_le thm
+R21899:21904 Stdlib.Reals.RIneq <> Req_le thm
+R21913:21919 Corelib.Init.Logic <> f_equal thm
+R21913:21919 Corelib.Init.Logic <> f_equal thm
+R21932:21950 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R21932:21950 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 21983:22002 <> Rnd_NA_pt_idempotent
+R22020:22023 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22019:22019 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 22015:22015 <> F:197
+R22045:22045 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 22039:22039 <> x:198
+binder 22041:22041 <> f:199
+R22065:22068 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22050:22058 Flocq.Core.Defs <> Rnd_NA_pt def
+R22060:22060 Flocq.Core.Round_pred <> F:197 var
+R22062:22062 Flocq.Core.Round_pred <> x:198 var
+R22064:22064 Flocq.Core.Round_pred <> f:199 var
+R22072:22077 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22069:22069 Flocq.Core.Round_pred <> F:197 var
+R22071:22071 Flocq.Core.Round_pred <> x:198 var
+R22079:22081 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R22078:22078 Flocq.Core.Round_pred <> f:199 var
+R22082:22082 Flocq.Core.Round_pred <> x:198 var
+R22126:22144 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R22126:22144 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 22168:22179 <> Rnd_N0_NG_pt
+R22197:22200 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22196:22196 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 22192:22192 <> F:200
+R22212:22217 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R22209:22209 Flocq.Core.Round_pred <> F:200 var
+binder 22225:22225 <> x:201
+binder 22227:22227 <> f:202
+R22247:22251 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R22232:22240 Flocq.Core.Defs <> Rnd_N0_pt def
+R22242:22242 Flocq.Core.Round_pred <> F:200 var
+R22244:22244 Flocq.Core.Round_pred <> x:201 var
+R22246:22246 Flocq.Core.Round_pred <> f:202 var
+R22252:22260 Flocq.Core.Defs <> Rnd_NG_pt def
+R22262:22262 Flocq.Core.Round_pred <> F:200 var
+binder 22269:22269 <> x:203
+binder 22271:22271 <> f:204
+R22282:22285 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R22276:22279 Stdlib.Reals.Rbasic_fun <> Rabs def
+R22281:22281 Flocq.Core.Round_pred <> f:204 var
+R22286:22289 Stdlib.Reals.Rbasic_fun <> Rabs def
+R22291:22291 Flocq.Core.Round_pred <> x:203 var
+R22294:22294 Flocq.Core.Round_pred <> x:201 var
+R22296:22296 Flocq.Core.Round_pred <> f:202 var
+R22333:22341 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R22333:22341 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R22413:22425 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R22413:22425 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R22471:22487 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R22471:22487 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R22535:22545 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22535:22545 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22535:22545 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22571:22581 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22571:22581 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22571:22581 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22676:22692 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R22676:22692 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R22724:22734 Stdlib.Reals.RIneq <> Rle_antisym thm
+R22724:22734 Stdlib.Reals.RIneq <> Rle_antisym thm
+R22743:22751 Stdlib.Reals.RIneq <> Rle_trans thm
+R22743:22751 Stdlib.Reals.RIneq <> Rle_trans thm
+R22789:22799 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22789:22799 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22789:22799 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22831:22841 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22831:22841 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22831:22841 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22831:22841 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R22870:22882 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R22870:22882 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R22901:22916 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R22901:22916 Flocq.Core.Round_pred <> Rnd_UP_pt_unique thm
+R23012:23024 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R23012:23024 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R23058:23070 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R23058:23070 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R23102:23112 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23102:23112 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23102:23112 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23102:23112 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23102:23112 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23102:23112 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23135:23145 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23135:23145 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23135:23145 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23135:23145 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23135:23145 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23135:23145 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R23174:23190 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R23174:23190 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R23252:23260 Stdlib.Reals.RIneq <> Rle_trans thm
+R23252:23260 Stdlib.Reals.RIneq <> Rle_trans thm
+R23315:23322 Stdlib.Reals.RIneq <> Rle_refl thm
+R23315:23322 Stdlib.Reals.RIneq <> Rle_refl thm
+R23346:23351 Stdlib.Reals.RIneq <> Rlt_le thm
+R23346:23351 Stdlib.Reals.RIneq <> Rlt_le thm
+R23439:23451 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R23439:23451 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R23497:23513 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R23497:23513 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R23604:23620 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R23604:23620 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R23653:23668 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R23653:23668 Flocq.Core.Round_pred <> Rnd_DN_pt_unique thm
+R23691:23701 Stdlib.Reals.RIneq <> Rle_antisym thm
+R23691:23701 Stdlib.Reals.RIneq <> Rle_antisym thm
+R23713:23721 Stdlib.Reals.RIneq <> Rle_trans thm
+R23713:23721 Stdlib.Reals.RIneq <> Rle_trans thm
+R23765:23774 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23765:23774 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23765:23774 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23806:23815 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23806:23815 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23806:23815 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23806:23815 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23834:23847 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R23834:23847 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R23860:23872 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R23860:23872 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R23908:23917 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23908:23917 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23908:23917 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23943:23952 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23943:23952 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23943:23952 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R23976:23992 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R23976:23992 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R24084:24096 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R24084:24096 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R24130:24142 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R24130:24142 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R24174:24183 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24174:24183 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24174:24183 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24174:24183 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24174:24183 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24174:24183 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24206:24215 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24206:24215 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24206:24215 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24206:24215 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24206:24215 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24206:24215 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24240:24256 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R24240:24256 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R24265:24278 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R24265:24278 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R24297:24313 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R24297:24313 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP thm
+R24384:24392 Stdlib.Reals.RIneq <> Rle_trans thm
+R24384:24392 Stdlib.Reals.RIneq <> Rle_trans thm
+R24447:24454 Stdlib.Reals.RIneq <> Rle_refl thm
+R24447:24454 Stdlib.Reals.RIneq <> Rle_refl thm
+prf 24469:24489 <> Rnd_N0_pt_unique_prop
+R24507:24510 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24506:24506 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 24502:24502 <> F:205
+R24522:24527 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R24519:24519 Flocq.Core.Round_pred <> F:205 var
+R24528:24548 Flocq.Core.Round_pred <> Rnd_NG_pt_unique_prop def
+R24550:24550 Flocq.Core.Round_pred <> F:205 var
+binder 24557:24557 <> x:206
+binder 24559:24559 <> f:207
+R24570:24573 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R24564:24567 Stdlib.Reals.Rbasic_fun <> Rabs def
+R24569:24569 Flocq.Core.Round_pred <> f:207 var
+R24574:24577 Stdlib.Reals.Rbasic_fun <> Rabs def
+R24579:24579 Flocq.Core.Round_pred <> x:206 var
+R24641:24651 Stdlib.Reals.RIneq <> Rle_antisym thm
+R24641:24651 Stdlib.Reals.RIneq <> Rle_antisym thm
+R24660:24668 Stdlib.Reals.RIneq <> Rle_trans thm
+R24660:24668 Stdlib.Reals.RIneq <> Rle_trans thm
+R24712:24720 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R24712:24720 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R24771:24781 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24771:24781 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24771:24781 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24813:24823 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24813:24823 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24813:24823 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24813:24823 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R24848:24856 Stdlib.Reals.RIneq <> Rle_trans thm
+R24848:24856 Stdlib.Reals.RIneq <> Rle_trans thm
+R24922:24930 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R24922:24930 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R24922:24930 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R24962:24971 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24962:24971 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24962:24971 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24962:24971 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R24990:25003 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R24990:25003 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R25012:25017 Stdlib.Reals.RIneq <> Rlt_le thm
+R25020:25031 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+R25012:25017 Stdlib.Reals.RIneq <> Rlt_le thm
+R25020:25031 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+prf 25073:25088 <> Rnd_N0_pt_unique
+R25106:25109 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25105:25105 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 25101:25101 <> F:208
+R25121:25126 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25118:25118 Flocq.Core.Round_pred <> F:208 var
+R25144:25144 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 25134:25134 <> x:209
+binder 25136:25137 <> f1:210
+binder 25139:25140 <> f2:211
+R25165:25168 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25149:25157 Flocq.Core.Defs <> Rnd_N0_pt def
+R25159:25159 Flocq.Core.Round_pred <> F:208 var
+R25161:25161 Flocq.Core.Round_pred <> x:209 var
+R25163:25164 Flocq.Core.Round_pred <> f1:210 var
+R25185:25190 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25169:25177 Flocq.Core.Defs <> Rnd_N0_pt def
+R25179:25179 Flocq.Core.Round_pred <> F:208 var
+R25181:25181 Flocq.Core.Round_pred <> x:209 var
+R25183:25184 Flocq.Core.Round_pred <> f2:211 var
+R25193:25195 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25191:25192 Flocq.Core.Round_pred <> f1:210 var
+R25196:25197 Flocq.Core.Round_pred <> f2:211 var
+R25241:25256 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+R25263:25283 Flocq.Core.Round_pred <> Rnd_N0_pt_unique_prop thm
+R25241:25256 Flocq.Core.Round_pred <> Rnd_NG_pt_unique thm
+R25263:25283 Flocq.Core.Round_pred <> Rnd_N0_pt_unique_prop thm
+R25308:25319 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R25308:25319 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R25335:25346 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R25335:25346 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+prf 25363:25373 <> Rnd_N0_pt_N
+R25391:25394 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25390:25390 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 25386:25386 <> F:212
+R25406:25411 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25403:25403 Flocq.Core.Round_pred <> F:212 var
+R25425:25425 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 25419:25419 <> x:213
+binder 25421:25421 <> f:214
+R25444:25449 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25430:25437 Flocq.Core.Defs <> Rnd_N_pt def
+R25439:25439 Flocq.Core.Round_pred <> F:212 var
+R25441:25441 Flocq.Core.Round_pred <> x:213 var
+R25443:25443 Flocq.Core.Round_pred <> f:214 var
+R25470:25475 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R25457:25460 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R25451:25454 Stdlib.Reals.Rbasic_fun <> Rabs def
+R25456:25456 Flocq.Core.Round_pred <> f:214 var
+R25461:25464 Stdlib.Reals.Rbasic_fun <> Rabs def
+R25466:25466 Flocq.Core.Round_pred <> x:213 var
+R25476:25484 Flocq.Core.Defs <> Rnd_N0_pt def
+R25486:25486 Flocq.Core.Round_pred <> F:212 var
+R25488:25488 Flocq.Core.Round_pred <> x:213 var
+R25490:25490 Flocq.Core.Round_pred <> f:214 var
+R25567:25578 Flocq.Core.Raux <> Rabs_eq_Rabs thm
+R25582:25584 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25590:25592 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25567:25578 Flocq.Core.Raux <> Rabs_eq_Rabs thm
+R25582:25584 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25590:25592 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25613:25623 Stdlib.Reals.RIneq <> Rle_antisym thm
+R25613:25623 Stdlib.Reals.RIneq <> Rle_antisym thm
+R25700:25707 Stdlib.Reals.RIneq <> Rle_refl thm
+R25700:25707 Stdlib.Reals.RIneq <> Rle_refl thm
+R25716:25729 Stdlib.Reals.RIneq <> Rplus_eq_reg_r thm
+R25716:25729 Stdlib.Reals.RIneq <> Rplus_eq_reg_r thm
+R25761:25763 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25769:25771 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25765:25767 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R25761:25763 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R25769:25771 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25765:25767 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R25792:25794 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25788:25790 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R25807:25810 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25816:25816 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25812:25814 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25792:25794 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25788:25790 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R25807:25810 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25816:25816 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25812:25814 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R25857:25866 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R25857:25866 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R25913:25923 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25913:25923 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25913:25923 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25951:25961 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25978:25990 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R25951:25961 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25951:25961 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25951:25961 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25951:25961 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25951:25961 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R25978:25990 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R25978:25990 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R25978:25990 Flocq.Core.Round_pred <> Rnd_N_pt_ge_0 thm
+R26046:26059 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R26046:26059 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R26090:26106 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R26090:26106 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R26135:26140 Stdlib.Reals.RIneq <> IZR_le thm
+R26135:26140 Stdlib.Reals.RIneq <> IZR_le thm
+R26169:26174 Stdlib.Reals.RIneq <> Rlt_le thm
+R26169:26174 Stdlib.Reals.RIneq <> Rlt_le thm
+R26191:26200 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26191:26200 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26191:26200 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26228:26237 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26254:26266 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R26228:26237 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26228:26237 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26228:26237 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26228:26237 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26228:26237 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R26254:26266 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R26254:26266 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R26254:26266 Flocq.Core.Round_pred <> Rnd_N_pt_le_0 thm
+R26322:26338 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R26322:26338 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R26347:26360 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R26347:26360 Stdlib.Reals.RIneq <> Rplus_le_reg_r thm
+R26391:26407 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R26391:26407 Stdlib.Reals.RIneq <> Rmult_le_compat_l thm
+R26420:26425 Stdlib.Reals.RIneq <> IZR_le thm
+R26420:26425 Stdlib.Reals.RIneq <> IZR_le thm
+R26438:26451 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+R26438:26451 Stdlib.Reals.RIneq <> Ropp_le_cancel thm
+prf 26468:26480 <> Rnd_N0_unique
+R26499:26502 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26498:26498 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 26494:26494 <> F:215
+R26515:26520 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26512:26512 Flocq.Core.Round_pred <> F:215 var
+R26541:26544 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26540:26540 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R26545:26545 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 26528:26531 <> rnd1:216
+binder 26533:26536 <> rnd2:217
+R26563:26566 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26550:26555 Flocq.Core.Round_pred <> Rnd_N0 def
+R26557:26557 Flocq.Core.Round_pred <> F:215 var
+R26559:26562 Flocq.Core.Round_pred <> rnd1:216 var
+R26580:26585 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26567:26572 Flocq.Core.Round_pred <> Rnd_N0 def
+R26574:26574 Flocq.Core.Round_pred <> F:215 var
+R26576:26579 Flocq.Core.Round_pred <> rnd2:217 var
+binder 26593:26593 <> x:218
+R26602:26604 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R26596:26599 Flocq.Core.Round_pred <> rnd1:216 var
+R26601:26601 Flocq.Core.Round_pred <> x:218 var
+R26605:26608 Flocq.Core.Round_pred <> rnd2:217 var
+R26610:26610 Flocq.Core.Round_pred <> x:218 var
+R26661:26676 Flocq.Core.Round_pred <> Rnd_N0_pt_unique thm
+R26661:26676 Flocq.Core.Round_pred <> Rnd_N0_pt_unique thm
+prf 26702:26719 <> Rnd_N0_pt_monotone
+R26737:26740 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26736:26736 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 26732:26732 <> F:219
+R26752:26757 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R26749:26749 Flocq.Core.Round_pred <> F:219 var
+R26758:26776 Flocq.Core.Defs <> round_pred_monotone def
+R26779:26787 Flocq.Core.Defs <> Rnd_N0_pt def
+R26789:26789 Flocq.Core.Round_pred <> F:219 var
+R26840:26857 Flocq.Core.Round_pred <> Rnd_NG_pt_monotone thm
+R26864:26884 Flocq.Core.Round_pred <> Rnd_N0_pt_unique_prop thm
+R26840:26857 Flocq.Core.Round_pred <> Rnd_NG_pt_monotone thm
+R26864:26884 Flocq.Core.Round_pred <> Rnd_N0_pt_unique_prop thm
+R26911:26922 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R26911:26922 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R26938:26949 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R26938:26949 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+prf 26977:26990 <> Rnd_N0_pt_refl
+R27008:27011 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27007:27007 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27003:27003 <> F:220
+R27031:27031 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27027:27027 <> x:221
+R27037:27042 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27034:27034 Flocq.Core.Round_pred <> F:220 var
+R27036:27036 Flocq.Core.Round_pred <> x:221 var
+R27043:27051 Flocq.Core.Defs <> Rnd_N0_pt def
+R27053:27053 Flocq.Core.Round_pred <> F:220 var
+R27055:27055 Flocq.Core.Round_pred <> x:221 var
+R27057:27057 Flocq.Core.Round_pred <> x:221 var
+R27099:27111 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R27099:27111 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R27134:27139 Stdlib.Reals.RIneq <> Req_le thm
+R27134:27139 Stdlib.Reals.RIneq <> Req_le thm
+R27148:27154 Corelib.Init.Logic <> f_equal thm
+R27148:27154 Corelib.Init.Logic <> f_equal thm
+R27167:27172 Corelib.Init.Logic <> sym_eq abbrev
+R27175:27193 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R27167:27172 Corelib.Init.Logic <> sym_eq abbrev
+R27175:27193 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 27226:27245 <> Rnd_N0_pt_idempotent
+R27263:27266 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27262:27262 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27258:27258 <> F:222
+R27288:27288 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27282:27282 <> x:223
+binder 27284:27284 <> f:224
+R27308:27311 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27293:27301 Flocq.Core.Defs <> Rnd_N0_pt def
+R27303:27303 Flocq.Core.Round_pred <> F:222 var
+R27305:27305 Flocq.Core.Round_pred <> x:223 var
+R27307:27307 Flocq.Core.Round_pred <> f:224 var
+R27315:27320 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27312:27312 Flocq.Core.Round_pred <> F:222 var
+R27314:27314 Flocq.Core.Round_pred <> x:223 var
+R27322:27324 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R27321:27321 Flocq.Core.Round_pred <> f:224 var
+R27325:27325 Flocq.Core.Round_pred <> x:223 var
+R27369:27387 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R27369:27387 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+prf 27414:27428 <> round_pred_ge_0
+R27446:27449 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27445:27445 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R27451:27454 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27450:27450 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27441:27441 <> P:225
+R27484:27489 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27463:27481 Flocq.Core.Defs <> round_pred_monotone def
+R27483:27483 Flocq.Core.Round_pred <> P:225 var
+R27495:27500 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27490:27490 Flocq.Core.Round_pred <> P:225 var
+binder 27508:27508 <> x:226
+binder 27510:27510 <> f:227
+R27518:27521 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27513:27513 Flocq.Core.Round_pred <> P:225 var
+R27517:27517 Flocq.Core.Round_pred <> f:227 var
+R27515:27515 Flocq.Core.Round_pred <> x:226 var
+R27528:27531 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27523:27526 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R27527:27527 Flocq.Core.Round_pred <> x:226 var
+R27533:27536 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R27537:27537 Flocq.Core.Round_pred <> f:227 var
+prf 27609:27623 <> round_pred_gt_0
+R27641:27644 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27640:27640 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R27646:27649 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27645:27645 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27636:27636 <> P:228
+R27679:27684 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27658:27676 Flocq.Core.Defs <> round_pred_monotone def
+R27678:27678 Flocq.Core.Round_pred <> P:228 var
+R27690:27695 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27685:27685 Flocq.Core.Round_pred <> P:228 var
+binder 27703:27703 <> x:229
+binder 27705:27705 <> f:230
+R27713:27716 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27708:27708 Flocq.Core.Round_pred <> P:228 var
+R27712:27712 Flocq.Core.Round_pred <> f:230 var
+R27710:27710 Flocq.Core.Round_pred <> x:229 var
+R27722:27725 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27718:27720 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R27721:27721 Flocq.Core.Round_pred <> f:230 var
+R27727:27729 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R27730:27730 Flocq.Core.Round_pred <> x:229 var
+R27774:27783 Stdlib.Reals.RIneq <> Rnot_le_lt thm
+R27774:27783 Stdlib.Reals.RIneq <> Rnot_le_lt thm
+R27803:27812 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R27803:27812 Stdlib.Reals.RIneq <> Rlt_not_le thm
+prf 27864:27878 <> round_pred_le_0
+R27896:27899 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27895:27895 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R27901:27904 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27900:27900 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 27891:27891 <> P:231
+R27934:27939 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27913:27931 Flocq.Core.Defs <> round_pred_monotone def
+R27933:27933 Flocq.Core.Round_pred <> P:231 var
+R27945:27950 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27940:27940 Flocq.Core.Round_pred <> P:231 var
+binder 27958:27958 <> x:232
+binder 27960:27960 <> f:233
+R27968:27971 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27963:27963 Flocq.Core.Round_pred <> P:231 var
+R27967:27967 Flocq.Core.Round_pred <> f:233 var
+R27965:27965 Flocq.Core.Round_pred <> x:232 var
+R27978:27981 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R27973:27976 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R27972:27972 Flocq.Core.Round_pred <> x:232 var
+R27983:27986 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R27982:27982 Flocq.Core.Round_pred <> f:233 var
+prf 28059:28073 <> round_pred_lt_0
+R28091:28094 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28090:28090 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R28096:28099 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28095:28095 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 28086:28086 <> P:234
+R28129:28134 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28108:28126 Flocq.Core.Defs <> round_pred_monotone def
+R28128:28128 Flocq.Core.Round_pred <> P:234 var
+R28140:28145 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28135:28135 Flocq.Core.Round_pred <> P:234 var
+binder 28153:28153 <> x:235
+binder 28155:28155 <> f:236
+R28163:28166 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28158:28158 Flocq.Core.Round_pred <> P:234 var
+R28162:28162 Flocq.Core.Round_pred <> f:236 var
+R28160:28160 Flocq.Core.Round_pred <> x:235 var
+R28172:28175 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28168:28170 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R28167:28167 Flocq.Core.Round_pred <> f:236 var
+R28177:28179 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R28176:28176 Flocq.Core.Round_pred <> x:235 var
+R28224:28233 Stdlib.Reals.RIneq <> Rnot_le_lt thm
+R28224:28233 Stdlib.Reals.RIneq <> Rnot_le_lt thm
+R28253:28262 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R28253:28262 Stdlib.Reals.RIneq <> Rlt_not_le thm
+prf 28314:28335 <> Rnd_DN_pt_equiv_format
+R28357:28360 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28356:28356 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 28348:28349 <> F1:237
+binder 28351:28352 <> F2:238
+R28382:28382 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 28376:28376 <> a:239
+binder 28378:28378 <> b:240
+R28391:28396 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28387:28388 Flocq.Core.Round_pred <> F1:237 var
+R28390:28390 Flocq.Core.Round_pred <> a:239 var
+R28397:28398 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28439:28446 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 28406:28406 <> x:241
+R28420:28424 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28438:28438 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28410:28413 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R28415:28418 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R28409:28409 Flocq.Core.Round_pred <> a:239 var
+R28414:28414 Flocq.Core.Round_pred <> x:241 var
+R28414:28414 Flocq.Core.Round_pred <> x:241 var
+R28419:28419 Flocq.Core.Round_pred <> b:240 var
+R28429:28433 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R28425:28426 Flocq.Core.Round_pred <> F1:237 var
+R28428:28428 Flocq.Core.Round_pred <> x:241 var
+R28434:28435 Flocq.Core.Round_pred <> F2:238 var
+R28437:28437 Flocq.Core.Round_pred <> x:241 var
+binder 28454:28454 <> x:242
+binder 28456:28456 <> f:243
+R28470:28473 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28460:28463 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R28465:28468 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R28459:28459 Flocq.Core.Round_pred <> a:239 var
+R28464:28464 Flocq.Core.Round_pred <> x:242 var
+R28464:28464 Flocq.Core.Round_pred <> x:242 var
+R28469:28469 Flocq.Core.Round_pred <> b:240 var
+R28490:28493 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28474:28482 Flocq.Core.Defs <> Rnd_DN_pt def
+R28484:28485 Flocq.Core.Round_pred <> F1:237 var
+R28487:28487 Flocq.Core.Round_pred <> x:242 var
+R28489:28489 Flocq.Core.Round_pred <> f:243 var
+R28494:28502 Flocq.Core.Defs <> Rnd_DN_pt def
+R28504:28505 Flocq.Core.Round_pred <> F2:238 var
+R28507:28507 Flocq.Core.Round_pred <> x:242 var
+R28509:28509 Flocq.Core.Round_pred <> f:243 var
+R28626:28634 Stdlib.Reals.RIneq <> Rle_trans thm
+R28626:28634 Stdlib.Reals.RIneq <> Rle_trans thm
+R28695:28703 Stdlib.Reals.RIneq <> Rlt_or_le thm
+R28695:28703 Stdlib.Reals.RIneq <> Rlt_or_le thm
+R28726:28731 Stdlib.Reals.RIneq <> Rlt_le thm
+R28726:28731 Stdlib.Reals.RIneq <> Rlt_le thm
+R28740:28751 Stdlib.Reals.RIneq <> Rlt_le_trans thm
+R28740:28751 Stdlib.Reals.RIneq <> Rlt_le_trans thm
+R28841:28849 Stdlib.Reals.RIneq <> Rle_trans thm
+R28841:28849 Stdlib.Reals.RIneq <> Rle_trans thm
+prf 28891:28912 <> Rnd_UP_pt_equiv_format
+R28934:28937 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28933:28933 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 28925:28926 <> F1:244
+binder 28928:28929 <> F2:245
+R28959:28959 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 28953:28953 <> a:246
+binder 28955:28955 <> b:247
+R28968:28973 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28964:28965 Flocq.Core.Round_pred <> F1:244 var
+R28967:28967 Flocq.Core.Round_pred <> b:247 var
+R28974:28975 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29016:29023 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 28983:28983 <> x:248
+R28997:29001 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29015:29015 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R28987:28990 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R28992:28995 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R28986:28986 Flocq.Core.Round_pred <> a:246 var
+R28991:28991 Flocq.Core.Round_pred <> x:248 var
+R28991:28991 Flocq.Core.Round_pred <> x:248 var
+R28996:28996 Flocq.Core.Round_pred <> b:247 var
+R29006:29010 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R29002:29003 Flocq.Core.Round_pred <> F1:244 var
+R29005:29005 Flocq.Core.Round_pred <> x:248 var
+R29011:29012 Flocq.Core.Round_pred <> F2:245 var
+R29014:29014 Flocq.Core.Round_pred <> x:248 var
+binder 29031:29031 <> x:249
+binder 29033:29033 <> f:250
+R29047:29050 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29037:29040 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R29042:29045 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R29036:29036 Flocq.Core.Round_pred <> a:246 var
+R29041:29041 Flocq.Core.Round_pred <> x:249 var
+R29041:29041 Flocq.Core.Round_pred <> x:249 var
+R29046:29046 Flocq.Core.Round_pred <> b:247 var
+R29067:29070 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29051:29059 Flocq.Core.Defs <> Rnd_UP_pt def
+R29061:29062 Flocq.Core.Round_pred <> F1:244 var
+R29064:29064 Flocq.Core.Round_pred <> x:249 var
+R29066:29066 Flocq.Core.Round_pred <> f:250 var
+R29071:29079 Flocq.Core.Defs <> Rnd_UP_pt def
+R29081:29082 Flocq.Core.Round_pred <> F2:245 var
+R29084:29084 Flocq.Core.Round_pred <> x:249 var
+R29086:29086 Flocq.Core.Round_pred <> f:250 var
+R29189:29197 Stdlib.Reals.RIneq <> Rle_trans thm
+R29189:29197 Stdlib.Reals.RIneq <> Rle_trans thm
+R29272:29280 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R29272:29280 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R29347:29355 Stdlib.Reals.RIneq <> Rle_trans thm
+R29347:29355 Stdlib.Reals.RIneq <> Rle_trans thm
+R29398:29403 Stdlib.Reals.RIneq <> Rlt_le thm
+R29398:29403 Stdlib.Reals.RIneq <> Rlt_le thm
+R29412:29423 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+R29412:29423 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+ind 29521:29533 <> satisfies_any
+constr 29556:29568 <> Satisfies_any
+R29541:29544 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29540:29540 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 29536:29536 <> F:251
+R29579:29582 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29576:29576 Flocq.Core.Round_pred <> F:251 var
+R29583:29584 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29612:29621 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29596:29596 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 29592:29592 <> x:254
+R29602:29605 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29599:29599 Flocq.Core.Round_pred <> F:251 var
+R29601:29601 Flocq.Core.Round_pred <> x:254 var
+R29606:29606 Flocq.Core.Round_pred <> F:251 var
+R29609:29609 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R29610:29610 Flocq.Core.Round_pred <> x:254 var
+R29652:29655 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29622:29637 Flocq.Core.Defs <> round_pred_total def
+R29640:29648 Flocq.Core.Defs <> Rnd_DN_pt def
+R29650:29650 Flocq.Core.Round_pred <> F:251 var
+R29656:29668 Flocq.Core.Round_pred <> satisfies_any:252 ind
+R29670:29670 Flocq.Core.Round_pred <> F:251 var
+scheme 29521:29533 <> satisfies_any_rect
+scheme 29521:29533 <> satisfies_any_ind
+scheme 29521:29533 <> satisfies_any_rec
+scheme 29521:29533 <> satisfies_any_sind
+prf 29682:29697 <> satisfies_any_eq
+R29719:29722 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29718:29718 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 29710:29711 <> F1:255
+binder 29713:29714 <> F2:256
+R29731:29732 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29756:29763 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 29740:29740 <> x:257
+R29747:29751 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R29743:29744 Flocq.Core.Round_pred <> F1:255 var
+R29746:29746 Flocq.Core.Round_pred <> x:257 var
+R29752:29753 Flocq.Core.Round_pred <> F2:256 var
+R29755:29755 Flocq.Core.Round_pred <> x:257 var
+R29780:29785 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R29764:29776 Flocq.Core.Round_pred <> satisfies_any ind
+R29778:29779 Flocq.Core.Round_pred <> F1:255 var
+R29786:29798 Flocq.Core.Round_pred <> satisfies_any ind
+R29800:29801 Flocq.Core.Round_pred <> F2:256 var
+prf 30105:30124 <> satisfies_any_imp_DN
+R30142:30145 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30141:30141 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 30137:30137 <> F:258
+R30169:30174 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30154:30166 Flocq.Core.Round_pred <> satisfies_any ind
+R30168:30168 Flocq.Core.Round_pred <> F:258 var
+R30175:30184 Flocq.Core.Defs <> round_pred def
+R30187:30195 Flocq.Core.Defs <> Rnd_DN_pt def
+R30197:30197 Flocq.Core.Round_pred <> F:258 var
+R30254:30271 Flocq.Core.Round_pred <> Rnd_DN_pt_monotone thm
+R30254:30271 Flocq.Core.Round_pred <> Rnd_DN_pt_monotone thm
+prf 30288:30307 <> satisfies_any_imp_UP
+R30325:30328 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30324:30324 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 30320:30320 <> F:259
+R30352:30357 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30337:30349 Flocq.Core.Round_pred <> satisfies_any ind
+R30351:30351 Flocq.Core.Round_pred <> F:259 var
+R30358:30367 Flocq.Core.Defs <> round_pred def
+R30370:30378 Flocq.Core.Defs <> Rnd_UP_pt def
+R30380:30380 Flocq.Core.Round_pred <> F:259 var
+R30433:30437 Corelib.Init.Logic <> proj1 thm
+R30470:30470 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R30440:30459 Flocq.Core.Round_pred <> satisfies_any_imp_DN thm
+R30433:30437 Corelib.Init.Logic <> proj1 thm
+R30470:30470 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R30440:30459 Flocq.Core.Round_pred <> satisfies_any_imp_DN thm
+R30495:30495 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R30495:30495 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R30512:30526 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R30512:30526 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R30512:30526 Stdlib.Reals.RIneq <> Ropp_involutive thm
+R30538:30550 Flocq.Core.Round_pred <> Rnd_UP_pt_opp thm
+R30538:30550 Flocq.Core.Round_pred <> Rnd_UP_pt_opp thm
+R30581:30598 Flocq.Core.Round_pred <> Rnd_UP_pt_monotone thm
+R30581:30598 Flocq.Core.Round_pred <> Rnd_UP_pt_monotone thm
+prf 30615:30634 <> satisfies_any_imp_ZR
+R30652:30655 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30651:30651 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 30647:30647 <> F:260
+R30679:30684 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R30664:30676 Flocq.Core.Round_pred <> satisfies_any ind
+R30678:30678 Flocq.Core.Round_pred <> F:260 var
+R30685:30694 Flocq.Core.Defs <> round_pred def
+R30697:30705 Flocq.Core.Defs <> Rnd_ZR_pt def
+R30707:30707 Flocq.Core.Round_pred <> F:260 var
+R30760:30768 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R30760:30768 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R30812:30816 Corelib.Init.Logic <> proj1 thm
+R30819:30838 Flocq.Core.Round_pred <> satisfies_any_imp_DN thm
+R30812:30816 Corelib.Init.Logic <> proj1 thm
+R30819:30838 Flocq.Core.Round_pred <> satisfies_any_imp_DN thm
+R30926:30928 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30926:30928 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R30943:30953 Stdlib.Reals.RIneq <> Rle_antisym thm
+R30943:30953 Stdlib.Reals.RIneq <> Rle_antisym thm
+R31002:31021 Flocq.Core.Round_pred <> Rnd_DN_pt_idempotent thm
+R31002:31021 Flocq.Core.Round_pred <> Rnd_DN_pt_idempotent thm
+R31002:31021 Flocq.Core.Round_pred <> Rnd_DN_pt_idempotent thm
+R31002:31021 Flocq.Core.Round_pred <> Rnd_DN_pt_idempotent thm
+R31045:31058 Flocq.Core.Round_pred <> Rnd_UP_pt_refl thm
+R31045:31058 Flocq.Core.Round_pred <> Rnd_UP_pt_refl thm
+R31110:31114 Corelib.Init.Logic <> proj1 thm
+R31117:31136 Flocq.Core.Round_pred <> satisfies_any_imp_UP thm
+R31110:31114 Corelib.Init.Logic <> proj1 thm
+R31117:31136 Flocq.Core.Round_pred <> satisfies_any_imp_UP thm
+R31196:31205 Stdlib.Reals.RIneq <> Rlt_irrefl thm
+R31196:31205 Stdlib.Reals.RIneq <> Rlt_irrefl thm
+R31221:31232 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+R31221:31232 Stdlib.Reals.RIneq <> Rle_lt_trans thm
+R31270:31287 Flocq.Core.Round_pred <> Rnd_ZR_pt_monotone thm
+R31270:31287 Flocq.Core.Round_pred <> Rnd_ZR_pt_monotone thm
+def 31319:31335 <> NG_existence_prop
+R31343:31346 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31342:31342 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 31338:31338 <> F:261
+R31359:31362 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31358:31358 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R31364:31367 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31363:31363 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 31354:31354 <> P:262
+binder 31386:31386 <> x:263
+binder 31388:31388 <> d:264
+binder 31390:31390 <> u:265
+R31397:31400 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31393:31393 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R31394:31394 Flocq.Core.Round_pred <> F:261 var
+R31396:31396 Flocq.Core.Round_pred <> x:263 var
+R31416:31419 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31401:31409 Flocq.Core.Defs <> Rnd_DN_pt def
+R31411:31411 Flocq.Core.Round_pred <> F:261 var
+R31413:31413 Flocq.Core.Round_pred <> x:263 var
+R31415:31415 Flocq.Core.Round_pred <> d:264 var
+R31435:31438 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31420:31428 Flocq.Core.Defs <> Rnd_UP_pt def
+R31430:31430 Flocq.Core.Round_pred <> F:261 var
+R31432:31432 Flocq.Core.Round_pred <> x:263 var
+R31434:31434 Flocq.Core.Round_pred <> u:265 var
+R31444:31447 Corelib.Init.Logic <> ::type_scope:x_'\/'_x not
+R31439:31439 Flocq.Core.Round_pred <> P:262 var
+R31443:31443 Flocq.Core.Round_pred <> u:265 var
+R31441:31441 Flocq.Core.Round_pred <> x:263 var
+R31448:31448 Flocq.Core.Round_pred <> P:262 var
+R31452:31452 Flocq.Core.Round_pred <> d:264 var
+R31450:31450 Flocq.Core.Round_pred <> x:263 var
+prf 31464:31483 <> satisfies_any_imp_NG
+R31502:31505 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31501:31501 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 31497:31497 <> F:266
+R31518:31521 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31517:31517 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R31523:31526 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31522:31522 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 31513:31513 <> P:267
+R31551:31556 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31536:31548 Flocq.Core.Round_pred <> satisfies_any ind
+R31550:31550 Flocq.Core.Round_pred <> F:266 var
+R31578:31583 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R31557:31573 Flocq.Core.Round_pred <> NG_existence_prop def
+R31575:31575 Flocq.Core.Round_pred <> F:266 var
+R31577:31577 Flocq.Core.Round_pred <> P:267 var
+R31584:31599 Flocq.Core.Defs <> round_pred_total def
+R31602:31610 Flocq.Core.Defs <> Rnd_NG_pt def
+R31612:31612 Flocq.Core.Round_pred <> F:266 var
+R31614:31614 Flocq.Core.Round_pred <> P:267 var
+R31657:31661 Corelib.Init.Logic <> proj1 thm
+R31664:31683 Flocq.Core.Round_pred <> satisfies_any_imp_DN thm
+R31657:31661 Corelib.Init.Logic <> proj1 thm
+R31664:31683 Flocq.Core.Round_pred <> satisfies_any_imp_DN thm
+R31718:31722 Corelib.Init.Logic <> proj1 thm
+R31725:31744 Flocq.Core.Round_pred <> satisfies_any_imp_UP thm
+R31718:31722 Corelib.Init.Logic <> proj1 thm
+R31725:31744 Flocq.Core.Round_pred <> satisfies_any_imp_UP thm
+R31779:31791 Stdlib.Reals.Rdefinitions <> total_order_T thm
+R31794:31797 Stdlib.Reals.Rbasic_fun <> Rabs def
+R31801:31803 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R31809:31812 Stdlib.Reals.Rbasic_fun <> Rabs def
+R31816:31818 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R31779:31791 Stdlib.Reals.Rdefinitions <> total_order_T thm
+R31794:31797 Stdlib.Reals.Rbasic_fun <> Rabs def
+R31801:31803 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R31809:31812 Stdlib.Reals.Rbasic_fun <> Rabs def
+R31816:31818 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R31937:31945 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R31937:31945 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R31976:31986 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R31976:31986 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R31976:31986 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R31976:31986 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R31976:31986 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R31976:31986 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R31995:32011 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R31995:32011 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R32038:32048 Flocq.Core.Raux <> Rle_0_minus thm
+R32038:32048 Flocq.Core.Raux <> Rle_0_minus thm
+R32057:32067 Flocq.Core.Raux <> Rle_0_minus thm
+R32057:32067 Flocq.Core.Raux <> Rle_0_minus thm
+R32086:32091 Stdlib.Reals.RIneq <> Rlt_le thm
+R32086:32091 Stdlib.Reals.RIneq <> Rlt_le thm
+R32107:32112 Stdlib.Reals.RIneq <> Rlt_le thm
+R32107:32112 Stdlib.Reals.RIneq <> Rlt_le thm
+R32121:32132 Stdlib.Reals.RIneq <> Rlt_le_trans thm
+R32121:32132 Stdlib.Reals.RIneq <> Rlt_le_trans thm
+R32166:32179 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R32166:32179 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R32166:32179 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R32166:32179 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R32166:32179 Stdlib.Reals.Rbasic_fun <> Rabs_minus_sym thm
+R32195:32205 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32195:32205 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32195:32205 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32195:32205 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32195:32205 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32195:32205 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32214:32230 Stdlib.Reals.RIneq <> Rplus_le_compat_l thm
+R32214:32230 Stdlib.Reals.RIneq <> Rplus_le_compat_l thm
+R32239:32255 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R32239:32255 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R32282:32292 Flocq.Core.Raux <> Rle_0_minus thm
+R32282:32292 Flocq.Core.Raux <> Rle_0_minus thm
+R32301:32311 Flocq.Core.Raux <> Rle_0_minus thm
+R32301:32311 Flocq.Core.Raux <> Rle_0_minus thm
+R32364:32383 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP_eq thm
+R32364:32383 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP_eq thm
+R32432:32441 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R32432:32441 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R32498:32507 Corelib.Init.Logic <> refl_equal abbrev
+R32498:32507 Corelib.Init.Logic <> refl_equal abbrev
+R32552:32558 Stdlib.Reals.RIneq <> Req_dec thm
+R32552:32558 Stdlib.Reals.RIneq <> Req_dec thm
+R32619:32631 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R32619:32631 Flocq.Core.Round_pred <> Rnd_N_pt_refl thm
+R32677:32695 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R32677:32695 Flocq.Core.Round_pred <> Rnd_N_pt_idempotent thm
+R32748:32748 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32748:32748 Corelib.Init.Logic <> ::type_scope:'~'_x not
+R32783:32788 Corelib.Init.Logic <> sym_eq abbrev
+R32783:32788 Corelib.Init.Logic <> sym_eq abbrev
+R32801:32820 Flocq.Core.Round_pred <> Rnd_DN_pt_idempotent thm
+R32801:32820 Flocq.Core.Round_pred <> Rnd_DN_pt_idempotent thm
+R32951:32959 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R32951:32959 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R32990:33000 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32990:33000 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32990:33000 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32990:33000 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32990:33000 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R32990:33000 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33009:33025 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33009:33025 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33052:33062 Flocq.Core.Raux <> Rle_0_minus thm
+R33052:33062 Flocq.Core.Raux <> Rle_0_minus thm
+R33071:33081 Flocq.Core.Raux <> Rle_0_minus thm
+R33071:33081 Flocq.Core.Raux <> Rle_0_minus thm
+R33100:33105 Stdlib.Reals.RIneq <> Rlt_le thm
+R33100:33105 Stdlib.Reals.RIneq <> Rlt_le thm
+R33136:33145 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33136:33145 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33136:33145 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33136:33145 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33136:33145 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33136:33145 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33154:33170 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R33154:33170 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R33179:33195 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33179:33195 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33222:33230 Stdlib.Reals.RIneq <> Rle_minus thm
+R33222:33230 Stdlib.Reals.RIneq <> Rle_minus thm
+R33239:33247 Stdlib.Reals.RIneq <> Rle_minus thm
+R33239:33247 Stdlib.Reals.RIneq <> Rle_minus thm
+R33342:33350 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R33342:33350 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R33395:33405 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33395:33405 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33395:33405 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33395:33405 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33395:33405 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33395:33405 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33414:33430 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33414:33430 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33457:33467 Flocq.Core.Raux <> Rle_0_minus thm
+R33457:33467 Flocq.Core.Raux <> Rle_0_minus thm
+R33476:33486 Flocq.Core.Raux <> Rle_0_minus thm
+R33476:33486 Flocq.Core.Raux <> Rle_0_minus thm
+R33505:33510 Stdlib.Reals.RIneq <> Rlt_le thm
+R33505:33510 Stdlib.Reals.RIneq <> Rlt_le thm
+R33530:33539 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33530:33539 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33530:33539 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33530:33539 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33530:33539 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33530:33539 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33548:33564 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R33548:33564 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R33573:33589 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33573:33589 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33616:33624 Stdlib.Reals.RIneq <> Rle_minus thm
+R33616:33624 Stdlib.Reals.RIneq <> Rle_minus thm
+R33633:33641 Stdlib.Reals.RIneq <> Rle_minus thm
+R33633:33641 Stdlib.Reals.RIneq <> Rle_minus thm
+R33753:33761 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R33753:33761 Stdlib.Reals.RIneq <> Rle_or_lt thm
+R33788:33793 Stdlib.Reals.RIneq <> Rlt_le thm
+R33788:33793 Stdlib.Reals.RIneq <> Rlt_le thm
+R33802:33813 Stdlib.Reals.RIneq <> Rlt_le_trans thm
+R33802:33813 Stdlib.Reals.RIneq <> Rlt_le_trans thm
+R33840:33850 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33840:33850 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33840:33850 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33840:33850 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33840:33850 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33840:33850 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R33859:33875 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33859:33875 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R33902:33912 Flocq.Core.Raux <> Rle_0_minus thm
+R33902:33912 Flocq.Core.Raux <> Rle_0_minus thm
+R33921:33931 Flocq.Core.Raux <> Rle_0_minus thm
+R33921:33931 Flocq.Core.Raux <> Rle_0_minus thm
+R33950:33955 Stdlib.Reals.RIneq <> Rlt_le thm
+R33950:33955 Stdlib.Reals.RIneq <> Rlt_le thm
+R33975:33984 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33975:33984 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33975:33984 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33975:33984 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33975:33984 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33975:33984 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R33993:34009 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R33993:34009 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R34018:34034 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R34018:34034 Stdlib.Reals.RIneq <> Rplus_le_compat_r thm
+R34061:34069 Stdlib.Reals.RIneq <> Rle_minus thm
+R34061:34069 Stdlib.Reals.RIneq <> Rle_minus thm
+R34078:34086 Stdlib.Reals.RIneq <> Rle_minus thm
+R34078:34086 Stdlib.Reals.RIneq <> Rle_minus thm
+R34129:34148 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP_eq thm
+R34129:34148 Flocq.Core.Round_pred <> Rnd_N_pt_DN_or_UP_eq thm
+R34198:34207 Corelib.Init.Logic <> refl_equal abbrev
+R34198:34207 Corelib.Init.Logic <> refl_equal abbrev
+R34215:34224 Stdlib.Reals.RIneq <> Rlt_not_le thm
+R34215:34224 Stdlib.Reals.RIneq <> Rlt_not_le thm
+prf 34289:34308 <> satisfies_any_imp_NA
+R34326:34329 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34325:34325 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 34321:34321 <> F:268
+R34353:34358 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R34338:34350 Flocq.Core.Round_pred <> satisfies_any ind
+R34352:34352 Flocq.Core.Round_pred <> F:268 var
+R34359:34368 Flocq.Core.Defs <> round_pred def
+R34371:34379 Flocq.Core.Defs <> Rnd_NA_pt def
+R34381:34381 Flocq.Core.Round_pred <> F:268 var
+R34426:34441 Flocq.Core.Defs <> round_pred_total def
+R34444:34452 Flocq.Core.Defs <> Rnd_NG_pt def
+binder 34461:34461 <> a:269
+binder 34463:34463 <> b:270
+R34475:34478 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R34469:34472 Stdlib.Reals.Rbasic_fun <> Rabs def
+R34474:34474 Flocq.Core.Round_pred <> a:269 var
+R34479:34482 Stdlib.Reals.Rbasic_fun <> Rabs def
+R34484:34484 Flocq.Core.Round_pred <> b:270 var
+R34426:34441 Flocq.Core.Defs <> round_pred_total def
+R34444:34452 Flocq.Core.Defs <> Rnd_NG_pt def
+binder 34461:34461 <> a:271
+binder 34463:34463 <> b:272
+R34475:34478 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R34469:34472 Stdlib.Reals.Rbasic_fun <> Rabs def
+R34474:34474 Flocq.Core.Round_pred <> a:271 var
+R34479:34482 Stdlib.Reals.Rbasic_fun <> Rabs def
+R34484:34484 Flocq.Core.Round_pred <> b:272 var
+R34499:34518 Flocq.Core.Round_pred <> satisfies_any_imp_NG thm
+R34499:34518 Flocq.Core.Round_pred <> satisfies_any_imp_NG thm
+R34566:34575 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R34566:34575 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R34608:34618 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34608:34618 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34608:34618 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34644:34654 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34644:34654 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34644:34654 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34644:34654 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R34673:34681 Stdlib.Reals.RIneq <> Rle_trans thm
+R34673:34681 Stdlib.Reals.RIneq <> Rle_trans thm
+R34724:34732 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R34724:34732 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R34724:34732 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R34758:34767 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R34758:34767 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R34758:34767 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R34758:34767 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R34776:34792 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R34776:34792 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R34811:34816 Stdlib.Reals.RIneq <> Rlt_le thm
+R34811:34816 Stdlib.Reals.RIneq <> Rlt_le thm
+R34831:34839 Stdlib.Reals.RIneq <> Rle_trans thm
+R34831:34839 Stdlib.Reals.RIneq <> Rle_trans thm
+R34923:34934 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R34923:34934 Flocq.Core.Round_pred <> Rnd_NA_NG_pt thm
+R34965:34982 Flocq.Core.Round_pred <> Rnd_NA_pt_monotone thm
+R34965:34982 Flocq.Core.Round_pred <> Rnd_NA_pt_monotone thm
+prf 35011:35030 <> satisfies_any_imp_N0
+R35048:35051 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R35047:35047 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 35043:35043 <> F:273
+R35063:35066 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R35060:35060 Flocq.Core.Round_pred <> F:273 var
+R35082:35087 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R35067:35079 Flocq.Core.Round_pred <> satisfies_any ind
+R35081:35081 Flocq.Core.Round_pred <> F:273 var
+R35088:35097 Flocq.Core.Defs <> round_pred def
+R35100:35108 Flocq.Core.Defs <> Rnd_N0_pt def
+R35110:35110 Flocq.Core.Round_pred <> F:273 var
+R35159:35174 Flocq.Core.Defs <> round_pred_total def
+R35177:35185 Flocq.Core.Defs <> Rnd_NG_pt def
+binder 35194:35194 <> a:274
+binder 35196:35196 <> b:275
+R35208:35211 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R35202:35205 Stdlib.Reals.Rbasic_fun <> Rabs def
+R35207:35207 Flocq.Core.Round_pred <> b:275 var
+R35212:35215 Stdlib.Reals.Rbasic_fun <> Rabs def
+R35217:35217 Flocq.Core.Round_pred <> a:274 var
+R35159:35174 Flocq.Core.Defs <> round_pred_total def
+R35177:35185 Flocq.Core.Defs <> Rnd_NG_pt def
+binder 35194:35194 <> a:276
+binder 35196:35196 <> b:277
+R35208:35211 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R35202:35205 Stdlib.Reals.Rbasic_fun <> Rabs def
+R35207:35207 Flocq.Core.Round_pred <> b:277 var
+R35212:35215 Stdlib.Reals.Rbasic_fun <> Rabs def
+R35217:35217 Flocq.Core.Round_pred <> a:276 var
+R35232:35251 Flocq.Core.Round_pred <> satisfies_any_imp_NG thm
+R35232:35251 Flocq.Core.Round_pred <> satisfies_any_imp_NG thm
+R35299:35308 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R35299:35308 Stdlib.Reals.RIneq <> Rle_lt_dec thm
+R35342:35352 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35342:35352 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35342:35352 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35378:35388 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35378:35388 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35378:35388 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35378:35388 Stdlib.Reals.Rbasic_fun <> Rabs_pos_eq thm
+R35435:35443 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R35435:35443 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R35435:35443 Stdlib.Reals.Rbasic_fun <> Rabs_left thm
+R35469:35478 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R35469:35478 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R35469:35478 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R35469:35478 Stdlib.Reals.Rbasic_fun <> Rabs_left1 thm
+R35487:35503 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R35487:35503 Stdlib.Reals.RIneq <> Ropp_le_contravar thm
+R35546:35551 Stdlib.Reals.RIneq <> Rlt_le thm
+R35546:35551 Stdlib.Reals.RIneq <> Rlt_le thm
+R35610:35621 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R35610:35621 Flocq.Core.Round_pred <> Rnd_N0_NG_pt thm
+R35651:35668 Flocq.Core.Round_pred <> Rnd_N0_pt_monotone thm
+R35651:35668 Flocq.Core.Round_pred <> Rnd_N0_pt_monotone thm
+R35692:35699 Flocq.Core.Round_pred RND_prop <> sec

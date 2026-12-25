@@ -1,0 +1,363 @@
+DIGEST 6602a609acaac17f33b16629f025802e
+FKcert.Spec.problem.NumericalProfiles
+R421:433 Stdlib.ZArith.ZArith <> <> lib
+R435:437 Stdlib.micromega.Lia <> <> lib
+R474:485 Kcert.Spec.ir.FloatingBits <> <> lib
+R487:504 Kcert.Spec.ir.AccumulationBudget <> <> lib
+R506:528 Kcert.Spec.ir.FloatingNumericalBudget <> <> lib
+ind 561:580 <> dot_accuracy_profile
+constr 585:591 <> DotFP32
+constr 595:601 <> DotFP16
+constr 605:623 <> DotFP32Reassociated
+constr 627:645 <> DotFP16Reassociated
+scheme 561:580 <> dot_accuracy_profile_rect
+scheme 561:580 <> dot_accuracy_profile_ind
+scheme 561:580 <> dot_accuracy_profile_rec
+scheme 561:580 <> dot_accuracy_profile_sind
+def 659:682 <> dot_rounding_denominator
+binder 684:690 <> profile:3
+R703:709 Kcert.Spec.problem.NumericalProfiles <> profile:3 var
+R716:722 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R726:744 Kcert.Spec.problem.NumericalProfiles <> DotFP32Reassociated constr
+R748:766 Kcert.Spec.problem.NumericalProfiles <> DotFP16Reassociated constr
+R780:786 Kcert.Spec.problem.NumericalProfiles <> DotFP16 constr
+def 810:827 <> dot_rounding_noise
+binder 829:835 <> profile:5
+R848:854 Kcert.Spec.problem.NumericalProfiles <> profile:5 var
+R861:867 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R871:889 Kcert.Spec.problem.NumericalProfiles <> DotFP32Reassociated constr
+R893:911 Kcert.Spec.problem.NumericalProfiles <> DotFP16Reassociated constr
+R918:924 Kcert.Spec.problem.NumericalProfiles <> DotFP16 constr
+def 951:973 <> dot_accumulation_budget
+binder 975:981 <> profile:7
+binder 983:987 <> count:8
+binder 989:992 <> norm:9
+R999:1023 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1025:1029 Kcert.Spec.problem.NumericalProfiles <> count:8 var
+R1032:1055 Kcert.Spec.problem.NumericalProfiles <> dot_rounding_denominator def
+R1057:1063 Kcert.Spec.problem.NumericalProfiles <> profile:7 var
+R1071:1088 Kcert.Spec.problem.NumericalProfiles <> dot_rounding_noise def
+R1090:1096 Kcert.Spec.problem.NumericalProfiles <> profile:7 var
+R1099:1102 Kcert.Spec.problem.NumericalProfiles <> norm:9 var
+def 1116:1132 <> dot_stored_budget
+binder 1134:1140 <> profile:10
+binder 1142:1146 <> count:11
+binder 1148:1151 <> norm:12
+R1158:1178 Kcert.Spec.ir.AccumulationBudget <> final_rounding_budget def
+R1193:1196 Kcert.Spec.problem.NumericalProfiles <> norm:12 var
+R1199:1221 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1223:1229 Kcert.Spec.problem.NumericalProfiles <> profile:10 var
+R1231:1235 Kcert.Spec.problem.NumericalProfiles <> count:11 var
+R1237:1240 Kcert.Spec.problem.NumericalProfiles <> norm:12 var
+def 1255:1271 <> dot_output_budget
+binder 1273:1279 <> profile:13
+binder 1281:1285 <> count:14
+binder 1287:1290 <> norm:15
+R1303:1307 Kcert.Spec.problem.NumericalProfiles <> count:14 var
+R1314:1314 Corelib.Init.Datatypes <> O constr
+R1321:1321 Corelib.Init.Datatypes <> S constr
+R1331:1341 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R1380:1380 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1344:1360 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget def
+R1362:1368 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R1370:1374 Kcert.Spec.problem.NumericalProfiles <> count:14 var
+R1376:1379 Kcert.Spec.problem.NumericalProfiles <> norm:15 var
+R1381:1397 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget def
+R1399:1405 Kcert.Spec.problem.NumericalProfiles <> profile:13 var
+R1407:1411 Kcert.Spec.problem.NumericalProfiles <> count:14 var
+R1413:1416 Kcert.Spec.problem.NumericalProfiles <> norm:15 var
+prf 1441:1469 <> dot_stored_budget_nonnegative
+binder 1480:1486 <> profile:17
+binder 1488:1492 <> count:18
+binder 1494:1497 <> norm:19
+R1509:1512 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1503:1504 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1505:1508 Kcert.Spec.problem.NumericalProfiles <> norm:19 var
+R1514:1515 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1516:1532 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget def
+R1534:1540 Kcert.Spec.problem.NumericalProfiles <> profile:17 var
+R1542:1546 Kcert.Spec.problem.NumericalProfiles <> count:18 var
+R1548:1551 Kcert.Spec.problem.NumericalProfiles <> norm:19 var
+R1577:1593 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget def
+R1595:1615 Kcert.Spec.ir.AccumulationBudget <> final_rounding_budget def
+R1632:1633 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1634:1656 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1632:1633 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1634:1656 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1689:1718 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R1689:1718 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R1762:1784 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R1791:1791 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1792:1814 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+R1762:1784 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R1791:1791 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1792:1814 Kcert.Spec.problem.NumericalProfiles <> dot_accumulation_budget def
+prf 1882:1910 <> dot_output_budget_nonnegative
+binder 1921:1927 <> profile:20
+binder 1929:1933 <> count:21
+binder 1935:1938 <> norm:22
+R1950:1953 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1944:1945 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1946:1949 Kcert.Spec.problem.NumericalProfiles <> norm:22 var
+R1955:1956 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1957:1973 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget def
+R1975:1981 Kcert.Spec.problem.NumericalProfiles <> profile:20 var
+R1983:1987 Kcert.Spec.problem.NumericalProfiles <> count:21 var
+R1989:1992 Kcert.Spec.problem.NumericalProfiles <> norm:22 var
+R2040:2056 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget def
+R2075:2097 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R2112:2140 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget_nonnegative thm
+R2142:2148 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R2151:2151 Corelib.Init.Datatypes <> S constr
+R2185:2213 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget_nonnegative thm
+R2224:2224 Corelib.Init.Datatypes <> S constr
+R2075:2097 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R2112:2140 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget_nonnegative thm
+R2142:2148 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R2151:2151 Corelib.Init.Datatypes <> S constr
+R2185:2213 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget_nonnegative thm
+R2224:2224 Corelib.Init.Datatypes <> S constr
+prf 2264:2287 <> finite_dot_result_budget
+binder 2298:2304 <> profile:23
+binder 2306:2310 <> count:24
+binder 2312:2315 <> norm:25
+binder 2317:2321 <> ideal:26
+binder 2323:2331 <> reference:27
+binder 2333:2338 <> actual:28
+binder 2340:2340 <> x:29
+binder 2342:2342 <> y:30
+R2360:2363 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2349:2349 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2350:2354 Kcert.Spec.problem.NumericalProfiles <> count:24 var
+R2371:2376 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2365:2366 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2367:2370 Kcert.Spec.problem.NumericalProfiles <> norm:25 var
+R2414:2417 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2377:2394 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2396:2403 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2405:2413 Kcert.Spec.problem.NumericalProfiles <> reference:27 var
+R2452:2457 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2418:2435 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2437:2444 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2446:2451 Kcert.Spec.problem.NumericalProfiles <> actual:28 var
+R2505:2510 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2498:2498 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2458:2478 Kcert.Spec.ir.FloatingNumericalBudget <> floating_finite_units def
+R2480:2487 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2489:2497 Kcert.Spec.problem.NumericalProfiles <> reference:27 var
+R2499:2502 Corelib.Init.Datatypes <> Some constr
+R2504:2504 Kcert.Spec.problem.NumericalProfiles <> x:29 var
+R2555:2560 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2548:2548 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2511:2531 Kcert.Spec.ir.FloatingNumericalBudget <> floating_finite_units def
+R2533:2540 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2542:2547 Kcert.Spec.problem.NumericalProfiles <> actual:28 var
+R2549:2552 Corelib.Init.Datatypes <> Some constr
+R2554:2554 Kcert.Spec.problem.NumericalProfiles <> y:30 var
+R2622:2627 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2584:2585 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2561:2565 Stdlib.ZArith.BinInt Z abs def
+R2577:2577 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2575:2575 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2576:2576 Kcert.Spec.problem.NumericalProfiles <> x:29 var
+R2578:2582 Kcert.Spec.problem.NumericalProfiles <> ideal:26 var
+R2586:2602 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget def
+R2604:2610 Kcert.Spec.problem.NumericalProfiles <> DotFP32 constr
+R2612:2616 Kcert.Spec.problem.NumericalProfiles <> count:24 var
+R2618:2621 Kcert.Spec.problem.NumericalProfiles <> norm:25 var
+R2689:2694 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2651:2652 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2628:2632 Stdlib.ZArith.BinInt Z abs def
+R2644:2644 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2642:2642 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2643:2643 Kcert.Spec.problem.NumericalProfiles <> y:30 var
+R2645:2649 Kcert.Spec.problem.NumericalProfiles <> ideal:26 var
+R2653:2669 Kcert.Spec.problem.NumericalProfiles <> dot_stored_budget def
+R2671:2677 Kcert.Spec.problem.NumericalProfiles <> profile:23 var
+R2679:2683 Kcert.Spec.problem.NumericalProfiles <> count:24 var
+R2685:2688 Kcert.Spec.problem.NumericalProfiles <> norm:25 var
+R2695:2715 Kcert.Spec.ir.FloatingNumericalBudget <> floating_budget_equiv def
+R2717:2724 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R2727:2743 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget def
+R2745:2751 Kcert.Spec.problem.NumericalProfiles <> profile:23 var
+R2753:2757 Kcert.Spec.problem.NumericalProfiles <> count:24 var
+R2759:2762 Kcert.Spec.problem.NumericalProfiles <> norm:25 var
+R2765:2773 Kcert.Spec.problem.NumericalProfiles <> reference:27 var
+R2775:2780 Kcert.Spec.problem.NumericalProfiles <> actual:28 var
+R2892:2920 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget_nonnegative thm
+R2892:2920 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget_nonnegative thm
+R3064:3080 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget def
+R3091:3111 Kcert.Spec.ir.AccumulationBudget <> finite_outputs_budget thm
+R3091:3111 Kcert.Spec.ir.AccumulationBudget <> finite_outputs_budget thm
+def 3769:3796 <> reassociated_fma_step_budget
+binder 3798:3802 <> steps:31
+binder 3804:3807 <> norm:32
+R3814:3838 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R3840:3844 Kcert.Spec.problem.NumericalProfiles <> steps:31 var
+R3857:3857 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R3863:3866 Kcert.Spec.problem.NumericalProfiles <> norm:32 var
+def 3880:3909 <> reassociated_fma_output_budget
+binder 3911:3915 <> count:33
+binder 3917:3920 <> norm:34
+R3933:3937 Kcert.Spec.problem.NumericalProfiles <> count:33 var
+R3944:3944 Corelib.Init.Datatypes <> O constr
+R3951:3951 Corelib.Init.Datatypes <> S constr
+R3961:3971 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R4013:4013 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3974:4001 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_step_budget def
+R4003:4007 Kcert.Spec.problem.NumericalProfiles <> count:33 var
+R4009:4012 Kcert.Spec.problem.NumericalProfiles <> norm:34 var
+R4014:4041 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_step_budget def
+R4051:4051 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4045:4045 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R4046:4050 Kcert.Spec.problem.NumericalProfiles <> count:33 var
+R4055:4058 Kcert.Spec.problem.NumericalProfiles <> norm:34 var
+R4063:4063 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+prf 4084:4125 <> reassociated_fma_output_budget_nonnegative
+binder 4136:4140 <> count:36
+binder 4142:4145 <> norm:37
+R4157:4160 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4151:4152 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4153:4156 Kcert.Spec.problem.NumericalProfiles <> norm:37 var
+R4162:4163 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4164:4193 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_output_budget def
+R4195:4199 Kcert.Spec.problem.NumericalProfiles <> count:36 var
+R4201:4204 Kcert.Spec.problem.NumericalProfiles <> norm:37 var
+R4244:4273 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_output_budget def
+R4293:4320 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_step_budget def
+R4337:4366 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R4369:4369 Corelib.Init.Datatypes <> S constr
+R4389:4389 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R4337:4366 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R4369:4369 Corelib.Init.Datatypes <> S constr
+R4389:4389 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R4440:4469 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R4481:4481 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4473:4473 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R4474:4474 Corelib.Init.Datatypes <> S constr
+R4496:4496 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R4440:4469 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R4481:4481 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4473:4473 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R4474:4474 Corelib.Init.Datatypes <> S constr
+R4496:4496 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R4541:4563 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R4541:4563 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+def 5102:5136 <> reassociated_fma_fp16_stored_budget
+binder 5138:5142 <> steps:38
+binder 5144:5147 <> norm:39
+R5154:5174 Kcert.Spec.ir.AccumulationBudget <> final_rounding_budget def
+R5183:5183 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R5189:5192 Kcert.Spec.problem.NumericalProfiles <> norm:39 var
+R5195:5222 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_step_budget def
+R5224:5228 Kcert.Spec.problem.NumericalProfiles <> steps:38 var
+R5230:5233 Kcert.Spec.problem.NumericalProfiles <> norm:39 var
+def 5248:5282 <> reassociated_fma_fp16_output_budget
+binder 5284:5288 <> count:40
+binder 5290:5293 <> norm:41
+R5306:5310 Kcert.Spec.problem.NumericalProfiles <> count:40 var
+R5317:5317 Corelib.Init.Datatypes <> O constr
+R5324:5324 Corelib.Init.Datatypes <> S constr
+R5334:5344 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R5393:5411 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5347:5381 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget def
+R5383:5387 Kcert.Spec.problem.NumericalProfiles <> count:40 var
+R5389:5392 Kcert.Spec.problem.NumericalProfiles <> norm:41 var
+R5412:5446 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget def
+R5456:5456 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R5450:5450 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R5451:5455 Kcert.Spec.problem.NumericalProfiles <> count:40 var
+R5460:5463 Kcert.Spec.problem.NumericalProfiles <> norm:41 var
+R5468:5468 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+prf 5487:5533 <> reassociated_fma_fp16_stored_budget_nonnegative
+binder 5544:5548 <> steps:43
+binder 5550:5553 <> norm:44
+R5565:5568 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5559:5560 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5561:5564 Kcert.Spec.problem.NumericalProfiles <> norm:44 var
+R5570:5571 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5572:5606 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget def
+R5608:5612 Kcert.Spec.problem.NumericalProfiles <> steps:43 var
+R5614:5617 Kcert.Spec.problem.NumericalProfiles <> norm:44 var
+R5656:5690 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget def
+R5692:5712 Kcert.Spec.ir.AccumulationBudget <> final_rounding_budget def
+R5714:5741 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_step_budget def
+R5758:5759 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5760:5784 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5803:5803 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R5758:5759 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5760:5784 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5803:5803 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R5826:5855 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R5826:5855 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_nonnegative thm
+R5878:5900 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R5907:5907 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5908:5932 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5951:5951 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R5878:5900 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R5907:5907 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5908:5932 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5951:5951 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+prf 6009:6055 <> reassociated_fma_fp16_output_budget_nonnegative
+binder 6066:6070 <> count:45
+binder 6072:6075 <> norm:46
+R6087:6090 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6081:6082 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6083:6086 Kcert.Spec.problem.NumericalProfiles <> norm:46 var
+R6092:6093 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6094:6128 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_output_budget def
+R6130:6134 Kcert.Spec.problem.NumericalProfiles <> count:45 var
+R6136:6139 Kcert.Spec.problem.NumericalProfiles <> norm:46 var
+R6179:6213 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_output_budget def
+R6238:6284 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget_nonnegative thm
+R6287:6287 Corelib.Init.Datatypes <> S constr
+R6238:6284 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget_nonnegative thm
+R6287:6287 Corelib.Init.Datatypes <> S constr
+R6319:6365 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget_nonnegative thm
+R6377:6377 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R6369:6369 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R6370:6370 Corelib.Init.Datatypes <> S constr
+R6319:6365 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_stored_budget_nonnegative thm
+R6377:6377 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R6369:6369 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R6370:6370 Corelib.Init.Datatypes <> S constr
+R6398:6420 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R6398:6420 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+def 6505:6525 <> profile_output_budget
+binder 6527:6533 <> profile:47
+binder 6535:6539 <> count:48
+binder 6541:6544 <> norm:49
+R6557:6563 Kcert.Spec.problem.NumericalProfiles <> profile:47 var
+R6574:6592 Kcert.Spec.problem.NumericalProfiles <> DotFP32Reassociated constr
+R6595:6624 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_output_budget def
+R6626:6630 Kcert.Spec.problem.NumericalProfiles <> count:48 var
+R6632:6635 Kcert.Spec.problem.NumericalProfiles <> norm:49 var
+R6641:6659 Kcert.Spec.problem.NumericalProfiles <> DotFP16Reassociated constr
+R6662:6696 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_output_budget def
+R6698:6702 Kcert.Spec.problem.NumericalProfiles <> count:48 var
+R6704:6707 Kcert.Spec.problem.NumericalProfiles <> norm:49 var
+R6716:6732 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget def
+R6734:6740 Kcert.Spec.problem.NumericalProfiles <> profile:47 var
+R6742:6746 Kcert.Spec.problem.NumericalProfiles <> count:48 var
+R6748:6751 Kcert.Spec.problem.NumericalProfiles <> norm:49 var
+prf 6766:6798 <> profile_output_budget_nonnegative
+binder 6809:6815 <> profile:51
+binder 6817:6821 <> count:52
+binder 6823:6826 <> norm:53
+R6838:6841 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6832:6833 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6834:6837 Kcert.Spec.problem.NumericalProfiles <> norm:53 var
+R6843:6844 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6845:6865 Kcert.Spec.problem.NumericalProfiles <> profile_output_budget def
+R6867:6873 Kcert.Spec.problem.NumericalProfiles <> profile:51 var
+R6875:6879 Kcert.Spec.problem.NumericalProfiles <> count:52 var
+R6881:6884 Kcert.Spec.problem.NumericalProfiles <> norm:53 var
+R6929:6949 Kcert.Spec.problem.NumericalProfiles <> profile_output_budget def
+R6964:6992 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget_nonnegative thm
+R7000:7028 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget_nonnegative thm
+R7041:7082 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_output_budget_nonnegative thm
+R7090:7136 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_output_budget_nonnegative thm
+R6964:6992 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget_nonnegative thm
+R7000:7028 Kcert.Spec.problem.NumericalProfiles <> dot_output_budget_nonnegative thm
+R7041:7082 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_output_budget_nonnegative thm
+R7090:7136 Kcert.Spec.problem.NumericalProfiles <> reassociated_fma_fp16_output_budget_nonnegative thm

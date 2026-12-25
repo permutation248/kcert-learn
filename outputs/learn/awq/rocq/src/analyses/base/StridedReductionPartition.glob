@@ -1,0 +1,645 @@
+DIGEST 5d1b3cef422d9705424e06932f892d6b
+FKcert.Analyses.base.StridedReductionPartition
+R158:167 Stdlib.Lists.List <> <> lib
+R169:187 Stdlib.Sorting.Permutation <> <> lib
+R189:202 Stdlib.Arith.PeanoNat <> <> lib
+R204:216 Stdlib.ZArith.ZArith <> <> lib
+R218:220 Stdlib.micromega.Lia <> <> lib
+R258:282 Kcert.Analyses.base.RoundedReductionTree <> <> lib
+R292:304 Stdlib.Lists.List ListNotations <> mod
+def 339:361 <> reduction_bucket_insert
+binder 364:364 <> A:1
+R377:379 Corelib.Init.Datatypes <> nat ind
+binder 372:375 <> lane:2
+R387:387 Kcert.Analyses.base.StridedReductionPartition <> A:1 var
+binder 382:385 <> item:3
+R398:401 Corelib.Init.Datatypes <> list ind
+R403:406 Corelib.Init.Datatypes <> list ind
+R408:408 Kcert.Analyses.base.StridedReductionPartition <> A:1 var
+binder 390:396 <> buckets:4
+R428:434 Kcert.Analyses.base.StridedReductionPartition <> buckets:4 var
+R423:426 Kcert.Analyses.base.StridedReductionPartition <> lane:2 var
+R445:445 Corelib.Init.Datatypes <> O constr
+R452:453 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R462:462 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R474:476 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R467:468 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R463:466 Kcert.Analyses.base.StridedReductionPartition <> item:3 var
+R486:486 Corelib.Init.Datatypes <> S constr
+R498:499 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R513:514 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R515:537 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert:5 def
+R544:547 Kcert.Analyses.base.StridedReductionPartition <> item:3 var
+R539:542 Kcert.Analyses.base.StridedReductionPartition <> lane:2 var
+R560:561 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R566:567 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+prf 583:612 <> reduction_bucket_insert_length
+binder 623:623 <> A:8
+binder 625:628 <> lane:9
+R635:635 Kcert.Analyses.base.StridedReductionPartition <> A:8 var
+binder 630:633 <> item:10
+binder 637:643 <> buckets:11
+R697:697 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R648:653 Corelib.Init.Datatypes <> length def
+R655:677 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert def
+R689:695 Kcert.Analyses.base.StridedReductionPartition <> buckets:11 var
+R684:687 Kcert.Analyses.base.StridedReductionPartition <> item:10 var
+R679:682 Kcert.Analyses.base.StridedReductionPartition <> lane:9 var
+R698:703 Corelib.Init.Datatypes <> length def
+R705:711 Kcert.Analyses.base.StridedReductionPartition <> buckets:11 var
+prf 799:830 <> reduction_bucket_insert_selected
+binder 841:841 <> A:12
+binder 843:846 <> lane:13
+R853:853 Kcert.Analyses.base.StridedReductionPartition <> A:12 var
+binder 848:851 <> item:14
+binder 855:861 <> buckets:15
+R885:890 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R870:870 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R866:869 Kcert.Analyses.base.StridedReductionPartition <> lane:13 var
+R871:876 Corelib.Init.Datatypes <> length def
+R878:884 Kcert.Analyses.base.StridedReductionPartition <> buckets:15 var
+R944:944 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R891:893 Corelib.Lists.ListDef <> nth def
+R942:943 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R900:922 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert def
+R934:940 Kcert.Analyses.base.StridedReductionPartition <> buckets:15 var
+R929:932 Kcert.Analyses.base.StridedReductionPartition <> item:14 var
+R924:927 Kcert.Analyses.base.StridedReductionPartition <> lane:13 var
+R895:898 Kcert.Analyses.base.StridedReductionPartition <> lane:13 var
+R949:950 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R945:948 Kcert.Analyses.base.StridedReductionPartition <> item:14 var
+R951:953 Corelib.Lists.ListDef <> nth def
+R967:968 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R960:966 Kcert.Analyses.base.StridedReductionPartition <> buckets:15 var
+R955:958 Kcert.Analyses.base.StridedReductionPartition <> lane:13 var
+prf 1108:1136 <> reduction_bucket_insert_other
+binder 1147:1147 <> A:16
+binder 1149:1156 <> selected:17
+binder 1158:1162 <> other:18
+R1169:1169 Kcert.Analyses.base.StridedReductionPartition <> A:16 var
+binder 1164:1167 <> item:19
+binder 1171:1177 <> buckets:20
+R1197:1202 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1187:1188 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R1182:1186 Kcert.Analyses.base.StridedReductionPartition <> other:18 var
+R1189:1196 Kcert.Analyses.base.StridedReductionPartition <> selected:17 var
+R1261:1261 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1203:1205 Corelib.Lists.ListDef <> nth def
+R1259:1260 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R1213:1235 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert def
+R1251:1257 Kcert.Analyses.base.StridedReductionPartition <> buckets:20 var
+R1246:1249 Kcert.Analyses.base.StridedReductionPartition <> item:19 var
+R1237:1244 Kcert.Analyses.base.StridedReductionPartition <> selected:17 var
+R1207:1211 Kcert.Analyses.base.StridedReductionPartition <> other:18 var
+R1262:1264 Corelib.Lists.ListDef <> nth def
+R1279:1280 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R1272:1278 Kcert.Analyses.base.StridedReductionPartition <> buckets:20 var
+R1266:1270 Kcert.Analyses.base.StridedReductionPartition <> other:18 var
+prf 1469:1498 <> concat_reduction_bucket_insert
+binder 1509:1509 <> A:21
+binder 1511:1514 <> lane:22
+R1521:1521 Kcert.Analyses.base.StridedReductionPartition <> A:21 var
+binder 1516:1519 <> item:23
+binder 1523:1529 <> buckets:24
+R1553:1558 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1538:1538 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R1534:1537 Kcert.Analyses.base.StridedReductionPartition <> lane:22 var
+R1539:1544 Corelib.Init.Datatypes <> length def
+R1546:1552 Kcert.Analyses.base.StridedReductionPartition <> buckets:24 var
+R1559:1569 Stdlib.Sorting.Permutation <> Permutation ind
+R1626:1627 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R1622:1625 Kcert.Analyses.base.StridedReductionPartition <> item:23 var
+R1628:1633 Stdlib.Lists.List <> concat def
+R1635:1641 Kcert.Analyses.base.StridedReductionPartition <> buckets:24 var
+R1571:1576 Stdlib.Lists.List <> concat def
+R1578:1600 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert def
+R1612:1618 Kcert.Analyses.base.StridedReductionPartition <> buckets:24 var
+R1607:1610 Kcert.Analyses.base.StridedReductionPartition <> item:23 var
+R1602:1605 Kcert.Analyses.base.StridedReductionPartition <> lane:22 var
+R1741:1756 Stdlib.Sorting.Permutation <> Permutation_refl thm
+R1741:1756 Stdlib.Sorting.Permutation <> Permutation_refl thm
+R1770:1786 Stdlib.Sorting.Permutation <> Permutation_trans thm
+R1770:1786 Stdlib.Sorting.Permutation <> Permutation_trans thm
+R1801:1820 Stdlib.Sorting.Permutation <> Permutation_app_head thm
+R1801:1820 Stdlib.Sorting.Permutation <> Permutation_app_head thm
+R1852:1866 Stdlib.Sorting.Permutation <> Permutation_sym thm
+R1874:1891 Stdlib.Sorting.Permutation <> Permutation_middle thm
+R1852:1866 Stdlib.Sorting.Permutation <> Permutation_sym thm
+R1874:1891 Stdlib.Sorting.Permutation <> Permutation_middle thm
+def 1909:1934 <> reduction_bucket_partition
+binder 1937:1937 <> A:25
+R1952:1953 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1951:1951 Kcert.Analyses.base.StridedReductionPartition <> A:25 var
+R1954:1956 Corelib.Init.Datatypes <> nat ind
+binder 1945:1949 <> owner:26
+R1965:1967 Corelib.Init.Datatypes <> nat ind
+binder 1959:1963 <> lanes:27
+R1976:1979 Corelib.Init.Datatypes <> list ind
+R1981:1981 Kcert.Analyses.base.StridedReductionPartition <> A:25 var
+binder 1970:1974 <> items:28
+R1995:1999 Kcert.Analyses.base.StridedReductionPartition <> items:28 var
+R2010:2011 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R2016:2021 Corelib.Lists.ListDef <> repeat def
+R2026:2030 Kcert.Analyses.base.StridedReductionPartition <> lanes:27 var
+R2023:2024 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R2040:2041 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2050:2072 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert def
+R2090:2115 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition:29 def
+R2123:2127 Kcert.Analyses.base.StridedReductionPartition <> lanes:27 var
+R2117:2121 Kcert.Analyses.base.StridedReductionPartition <> owner:26 var
+R2074:2078 Kcert.Analyses.base.StridedReductionPartition <> owner:26 var
+prf 2151:2183 <> reduction_bucket_partition_length
+binder 2194:2194 <> A:31
+binder 2196:2200 <> owner:32
+binder 2202:2206 <> lanes:33
+R2214:2217 Corelib.Init.Datatypes <> list ind
+R2219:2219 Kcert.Analyses.base.StridedReductionPartition <> A:31 var
+binder 2208:2212 <> items:34
+R2277:2277 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2225:2230 Corelib.Init.Datatypes <> length def
+R2232:2257 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition def
+R2271:2275 Kcert.Analyses.base.StridedReductionPartition <> items:34 var
+R2265:2269 Kcert.Analyses.base.StridedReductionPartition <> lanes:33 var
+R2259:2263 Kcert.Analyses.base.StridedReductionPartition <> owner:32 var
+R2278:2282 Kcert.Analyses.base.StridedReductionPartition <> lanes:33 var
+R2352:2364 Stdlib.Lists.List <> repeat_length thm
+R2352:2364 Stdlib.Lists.List <> repeat_length thm
+R2379:2408 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_length thm
+R2379:2408 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_length thm
+R2379:2408 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_length thm
+prf 2437:2466 <> concat_empty_reduction_buckets
+binder 2477:2477 <> A:35
+binder 2479:2483 <> lanes:36
+R2518:2518 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2488:2493 Stdlib.Lists.List <> concat def
+R2495:2500 Corelib.Lists.ListDef <> repeat def
+R2512:2516 Kcert.Analyses.base.StridedReductionPartition <> lanes:36 var
+R2505:2508 Corelib.Init.Datatypes <> list ind
+R2510:2510 Kcert.Analyses.base.StridedReductionPartition <> A:35 var
+R2502:2503 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R2519:2520 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+prf 2585:2622 <> reduction_bucket_partition_permutation
+binder 2633:2633 <> A:37
+binder 2635:2639 <> owner:38
+binder 2641:2645 <> lanes:39
+R2653:2656 Corelib.Init.Datatypes <> list ind
+R2658:2658 Kcert.Analyses.base.StridedReductionPartition <> A:37 var
+binder 2647:2651 <> items:40
+R2703:2708 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2664:2669 Corelib.Lists.ListDef <> Forall ind
+R2698:2702 Kcert.Analyses.base.StridedReductionPartition <> items:40 var
+binder 2675:2678 <> item:41
+R2691:2691 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2681:2685 Kcert.Analyses.base.StridedReductionPartition <> owner:38 var
+R2687:2690 Kcert.Analyses.base.StridedReductionPartition <> item:41 var
+R2692:2696 Kcert.Analyses.base.StridedReductionPartition <> lanes:39 var
+R2709:2719 Stdlib.Sorting.Permutation <> Permutation ind
+R2727:2732 Stdlib.Lists.List <> concat def
+R2734:2759 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition def
+R2773:2777 Kcert.Analyses.base.StridedReductionPartition <> items:40 var
+R2767:2771 Kcert.Analyses.base.StridedReductionPartition <> lanes:39 var
+R2761:2765 Kcert.Analyses.base.StridedReductionPartition <> owner:38 var
+R2721:2725 Kcert.Analyses.base.StridedReductionPartition <> items:40 var
+R2883:2912 Kcert.Analyses.base.StridedReductionPartition <> concat_empty_reduction_buckets thm
+R2920:2935 Stdlib.Sorting.Permutation <> Permutation_refl thm
+R2883:2912 Kcert.Analyses.base.StridedReductionPartition <> concat_empty_reduction_buckets thm
+R2883:2912 Kcert.Analyses.base.StridedReductionPartition <> concat_empty_reduction_buckets thm
+R2920:2935 Stdlib.Sorting.Permutation <> Permutation_refl thm
+R3003:3019 Stdlib.Sorting.Permutation <> Permutation_trans thm
+R3028:3036 Stdlib.Sorting.Permutation <> perm_skip constr
+R3003:3019 Stdlib.Sorting.Permutation <> Permutation_trans thm
+R3028:3036 Stdlib.Sorting.Permutation <> perm_skip constr
+R3071:3085 Stdlib.Sorting.Permutation <> Permutation_sym thm
+R3093:3122 Kcert.Analyses.base.StridedReductionPartition <> concat_reduction_bucket_insert thm
+R3071:3085 Stdlib.Sorting.Permutation <> Permutation_sym thm
+R3093:3122 Kcert.Analyses.base.StridedReductionPartition <> concat_reduction_bucket_insert thm
+R3137:3169 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R3137:3169 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R3137:3169 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+prf 3198:3239 <> reduction_bucket_partition_selected_filter
+binder 3250:3250 <> A:42
+binder 3252:3256 <> owner:43
+binder 3258:3262 <> lanes:44
+R3270:3273 Corelib.Init.Datatypes <> list ind
+R3275:3275 Kcert.Analyses.base.StridedReductionPartition <> A:42 var
+binder 3264:3268 <> items:45
+binder 3277:3280 <> lane:46
+R3295:3297 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3289:3289 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R3285:3288 Kcert.Analyses.base.StridedReductionPartition <> lane:46 var
+R3290:3294 Kcert.Analyses.base.StridedReductionPartition <> lanes:44 var
+R3337:3342 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3298:3303 Corelib.Lists.ListDef <> Forall ind
+R3332:3336 Kcert.Analyses.base.StridedReductionPartition <> items:45 var
+binder 3309:3312 <> item:47
+R3325:3325 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R3315:3319 Kcert.Analyses.base.StridedReductionPartition <> owner:43 var
+R3321:3324 Kcert.Analyses.base.StridedReductionPartition <> item:47 var
+R3326:3330 Kcert.Analyses.base.StridedReductionPartition <> lanes:44 var
+R3399:3404 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3343:3345 Corelib.Lists.ListDef <> nth def
+R3397:3398 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3352:3377 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition def
+R3391:3395 Kcert.Analyses.base.StridedReductionPartition <> items:45 var
+R3385:3389 Kcert.Analyses.base.StridedReductionPartition <> lanes:44 var
+R3379:3383 Kcert.Analyses.base.StridedReductionPartition <> owner:43 var
+R3347:3350 Kcert.Analyses.base.StridedReductionPartition <> lane:46 var
+R3405:3410 Stdlib.Lists.List <> filter def
+R3446:3450 Kcert.Analyses.base.StridedReductionPartition <> items:45 var
+binder 3416:3419 <> item:48
+R3422:3428 Stdlib.Arith.PeanoNat Nat eqb def
+R3430:3434 Kcert.Analyses.base.StridedReductionPartition <> owner:43 var
+R3436:3439 Kcert.Analyses.base.StridedReductionPartition <> item:48 var
+R3441:3444 Kcert.Analyses.base.StridedReductionPartition <> lane:46 var
+R3564:3573 Stdlib.Lists.List <> nth_repeat thm
+R3564:3573 Stdlib.Lists.List <> nth_repeat thm
+R3564:3573 Stdlib.Lists.List <> nth_repeat thm
+R3659:3665 Stdlib.Arith.PeanoNat Nat eqb def
+R3659:3665 Stdlib.Arith.PeanoNat Nat eqb def
+R3705:3714 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R3737:3768 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_selected thm
+R3705:3714 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R3737:3768 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_selected thm
+R3737:3768 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_selected thm
+R3737:3768 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_selected thm
+R3833:3865 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R3833:3865 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R3833:3865 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R3893:3921 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_other thm
+R3893:3921 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_other thm
+R3893:3921 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_other thm
+R3893:3921 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_insert_other thm
+R3967:3977 Stdlib.Arith.PeanoNat Nat eqb_neq thm
+R3967:3977 Stdlib.Arith.PeanoNat Nat eqb_neq thm
+def 4009:4033 <> strided_reduction_indices
+binder 4035:4039 <> lanes:49
+binder 4041:4045 <> count:50
+R4052:4077 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition def
+R4112:4114 Corelib.Lists.ListDef <> seq def
+R4118:4122 Kcert.Analyses.base.StridedReductionPartition <> count:50 var
+R4106:4110 Kcert.Analyses.base.StridedReductionPartition <> lanes:49 var
+binder 4083:4087 <> index:51
+R4095:4099 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R4090:4094 Kcert.Analyses.base.StridedReductionPartition <> index:51 var
+R4100:4104 Kcert.Analyses.base.StridedReductionPartition <> lanes:49 var
+prf 4133:4162 <> strided_reduction_index_owners
+binder 4173:4177 <> lanes:52
+binder 4179:4183 <> count:53
+R4195:4197 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4189:4189 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4190:4194 Kcert.Analyses.base.StridedReductionPartition <> lanes:52 var
+R4198:4203 Corelib.Lists.ListDef <> Forall ind
+R4239:4241 Corelib.Lists.ListDef <> seq def
+R4245:4249 Kcert.Analyses.base.StridedReductionPartition <> count:53 var
+binder 4209:4213 <> index:54
+R4231:4231 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4221:4225 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R4216:4220 Kcert.Analyses.base.StridedReductionPartition <> index:54 var
+R4226:4230 Kcert.Analyses.base.StridedReductionPartition <> lanes:52 var
+R4232:4236 Kcert.Analyses.base.StridedReductionPartition <> lanes:52 var
+R4275:4287 Stdlib.Lists.List <> Forall_forall thm
+R4302:4320 Stdlib.Arith.PeanoNat Nat mod_upper_bound def
+R4275:4287 Stdlib.Lists.List <> Forall_forall thm
+R4302:4320 Stdlib.Arith.PeanoNat Nat mod_upper_bound def
+prf 4341:4374 <> strided_reduction_indices_complete
+binder 4385:4389 <> lanes:55
+binder 4391:4395 <> count:56
+R4407:4409 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4401:4401 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4402:4406 Kcert.Analyses.base.StridedReductionPartition <> lanes:55 var
+R4410:4420 Stdlib.Sorting.Permutation <> Permutation ind
+R4435:4440 Stdlib.Lists.List <> concat def
+R4442:4466 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R4468:4472 Kcert.Analyses.base.StridedReductionPartition <> lanes:55 var
+R4474:4478 Kcert.Analyses.base.StridedReductionPartition <> count:56 var
+R4422:4424 Corelib.Lists.ListDef <> seq def
+R4428:4432 Kcert.Analyses.base.StridedReductionPartition <> count:56 var
+R4505:4542 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_permutation thm
+R4550:4579 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_index_owners thm
+R4505:4542 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_permutation thm
+R4550:4579 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_index_owners thm
+prf 4607:4638 <> strided_reduction_indices_unique
+binder 4649:4653 <> lanes:57
+binder 4655:4659 <> count:58
+R4671:4673 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4665:4665 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4666:4670 Kcert.Analyses.base.StridedReductionPartition <> lanes:57 var
+R4674:4678 Stdlib.Lists.List <> NoDup ind
+R4680:4685 Stdlib.Lists.List <> concat def
+R4687:4711 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R4713:4717 Kcert.Analyses.base.StridedReductionPartition <> lanes:57 var
+R4719:4723 Kcert.Analyses.base.StridedReductionPartition <> count:58 var
+R4752:4768 Stdlib.Sorting.Permutation <> Permutation_NoDup thm
+R4777:4810 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices_complete thm
+R4826:4834 Stdlib.Lists.List <> seq_NoDup thm
+R4752:4768 Stdlib.Sorting.Permutation <> Permutation_NoDup thm
+R4777:4810 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices_complete thm
+R4826:4834 Stdlib.Lists.List <> seq_NoDup thm
+prf 4852:4880 <> strided_reduction_lane_filter
+binder 4891:4895 <> lanes:59
+binder 4897:4901 <> count:60
+binder 4903:4906 <> lane:61
+R4918:4920 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4912:4912 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4913:4917 Kcert.Analyses.base.StridedReductionPartition <> lanes:59 var
+R4931:4936 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4925:4925 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R4921:4924 Kcert.Analyses.base.StridedReductionPartition <> lane:61 var
+R4926:4930 Kcert.Analyses.base.StridedReductionPartition <> lanes:59 var
+R4986:4991 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4937:4939 Corelib.Lists.ListDef <> nth def
+R4984:4985 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R4946:4970 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R4972:4976 Kcert.Analyses.base.StridedReductionPartition <> lanes:59 var
+R4978:4982 Kcert.Analyses.base.StridedReductionPartition <> count:60 var
+R4941:4944 Kcert.Analyses.base.StridedReductionPartition <> lane:61 var
+R4992:4997 Stdlib.Lists.List <> filter def
+R5040:5042 Corelib.Lists.ListDef <> seq def
+R5046:5050 Kcert.Analyses.base.StridedReductionPartition <> count:60 var
+binder 5003:5007 <> index:62
+R5010:5016 Stdlib.Arith.PeanoNat Nat eqb def
+R5023:5027 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R5018:5022 Kcert.Analyses.base.StridedReductionPartition <> index:62 var
+R5028:5032 Kcert.Analyses.base.StridedReductionPartition <> lanes:59 var
+R5034:5037 Kcert.Analyses.base.StridedReductionPartition <> lane:61 var
+R5076:5117 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_selected_filter thm
+R5076:5117 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_selected_filter thm
+R5142:5171 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_index_owners thm
+R5142:5171 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_index_owners thm
+prf 5199:5226 <> strided_reduction_lane_index
+binder 5237:5241 <> lanes:63
+binder 5243:5247 <> count:64
+binder 5249:5252 <> lane:65
+binder 5254:5258 <> index:66
+R5270:5272 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5264:5264 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5265:5269 Kcert.Analyses.base.StridedReductionPartition <> lanes:63 var
+R5283:5289 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5392:5392 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5277:5277 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5273:5276 Kcert.Analyses.base.StridedReductionPartition <> lane:65 var
+R5278:5282 Kcert.Analyses.base.StridedReductionPartition <> lanes:63 var
+R5349:5357 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R5290:5291 Stdlib.Lists.List <> In def
+R5299:5301 Corelib.Lists.ListDef <> nth def
+R5346:5347 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R5308:5332 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_indices def
+R5334:5338 Kcert.Analyses.base.StridedReductionPartition <> lanes:63 var
+R5340:5344 Kcert.Analyses.base.StridedReductionPartition <> count:64 var
+R5303:5306 Kcert.Analyses.base.StridedReductionPartition <> lane:65 var
+R5293:5297 Kcert.Analyses.base.StridedReductionPartition <> index:66 var
+R5369:5371 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5363:5363 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R5358:5362 Kcert.Analyses.base.StridedReductionPartition <> index:66 var
+R5364:5368 Kcert.Analyses.base.StridedReductionPartition <> count:64 var
+R5387:5387 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5377:5381 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R5372:5376 Kcert.Analyses.base.StridedReductionPartition <> index:66 var
+R5382:5386 Kcert.Analyses.base.StridedReductionPartition <> lanes:63 var
+R5388:5391 Kcert.Analyses.base.StridedReductionPartition <> lane:65 var
+R5419:5447 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_filter thm
+R5419:5447 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_filter thm
+R5419:5447 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_lane_filter thm
+R5474:5482 Stdlib.Lists.List <> filter_In thm
+R5484:5489 Stdlib.Lists.List <> in_seq thm
+R5491:5500 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R5474:5482 Stdlib.Lists.List <> filter_In thm
+R5474:5482 Stdlib.Lists.List <> filter_In thm
+R5484:5489 Stdlib.Lists.List <> in_seq thm
+R5484:5489 Stdlib.Lists.List <> in_seq thm
+R5491:5500 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R5491:5500 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+prf 5519:5549 <> map_snd_indexed_reduction_terms
+binder 5560:5560 <> A:67
+binder 5562:5566 <> start:68
+R5574:5577 Corelib.Init.Datatypes <> list ind
+R5579:5579 Kcert.Analyses.base.StridedReductionPartition <> A:67 var
+binder 5568:5572 <> items:69
+R5631:5631 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5585:5587 Corelib.Lists.ListDef <> map def
+R5593:5599 Stdlib.Lists.List <> combine def
+R5625:5629 Kcert.Analyses.base.StridedReductionPartition <> items:69 var
+R5601:5603 Corelib.Lists.ListDef <> seq def
+R5611:5616 Corelib.Init.Datatypes <> length def
+R5618:5622 Kcert.Analyses.base.StridedReductionPartition <> items:69 var
+R5605:5609 Kcert.Analyses.base.StridedReductionPartition <> start:68 var
+R5589:5591 Corelib.Init.Datatypes <> snd def
+R5632:5636 Kcert.Analyses.base.StridedReductionPartition <> items:69 var
+prf 5762:5789 <> map_concat_reduction_buckets
+binder 5800:5800 <> A:70
+binder 5802:5802 <> B:71
+R5807:5808 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5806:5806 Kcert.Analyses.base.StridedReductionPartition <> A:70 var
+R5809:5809 Kcert.Analyses.base.StridedReductionPartition <> B:71 var
+binder 5804:5804 <> f:72
+binder 5811:5817 <> buckets:73
+R5843:5843 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5822:5824 Corelib.Lists.ListDef <> map def
+R5828:5833 Stdlib.Lists.List <> concat def
+R5835:5841 Kcert.Analyses.base.StridedReductionPartition <> buckets:73 var
+R5826:5826 Kcert.Analyses.base.StridedReductionPartition <> f:72 var
+R5844:5849 Stdlib.Lists.List <> concat def
+R5851:5853 Corelib.Lists.ListDef <> map def
+R5861:5867 Kcert.Analyses.base.StridedReductionPartition <> buckets:73 var
+R5855:5857 Corelib.Lists.ListDef <> map def
+R5859:5859 Kcert.Analyses.base.StridedReductionPartition <> f:72 var
+R5942:5948 Stdlib.Lists.List <> map_app thm
+R5942:5948 Stdlib.Lists.List <> map_app thm
+R5942:5948 Stdlib.Lists.List <> map_app thm
+def 5991:6013 <> strided_reduction_terms
+binder 6016:6016 <> A:74
+binder 6024:6028 <> lanes:75
+R6036:6039 Corelib.Init.Datatypes <> list ind
+R6041:6041 Kcert.Analyses.base.StridedReductionPartition <> A:74 var
+binder 6030:6034 <> items:76
+R6049:6051 Corelib.Lists.ListDef <> map def
+R6062:6087 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition def
+R6141:6147 Stdlib.Lists.List <> combine def
+R6169:6173 Kcert.Analyses.base.StridedReductionPartition <> items:76 var
+R6149:6151 Corelib.Lists.ListDef <> seq def
+R6155:6160 Corelib.Init.Datatypes <> length def
+R6162:6166 Kcert.Analyses.base.StridedReductionPartition <> items:76 var
+R6135:6139 Kcert.Analyses.base.StridedReductionPartition <> lanes:75 var
+R6109:6109 Corelib.Init.Datatypes <> ::type_scope:x_'*'_x not
+R6106:6108 Corelib.Init.Datatypes <> nat ind
+R6110:6110 Kcert.Analyses.base.StridedReductionPartition <> A:74 var
+binder 6098:6104 <> indexed:77
+R6124:6128 Stdlib.Arith.PeanoNat <> ::nat_scope:x_'mod'_x not
+R6113:6115 Corelib.Init.Datatypes <> fst def
+R6117:6123 Kcert.Analyses.base.StridedReductionPartition <> indexed:77 var
+R6129:6133 Kcert.Analyses.base.StridedReductionPartition <> lanes:75 var
+R6053:6055 Corelib.Lists.ListDef <> map def
+R6057:6059 Corelib.Init.Datatypes <> snd def
+prf 6187:6218 <> strided_reduction_terms_complete
+binder 6229:6229 <> A:78
+binder 6231:6235 <> lanes:79
+R6243:6246 Corelib.Init.Datatypes <> list ind
+R6248:6248 Kcert.Analyses.base.StridedReductionPartition <> A:78 var
+binder 6237:6241 <> items:80
+R6261:6263 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6255:6255 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R6256:6260 Kcert.Analyses.base.StridedReductionPartition <> lanes:79 var
+R6264:6274 Stdlib.Sorting.Permutation <> Permutation ind
+R6282:6287 Stdlib.Lists.List <> concat def
+R6289:6311 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R6319:6323 Kcert.Analyses.base.StridedReductionPartition <> items:80 var
+R6313:6317 Kcert.Analyses.base.StridedReductionPartition <> lanes:79 var
+R6276:6280 Kcert.Analyses.base.StridedReductionPartition <> items:80 var
+R6374:6396 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R6411:6438 Kcert.Analyses.base.StridedReductionPartition <> map_concat_reduction_buckets thm
+R6411:6438 Kcert.Analyses.base.StridedReductionPartition <> map_concat_reduction_buckets thm
+R6411:6438 Kcert.Analyses.base.StridedReductionPartition <> map_concat_reduction_buckets thm
+R6454:6484 Kcert.Analyses.base.StridedReductionPartition <> map_snd_indexed_reduction_terms thm
+R6454:6484 Kcert.Analyses.base.StridedReductionPartition <> map_snd_indexed_reduction_terms thm
+R6454:6484 Kcert.Analyses.base.StridedReductionPartition <> map_snd_indexed_reduction_terms thm
+R6510:6524 Stdlib.Sorting.Permutation <> Permutation_map thm
+R6532:6569 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_permutation thm
+R6510:6524 Stdlib.Sorting.Permutation <> Permutation_map thm
+R6532:6569 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_permutation thm
+R6580:6592 Stdlib.Lists.List <> Forall_forall thm
+R6622:6640 Stdlib.Arith.PeanoNat Nat mod_upper_bound def
+R6580:6592 Stdlib.Lists.List <> Forall_forall thm
+R6622:6640 Stdlib.Arith.PeanoNat Nat mod_upper_bound def
+prf 6661:6689 <> strided_reduction_terms_count
+binder 6700:6700 <> A:81
+binder 6702:6706 <> lanes:82
+R6714:6717 Corelib.Init.Datatypes <> list ind
+R6719:6719 Kcert.Analyses.base.StridedReductionPartition <> A:81 var
+binder 6708:6712 <> items:83
+R6732:6734 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6726:6726 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R6727:6731 Kcert.Analyses.base.StridedReductionPartition <> lanes:82 var
+R6786:6786 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6735:6740 Corelib.Init.Datatypes <> length def
+R6742:6747 Stdlib.Lists.List <> concat def
+R6749:6771 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R6779:6783 Kcert.Analyses.base.StridedReductionPartition <> items:83 var
+R6773:6777 Kcert.Analyses.base.StridedReductionPartition <> lanes:82 var
+R6787:6792 Corelib.Init.Datatypes <> length def
+R6794:6798 Kcert.Analyses.base.StridedReductionPartition <> items:83 var
+R6821:6838 Stdlib.Sorting.Permutation <> Permutation_length thm
+R6846:6860 Stdlib.Sorting.Permutation <> Permutation_sym thm
+R6868:6899 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_complete thm
+R6821:6838 Stdlib.Sorting.Permutation <> Permutation_length thm
+R6846:6860 Stdlib.Sorting.Permutation <> Permutation_sym thm
+R6868:6899 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_complete thm
+prf 6927:6960 <> strided_reduction_terms_lane_count
+binder 6971:6971 <> A:84
+binder 6973:6977 <> lanes:85
+R6985:6988 Corelib.Init.Datatypes <> list ind
+R6990:6990 Kcert.Analyses.base.StridedReductionPartition <> A:84 var
+binder 6979:6983 <> items:86
+R7039:7039 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6996:7001 Corelib.Init.Datatypes <> length def
+R7003:7025 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7033:7037 Kcert.Analyses.base.StridedReductionPartition <> items:86 var
+R7027:7031 Kcert.Analyses.base.StridedReductionPartition <> lanes:85 var
+R7040:7044 Kcert.Analyses.base.StridedReductionPartition <> lanes:85 var
+R7068:7090 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7100:7109 Stdlib.Lists.List <> length_map thm
+R7111:7143 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R7100:7109 Stdlib.Lists.List <> length_map thm
+R7100:7109 Stdlib.Lists.List <> length_map thm
+R7111:7143 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+R7111:7143 Kcert.Analyses.base.StridedReductionPartition <> reduction_bucket_partition_length thm
+prf 7172:7206 <> strided_reduction_original_sum_norm
+binder 7217:7221 <> lanes:87
+binder 7223:7227 <> terms:88
+R7239:7244 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7233:7233 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R7234:7238 Kcert.Analyses.base.StridedReductionPartition <> lanes:87 var
+R7335:7340 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7270:7270 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7245:7263 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7265:7269 Kcert.Analyses.base.StridedReductionPartition <> terms:88 var
+R7271:7289 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_sum def
+R7291:7296 Stdlib.Lists.List <> concat def
+R7298:7320 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7328:7332 Kcert.Analyses.base.StridedReductionPartition <> terms:88 var
+R7322:7326 Kcert.Analyses.base.StridedReductionPartition <> lanes:87 var
+R7367:7367 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R7341:7360 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R7362:7366 Kcert.Analyses.base.StridedReductionPartition <> terms:88 var
+R7368:7387 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R7389:7394 Stdlib.Lists.List <> concat def
+R7396:7418 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7426:7430 Kcert.Analyses.base.StridedReductionPartition <> terms:88 var
+R7420:7424 Kcert.Analyses.base.StridedReductionPartition <> lanes:87 var
+R7455:7481 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_permutation thm
+R7489:7520 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_complete thm
+R7455:7481 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_permutation thm
+R7489:7520 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_complete thm
+prf 7548:7576 <> strided_reduction_lane_bounds
+binder 7587:7591 <> lanes:89
+binder 7593:7597 <> terms:90
+binder 7599:7602 <> lane:91
+R7614:7616 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7608:7608 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R7609:7613 Kcert.Analyses.base.StridedReductionPartition <> lanes:89 var
+R7627:7632 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R7621:7621 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R7617:7620 Kcert.Analyses.base.StridedReductionPartition <> lane:91 var
+R7622:7626 Kcert.Analyses.base.StridedReductionPartition <> lanes:89 var
+R7708:7713 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R7689:7690 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R7634:7639 Corelib.Init.Datatypes <> length def
+R7641:7643 Corelib.Lists.ListDef <> nth def
+R7686:7687 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R7650:7672 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7680:7684 Kcert.Analyses.base.StridedReductionPartition <> terms:90 var
+R7674:7678 Kcert.Analyses.base.StridedReductionPartition <> lanes:89 var
+R7645:7648 Kcert.Analyses.base.StridedReductionPartition <> lane:91 var
+R7691:7696 Corelib.Init.Datatypes <> length def
+R7698:7702 Kcert.Analyses.base.StridedReductionPartition <> terms:90 var
+R7784:7785 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R7715:7734 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R7736:7738 Corelib.Lists.ListDef <> nth def
+R7781:7782 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R7745:7767 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7775:7779 Kcert.Analyses.base.StridedReductionPartition <> terms:90 var
+R7769:7773 Kcert.Analyses.base.StridedReductionPartition <> lanes:89 var
+R7740:7743 Kcert.Analyses.base.StridedReductionPartition <> lane:91 var
+R7786:7805 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm def
+R7807:7811 Kcert.Analyses.base.StridedReductionPartition <> terms:90 var
+R7881:7882 Stdlib.Lists.List <> In def
+R7933:7955 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7884:7886 Corelib.Lists.ListDef <> nth def
+R7929:7930 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R7893:7915 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7881:7882 Stdlib.Lists.List <> In def
+R7933:7955 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7884:7886 Corelib.Lists.ListDef <> nth def
+R7929:7930 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R7893:7915 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms def
+R7982:7987 Stdlib.Lists.List <> nth_In thm
+R7997:8030 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_lane_count thm
+R7982:7987 Stdlib.Lists.List <> nth_In thm
+R7997:8030 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_lane_count thm
+R7997:8030 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_lane_count thm
+R8057:8064 Stdlib.Lists.List <> in_split thm
+R8057:8064 Stdlib.Lists.List <> in_split thm
+R8115:8143 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_count thm
+R8115:8143 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_terms_count thm
+R8189:8223 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_original_sum_norm thm
+R8189:8223 Kcert.Analyses.base.StridedReductionPartition <> strided_reduction_original_sum_norm thm
+R8276:8285 Stdlib.Lists.List <> concat_app thm
+R8276:8285 Stdlib.Lists.List <> concat_app thm
+R8276:8285 Stdlib.Lists.List <> concat_app thm
+R8331:8340 Stdlib.Lists.List <> length_app thm
+R8360:8386 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R8331:8340 Stdlib.Lists.List <> length_app thm
+R8331:8340 Stdlib.Lists.List <> length_app thm
+R8331:8340 Stdlib.Lists.List <> length_app thm
+R8331:8340 Stdlib.Lists.List <> length_app thm
+R8360:8386 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R8360:8386 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R8360:8386 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R8360:8386 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_append thm
+R8410:8441 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R8443:8448 Stdlib.Lists.List <> concat def
+R8410:8441 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R8443:8448 Stdlib.Lists.List <> concat def
+R8473:8504 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R8506:8511 Stdlib.Lists.List <> concat def
+R8473:8504 Kcert.Analyses.base.RoundedReductionTree <> reduction_terms_norm_nonnegative thm
+R8506:8511 Stdlib.Lists.List <> concat def

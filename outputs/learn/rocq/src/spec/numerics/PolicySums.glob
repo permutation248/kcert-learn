@@ -1,0 +1,661 @@
+DIGEST 83a1b110a069886511d01d1dbee64872
+FKcert.Spec.numerics.PolicySums
+R342:352 Stdlib.Reals.Reals <> <> lib
+R354:356 Stdlib.micromega.Lra <> <> lib
+R358:360 Stdlib.micromega.Lia <> <> lib
+R362:366 Stdlib.micromega.Psatz <> <> lib
+def 399:408 <> policy_sum
+R413:415 Corelib.Init.Datatypes <> nat ind
+binder 411:411 <> n:1
+R424:425 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R421:423 Corelib.Init.Datatypes <> nat ind
+R426:426 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 419:419 <> f:2
+R431:431 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+R443:443 Kcert.Spec.numerics.PolicySums <> n:1 var
+R450:450 Corelib.Init.Datatypes <> O constr
+R457:457 Corelib.Init.Datatypes <> S constr
+R476:476 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R462:471 Kcert.Spec.numerics.PolicySums <> policy_sum:3 def
+R475:475 Kcert.Spec.numerics.PolicySums <> f:2 var
+R477:477 Kcert.Spec.numerics.PolicySums <> f:2 var
+prf 493:506 <> policy_sum_ext
+binder 517:517 <> n:5
+binder 519:519 <> f:6
+binder 521:521 <> g:7
+R523:523 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R551:555 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 531:531 <> i:8
+R542:543 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R535:535 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R534:534 Kcert.Spec.numerics.PolicySums <> i:8 var
+R536:536 Kcert.Spec.numerics.PolicySums <> n:5 var
+R547:547 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R544:544 Kcert.Spec.numerics.PolicySums <> f:6 var
+R546:546 Kcert.Spec.numerics.PolicySums <> i:8 var
+R548:548 Kcert.Spec.numerics.PolicySums <> g:7 var
+R550:550 Kcert.Spec.numerics.PolicySums <> i:8 var
+R570:570 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R556:565 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R567:567 Kcert.Spec.numerics.PolicySums <> n:5 var
+R569:569 Kcert.Spec.numerics.PolicySums <> f:6 var
+R571:580 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R582:582 Kcert.Spec.numerics.PolicySums <> n:5 var
+R584:584 Kcert.Spec.numerics.PolicySums <> g:7 var
+prf 755:767 <> policy_sum_le
+binder 778:778 <> n:9
+binder 780:780 <> f:10
+binder 782:782 <> g:11
+R784:784 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R813:817 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 792:792 <> i:12
+R803:804 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R796:796 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R795:795 Kcert.Spec.numerics.PolicySums <> i:12 var
+R797:797 Kcert.Spec.numerics.PolicySums <> n:9 var
+R808:809 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R805:805 Kcert.Spec.numerics.PolicySums <> f:10 var
+R807:807 Kcert.Spec.numerics.PolicySums <> i:12 var
+R810:810 Kcert.Spec.numerics.PolicySums <> g:11 var
+R812:812 Kcert.Spec.numerics.PolicySums <> i:12 var
+R832:833 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R818:827 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R829:829 Kcert.Spec.numerics.PolicySums <> n:9 var
+R831:831 Kcert.Spec.numerics.PolicySums <> f:10 var
+R834:843 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R845:845 Kcert.Spec.numerics.PolicySums <> n:9 var
+R847:847 Kcert.Spec.numerics.PolicySums <> g:11 var
+prf 1017:1033 <> policy_sum_nonneg
+binder 1044:1044 <> n:13
+binder 1046:1046 <> f:14
+R1048:1048 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1075:1079 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 1056:1056 <> i:15
+R1067:1068 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1060:1060 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R1059:1059 Kcert.Spec.numerics.PolicySums <> i:15 var
+R1061:1061 Kcert.Spec.numerics.PolicySums <> n:13 var
+R1070:1071 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R1072:1072 Kcert.Spec.numerics.PolicySums <> f:14 var
+R1074:1074 Kcert.Spec.numerics.PolicySums <> i:15 var
+R1081:1082 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R1083:1092 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1094:1094 Kcert.Spec.numerics.PolicySums <> n:13 var
+R1096:1096 Kcert.Spec.numerics.PolicySums <> f:14 var
+R1143:1152 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1143:1152 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1178:1190 Kcert.Spec.numerics.PolicySums <> policy_sum_le thm
+R1178:1190 Kcert.Spec.numerics.PolicySums <> policy_sum_le thm
+prf 1311:1326 <> policy_sum_scale
+binder 1337:1337 <> n:16
+binder 1339:1339 <> c:17
+binder 1341:1341 <> f:18
+R1370:1370 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1343:1352 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1354:1354 Kcert.Spec.numerics.PolicySums <> n:16 var
+binder 1361:1361 <> i:19
+R1365:1365 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R1364:1364 Kcert.Spec.numerics.PolicySums <> c:17 var
+R1366:1366 Kcert.Spec.numerics.PolicySums <> f:18 var
+R1368:1368 Kcert.Spec.numerics.PolicySums <> i:19 var
+R1372:1372 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R1371:1371 Kcert.Spec.numerics.PolicySums <> c:17 var
+R1373:1382 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1384:1384 Kcert.Spec.numerics.PolicySums <> n:16 var
+R1386:1386 Kcert.Spec.numerics.PolicySums <> f:18 var
+prf 1469:1483 <> policy_sum_plus
+binder 1494:1494 <> n:20
+binder 1496:1496 <> f:21
+binder 1498:1498 <> g:22
+R1529:1529 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1500:1509 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1511:1511 Kcert.Spec.numerics.PolicySums <> n:20 var
+binder 1518:1518 <> i:23
+R1524:1524 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R1521:1521 Kcert.Spec.numerics.PolicySums <> f:21 var
+R1523:1523 Kcert.Spec.numerics.PolicySums <> i:23 var
+R1525:1525 Kcert.Spec.numerics.PolicySums <> g:22 var
+R1527:1527 Kcert.Spec.numerics.PolicySums <> i:23 var
+R1544:1544 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R1530:1539 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1541:1541 Kcert.Spec.numerics.PolicySums <> n:20 var
+R1543:1543 Kcert.Spec.numerics.PolicySums <> f:21 var
+R1545:1554 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1556:1556 Kcert.Spec.numerics.PolicySums <> n:20 var
+R1558:1558 Kcert.Spec.numerics.PolicySums <> g:22 var
+prf 1641:1656 <> policy_sum_const
+binder 1667:1667 <> n:24
+binder 1669:1669 <> c:25
+R1694:1694 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1671:1680 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1682:1682 Kcert.Spec.numerics.PolicySums <> n:24 var
+R1692:1692 Kcert.Spec.numerics.PolicySums <> c:25 var
+R1700:1700 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R1695:1697 Stdlib.Reals.Raxioms <> INR def
+R1699:1699 Kcert.Spec.numerics.PolicySums <> n:24 var
+R1701:1701 Kcert.Spec.numerics.PolicySums <> c:25 var
+R1749:1751 Stdlib.Reals.Raxioms <> INR def
+R1775:1779 Stdlib.Reals.RIneq <> S_INR thm
+R1775:1779 Stdlib.Reals.RIneq <> S_INR thm
+R1775:1779 Stdlib.Reals.RIneq <> S_INR thm
+prf 1799:1816 <> policy_sum_bounded
+binder 1827:1827 <> n:26
+binder 1829:1829 <> f:27
+binder 1831:1831 <> c:28
+R1833:1833 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1860:1864 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 1841:1841 <> i:29
+R1852:1853 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1845:1845 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R1844:1844 Kcert.Spec.numerics.PolicySums <> i:29 var
+R1846:1846 Kcert.Spec.numerics.PolicySums <> n:26 var
+R1857:1858 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R1854:1854 Kcert.Spec.numerics.PolicySums <> f:27 var
+R1856:1856 Kcert.Spec.numerics.PolicySums <> i:29 var
+R1859:1859 Kcert.Spec.numerics.PolicySums <> c:28 var
+R1879:1880 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R1865:1874 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R1876:1876 Kcert.Spec.numerics.PolicySums <> n:26 var
+R1878:1878 Kcert.Spec.numerics.PolicySums <> f:27 var
+R1886:1886 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R1881:1883 Stdlib.Reals.Raxioms <> INR def
+R1885:1885 Kcert.Spec.numerics.PolicySums <> n:26 var
+R1887:1887 Kcert.Spec.numerics.PolicySums <> c:28 var
+R1926:1941 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R1949:1961 Kcert.Spec.numerics.PolicySums <> policy_sum_le thm
+R1926:1941 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R1926:1941 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R1949:1961 Kcert.Spec.numerics.PolicySums <> policy_sum_le thm
+prf 1987:2001 <> policy_sum_term
+binder 2012:2012 <> n:30
+binder 2014:2014 <> f:31
+binder 2016:2016 <> j:32
+R2027:2030 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2020:2020 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2019:2019 Kcert.Spec.numerics.PolicySums <> j:32 var
+R2021:2021 Kcert.Spec.numerics.PolicySums <> n:30 var
+R2031:2031 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2058:2062 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+binder 2039:2039 <> i:33
+R2050:2051 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2043:2043 Corelib.Init.Peano <> ::nat_scope:x_'<'_x not
+R2042:2042 Kcert.Spec.numerics.PolicySums <> i:33 var
+R2044:2044 Kcert.Spec.numerics.PolicySums <> n:30 var
+R2053:2054 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R2055:2055 Kcert.Spec.numerics.PolicySums <> f:31 var
+R2057:2057 Kcert.Spec.numerics.PolicySums <> i:33 var
+R2066:2067 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R2063:2063 Kcert.Spec.numerics.PolicySums <> f:31 var
+R2065:2065 Kcert.Spec.numerics.PolicySums <> j:32 var
+R2068:2077 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2079:2079 Kcert.Spec.numerics.PolicySums <> n:30 var
+R2081:2081 Kcert.Spec.numerics.PolicySums <> f:31 var
+R2163:2172 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R2163:2172 Stdlib.Arith.PeanoNat Nat eq_dec thm
+R2209:2225 Kcert.Spec.numerics.PolicySums <> policy_sum_nonneg thm
+R2209:2225 Kcert.Spec.numerics.PolicySums <> policy_sum_nonneg thm
+prf 2388:2403 <> policy_sum_shift
+binder 2414:2414 <> n:34
+binder 2416:2416 <> f:35
+R2436:2436 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2418:2427 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2430:2430 Corelib.Init.Datatypes <> S constr
+R2432:2432 Kcert.Spec.numerics.PolicySums <> n:34 var
+R2435:2435 Kcert.Spec.numerics.PolicySums <> f:35 var
+R2444:2444 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R2437:2437 Kcert.Spec.numerics.PolicySums <> f:35 var
+R2445:2454 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2456:2456 Kcert.Spec.numerics.PolicySums <> n:34 var
+binder 2463:2463 <> j:36
+R2466:2466 Kcert.Spec.numerics.PolicySums <> f:35 var
+R2469:2469 Corelib.Init.Datatypes <> S constr
+R2471:2471 Kcert.Spec.numerics.PolicySums <> j:36 var
+R2538:2547 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2550:2550 Corelib.Init.Datatypes <> S constr
+R2553:2553 Corelib.Init.Datatypes <> S constr
+R2586:2586 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R2568:2577 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2580:2580 Corelib.Init.Datatypes <> S constr
+R2590:2590 Corelib.Init.Datatypes <> S constr
+R2538:2547 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2550:2550 Corelib.Init.Datatypes <> S constr
+R2553:2553 Corelib.Init.Datatypes <> S constr
+R2586:2586 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R2568:2577 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2580:2580 Corelib.Init.Datatypes <> S constr
+R2590:2590 Corelib.Init.Datatypes <> S constr
+prf 2687:2706 <> policy_sum_add_range
+binder 2717:2717 <> a:37
+binder 2719:2719 <> b:38
+binder 2721:2721 <> f:39
+R2743:2743 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2725:2734 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2738:2738 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2737:2737 Kcert.Spec.numerics.PolicySums <> a:37 var
+R2739:2739 Kcert.Spec.numerics.PolicySums <> b:38 var
+R2742:2742 Kcert.Spec.numerics.PolicySums <> f:39 var
+R2758:2758 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R2744:2753 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2755:2755 Kcert.Spec.numerics.PolicySums <> a:37 var
+R2757:2757 Kcert.Spec.numerics.PolicySums <> f:39 var
+R2759:2768 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2770:2770 Kcert.Spec.numerics.PolicySums <> b:38 var
+binder 2777:2777 <> j:40
+R2780:2780 Kcert.Spec.numerics.PolicySums <> f:39 var
+R2784:2784 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R2783:2783 Kcert.Spec.numerics.PolicySums <> a:37 var
+R2785:2785 Kcert.Spec.numerics.PolicySums <> j:40 var
+R2854:2864 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R2854:2864 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R2854:2864 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R2883:2896 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R2883:2896 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R2883:2896 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+prf 2930:2945 <> policy_sum_split
+binder 2956:2956 <> a:41
+binder 2958:2958 <> b:42
+binder 2960:2960 <> f:43
+R2982:2982 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2964:2973 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2977:2977 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R2976:2976 Kcert.Spec.numerics.PolicySums <> a:41 var
+R2978:2978 Kcert.Spec.numerics.PolicySums <> b:42 var
+R2981:2981 Kcert.Spec.numerics.PolicySums <> f:43 var
+R2983:2992 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R2994:2994 Kcert.Spec.numerics.PolicySums <> a:41 var
+binder 3001:3001 <> i:44
+R3004:3013 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3015:3015 Kcert.Spec.numerics.PolicySums <> b:42 var
+binder 3022:3022 <> j:45
+R3025:3025 Kcert.Spec.numerics.PolicySums <> f:43 var
+R3031:3031 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3029:3029 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R3028:3028 Kcert.Spec.numerics.PolicySums <> i:44 var
+R3030:3030 Kcert.Spec.numerics.PolicySums <> b:42 var
+R3032:3032 Kcert.Spec.numerics.PolicySums <> j:45 var
+R3115:3115 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3117:3117 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R3134:3134 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3132:3132 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R3115:3115 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3117:3117 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R3134:3134 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3132:3132 Corelib.Init.Peano <> ::nat_scope:x_'*'_x not
+R3159:3178 Kcert.Spec.numerics.PolicySums <> policy_sum_add_range thm
+R3159:3178 Kcert.Spec.numerics.PolicySums <> policy_sum_add_range thm
+R3159:3178 Kcert.Spec.numerics.PolicySums <> policy_sum_add_range thm
+prf 3207:3221 <> policy_sum_swap
+binder 3232:3232 <> a:46
+binder 3234:3234 <> b:47
+R3242:3243 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3239:3241 Corelib.Init.Datatypes <> nat ind
+R3247:3248 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3244:3246 Corelib.Init.Datatypes <> nat ind
+R3249:3249 Stdlib.Reals.Rdefinitions RbaseSymbolsImpl R defax
+binder 3237:3237 <> f:48
+R3303:3303 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3254:3263 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3265:3265 Kcert.Spec.numerics.PolicySums <> a:46 var
+binder 3272:3272 <> i:49
+R3275:3284 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3286:3286 Kcert.Spec.numerics.PolicySums <> b:47 var
+binder 3293:3293 <> j:50
+R3296:3296 Kcert.Spec.numerics.PolicySums <> f:48 var
+R3300:3300 Kcert.Spec.numerics.PolicySums <> j:50 var
+R3298:3298 Kcert.Spec.numerics.PolicySums <> i:49 var
+R3304:3313 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3315:3315 Kcert.Spec.numerics.PolicySums <> b:47 var
+binder 3322:3322 <> j:51
+R3325:3334 Kcert.Spec.numerics.PolicySums <> policy_sum def
+R3336:3336 Kcert.Spec.numerics.PolicySums <> a:46 var
+binder 3343:3343 <> i:52
+R3346:3346 Kcert.Spec.numerics.PolicySums <> f:48 var
+R3350:3350 Kcert.Spec.numerics.PolicySums <> j:51 var
+R3348:3348 Kcert.Spec.numerics.PolicySums <> i:52 var
+R3413:3428 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R3413:3428 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R3413:3428 Kcert.Spec.numerics.PolicySums <> policy_sum_const thm
+R3452:3466 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R3452:3466 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+R3452:3466 Kcert.Spec.numerics.PolicySums <> policy_sum_plus thm
+prf 3530:3546 <> policy_pow_ge_one
+binder 3557:3557 <> x:53
+binder 3559:3559 <> n:54
+R3565:3568 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3562:3563 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3564:3564 Kcert.Spec.numerics.PolicySums <> x:53 var
+R3570:3571 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3572:3572 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3576:3577 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3574:3574 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R3575:3575 Kcert.Spec.numerics.PolicySums <> x:53 var
+R3578:3578 Kcert.Spec.numerics.PolicySums <> n:54 var
+prf 3657:3675 <> policy_pow_monotone
+binder 3686:3686 <> x:55
+binder 3688:3688 <> m:56
+binder 3690:3690 <> n:57
+R3696:3699 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3693:3694 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3695:3695 Kcert.Spec.numerics.PolicySums <> x:55 var
+R3710:3713 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3702:3703 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R3701:3701 Kcert.Spec.numerics.PolicySums <> m:56 var
+R3704:3704 Kcert.Spec.numerics.PolicySums <> n:57 var
+R3721:3722 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R3714:3714 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3718:3719 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3716:3716 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R3717:3717 Kcert.Spec.numerics.PolicySums <> x:55 var
+R3720:3720 Kcert.Spec.numerics.PolicySums <> m:56 var
+R3723:3723 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3727:3728 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3725:3725 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R3726:3726 Kcert.Spec.numerics.PolicySums <> x:55 var
+R3729:3729 Kcert.Spec.numerics.PolicySums <> n:57 var
+R3785:3786 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3790:3790 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3788:3788 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R3812:3818 Stdlib.Reals.Rfunctions <> pow_add thm
+R3785:3786 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3790:3790 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R3788:3788 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R3812:3818 Stdlib.Reals.Rfunctions <> pow_add thm
+R3812:3818 Stdlib.Reals.Rfunctions <> pow_add thm
+R3834:3850 Kcert.Spec.numerics.PolicySums <> policy_pow_ge_one thm
+R3856:3856 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R3882:3887 Stdlib.Reals.Rfunctions <> pow_le thm
+R3891:3891 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R3834:3850 Kcert.Spec.numerics.PolicySums <> policy_pow_ge_one thm
+R3856:3856 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R3882:3887 Stdlib.Reals.Rfunctions <> pow_le thm
+R3891:3891 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+prf 3925:3946 <> policy_pow_lower_range
+binder 3957:3957 <> x:58
+binder 3959:3959 <> n:59
+R3968:3971 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3962:3963 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R3965:3966 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R3964:3964 Kcert.Spec.numerics.PolicySums <> x:58 var
+R3964:3964 Kcert.Spec.numerics.PolicySums <> x:58 var
+R3973:3974 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R3982:3983 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R3975:3975 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3979:3980 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3977:3977 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R3978:3978 Kcert.Spec.numerics.PolicySums <> x:58 var
+R3981:3981 Kcert.Spec.numerics.PolicySums <> n:59 var
+R3975:3975 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3979:3980 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R3977:3977 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R3978:3978 Kcert.Spec.numerics.PolicySums <> x:58 var
+R3981:3981 Kcert.Spec.numerics.PolicySums <> n:59 var
+prf 4060:4078 <> policy_pow_antitone
+binder 4089:4089 <> x:60
+binder 4091:4091 <> m:61
+binder 4093:4093 <> n:62
+R4102:4105 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4096:4097 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R4099:4100 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R4098:4098 Kcert.Spec.numerics.PolicySums <> x:60 var
+R4098:4098 Kcert.Spec.numerics.PolicySums <> x:60 var
+R4116:4119 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4108:4109 Corelib.Init.Peano <> ::nat_scope:x_'<='_x not
+R4107:4107 Kcert.Spec.numerics.PolicySums <> m:61 var
+R4110:4110 Kcert.Spec.numerics.PolicySums <> n:62 var
+R4127:4128 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4120:4120 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4124:4125 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4122:4122 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R4123:4123 Kcert.Spec.numerics.PolicySums <> x:60 var
+R4126:4126 Kcert.Spec.numerics.PolicySums <> n:62 var
+R4129:4129 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4133:4134 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4131:4131 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R4132:4132 Kcert.Spec.numerics.PolicySums <> x:60 var
+R4135:4135 Kcert.Spec.numerics.PolicySums <> m:61 var
+R4188:4189 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R4193:4193 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R4191:4191 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4215:4221 Stdlib.Reals.Rfunctions <> pow_add thm
+R4188:4189 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R4193:4193 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R4191:4191 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4215:4221 Stdlib.Reals.Rfunctions <> pow_add thm
+R4215:4221 Stdlib.Reals.Rfunctions <> pow_add thm
+R4237:4258 Kcert.Spec.numerics.PolicySums <> policy_pow_lower_range thm
+R4264:4264 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4287:4308 Kcert.Spec.numerics.PolicySums <> policy_pow_lower_range thm
+R4237:4258 Kcert.Spec.numerics.PolicySums <> policy_pow_lower_range thm
+R4264:4264 Corelib.Init.Peano <> ::nat_scope:x_'-'_x not
+R4287:4308 Kcert.Spec.numerics.PolicySums <> policy_pow_lower_range thm
+prf 4337:4352 <> policy_pow_upper
+binder 4363:4363 <> x:63
+binder 4365:4365 <> n:64
+R4371:4374 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4368:4369 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4370:4370 Kcert.Spec.numerics.PolicySums <> x:63 var
+R4382:4383 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4375:4375 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4379:4380 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4377:4377 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R4378:4378 Kcert.Spec.numerics.PolicySums <> x:63 var
+R4381:4381 Kcert.Spec.numerics.PolicySums <> n:64 var
+R4384:4386 Stdlib.Reals.Rtrigo_def <> exp def
+R4394:4394 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4389:4391 Stdlib.Reals.Raxioms <> INR def
+R4393:4393 Kcert.Spec.numerics.PolicySums <> n:64 var
+R4395:4395 Kcert.Spec.numerics.PolicySums <> x:63 var
+R4466:4474 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R4476:4480 Stdlib.Reals.Rtrigo_def <> exp_0 thm
+R4466:4474 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R4466:4474 Stdlib.Reals.RIneq <> Rmult_0_l thm
+R4476:4480 Stdlib.Reals.Rtrigo_def <> exp_0 thm
+R4476:4480 Stdlib.Reals.Rtrigo_def <> exp_0 thm
+R4498:4502 Stdlib.Reals.RIneq <> S_INR thm
+R4504:4521 Stdlib.Reals.RIneq <> Rmult_plus_distr_r thm
+R4523:4531 Stdlib.Reals.Raxioms <> Rmult_1_l thm
+R4533:4540 Stdlib.Reals.Exp_prop <> exp_plus thm
+R4547:4549 Stdlib.Reals.Rpow_def <> pow def
+R4498:4502 Stdlib.Reals.RIneq <> S_INR thm
+R4498:4502 Stdlib.Reals.RIneq <> S_INR thm
+R4504:4521 Stdlib.Reals.RIneq <> Rmult_plus_distr_r thm
+R4504:4521 Stdlib.Reals.RIneq <> Rmult_plus_distr_r thm
+R4523:4531 Stdlib.Reals.Raxioms <> Rmult_1_l thm
+R4523:4531 Stdlib.Reals.Raxioms <> Rmult_1_l thm
+R4533:4540 Stdlib.Reals.Exp_prop <> exp_plus thm
+R4533:4540 Stdlib.Reals.Exp_prop <> exp_plus thm
+R4568:4579 Stdlib.Reals.Rpower <> exp_ineq1_le thm
+R4596:4612 Kcert.Spec.numerics.PolicySums <> policy_pow_ge_one thm
+R4568:4579 Stdlib.Reals.Rpower <> exp_ineq1_le thm
+R4596:4612 Kcert.Spec.numerics.PolicySums <> policy_pow_ge_one thm
+R4644:4650 Stdlib.Reals.Exp_prop <> exp_pos thm
+R4658:4658 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4653:4655 Stdlib.Reals.Raxioms <> INR def
+R4671:4680 Stdlib.Reals.Raxioms <> Rmult_comm thm
+R4688:4702 Stdlib.Reals.RIneq <> Rmult_le_compat thm
+R4644:4650 Stdlib.Reals.Exp_prop <> exp_pos thm
+R4658:4658 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4653:4655 Stdlib.Reals.Raxioms <> INR def
+R4671:4680 Stdlib.Reals.Raxioms <> Rmult_comm thm
+R4671:4680 Stdlib.Reals.Raxioms <> Rmult_comm thm
+R4688:4702 Stdlib.Reals.RIneq <> Rmult_le_compat thm
+prf 4720:4735 <> policy_pow_lower
+binder 4746:4746 <> x:65
+binder 4748:4748 <> n:66
+R4757:4760 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4751:4752 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R4754:4755 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<='_x not
+R4753:4753 Kcert.Spec.numerics.PolicySums <> x:65 var
+R4753:4753 Kcert.Spec.numerics.PolicySums <> x:65 var
+R4770:4771 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4762:4762 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R4768:4768 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R4763:4765 Stdlib.Reals.Raxioms <> INR def
+R4767:4767 Kcert.Spec.numerics.PolicySums <> n:66 var
+R4769:4769 Kcert.Spec.numerics.PolicySums <> x:65 var
+R4772:4772 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4776:4777 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R4774:4774 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R4775:4775 Kcert.Spec.numerics.PolicySums <> x:65 var
+R4778:4778 Kcert.Spec.numerics.PolicySums <> n:66 var
+R4853:4857 Stdlib.Reals.RIneq <> S_INR thm
+R4864:4866 Stdlib.Reals.Rpow_def <> pow def
+R4881:4887 Stdlib.Reals.RIneq <> pos_INR thm
+R4904:4925 Kcert.Spec.numerics.PolicySums <> policy_pow_lower_range thm
+R4853:4857 Stdlib.Reals.RIneq <> S_INR thm
+R4853:4857 Stdlib.Reals.RIneq <> S_INR thm
+R4881:4887 Stdlib.Reals.RIneq <> pos_INR thm
+R4904:4925 Kcert.Spec.numerics.PolicySums <> policy_pow_lower_range thm
+prf 4954:4975 <> policy_exp_small_upper
+binder 4986:4986 <> y:67
+R4994:4997 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4989:4990 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<'_x not
+R4992:4992 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x_'<'_x not
+R4991:4991 Kcert.Spec.numerics.PolicySums <> y:67 var
+R4991:4991 Kcert.Spec.numerics.PolicySums <> y:67 var
+R5003:5004 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R4998:5000 Stdlib.Reals.Rtrigo_def <> exp def
+R5002:5002 Kcert.Spec.numerics.PolicySums <> y:67 var
+R5005:5006 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5010:5010 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5008:5008 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5009:5009 Kcert.Spec.numerics.PolicySums <> y:67 var
+R5048:5059 Stdlib.Reals.Rpower <> exp_ineq1_le thm
+R5062:5062 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R5084:5091 Stdlib.Reals.Rpower <> exp_Ropp thm
+R5048:5059 Stdlib.Reals.Rpower <> exp_ineq1_le thm
+R5062:5062 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R5084:5091 Stdlib.Reals.Rpower <> exp_Ropp thm
+R5084:5091 Stdlib.Reals.Rpower <> exp_Ropp thm
+R5116:5122 Stdlib.Reals.Exp_prop <> exp_pos thm
+R5116:5122 Stdlib.Reals.Exp_prop <> exp_pos thm
+R5169:5169 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5147:5160 Stdlib.Reals.RIneq <> Rmult_le_reg_l thm
+R5188:5193 Stdlib.Reals.RIneq <> Rinv_r thm
+R5169:5169 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5147:5160 Stdlib.Reals.RIneq <> Rmult_le_reg_l thm
+R5188:5193 Stdlib.Reals.RIneq <> Rinv_r thm
+R5188:5193 Stdlib.Reals.RIneq <> Rinv_r thm
+R5231:5231 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5232:5234 Stdlib.Reals.Rtrigo_def <> exp def
+R5210:5223 Stdlib.Reals.RIneq <> Rmult_le_reg_r thm
+R5246:5261 Stdlib.Reals.RIneq <> Rinv_0_lt_compat thm
+R5231:5231 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5232:5234 Stdlib.Reals.Rtrigo_def <> exp def
+R5210:5223 Stdlib.Reals.RIneq <> Rmult_le_reg_r thm
+R5246:5261 Stdlib.Reals.RIneq <> Rinv_0_lt_compat thm
+R5290:5300 Stdlib.Reals.Raxioms <> Rmult_assoc thm
+R5302:5307 Stdlib.Reals.RIneq <> Rinv_r thm
+R5290:5300 Stdlib.Reals.Raxioms <> Rmult_assoc thm
+R5290:5300 Stdlib.Reals.Raxioms <> Rmult_assoc thm
+R5302:5307 Stdlib.Reals.RIneq <> Rinv_r thm
+R5302:5307 Stdlib.Reals.RIneq <> Rinv_r thm
+prf 5334:5351 <> policy_gamma_bound
+binder 5362:5362 <> x:68
+binder 5364:5364 <> n:69
+R5370:5373 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5367:5368 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5369:5369 Kcert.Spec.numerics.PolicySums <> x:68 var
+R5383:5386 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5381:5381 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<'_x not
+R5379:5379 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5374:5376 Stdlib.Reals.Raxioms <> INR def
+R5378:5378 Kcert.Spec.numerics.PolicySums <> n:69 var
+R5380:5380 Kcert.Spec.numerics.PolicySums <> x:68 var
+R5396:5397 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5394:5394 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5387:5387 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R5391:5392 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R5389:5389 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R5390:5390 Kcert.Spec.numerics.PolicySums <> x:68 var
+R5393:5393 Kcert.Spec.numerics.PolicySums <> n:69 var
+R5405:5406 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5416:5416 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5403:5403 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5398:5400 Stdlib.Reals.Raxioms <> INR def
+R5402:5402 Kcert.Spec.numerics.PolicySums <> n:69 var
+R5404:5404 Kcert.Spec.numerics.PolicySums <> x:68 var
+R5408:5408 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5414:5414 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5409:5411 Stdlib.Reals.Raxioms <> INR def
+R5413:5413 Kcert.Spec.numerics.PolicySums <> n:69 var
+R5415:5415 Kcert.Spec.numerics.PolicySums <> x:68 var
+R5465:5480 Kcert.Spec.numerics.PolicySums <> policy_pow_upper thm
+R5465:5480 Kcert.Spec.numerics.PolicySums <> policy_pow_upper thm
+R5519:5525 Stdlib.Reals.RIneq <> pos_INR thm
+R5539:5540 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5546:5546 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5541:5543 Stdlib.Reals.Raxioms <> INR def
+R5519:5525 Stdlib.Reals.RIneq <> pos_INR thm
+R5539:5540 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5546:5546 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5541:5543 Stdlib.Reals.Raxioms <> INR def
+R5571:5592 Kcert.Spec.numerics.PolicySums <> policy_exp_small_upper thm
+R5600:5600 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5595:5597 Stdlib.Reals.Raxioms <> INR def
+R5571:5592 Kcert.Spec.numerics.PolicySums <> policy_exp_small_upper thm
+R5600:5600 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5595:5597 Stdlib.Reals.Raxioms <> INR def
+R5643:5644 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5654:5654 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5641:5641 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5636:5638 Stdlib.Reals.Raxioms <> INR def
+R5646:5646 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5652:5652 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5647:5649 Stdlib.Reals.Raxioms <> INR def
+R5675:5675 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5663:5664 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5674:5674 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5666:5666 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5672:5672 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5667:5669 Stdlib.Reals.Raxioms <> INR def
+R5643:5644 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5654:5654 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'/'_x not
+R5641:5641 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5636:5638 Stdlib.Reals.Raxioms <> INR def
+R5646:5646 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5652:5652 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5647:5649 Stdlib.Reals.Raxioms <> INR def
+R5675:5675 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5663:5664 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5674:5674 Stdlib.Reals.Rdefinitions <> ::R_scope:'/'_x not
+R5666:5666 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5672:5672 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5667:5669 Stdlib.Reals.Raxioms <> INR def
+prf 5710:5729 <> policy_pow_bernoulli
+binder 5740:5740 <> x:70
+binder 5742:5742 <> n:71
+R5748:5751 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5745:5746 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5747:5747 Kcert.Spec.numerics.PolicySums <> x:70 var
+R5761:5762 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5753:5753 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R5759:5759 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'*'_x not
+R5754:5756 Stdlib.Reals.Raxioms <> INR def
+R5758:5758 Kcert.Spec.numerics.PolicySums <> n:71 var
+R5760:5760 Kcert.Spec.numerics.PolicySums <> x:70 var
+R5763:5763 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R5767:5768 Stdlib.Reals.Rfunctions <> ::R_scope:x_'^'_x not
+R5765:5765 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'+'_x not
+R5766:5766 Kcert.Spec.numerics.PolicySums <> x:70 var
+R5769:5769 Kcert.Spec.numerics.PolicySums <> n:71 var
+R5844:5848 Stdlib.Reals.RIneq <> S_INR thm
+R5855:5857 Stdlib.Reals.Rpow_def <> pow def
+R5872:5878 Stdlib.Reals.RIneq <> pos_INR thm
+R5895:5911 Kcert.Spec.numerics.PolicySums <> policy_pow_ge_one thm
+R5844:5848 Stdlib.Reals.RIneq <> S_INR thm
+R5844:5848 Stdlib.Reals.RIneq <> S_INR thm
+R5872:5878 Stdlib.Reals.RIneq <> pos_INR thm
+R5895:5911 Kcert.Spec.numerics.PolicySums <> policy_pow_ge_one thm
+prf 5943:5965 <> policy_exp_lower_linear
+binder 5976:5976 <> y:72
+R5981:5982 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'<='_x not
+R5979:5979 Stdlib.Reals.Rdefinitions <> ::R_scope:x_'-'_x not
+R5980:5980 Kcert.Spec.numerics.PolicySums <> y:72 var
+R5983:5985 Stdlib.Reals.Rtrigo_def <> exp def
+R5988:5988 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R5989:5989 Kcert.Spec.numerics.PolicySums <> y:72 var
+R6021:6032 Stdlib.Reals.Rpower <> exp_ineq1_le thm
+R6035:6035 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not
+R6021:6032 Stdlib.Reals.Rpower <> exp_ineq1_le thm
+R6035:6035 Stdlib.Reals.Rdefinitions <> ::R_scope:'-'_x not

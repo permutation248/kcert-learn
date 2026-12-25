@@ -1,0 +1,305 @@
+DIGEST 4c643c41c872f449afc3c39f1b71ca0f
+FKcert.Spec.numerics.FlocqBridge
+R319:331 Stdlib.ZArith.ZArith <> <> lib
+R333:341 Stdlib.Bool.Bool <> <> lib
+R343:345 Stdlib.micromega.Lia <> <> lib
+R374:380 Flocq.Version <> <> lib
+R417:420 Flocq.IEEE754.Bits <> <> lib
+R422:427 Flocq.IEEE754.Binary <> <> lib
+R464:475 Kcert.Spec.ir.FloatingBits <> <> lib
+R517:528 Kcert.Spec.machine.TypedStorage <> <> lib
+def 563:580 <> reference_fraction
+R587:601 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 583:583 <> f:1
+R606:606 Corelib.Numbers.BinNums <> Z ind
+R613:620 Stdlib.ZArith.BinInt Z of_nat def
+R623:644 Kcert.Spec.ir.FloatingBits <> floating_fraction_bits def
+R646:646 Kcert.Spec.numerics.FlocqBridge <> f:1 var
+def 661:678 <> reference_exponent
+R685:699 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 681:681 <> f:2
+R704:704 Corelib.Numbers.BinNums <> Z ind
+R711:718 Stdlib.ZArith.BinInt Z of_nat def
+R721:742 Kcert.Spec.ir.FloatingBits <> floating_exponent_bits def
+R744:744 Kcert.Spec.numerics.FlocqBridge <> f:2 var
+def 759:777 <> reference_precision
+R784:798 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 780:780 <> f:3
+R803:803 Corelib.Numbers.BinNums <> Z ind
+R828:830 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R808:825 Kcert.Spec.numerics.FlocqBridge <> reference_fraction def
+R827:827 Kcert.Spec.numerics.FlocqBridge <> f:3 var
+def 845:858 <> reference_emax
+R865:879 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 861:861 <> f:4
+R884:884 Corelib.Numbers.BinNums <> Z ind
+R890:893 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R918:918 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R914:916 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R894:911 Kcert.Spec.numerics.FlocqBridge <> reference_exponent def
+R913:913 Kcert.Spec.numerics.FlocqBridge <> f:4 var
+prf 928:954 <> reference_fraction_positive
+binder 965:965 <> f:5
+R969:971 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R972:989 Kcert.Spec.numerics.FlocqBridge <> reference_fraction def
+R991:991 Kcert.Spec.numerics.FlocqBridge <> f:5 var
+prf 1037:1063 <> reference_exponent_positive
+binder 1074:1074 <> f:6
+R1078:1080 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1081:1098 Kcert.Spec.numerics.FlocqBridge <> reference_exponent def
+R1100:1100 Kcert.Spec.numerics.FlocqBridge <> f:6 var
+prf 1146:1173 <> reference_precision_positive
+binder 1184:1184 <> f:7
+R1188:1190 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1191:1209 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R1211:1211 Kcert.Spec.numerics.FlocqBridge <> f:7 var
+prf 1257:1283 <> reference_precision_bounded
+binder 1294:1294 <> f:8
+R1318:1320 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1297:1315 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R1317:1317 Kcert.Spec.numerics.FlocqBridge <> f:8 var
+R1321:1334 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R1336:1336 Kcert.Spec.numerics.FlocqBridge <> f:8 var
+prf 1382:1399 <> reference_capacity
+binder 1410:1410 <> f:9
+R1468:1470 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1416:1419 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1467:1467 Stdlib.ZArith.BinInt <> ::Z_scope:x_'^'_x not
+R1463:1465 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1440:1442 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1420:1437 Kcert.Spec.numerics.FlocqBridge <> reference_fraction def
+R1439:1439 Kcert.Spec.numerics.FlocqBridge <> f:9 var
+R1443:1460 Kcert.Spec.numerics.FlocqBridge <> reference_exponent def
+R1462:1462 Kcert.Spec.numerics.FlocqBridge <> f:9 var
+R1471:1487 Kcert.Spec.ir.FloatingBits <> floating_capacity def
+R1489:1489 Kcert.Spec.numerics.FlocqBridge <> f:9 var
+prf 1535:1559 <> reference_library_version
+R1576:1578 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1563:1575 Flocq.Version <> Flocq_version def
+def 1637:1651 <> reference_value
+R1658:1672 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 1654:1654 <> f:10
+R1680:1698 Flocq.IEEE754.Binary <> binary_float ind
+R1725:1738 Kcert.Spec.numerics.FlocqBridge <> reference_emax def
+R1740:1740 Kcert.Spec.numerics.FlocqBridge <> f:10 var
+R1701:1719 Kcert.Spec.numerics.FlocqBridge <> reference_precision def
+R1721:1721 Kcert.Spec.numerics.FlocqBridge <> f:10 var
+def 1755:1773 <> reference_from_bits
+R1780:1794 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 1776:1776 <> f:11
+R1804:1804 Corelib.Numbers.BinNums <> Z ind
+binder 1798:1800 <> raw:12
+R1809:1823 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R1825:1825 Kcert.Spec.numerics.FlocqBridge <> f:11 var
+R1832:1856 Flocq.IEEE754.Bits <> binary_float_of_bits def
+R2008:2010 Kcert.Spec.numerics.FlocqBridge <> raw:12 var
+R1977:2003 Kcert.Spec.numerics.FlocqBridge <> reference_precision_bounded thm
+R2005:2005 Kcert.Spec.numerics.FlocqBridge <> f:11 var
+R1941:1967 Kcert.Spec.numerics.FlocqBridge <> reference_exponent_positive thm
+R1969:1969 Kcert.Spec.numerics.FlocqBridge <> f:11 var
+R1909:1935 Kcert.Spec.numerics.FlocqBridge <> reference_fraction_positive thm
+R1937:1937 Kcert.Spec.numerics.FlocqBridge <> f:11 var
+R1882:1899 Kcert.Spec.numerics.FlocqBridge <> reference_exponent def
+R1901:1901 Kcert.Spec.numerics.FlocqBridge <> f:11 var
+R1859:1876 Kcert.Spec.numerics.FlocqBridge <> reference_fraction def
+R1878:1878 Kcert.Spec.numerics.FlocqBridge <> f:11 var
+def 2024:2040 <> reference_to_bits
+R2047:2061 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 2043:2043 <> f:13
+R2069:2083 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R2085:2085 Kcert.Spec.numerics.FlocqBridge <> f:13 var
+binder 2065:2065 <> v:14
+R2090:2090 Corelib.Numbers.BinNums <> Z ind
+R2097:2121 Flocq.IEEE754.Bits <> bits_of_binary_float def
+R2169:2169 Kcert.Spec.numerics.FlocqBridge <> v:14 var
+R2147:2164 Kcert.Spec.numerics.FlocqBridge <> reference_exponent def
+R2166:2166 Kcert.Spec.numerics.FlocqBridge <> f:13 var
+R2124:2141 Kcert.Spec.numerics.FlocqBridge <> reference_fraction def
+R2143:2143 Kcert.Spec.numerics.FlocqBridge <> f:13 var
+prf 2181:2204 <> reference_bits_roundtrip
+binder 2215:2215 <> f:15
+binder 2217:2219 <> raw:16
+R2248:2251 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2224:2241 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2243:2243 Kcert.Spec.numerics.FlocqBridge <> f:15 var
+R2245:2247 Kcert.Spec.numerics.FlocqBridge <> raw:16 var
+R2299:2301 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2252:2268 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R2270:2270 Kcert.Spec.numerics.FlocqBridge <> f:15 var
+R2273:2291 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2293:2293 Kcert.Spec.numerics.FlocqBridge <> f:15 var
+R2295:2297 Kcert.Spec.numerics.FlocqBridge <> raw:16 var
+R2302:2304 Kcert.Spec.numerics.FlocqBridge <> raw:16 var
+R2338:2370 Flocq.IEEE754.Bits <> bits_of_binary_float_of_bits thm
+R2338:2370 Flocq.IEEE754.Bits <> bits_of_binary_float_of_bits thm
+R2383:2400 Kcert.Spec.numerics.FlocqBridge <> reference_capacity thm
+R2383:2400 Kcert.Spec.numerics.FlocqBridge <> reference_capacity thm
+R2383:2400 Kcert.Spec.numerics.FlocqBridge <> reference_capacity thm
+prf 2425:2449 <> reference_value_roundtrip
+binder 2460:2460 <> f:17
+binder 2462:2462 <> v:18
+R2512:2514 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2467:2485 Kcert.Spec.numerics.FlocqBridge <> reference_from_bits def
+R2487:2487 Kcert.Spec.numerics.FlocqBridge <> f:17 var
+R2490:2506 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R2508:2508 Kcert.Spec.numerics.FlocqBridge <> f:17 var
+R2510:2510 Kcert.Spec.numerics.FlocqBridge <> v:18 var
+R2515:2515 Kcert.Spec.numerics.FlocqBridge <> v:18 var
+R2539:2579 Flocq.IEEE754.Bits <> binary_float_of_bits_of_binary_float thm
+R2539:2579 Flocq.IEEE754.Bits <> binary_float_of_bits_of_binary_float thm
+prf 2595:2614 <> reference_bits_valid
+binder 2625:2625 <> f:19
+binder 2627:2627 <> v:20
+R2630:2647 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2649:2649 Kcert.Spec.numerics.FlocqBridge <> f:19 var
+R2652:2668 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R2670:2670 Kcert.Spec.numerics.FlocqBridge <> f:19 var
+R2672:2672 Kcert.Spec.numerics.FlocqBridge <> v:20 var
+R2700:2717 Kcert.Spec.ir.FloatingBits <> floating_raw_valid def
+R2731:2748 Kcert.Spec.numerics.FlocqBridge <> reference_capacity thm
+R2731:2748 Kcert.Spec.numerics.FlocqBridge <> reference_capacity thm
+R2731:2748 Kcert.Spec.numerics.FlocqBridge <> reference_capacity thm
+R2759:2789 Flocq.IEEE754.Bits <> bits_of_binary_float_range thm
+R2803:2829 Kcert.Spec.numerics.FlocqBridge <> reference_fraction_positive thm
+R2839:2865 Kcert.Spec.numerics.FlocqBridge <> reference_exponent_positive thm
+R2759:2789 Flocq.IEEE754.Bits <> bits_of_binary_float_range thm
+R2803:2829 Kcert.Spec.numerics.FlocqBridge <> reference_fraction_positive thm
+R2839:2865 Kcert.Spec.numerics.FlocqBridge <> reference_exponent_positive thm
+prf 2882:2908 <> reference_storage_roundtrip
+binder 2919:2919 <> f:21
+binder 2921:2925 <> order:22
+binder 2927:2927 <> v:23
+R3108:3112 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2932:2951 Kcert.Spec.machine.TypedStorage <> typed_storage_decode def
+R2953:2957 Kcert.Spec.numerics.FlocqBridge <> order:22 var
+R2960:2974 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R2976:2976 Kcert.Spec.numerics.FlocqBridge <> f:21 var
+R2984:3003 Kcert.Spec.machine.TypedStorage <> typed_storage_encode def
+R3005:3009 Kcert.Spec.numerics.FlocqBridge <> order:22 var
+R3020:3037 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R3020:3037 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R3020:3037 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R3061:3078 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R3061:3078 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R3042:3056 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R3058:3058 Kcert.Spec.numerics.FlocqBridge <> f:21 var
+R3083:3099 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R3101:3101 Kcert.Spec.numerics.FlocqBridge <> f:21 var
+R3103:3103 Kcert.Spec.numerics.FlocqBridge <> v:23 var
+R3113:3116 Corelib.Init.Datatypes <> Some constr
+R3121:3138 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R3121:3138 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R3121:3138 Kcert.Spec.machine.TypedStorage <> typed_storage_kind proj
+R3162:3179 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R3162:3179 Kcert.Spec.machine.TypedStorage <> typed_storage_bits proj
+R3143:3157 Kcert.Spec.machine.TypedStorage <> FloatingStorage constr
+R3159:3159 Kcert.Spec.numerics.FlocqBridge <> f:21 var
+R3184:3200 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R3202:3202 Kcert.Spec.numerics.FlocqBridge <> f:21 var
+R3204:3204 Kcert.Spec.numerics.FlocqBridge <> v:23 var
+R3233:3259 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_encode thm
+R3233:3259 Kcert.Spec.machine.TypedStorage <> typed_storage_decode_encode thm
+R3271:3289 Kcert.Spec.machine.TypedStorage <> typed_storage_valid def
+R3305:3327 Kcert.Spec.machine.TypedStorage <> typed_floating_capacity thm
+R3305:3327 Kcert.Spec.machine.TypedStorage <> typed_floating_capacity thm
+R3305:3327 Kcert.Spec.machine.TypedStorage <> typed_floating_capacity thm
+R3336:3355 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+R3336:3355 Kcert.Spec.numerics.FlocqBridge <> reference_bits_valid thm
+def 3473:3485 <> reference_nan
+R3492:3506 Kcert.Spec.ir.FloatingBits <> floating_format ind
+binder 3488:3488 <> f:24
+R3513:3513 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R3515:3517 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R3535:3537 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R3564:3564 Corelib.Init.Specif <> ::type_scope:'{'_x_':'_x_'|'_x_'}' not
+R3518:3532 Kcert.Spec.numerics.FlocqBridge <> reference_value def
+R3534:3534 Kcert.Spec.numerics.FlocqBridge <> f:24 var
+binder 3514:3514 <> v:25
+R3557:3559 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3538:3550 Flocq.IEEE754.Binary <> is_nan def
+R3556:3556 Kcert.Spec.numerics.FlocqBridge <> v:25 var
+R3560:3563 Corelib.Init.Datatypes <> true constr
+R3599:3603 Corelib.Init.Specif <> exist constr
+R3658:3664 Corelib.Init.Logic <> eq_refl constr
+R3666:3669 Corelib.Init.Datatypes <> true constr
+R3609:3623 Flocq.IEEE754.Binary <> B754_nan constr
+R3631:3635 Corelib.Init.Datatypes <> false constr
+R3642:3648 Corelib.Init.Logic <> eq_refl constr
+R3650:3653 Corelib.Init.Datatypes <> true constr
+R3599:3603 Corelib.Init.Specif <> exist constr
+R3658:3664 Corelib.Init.Logic <> eq_refl constr
+R3666:3669 Corelib.Init.Datatypes <> true constr
+R3609:3623 Flocq.IEEE754.Binary <> B754_nan constr
+R3631:3635 Corelib.Init.Datatypes <> false constr
+R3642:3648 Corelib.Init.Logic <> eq_refl constr
+R3650:3653 Corelib.Init.Datatypes <> true constr
+R3685:3689 Corelib.Init.Specif <> exist constr
+R3749:3755 Corelib.Init.Logic <> eq_refl constr
+R3757:3760 Corelib.Init.Datatypes <> true constr
+R3695:3709 Flocq.IEEE754.Binary <> B754_nan constr
+R3718:3722 Corelib.Init.Datatypes <> false constr
+R3733:3739 Corelib.Init.Logic <> eq_refl constr
+R3741:3744 Corelib.Init.Datatypes <> true constr
+R3685:3689 Corelib.Init.Specif <> exist constr
+R3749:3755 Corelib.Init.Logic <> eq_refl constr
+R3757:3760 Corelib.Init.Datatypes <> true constr
+R3695:3709 Flocq.IEEE754.Binary <> B754_nan constr
+R3718:3722 Corelib.Init.Datatypes <> false constr
+R3733:3739 Corelib.Init.Logic <> eq_refl constr
+R3741:3744 Corelib.Init.Datatypes <> true constr
+R3776:3780 Corelib.Init.Specif <> exist constr
+R3834:3840 Corelib.Init.Logic <> eq_refl constr
+R3842:3845 Corelib.Init.Datatypes <> true constr
+R3786:3800 Flocq.IEEE754.Binary <> B754_nan constr
+R3808:3812 Corelib.Init.Datatypes <> false constr
+R3818:3824 Corelib.Init.Logic <> eq_refl constr
+R3826:3829 Corelib.Init.Datatypes <> true constr
+R3776:3780 Corelib.Init.Specif <> exist constr
+R3834:3840 Corelib.Init.Logic <> eq_refl constr
+R3842:3845 Corelib.Init.Datatypes <> true constr
+R3786:3800 Flocq.IEEE754.Binary <> B754_nan constr
+R3808:3812 Corelib.Init.Datatypes <> false constr
+R3818:3824 Corelib.Init.Logic <> eq_refl constr
+R3826:3829 Corelib.Init.Datatypes <> true constr
+R3861:3865 Corelib.Init.Specif <> exist constr
+R3917:3923 Corelib.Init.Logic <> eq_refl constr
+R3925:3928 Corelib.Init.Datatypes <> true constr
+R3871:3885 Flocq.IEEE754.Binary <> B754_nan constr
+R3892:3896 Corelib.Init.Datatypes <> false constr
+R3901:3907 Corelib.Init.Logic <> eq_refl constr
+R3909:3912 Corelib.Init.Datatypes <> true constr
+R3861:3865 Corelib.Init.Specif <> exist constr
+R3917:3923 Corelib.Init.Logic <> eq_refl constr
+R3925:3928 Corelib.Init.Datatypes <> true constr
+R3871:3885 Flocq.IEEE754.Binary <> B754_nan constr
+R3892:3896 Corelib.Init.Datatypes <> false constr
+R3901:3907 Corelib.Init.Logic <> eq_refl constr
+R3909:3912 Corelib.Init.Datatypes <> true constr
+R3944:3948 Corelib.Init.Specif <> exist constr
+R3999:4005 Corelib.Init.Logic <> eq_refl constr
+R4007:4010 Corelib.Init.Datatypes <> true constr
+R3954:3968 Flocq.IEEE754.Binary <> B754_nan constr
+R3974:3978 Corelib.Init.Datatypes <> false constr
+R3983:3989 Corelib.Init.Logic <> eq_refl constr
+R3991:3994 Corelib.Init.Datatypes <> true constr
+R3944:3948 Corelib.Init.Specif <> exist constr
+R3999:4005 Corelib.Init.Logic <> eq_refl constr
+R4007:4010 Corelib.Init.Datatypes <> true constr
+R3954:3968 Flocq.IEEE754.Binary <> B754_nan constr
+R3974:3978 Corelib.Init.Datatypes <> false constr
+R3983:3989 Corelib.Init.Logic <> eq_refl constr
+R3991:3994 Corelib.Init.Datatypes <> true constr
+prf 4033:4050 <> reference_nan_bits
+binder 4061:4061 <> f:26
+R4115:4121 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4066:4082 Kcert.Spec.numerics.FlocqBridge <> reference_to_bits def
+R4084:4084 Kcert.Spec.numerics.FlocqBridge <> f:26 var
+R4087:4095 Corelib.Init.Specif <> proj1_sig def
+R4098:4110 Kcert.Spec.numerics.FlocqBridge <> reference_nan def
+R4112:4112 Kcert.Spec.numerics.FlocqBridge <> f:26 var
+R4128:4128 Kcert.Spec.numerics.FlocqBridge <> f:26 var
+R4135:4142 Kcert.Spec.ir.FloatingBits <> Binary16 constr
+R4155:4162 Kcert.Spec.ir.FloatingBits <> Binary32 constr
+R4180:4187 Kcert.Spec.ir.FloatingBits <> BFloat16 constr
+R4204:4213 Kcert.Spec.ir.FloatingBits <> Float8E5M2 constr
+R4224:4235 Kcert.Spec.ir.FloatingBits <> Float8E4M3FN constr

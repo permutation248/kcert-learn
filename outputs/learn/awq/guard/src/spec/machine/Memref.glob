@@ -1,0 +1,1712 @@
+DIGEST 814e8b51879c2282eecd2c4c41a53dc1
+FKcert.Spec.machine.Memref
+R236:249 Stdlib.Strings.String <> <> lib
+R251:260 Stdlib.Lists.List <> <> lib
+R262:274 Stdlib.ZArith.ZArith <> <> lib
+R276:284 Stdlib.Bool.Bool <> <> lib
+R286:288 Stdlib.micromega.Lia <> <> lib
+R325:330 Kcert.Spec.ir.Scalar <> <> lib
+R332:347 Kcert.Spec.ir.ExecutionOutcome <> <> lib
+R389:400 Kcert.Spec.machine.ByteEncoding <> <> lib
+R402:411 Kcert.Spec.machine.ByteMemory <> <> lib
+R413:424 Kcert.Spec.machine.RankedLayout <> <> lib
+R434:446 Stdlib.Lists.List ListNotations <> mod
+ind 505:517 <> address_space
+constr 522:532 <> GlobalSpace
+constr 536:549 <> WorkgroupSpace
+constr 553:564 <> PrivateSpace
+scheme 505:517 <> address_space_rect
+scheme 505:517 <> address_space_ind
+scheme 505:517 <> address_space_rec
+scheme 505:517 <> address_space_sind
+def 579:590 <> domain_space
+R597:609 Kcert.Spec.machine.ByteMemory <> memory_domain ind
+binder 593:593 <> d:3
+R614:626 Kcert.Spec.machine.Memref <> address_space ind
+R639:639 Kcert.Spec.machine.Memref <> d:3 var
+R646:657 Kcert.Spec.machine.ByteMemory <> GlobalDomain constr
+R662:672 Kcert.Spec.machine.Memref <> GlobalSpace constr
+R676:690 Kcert.Spec.machine.ByteMemory <> WorkgroupDomain constr
+R697:710 Kcert.Spec.machine.Memref <> WorkgroupSpace constr
+R714:726 Kcert.Spec.machine.ByteMemory <> PrivateDomain constr
+R735:746 Kcert.Spec.machine.Memref <> PrivateSpace constr
+def 765:773 <> space_eqb
+R782:794 Kcert.Spec.machine.Memref <> address_space ind
+binder 776:776 <> a:5
+binder 778:778 <> b:6
+R799:802 Corelib.Init.Datatypes <> bool ind
+R818:818 Kcert.Spec.machine.Memref <> b:6 var
+R815:815 Kcert.Spec.machine.Memref <> a:5 var
+R825:835 Kcert.Spec.machine.Memref <> GlobalSpace constr
+R838:848 Kcert.Spec.machine.Memref <> GlobalSpace constr
+R852:865 Kcert.Spec.machine.Memref <> WorkgroupSpace constr
+R868:881 Kcert.Spec.machine.Memref <> WorkgroupSpace constr
+R885:896 Kcert.Spec.machine.Memref <> PrivateSpace constr
+R899:910 Kcert.Spec.machine.Memref <> PrivateSpace constr
+R915:918 Corelib.Init.Datatypes <> true constr
+R915:918 Corelib.Init.Datatypes <> true constr
+R915:918 Corelib.Init.Datatypes <> true constr
+R930:934 Corelib.Init.Datatypes <> false constr
+prf 948:961 <> space_eqb_spec
+binder 972:972 <> a:9
+binder 974:974 <> b:10
+R997:1001 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R990:992 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R977:985 Kcert.Spec.machine.Memref <> space_eqb def
+R987:987 Kcert.Spec.machine.Memref <> a:9 var
+R989:989 Kcert.Spec.machine.Memref <> b:10 var
+R993:996 Corelib.Init.Datatypes <> true constr
+R1003:1005 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1002:1002 Kcert.Spec.machine.Memref <> a:9 var
+R1006:1006 Kcert.Spec.machine.Memref <> b:10 var
+def 1100:1110 <> storage_eqb
+R1119:1131 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+binder 1113:1113 <> a:11
+binder 1115:1115 <> b:12
+R1136:1139 Corelib.Init.Datatypes <> bool ind
+R1155:1155 Kcert.Spec.machine.Memref <> b:12 var
+R1152:1152 Kcert.Spec.machine.Memref <> a:11 var
+R1162:1167 Kcert.Spec.machine.ByteEncoding <> Store8 constr
+R1170:1175 Kcert.Spec.machine.ByteEncoding <> Store8 constr
+R1179:1185 Kcert.Spec.machine.ByteEncoding <> Store16 constr
+R1188:1194 Kcert.Spec.machine.ByteEncoding <> Store16 constr
+R1198:1204 Kcert.Spec.machine.ByteEncoding <> Store32 constr
+R1207:1213 Kcert.Spec.machine.ByteEncoding <> Store32 constr
+R1217:1223 Kcert.Spec.machine.ByteEncoding <> Store64 constr
+R1226:1232 Kcert.Spec.machine.ByteEncoding <> Store64 constr
+R1237:1240 Corelib.Init.Datatypes <> true constr
+R1237:1240 Corelib.Init.Datatypes <> true constr
+R1237:1240 Corelib.Init.Datatypes <> true constr
+R1237:1240 Corelib.Init.Datatypes <> true constr
+R1252:1256 Corelib.Init.Datatypes <> false constr
+rec 1271:1287 <> memref_descriptor
+proj 1296:1310 <> view_allocation
+proj 1321:1332 <> view_element
+proj 1353:1362 <> view_space
+proj 1383:1393 <> view_offset
+proj 1402:1413 <> view_extents
+proj 1427:1438 <> view_strides
+R1314:1316 Corelib.Init.Datatypes <> nat ind
+R1336:1348 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+R1366:1378 Kcert.Spec.machine.Memref <> address_space ind
+R1397:1397 Corelib.Numbers.BinNums <> Z ind
+R1417:1420 Corelib.Init.Datatypes <> list ind
+R1422:1422 Corelib.Numbers.BinNums <> Z ind
+R1442:1445 Corelib.Init.Datatypes <> list ind
+R1447:1447 Corelib.Numbers.BinNums <> Z ind
+def 1465:1481 <> nonnegative_index
+R1489:1499 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1484:1485 <> iw:22
+R1507:1507 Corelib.Numbers.BinNums <> Z ind
+binder 1503:1503 <> z:23
+R1521:1524 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1526:1528 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R1525:1525 Kcert.Spec.machine.Memref <> z:23 var
+R1525:1525 Kcert.Spec.machine.Memref <> z:23 var
+R1529:1539 Kcert.Spec.ir.Scalar <> scalar_half def
+R1541:1542 Kcert.Spec.machine.Memref <> iw:22 var
+R1544:1548 Kcert.Spec.ir.Scalar <> Index constr
+def 1562:1579 <> nonnegative_indexb
+R1587:1597 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1582:1583 <> iw:24
+R1605:1605 Corelib.Numbers.BinNums <> Z ind
+binder 1601:1601 <> z:25
+R1610:1613 Corelib.Init.Datatypes <> bool ind
+R1618:1618 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1626:1631 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1657:1657 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1620:1624 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R1625:1625 Kcert.Spec.machine.Memref <> z:25 var
+R1633:1636 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R1632:1632 Kcert.Spec.machine.Memref <> z:25 var
+R1637:1647 Kcert.Spec.ir.Scalar <> scalar_half def
+R1649:1650 Kcert.Spec.machine.Memref <> iw:24 var
+R1652:1656 Kcert.Spec.ir.Scalar <> Index constr
+prf 1667:1689 <> nonnegative_indexb_spec
+binder 1700:1701 <> iw:26
+binder 1703:1703 <> z:27
+R1738:1742 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1731:1733 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1708:1725 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R1727:1728 Kcert.Spec.machine.Memref <> iw:26 var
+R1730:1730 Kcert.Spec.machine.Memref <> z:27 var
+R1734:1737 Corelib.Init.Datatypes <> true constr
+R1743:1759 Kcert.Spec.machine.Memref <> nonnegative_index def
+R1761:1762 Kcert.Spec.machine.Memref <> iw:26 var
+R1764:1764 Kcert.Spec.machine.Memref <> z:27 var
+R1789:1806 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R1809:1825 Kcert.Spec.machine.Memref <> nonnegative_index def
+R1836:1853 Stdlib.Bool.Bool <> andb_true_iff thm
+R1856:1863 Stdlib.ZArith.BinInt Z leb_le thm
+R1866:1873 Stdlib.ZArith.BinInt Z ltb_lt thm
+R1836:1853 Stdlib.Bool.Bool <> andb_true_iff thm
+R1836:1853 Stdlib.Bool.Bool <> andb_true_iff thm
+R1856:1863 Stdlib.ZArith.BinInt Z leb_le thm
+R1856:1863 Stdlib.ZArith.BinInt Z leb_le thm
+R1866:1873 Stdlib.ZArith.BinInt Z ltb_lt thm
+R1866:1873 Stdlib.ZArith.BinInt Z ltb_lt thm
+def 1900:1915 <> descriptor_shape
+R1923:1933 Kcert.Spec.ir.Scalar <> index_width ind
+binder 1918:1919 <> iw:28
+R1941:1957 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 1937:1937 <> d:29
+R2008:2013 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R1972:1988 Kcert.Spec.machine.Memref <> nonnegative_index def
+R1990:1991 Kcert.Spec.machine.Memref <> iw:28 var
+R1994:2004 Kcert.Spec.machine.Memref <> view_offset proj
+R2006:2006 Kcert.Spec.machine.Memref <> d:29 var
+R2063:2068 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2037:2039 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2014:2019 Stdlib.Lists.List <> length abbrev
+R2022:2033 Kcert.Spec.machine.Memref <> view_extents proj
+R2035:2035 Kcert.Spec.machine.Memref <> d:29 var
+R2040:2045 Stdlib.Lists.List <> length abbrev
+R2048:2059 Kcert.Spec.machine.Memref <> view_strides proj
+R2061:2061 Kcert.Spec.machine.Memref <> d:29 var
+R2115:2120 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2069:2074 Corelib.Lists.ListDef <> Forall ind
+R2100:2111 Kcert.Spec.machine.Memref <> view_extents proj
+R2113:2113 Kcert.Spec.machine.Memref <> d:29 var
+R2077:2093 Kcert.Spec.machine.Memref <> nonnegative_index def
+R2095:2096 Kcert.Spec.machine.Memref <> iw:28 var
+R2121:2126 Corelib.Lists.ListDef <> Forall ind
+R2172:2183 Kcert.Spec.machine.Memref <> view_strides proj
+R2185:2185 Kcert.Spec.machine.Memref <> d:29 var
+binder 2133:2133 <> s:30
+R2143:2146 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R2139:2141 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2142:2142 Kcert.Spec.machine.Memref <> s:30 var
+R2147:2163 Kcert.Spec.machine.Memref <> nonnegative_index def
+R2165:2166 Kcert.Spec.machine.Memref <> iw:28 var
+R2168:2168 Kcert.Spec.machine.Memref <> s:30 var
+def 2201:2222 <> descriptor_shape_check
+R2230:2240 Kcert.Spec.ir.Scalar <> index_width ind
+binder 2225:2226 <> iw:31
+R2248:2264 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 2244:2244 <> d:32
+R2269:2272 Corelib.Init.Datatypes <> bool ind
+R2435:2440 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2381:2386 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2316:2321 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2279:2296 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R2298:2299 Kcert.Spec.machine.Memref <> iw:31 var
+R2302:2312 Kcert.Spec.machine.Memref <> view_offset proj
+R2314:2314 Kcert.Spec.machine.Memref <> d:32 var
+R2322:2328 Stdlib.Arith.PeanoNat Nat eqb def
+R2331:2336 Stdlib.Lists.List <> length abbrev
+R2339:2350 Kcert.Spec.machine.Memref <> view_extents proj
+R2352:2352 Kcert.Spec.machine.Memref <> d:32 var
+R2357:2362 Stdlib.Lists.List <> length abbrev
+R2365:2376 Kcert.Spec.machine.Memref <> view_strides proj
+R2378:2378 Kcert.Spec.machine.Memref <> d:32 var
+R2387:2393 Stdlib.Lists.List <> forallb def
+R2420:2431 Kcert.Spec.machine.Memref <> view_extents proj
+R2433:2433 Kcert.Spec.machine.Memref <> d:32 var
+R2396:2413 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R2415:2416 Kcert.Spec.machine.Memref <> iw:31 var
+R2441:2447 Stdlib.Lists.List <> forallb def
+R2497:2508 Kcert.Spec.machine.Memref <> view_strides proj
+R2510:2510 Kcert.Spec.machine.Memref <> d:32 var
+binder 2454:2454 <> s:33
+R2459:2459 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2466:2470 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R2461:2464 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R2465:2465 Kcert.Spec.machine.Memref <> s:33 var
+R2471:2488 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R2490:2491 Kcert.Spec.machine.Memref <> iw:31 var
+R2493:2493 Kcert.Spec.machine.Memref <> s:33 var
+prf 2523:2550 <> descriptor_shape_check_sound
+binder 2561:2562 <> iw:34
+binder 2564:2564 <> d:35
+R2603:2606 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2596:2598 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2569:2590 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R2592:2593 Kcert.Spec.machine.Memref <> iw:34 var
+R2595:2595 Kcert.Spec.machine.Memref <> d:35 var
+R2599:2602 Corelib.Init.Datatypes <> true constr
+R2607:2622 Kcert.Spec.machine.Memref <> descriptor_shape def
+R2624:2625 Kcert.Spec.machine.Memref <> iw:34 var
+R2627:2627 Kcert.Spec.machine.Memref <> d:35 var
+R2661:2682 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2707:2724 Stdlib.Bool.Bool <> andb_true_iff thm
+R2781:2796 Kcert.Spec.machine.Memref <> descriptor_shape def
+R2815:2837 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R2815:2837 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R2868:2877 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R2868:2877 Stdlib.Arith.PeanoNat Nat eqb_eq thm
+R2912:2924 Stdlib.Lists.List <> Forall_forall thm
+R2912:2924 Stdlib.Lists.List <> Forall_forall thm
+R2946:2968 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R2946:2968 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R2981:2994 Stdlib.Lists.List <> forallb_forall thm
+R2981:2994 Stdlib.Lists.List <> forallb_forall thm
+R3041:3053 Stdlib.Lists.List <> Forall_forall thm
+R3041:3053 Stdlib.Lists.List <> Forall_forall thm
+R3079:3092 Stdlib.Lists.List <> forallb_forall thm
+R3079:3092 Stdlib.Lists.List <> forallb_forall thm
+R3140:3157 Stdlib.Bool.Bool <> andb_true_iff thm
+R3140:3157 Stdlib.Bool.Bool <> andb_true_iff thm
+R3197:3204 Stdlib.ZArith.BinInt Z ltb_lt thm
+R3222:3244 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R3197:3204 Stdlib.ZArith.BinInt Z ltb_lt thm
+R3222:3244 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+def 3273:3283 <> dot_indices
+R3304:3307 Corelib.Init.Datatypes <> list ind
+R3309:3309 Corelib.Numbers.BinNums <> Z ind
+binder 3286:3292 <> indices:36
+binder 3294:3300 <> strides:37
+R3314:3314 Corelib.Numbers.BinNums <> Z ind
+R3336:3342 Kcert.Spec.machine.Memref <> strides:37 var
+R3327:3333 Kcert.Spec.machine.Memref <> indices:36 var
+R3350:3353 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3361:3364 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3376:3378 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3372:3374 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3379:3389 Kcert.Spec.machine.Memref <> dot_indices:38 def
+def 3426:3434 <> view_span
+R3455:3458 Corelib.Init.Datatypes <> list ind
+R3460:3460 Corelib.Numbers.BinNums <> Z ind
+binder 3437:3443 <> extents:41
+binder 3445:3451 <> strides:42
+R3465:3465 Corelib.Numbers.BinNums <> Z ind
+R3487:3493 Kcert.Spec.machine.Memref <> strides:42 var
+R3478:3484 Kcert.Spec.machine.Memref <> extents:41 var
+R3501:3504 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3512:3515 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3533:3535 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3522:3522 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3528:3531 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3524:3526 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3536:3544 Kcert.Spec.machine.Memref <> view_span:43 def
+def 3583:3592 <> view_empty
+R3599:3615 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 3595:3595 <> d:46
+R3620:3623 Corelib.Init.Datatypes <> bool ind
+R3628:3634 Stdlib.Lists.List <> existsb def
+R3655:3666 Kcert.Spec.machine.Memref <> view_extents proj
+R3668:3668 Kcert.Spec.machine.Memref <> d:46 var
+binder 3641:3641 <> e:47
+R3647:3650 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R3646:3646 Kcert.Spec.machine.Memref <> e:47 var
+def 3684:3700 <> view_last_element
+R3707:3723 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 3703:3703 <> d:48
+R3728:3728 Corelib.Numbers.BinNums <> Z ind
+R3748:3750 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3735:3745 Kcert.Spec.machine.Memref <> view_offset proj
+R3747:3747 Kcert.Spec.machine.Memref <> d:48 var
+R3754:3763 Kcert.Spec.machine.Memref <> view_empty def
+R3765:3765 Kcert.Spec.machine.Memref <> d:48 var
+R3779:3787 Kcert.Spec.machine.Memref <> view_span def
+R3790:3801 Kcert.Spec.machine.Memref <> view_extents proj
+R3803:3803 Kcert.Spec.machine.Memref <> d:48 var
+R3807:3818 Kcert.Spec.machine.Memref <> view_strides proj
+R3820:3820 Kcert.Spec.machine.Memref <> d:48 var
+def 3836:3848 <> view_byte_end
+R3855:3871 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 3851:3851 <> d:49
+R3876:3876 Corelib.Numbers.BinNums <> Z ind
+R3924:3931 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3995:3995 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3883:3890 Stdlib.ZArith.BinInt Z of_nat def
+R3893:3905 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R3908:3919 Kcert.Spec.machine.Memref <> view_element proj
+R3921:3921 Kcert.Spec.machine.Memref <> d:49 var
+R3935:3944 Kcert.Spec.machine.Memref <> view_empty def
+R3946:3946 Kcert.Spec.machine.Memref <> d:49 var
+R3991:3993 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3972:3988 Kcert.Spec.machine.Memref <> view_last_element def
+R3990:3990 Kcert.Spec.machine.Memref <> d:49 var
+R3953:3963 Kcert.Spec.machine.Memref <> view_offset proj
+R3965:3965 Kcert.Spec.machine.Memref <> d:49 var
+def 4010:4036 <> descriptor_allocation_check
+R4044:4054 Kcert.Spec.ir.Scalar <> index_width ind
+binder 4039:4040 <> iw:50
+R4062:4076 Kcert.Spec.machine.ByteMemory <> byte_allocation rec
+binder 4058:4058 <> a:51
+R4084:4100 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 4080:4080 <> d:52
+R4105:4108 Corelib.Init.Datatypes <> bool ind
+R4225:4229 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4267:4267 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4176:4181 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R4115:4123 Kcert.Spec.machine.Memref <> space_eqb def
+R4126:4135 Kcert.Spec.machine.Memref <> view_space proj
+R4137:4137 Kcert.Spec.machine.Memref <> d:52 var
+R4141:4152 Kcert.Spec.machine.Memref <> domain_space def
+R4155:4171 Kcert.Spec.machine.ByteMemory <> allocation_domain proj
+R4173:4173 Kcert.Spec.machine.Memref <> a:51 var
+R4182:4199 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R4201:4202 Kcert.Spec.machine.Memref <> iw:50 var
+R4205:4221 Kcert.Spec.machine.Memref <> view_last_element def
+R4223:4223 Kcert.Spec.machine.Memref <> d:52 var
+R4245:4249 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R4230:4242 Kcert.Spec.machine.Memref <> view_byte_end def
+R4244:4244 Kcert.Spec.machine.Memref <> d:52 var
+R4250:4264 Kcert.Spec.machine.ByteMemory <> allocation_size proj
+R4266:4266 Kcert.Spec.machine.Memref <> a:51 var
+def 4282:4297 <> admit_descriptor
+R4305:4315 Kcert.Spec.ir.Scalar <> index_width ind
+binder 4300:4301 <> iw:53
+R4325:4342 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 4319:4321 <> cfg:54
+R4354:4364 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 4350:4350 <> m:55
+R4372:4388 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 4368:4368 <> d:56
+R4393:4409 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R4411:4414 Corelib.Init.Datatypes <> unit ind
+R4424:4445 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R4447:4448 Kcert.Spec.machine.Memref <> iw:53 var
+R4450:4450 Kcert.Spec.machine.Memref <> d:56 var
+R4799:4809 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R4467:4467 Kcert.Spec.machine.Memref <> m:55 var
+R4470:4484 Kcert.Spec.machine.Memref <> view_allocation proj
+R4486:4486 Kcert.Spec.machine.Memref <> d:56 var
+R4500:4503 Corelib.Init.Datatypes <> None constr
+R4508:4516 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R4552:4555 Corelib.Init.Datatypes <> Some constr
+R4573:4589 Kcert.Spec.machine.ByteMemory <> allocation_validb def
+R4591:4593 Kcert.Spec.machine.Memref <> cfg:54 var
+R4742:4752 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R4615:4641 Kcert.Spec.machine.Memref <> descriptor_allocation_check def
+R4643:4644 Kcert.Spec.machine.Memref <> iw:53 var
+R4648:4648 Kcert.Spec.machine.Memref <> d:56 var
+R4682:4690 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R4655:4662 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4664:4665 Corelib.Init.Datatypes <> tt constr
+prf 4847:4868 <> admit_descriptor_sound
+binder 4879:4880 <> iw:57
+binder 4882:4884 <> cfg:58
+binder 4886:4886 <> m:59
+binder 4888:4888 <> d:60
+R4934:4939 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4920:4922 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4893:4908 Kcert.Spec.machine.Memref <> admit_descriptor def
+R4910:4911 Kcert.Spec.machine.Memref <> iw:57 var
+R4913:4915 Kcert.Spec.machine.Memref <> cfg:58 var
+R4917:4917 Kcert.Spec.machine.Memref <> m:59 var
+R4919:4919 Kcert.Spec.machine.Memref <> d:60 var
+R4923:4930 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R4932:4933 Corelib.Init.Datatypes <> tt constr
+R4961:4964 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4940:4955 Kcert.Spec.machine.Memref <> descriptor_shape def
+R4957:4958 Kcert.Spec.machine.Memref <> iw:57 var
+R4960:4960 Kcert.Spec.machine.Memref <> d:60 var
+R4965:4971 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+R4973:4974 Corelib.Init.Logic <> ::type_scope:'exists'_x_'..'_x_','_x not
+binder 4972:4972 <> a:61
+R5005:5012 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R4996:4998 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4975:4975 Kcert.Spec.machine.Memref <> m:59 var
+R4978:4992 Kcert.Spec.machine.Memref <> view_allocation proj
+R4994:4994 Kcert.Spec.machine.Memref <> d:60 var
+R4999:5002 Corelib.Init.Datatypes <> Some constr
+R5004:5004 Kcert.Spec.machine.Memref <> a:61 var
+R5035:5038 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5013:5028 Kcert.Spec.machine.ByteMemory <> allocation_valid def
+R5030:5032 Kcert.Spec.machine.Memref <> cfg:58 var
+R5034:5034 Kcert.Spec.machine.Memref <> a:61 var
+R5088:5095 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5051:5053 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5039:5048 Kcert.Spec.machine.Memref <> view_space proj
+R5050:5050 Kcert.Spec.machine.Memref <> d:60 var
+R5054:5065 Kcert.Spec.machine.Memref <> domain_space def
+R5068:5084 Kcert.Spec.machine.ByteMemory <> allocation_domain proj
+R5086:5086 Kcert.Spec.machine.Memref <> a:61 var
+R5138:5141 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R5096:5112 Kcert.Spec.machine.Memref <> nonnegative_index def
+R5114:5115 Kcert.Spec.machine.Memref <> iw:57 var
+R5118:5134 Kcert.Spec.machine.Memref <> view_last_element def
+R5136:5136 Kcert.Spec.machine.Memref <> d:60 var
+R5157:5160 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R5142:5154 Kcert.Spec.machine.Memref <> view_byte_end def
+R5156:5156 Kcert.Spec.machine.Memref <> d:60 var
+R5161:5175 Kcert.Spec.machine.ByteMemory <> allocation_size proj
+R5177:5177 Kcert.Spec.machine.Memref <> a:61 var
+R5217:5232 Kcert.Spec.machine.Memref <> admit_descriptor def
+R5252:5273 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R5252:5273 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R5321:5335 Kcert.Spec.machine.Memref <> view_allocation proj
+R5321:5335 Kcert.Spec.machine.Memref <> view_allocation proj
+R5386:5402 Kcert.Spec.machine.ByteMemory <> allocation_validb def
+R5386:5402 Kcert.Spec.machine.ByteMemory <> allocation_validb def
+R5448:5474 Kcert.Spec.machine.Memref <> descriptor_allocation_check def
+R5448:5474 Kcert.Spec.machine.Memref <> descriptor_allocation_check def
+R5525:5552 Kcert.Spec.machine.Memref <> descriptor_shape_check_sound thm
+R5525:5552 Kcert.Spec.machine.Memref <> descriptor_shape_check_sound thm
+R5616:5637 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R5616:5637 Kcert.Spec.machine.ByteMemory <> allocation_validb_spec thm
+R5661:5687 Kcert.Spec.machine.Memref <> descriptor_allocation_check def
+R5711:5728 Stdlib.Bool.Bool <> andb_true_iff thm
+R5711:5728 Stdlib.Bool.Bool <> andb_true_iff thm
+R5711:5728 Stdlib.Bool.Bool <> andb_true_iff thm
+R5711:5728 Stdlib.Bool.Bool <> andb_true_iff thm
+R5711:5728 Stdlib.Bool.Bool <> andb_true_iff thm
+R5711:5728 Stdlib.Bool.Bool <> andb_true_iff thm
+R5788:5801 Kcert.Spec.machine.Memref <> space_eqb_spec thm
+R5788:5801 Kcert.Spec.machine.Memref <> space_eqb_spec thm
+R5836:5858 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R5876:5883 Stdlib.ZArith.BinInt Z leb_le thm
+R5836:5858 Kcert.Spec.machine.Memref <> nonnegative_indexb_spec thm
+R5876:5883 Stdlib.ZArith.BinInt Z leb_le thm
+def 5912:5925 <> decode_indices
+R5933:5943 Kcert.Spec.ir.Scalar <> index_width ind
+binder 5928:5929 <> iw:62
+R5954:5957 Corelib.Init.Datatypes <> list ind
+R5959:5970 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 5947:5950 <> args:63
+R5975:5980 Corelib.Init.Datatypes <> option ind
+R5983:5986 Corelib.Init.Datatypes <> list ind
+R5988:5988 Corelib.Numbers.BinNums <> Z ind
+R6002:6005 Kcert.Spec.machine.Memref <> args:63 var
+R6016:6017 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R6022:6025 Corelib.Init.Datatypes <> Some constr
+R6027:6028 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R6046:6049 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R6034:6037 Kcert.Spec.ir.Scalar <> Bits constr
+R6039:6043 Kcert.Spec.ir.Scalar <> Index constr
+R6067:6075 Kcert.Spec.ir.Scalar <> value_wfb def
+R6077:6078 Kcert.Spec.machine.Memref <> iw:62 var
+R6081:6084 Kcert.Spec.ir.Scalar <> Bits constr
+R6086:6090 Kcert.Spec.ir.Scalar <> Index constr
+R6198:6201 Corelib.Init.Datatypes <> None constr
+R6114:6127 Kcert.Spec.machine.Memref <> decode_indices:64 def
+R6129:6130 Kcert.Spec.machine.Memref <> iw:62 var
+R6142:6145 Corelib.Init.Datatypes <> Some constr
+R6153:6156 Corelib.Init.Datatypes <> Some constr
+R6160:6163 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R6170:6173 Corelib.Init.Datatypes <> None constr
+R6178:6181 Corelib.Init.Datatypes <> None constr
+R6212:6215 Corelib.Init.Datatypes <> None constr
+def 6234:6246 <> indices_check
+R6267:6270 Corelib.Init.Datatypes <> list ind
+R6272:6272 Corelib.Numbers.BinNums <> Z ind
+binder 6249:6255 <> extents:66
+binder 6257:6263 <> indices:67
+R6277:6280 Corelib.Init.Datatypes <> bool ind
+R6302:6308 Kcert.Spec.machine.Memref <> indices:67 var
+R6293:6299 Kcert.Spec.machine.Memref <> extents:66 var
+R6319:6320 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R6323:6324 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R6329:6332 Corelib.Init.Datatypes <> true constr
+R6339:6342 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R6348:6351 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R6381:6384 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6360:6360 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6368:6373 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6380:6380 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R6362:6366 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R6375:6378 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R6385:6397 Kcert.Spec.machine.Memref <> indices_check:68 def
+R6419:6423 Corelib.Init.Datatypes <> false constr
+prf 6441:6459 <> indices_check_sound
+binder 6470:6476 <> extents:71
+binder 6478:6484 <> indices:72
+R6525:6528 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6518:6520 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R6489:6501 Kcert.Spec.machine.Memref <> indices_check def
+R6503:6509 Kcert.Spec.machine.Memref <> extents:71 var
+R6511:6517 Kcert.Spec.machine.Memref <> indices:72 var
+R6521:6524 Corelib.Init.Datatypes <> true constr
+R6529:6535 Stdlib.Lists.List <> Forall2 ind
+R6569:6575 Kcert.Spec.machine.Memref <> indices:72 var
+R6561:6567 Kcert.Spec.machine.Memref <> extents:71 var
+binder 6542:6542 <> e:73
+binder 6544:6544 <> i:74
+R6550:6553 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R6555:6557 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R6554:6554 Kcert.Spec.machine.Memref <> i:74 var
+R6554:6554 Kcert.Spec.machine.Memref <> i:74 var
+R6558:6558 Kcert.Spec.machine.Memref <> e:73 var
+R6700:6717 Stdlib.Bool.Bool <> andb_true_iff thm
+R6700:6717 Stdlib.Bool.Bool <> andb_true_iff thm
+R6700:6717 Stdlib.Bool.Bool <> andb_true_iff thm
+R6700:6717 Stdlib.Bool.Bool <> andb_true_iff thm
+R6700:6717 Stdlib.Bool.Bool <> andb_true_iff thm
+R6700:6717 Stdlib.Bool.Bool <> andb_true_iff thm
+R6765:6772 Stdlib.ZArith.BinInt Z leb_le thm
+R6765:6772 Stdlib.ZArith.BinInt Z leb_le thm
+R6788:6795 Stdlib.ZArith.BinInt Z ltb_lt thm
+R6788:6795 Stdlib.ZArith.BinInt Z ltb_lt thm
+R6840:6857 Stdlib.Bool.Bool <> andb_true_iff thm
+R6840:6857 Stdlib.Bool.Bool <> andb_true_iff thm
+R6840:6857 Stdlib.Bool.Bool <> andb_true_iff thm
+R6840:6857 Stdlib.Bool.Bool <> andb_true_iff thm
+R6840:6857 Stdlib.Bool.Bool <> andb_true_iff thm
+R6840:6857 Stdlib.Bool.Bool <> andb_true_iff thm
+def 6889:6906 <> memref_byte_offset
+R6913:6929 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 6909:6909 <> d:75
+R6943:6946 Corelib.Init.Datatypes <> list ind
+R6948:6948 Corelib.Numbers.BinNums <> Z ind
+binder 6933:6939 <> indices:76
+R6953:6953 Corelib.Numbers.BinNums <> Z ind
+R7001:7004 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R7057:7057 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6960:6967 Stdlib.ZArith.BinInt Z of_nat def
+R6970:6982 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R6985:6996 Kcert.Spec.machine.Memref <> view_element proj
+R6998:6998 Kcert.Spec.machine.Memref <> d:75 var
+R7018:7020 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7005:7015 Kcert.Spec.machine.Memref <> view_offset proj
+R7017:7017 Kcert.Spec.machine.Memref <> d:75 var
+R7021:7031 Kcert.Spec.machine.Memref <> dot_indices def
+R7033:7039 Kcert.Spec.machine.Memref <> indices:76 var
+R7042:7053 Kcert.Spec.machine.Memref <> view_strides proj
+R7055:7055 Kcert.Spec.machine.Memref <> d:75 var
+def 7072:7092 <> resolve_memref_access
+R7100:7110 Kcert.Spec.ir.Scalar <> index_width ind
+binder 7095:7096 <> iw:77
+R7118:7134 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 7114:7114 <> d:78
+R7149:7152 Corelib.Init.Datatypes <> list ind
+R7154:7165 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 7142:7145 <> args:79
+R7170:7186 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R7188:7188 Corelib.Numbers.BinNums <> Z ind
+R7201:7214 Kcert.Spec.machine.Memref <> decode_indices def
+R7216:7217 Kcert.Spec.machine.Memref <> iw:77 var
+R7219:7222 Kcert.Spec.machine.Memref <> args:79 var
+R7233:7236 Corelib.Init.Datatypes <> None constr
+R7241:7251 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R7280:7283 Corelib.Init.Datatypes <> Some constr
+R7305:7317 Kcert.Spec.machine.Memref <> indices_check def
+R7320:7331 Kcert.Spec.machine.Memref <> view_extents proj
+R7333:7333 Kcert.Spec.machine.Memref <> d:78 var
+R7561:7569 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R7360:7377 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R7379:7380 Kcert.Spec.machine.Memref <> iw:77 var
+R7396:7398 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R7383:7393 Kcert.Spec.machine.Memref <> view_offset proj
+R7395:7395 Kcert.Spec.machine.Memref <> d:78 var
+R7399:7409 Kcert.Spec.machine.Memref <> dot_indices def
+R7420:7431 Kcert.Spec.machine.Memref <> view_strides proj
+R7433:7433 Kcert.Spec.machine.Memref <> d:78 var
+R7505:7513 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R7452:7459 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R7462:7479 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R7481:7481 Kcert.Spec.machine.Memref <> d:78 var
+def 7619:7634 <> eval_memref_load
+R7642:7652 Kcert.Spec.ir.Scalar <> index_width ind
+binder 7637:7638 <> iw:80
+R7662:7679 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 7656:7658 <> cfg:81
+R7689:7702 Kcert.Spec.machine.ByteMemory <> access_context rec
+binder 7683:7685 <> ctx:82
+R7714:7724 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 7710:7710 <> m:83
+R7732:7748 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 7728:7728 <> d:84
+R7759:7762 Corelib.Init.Datatypes <> list ind
+R7764:7775 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 7752:7755 <> args:85
+R7780:7796 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R7798:7809 Kcert.Spec.ir.Scalar <> scalar_value ind
+R7816:7829 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R7875:7888 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 7929:7934 <> offset:86
+R7945:7958 Kcert.Spec.machine.ByteMemory <> eval_byte_load def
+R7960:7961 Kcert.Spec.machine.Memref <> iw:80 var
+R7963:7965 Kcert.Spec.machine.Memref <> cfg:81 var
+R7967:7969 Kcert.Spec.machine.Memref <> ctx:82 var
+R7971:7971 Kcert.Spec.machine.Memref <> m:83 var
+R7974:7988 Kcert.Spec.machine.Memref <> view_allocation proj
+R7990:7990 Kcert.Spec.machine.Memref <> d:84 var
+R7993:7998 Kcert.Spec.machine.Memref <> offset:86 var
+R8001:8012 Kcert.Spec.machine.Memref <> view_element proj
+R8014:8014 Kcert.Spec.machine.Memref <> d:84 var
+R7891:7911 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R7913:7914 Kcert.Spec.machine.Memref <> iw:80 var
+R7916:7916 Kcert.Spec.machine.Memref <> d:84 var
+R7918:7921 Kcert.Spec.machine.Memref <> args:85 var
+R7832:7847 Kcert.Spec.machine.Memref <> admit_descriptor def
+R7849:7850 Kcert.Spec.machine.Memref <> iw:80 var
+R7852:7854 Kcert.Spec.machine.Memref <> cfg:81 var
+R7856:7856 Kcert.Spec.machine.Memref <> m:83 var
+R7858:7858 Kcert.Spec.machine.Memref <> d:84 var
+def 8032:8048 <> eval_memref_store
+R8056:8066 Kcert.Spec.ir.Scalar <> index_width ind
+binder 8051:8052 <> iw:87
+R8076:8093 Kcert.Spec.machine.ByteMemory <> byte_memory_config rec
+binder 8070:8072 <> cfg:88
+R8103:8116 Kcert.Spec.machine.ByteMemory <> access_context rec
+binder 8097:8099 <> ctx:89
+R8128:8138 Kcert.Spec.machine.ByteMemory <> byte_memory def
+binder 8124:8124 <> m:90
+R8146:8162 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 8142:8142 <> d:91
+R8173:8176 Corelib.Init.Datatypes <> list ind
+R8178:8189 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 8166:8169 <> args:92
+R8197:8208 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 8193:8193 <> v:93
+R8217:8233 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R8235:8245 Kcert.Spec.machine.ByteMemory <> byte_memory def
+R8252:8265 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+R8311:8324 Kcert.Spec.ir.ExecutionOutcome <> bind_execution def
+binder 8365:8370 <> offset:94
+R8381:8395 Kcert.Spec.machine.ByteMemory <> eval_byte_store def
+R8397:8398 Kcert.Spec.machine.Memref <> iw:87 var
+R8400:8402 Kcert.Spec.machine.Memref <> cfg:88 var
+R8404:8406 Kcert.Spec.machine.Memref <> ctx:89 var
+R8408:8408 Kcert.Spec.machine.Memref <> m:90 var
+R8411:8425 Kcert.Spec.machine.Memref <> view_allocation proj
+R8427:8427 Kcert.Spec.machine.Memref <> d:91 var
+R8430:8435 Kcert.Spec.machine.Memref <> offset:94 var
+R8438:8449 Kcert.Spec.machine.Memref <> view_element proj
+R8451:8451 Kcert.Spec.machine.Memref <> d:91 var
+R8454:8454 Kcert.Spec.machine.Memref <> v:93 var
+R8327:8347 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R8349:8350 Kcert.Spec.machine.Memref <> iw:87 var
+R8352:8352 Kcert.Spec.machine.Memref <> d:91 var
+R8354:8357 Kcert.Spec.machine.Memref <> args:92 var
+R8268:8283 Kcert.Spec.machine.Memref <> admit_descriptor def
+R8285:8286 Kcert.Spec.machine.Memref <> iw:87 var
+R8288:8290 Kcert.Spec.machine.Memref <> cfg:88 var
+R8292:8292 Kcert.Spec.machine.Memref <> m:90 var
+R8294:8294 Kcert.Spec.machine.Memref <> d:91 var
+prf 8468:8489 <> eval_memref_load_typed
+binder 8500:8501 <> iw:95
+binder 8503:8505 <> cfg:96
+binder 8507:8509 <> ctx:97
+binder 8511:8511 <> m:98
+binder 8513:8513 <> d:99
+binder 8515:8518 <> args:100
+binder 8520:8520 <> v:101
+R8574:8579 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R8561:8563 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8525:8540 Kcert.Spec.machine.Memref <> eval_memref_load def
+R8542:8543 Kcert.Spec.machine.Memref <> iw:95 var
+R8545:8547 Kcert.Spec.machine.Memref <> cfg:96 var
+R8549:8551 Kcert.Spec.machine.Memref <> ctx:97 var
+R8553:8553 Kcert.Spec.machine.Memref <> m:98 var
+R8555:8555 Kcert.Spec.machine.Memref <> d:99 var
+R8557:8560 Kcert.Spec.machine.Memref <> args:100 var
+R8564:8571 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R8573:8573 Kcert.Spec.machine.Memref <> v:101 var
+R8601:8604 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8580:8595 Kcert.Spec.machine.Memref <> descriptor_shape def
+R8597:8598 Kcert.Spec.machine.Memref <> iw:95 var
+R8600:8600 Kcert.Spec.machine.Memref <> d:99 var
+R8649:8652 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R8617:8619 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R8605:8614 Kcert.Spec.ir.Scalar <> value_type def
+R8616:8616 Kcert.Spec.machine.Memref <> v:101 var
+R8620:8631 Kcert.Spec.machine.ByteEncoding <> storage_type def
+R8634:8645 Kcert.Spec.machine.Memref <> view_element proj
+R8647:8647 Kcert.Spec.machine.Memref <> d:99 var
+R8653:8669 Kcert.Spec.ir.Scalar <> value_well_formed def
+R8671:8672 Kcert.Spec.machine.Memref <> iw:95 var
+R8674:8674 Kcert.Spec.machine.Memref <> v:101 var
+R8725:8740 Kcert.Spec.machine.Memref <> eval_memref_load def
+R8760:8775 Kcert.Spec.machine.Memref <> admit_descriptor def
+R8760:8775 Kcert.Spec.machine.Memref <> admit_descriptor def
+R8853:8873 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R8853:8873 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R8956:8977 Kcert.Spec.machine.Memref <> admit_descriptor_sound thm
+R8956:8977 Kcert.Spec.machine.Memref <> admit_descriptor_sound thm
+R9019:9037 Kcert.Spec.machine.ByteMemory <> eval_byte_load_safe thm
+R9053:9067 Kcert.Spec.machine.Memref <> view_allocation proj
+R9080:9091 Kcert.Spec.machine.Memref <> view_element proj
+R9019:9037 Kcert.Spec.machine.ByteMemory <> eval_byte_load_safe thm
+R9053:9067 Kcert.Spec.machine.Memref <> view_allocation proj
+R9080:9091 Kcert.Spec.machine.Memref <> view_element proj
+prf 9145:9173 <> eval_memref_store_frame_other
+binder 9184:9185 <> iw:102
+binder 9187:9189 <> cfg:103
+binder 9191:9193 <> ctx:104
+binder 9195:9195 <> m:105
+binder 9197:9197 <> d:106
+binder 9199:9202 <> args:107
+binder 9204:9204 <> v:108
+binder 9206:9207 <> m':109
+binder 9209:9213 <> other:110
+R9271:9276 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9257:9259 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9218:9234 Kcert.Spec.machine.Memref <> eval_memref_store def
+R9236:9237 Kcert.Spec.machine.Memref <> iw:102 var
+R9239:9241 Kcert.Spec.machine.Memref <> cfg:103 var
+R9243:9245 Kcert.Spec.machine.Memref <> ctx:104 var
+R9247:9247 Kcert.Spec.machine.Memref <> m:105 var
+R9249:9249 Kcert.Spec.machine.Memref <> d:106 var
+R9251:9254 Kcert.Spec.machine.Memref <> args:107 var
+R9256:9256 Kcert.Spec.machine.Memref <> v:108 var
+R9260:9267 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R9269:9270 Kcert.Spec.machine.Memref <> m':109 var
+R9303:9306 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R9282:9285 Corelib.Init.Logic <> ::type_scope:x_'<>'_x not
+R9277:9281 Kcert.Spec.machine.Memref <> other:110 var
+R9286:9300 Kcert.Spec.machine.Memref <> view_allocation proj
+R9302:9302 Kcert.Spec.machine.Memref <> d:106 var
+R9315:9317 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R9307:9308 Kcert.Spec.machine.Memref <> m':109 var
+R9310:9314 Kcert.Spec.machine.Memref <> other:110 var
+R9318:9318 Kcert.Spec.machine.Memref <> m:105 var
+R9320:9324 Kcert.Spec.machine.Memref <> other:110 var
+R9389:9405 Kcert.Spec.machine.Memref <> eval_memref_store def
+R9425:9440 Kcert.Spec.machine.Memref <> admit_descriptor def
+R9425:9440 Kcert.Spec.machine.Memref <> admit_descriptor def
+R9518:9538 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R9518:9538 Kcert.Spec.machine.Memref <> resolve_memref_access def
+R9616:9642 Kcert.Spec.machine.ByteMemory <> eval_byte_store_frame_other thm
+R9616:9642 Kcert.Spec.machine.ByteMemory <> eval_byte_store_frame_other thm
+def 9675:9689 <> eval_memref_dim
+R9697:9707 Kcert.Spec.ir.Scalar <> index_width ind
+binder 9692:9693 <> iw:111
+R9715:9731 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 9711:9711 <> d:112
+R9747:9758 Kcert.Spec.ir.Scalar <> scalar_value ind
+binder 9735:9743 <> dimension:113
+R9767:9783 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R9785:9796 Kcert.Spec.ir.Scalar <> scalar_value ind
+R9806:9827 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R9829:9830 Kcert.Spec.machine.Memref <> iw:111 var
+R9832:9832 Kcert.Spec.machine.Memref <> d:112 var
+R10397:10407 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R9849:9857 Kcert.Spec.machine.Memref <> dimension:113 var
+R9870:9873 Kcert.Spec.ir.Scalar <> Bits constr
+R9875:9879 Kcert.Spec.ir.Scalar <> Index constr
+R9897:9905 Kcert.Spec.ir.Scalar <> value_wfb def
+R9907:9908 Kcert.Spec.machine.Memref <> iw:111 var
+R9910:9918 Kcert.Spec.machine.Memref <> dimension:113 var
+R10293:10303 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R9961:9965 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10005:10005 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R9938:9955 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R9957:9958 Kcert.Spec.machine.Memref <> iw:111 var
+R9967:9970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R9971:9978 Stdlib.ZArith.BinInt Z of_nat def
+R9981:9986 Stdlib.Lists.List <> length abbrev
+R9989:10000 Kcert.Spec.machine.Memref <> view_extents proj
+R10002:10002 Kcert.Spec.machine.Memref <> d:112 var
+R10237:10245 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R10030:10038 Stdlib.Lists.List <> nth_error def
+R10058:10065 Stdlib.ZArith.BinInt Z to_nat def
+R10041:10052 Kcert.Spec.machine.Memref <> view_extents proj
+R10054:10054 Kcert.Spec.machine.Memref <> d:112 var
+R10089:10092 Corelib.Init.Datatypes <> Some constr
+R10104:10111 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R10114:10122 Kcert.Spec.ir.Scalar <> make_bits def
+R10124:10125 Kcert.Spec.machine.Memref <> iw:111 var
+R10127:10131 Kcert.Spec.ir.Scalar <> Index constr
+R10155:10158 Corelib.Init.Datatypes <> None constr
+R10163:10171 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R10343:10353 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+def 10446:10465 <> subview_ranges_check
+R10473:10483 Kcert.Spec.ir.Scalar <> index_width ind
+binder 10468:10469 <> iw:115
+R10517:10520 Corelib.Init.Datatypes <> list ind
+R10522:10522 Corelib.Numbers.BinNums <> Z ind
+binder 10487:10493 <> extents:116
+binder 10495:10501 <> offsets:117
+binder 10503:10507 <> sizes:118
+binder 10509:10513 <> steps:119
+R10527:10530 Corelib.Init.Datatypes <> bool ind
+R10568:10572 Kcert.Spec.machine.Memref <> steps:119 var
+R10561:10565 Kcert.Spec.machine.Memref <> sizes:118 var
+R10552:10558 Kcert.Spec.machine.Memref <> offsets:117 var
+R10543:10549 Kcert.Spec.machine.Memref <> extents:116 var
+R10583:10584 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R10587:10588 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R10591:10592 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R10595:10596 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R10601:10604 Corelib.Init.Datatypes <> true constr
+R10611:10614 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10620:10623 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10629:10632 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10638:10641 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10803:10806 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10743:10753 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10802:10802 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10731:10735 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10742:10742 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10704:10707 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10677:10680 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R10654:10671 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R10673:10674 Kcert.Spec.machine.Memref <> iw:115 var
+R10681:10698 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R10700:10701 Kcert.Spec.machine.Memref <> iw:115 var
+R10708:10725 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R10727:10728 Kcert.Spec.machine.Memref <> iw:115 var
+R10737:10740 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R10758:10761 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R10797:10800 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R10783:10785 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R10786:10786 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R10792:10795 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R10788:10790 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R10770:10774 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<=?'_x not
+R10807:10826 Kcert.Spec.machine.Memref <> subview_ranges_check:120 def
+R10828:10829 Kcert.Spec.machine.Memref <> iw:115 var
+R10861:10865 Corelib.Init.Datatypes <> false constr
+def 10884:10899 <> multiply_strides
+R10908:10911 Corelib.Init.Datatypes <> list ind
+R10913:10913 Corelib.Numbers.BinNums <> Z ind
+binder 10902:10902 <> a:125
+binder 10904:10904 <> b:126
+R10918:10921 Corelib.Init.Datatypes <> list ind
+R10923:10923 Corelib.Numbers.BinNums <> Z ind
+R10939:10939 Kcert.Spec.machine.Memref <> b:126 var
+R10936:10936 Kcert.Spec.machine.Memref <> a:125 var
+R10947:10950 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10956:10959 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10971:10974 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R10967:10969 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R10975:10990 Kcert.Spec.machine.Memref <> multiply_strides:127 def
+R11008:11009 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+def 11026:11040 <> project_indices
+R11067:11070 Corelib.Init.Datatypes <> list ind
+R11072:11072 Corelib.Numbers.BinNums <> Z ind
+binder 11043:11049 <> offsets:130
+binder 11051:11055 <> steps:131
+binder 11057:11063 <> indices:132
+R11077:11080 Corelib.Init.Datatypes <> list ind
+R11082:11082 Corelib.Numbers.BinNums <> Z ind
+R11111:11117 Kcert.Spec.machine.Memref <> indices:132 var
+R11104:11108 Kcert.Spec.machine.Memref <> steps:131 var
+R11095:11101 Kcert.Spec.machine.Memref <> offsets:130 var
+R11129:11132 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R11138:11141 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R11147:11150 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R11168:11171 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R11160:11162 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11164:11166 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R11172:11186 Kcert.Spec.machine.Memref <> project_indices:133 def
+R11214:11215 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+def 11236:11253 <> subview_descriptor
+R11262:11278 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 11256:11258 <> src:137
+R11304:11307 Corelib.Init.Datatypes <> list ind
+R11309:11309 Corelib.Numbers.BinNums <> Z ind
+binder 11282:11288 <> offsets:138
+binder 11290:11294 <> sizes:139
+binder 11296:11300 <> steps:140
+R11314:11330 Kcert.Spec.machine.Memref <> memref_descriptor rec
+R11340:11354 Kcert.Spec.machine.Memref <> view_allocation proj
+R11340:11354 Kcert.Spec.machine.Memref <> view_allocation proj
+R11340:11354 Kcert.Spec.machine.Memref <> view_allocation proj
+R11380:11391 Kcert.Spec.machine.Memref <> view_element proj
+R11380:11391 Kcert.Spec.machine.Memref <> view_element proj
+R11419:11428 Kcert.Spec.machine.Memref <> view_space proj
+R11419:11428 Kcert.Spec.machine.Memref <> view_space proj
+R11449:11459 Kcert.Spec.machine.Memref <> view_offset proj
+R11449:11459 Kcert.Spec.machine.Memref <> view_offset proj
+R11527:11538 Kcert.Spec.machine.Memref <> view_extents proj
+R11527:11538 Kcert.Spec.machine.Memref <> view_extents proj
+R11550:11561 Kcert.Spec.machine.Memref <> view_strides proj
+R11550:11561 Kcert.Spec.machine.Memref <> view_strides proj
+R11359:11373 Kcert.Spec.machine.Memref <> view_allocation proj
+R11375:11377 Kcert.Spec.machine.Memref <> src:137 var
+R11396:11407 Kcert.Spec.machine.Memref <> view_element proj
+R11409:11411 Kcert.Spec.machine.Memref <> src:137 var
+R11433:11442 Kcert.Spec.machine.Memref <> view_space proj
+R11444:11446 Kcert.Spec.machine.Memref <> src:137 var
+R11479:11481 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R11464:11474 Kcert.Spec.machine.Memref <> view_offset proj
+R11476:11478 Kcert.Spec.machine.Memref <> src:137 var
+R11482:11492 Kcert.Spec.machine.Memref <> dot_indices def
+R11494:11500 Kcert.Spec.machine.Memref <> offsets:138 var
+R11503:11514 Kcert.Spec.machine.Memref <> view_strides proj
+R11516:11518 Kcert.Spec.machine.Memref <> src:137 var
+R11543:11547 Kcert.Spec.machine.Memref <> sizes:139 var
+R11566:11581 Kcert.Spec.machine.Memref <> multiply_strides def
+R11583:11587 Kcert.Spec.machine.Memref <> steps:140 var
+R11590:11601 Kcert.Spec.machine.Memref <> view_strides proj
+R11603:11605 Kcert.Spec.machine.Memref <> src:137 var
+def 11624:11647 <> subview_parameters_check
+R11655:11665 Kcert.Spec.ir.Scalar <> index_width ind
+binder 11650:11651 <> iw:141
+R11675:11691 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 11669:11671 <> src:142
+R11721:11724 Corelib.Init.Datatypes <> list ind
+R11726:11726 Corelib.Numbers.BinNums <> Z ind
+binder 11699:11705 <> offsets:143
+binder 11707:11711 <> sizes:144
+binder 11713:11717 <> steps:145
+R11731:11734 Corelib.Init.Datatypes <> bool ind
+R11991:11996 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R11950:11953 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R11905:11910 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R11849:11854 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R11793:11798 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R11741:11747 Stdlib.Arith.PeanoNat Nat eqb def
+R11750:11755 Stdlib.Lists.List <> length abbrev
+R11757:11763 Kcert.Spec.machine.Memref <> offsets:143 var
+R11767:11772 Stdlib.Lists.List <> length abbrev
+R11775:11786 Kcert.Spec.machine.Memref <> view_extents proj
+R11788:11790 Kcert.Spec.machine.Memref <> src:142 var
+R11799:11805 Stdlib.Arith.PeanoNat Nat eqb def
+R11808:11813 Stdlib.Lists.List <> length abbrev
+R11815:11819 Kcert.Spec.machine.Memref <> sizes:144 var
+R11823:11828 Stdlib.Lists.List <> length abbrev
+R11831:11842 Kcert.Spec.machine.Memref <> view_extents proj
+R11844:11846 Kcert.Spec.machine.Memref <> src:142 var
+R11855:11861 Stdlib.Arith.PeanoNat Nat eqb def
+R11864:11869 Stdlib.Lists.List <> length abbrev
+R11871:11875 Kcert.Spec.machine.Memref <> steps:145 var
+R11879:11884 Stdlib.Lists.List <> length abbrev
+R11887:11898 Kcert.Spec.machine.Memref <> view_extents proj
+R11900:11902 Kcert.Spec.machine.Memref <> src:142 var
+R11911:11917 Stdlib.Lists.List <> forallb def
+R11943:11949 Kcert.Spec.machine.Memref <> offsets:143 var
+R11920:11937 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R11939:11940 Kcert.Spec.machine.Memref <> iw:141 var
+R11954:11960 Stdlib.Lists.List <> forallb def
+R11986:11990 Kcert.Spec.machine.Memref <> sizes:144 var
+R11963:11980 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R11982:11983 Kcert.Spec.machine.Memref <> iw:141 var
+R11997:12003 Stdlib.Lists.List <> forallb def
+R12052:12056 Kcert.Spec.machine.Memref <> steps:145 var
+binder 12010:12010 <> s:146
+R12015:12015 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12022:12026 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12017:12020 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<?'_x not
+R12021:12021 Kcert.Spec.machine.Memref <> s:146 var
+R12027:12044 Kcert.Spec.machine.Memref <> nonnegative_indexb def
+R12046:12047 Kcert.Spec.machine.Memref <> iw:141 var
+R12049:12049 Kcert.Spec.machine.Memref <> s:146 var
+def 12071:12089 <> eval_memref_subview
+R12097:12107 Kcert.Spec.ir.Scalar <> index_width ind
+binder 12092:12093 <> iw:147
+R12117:12133 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 12111:12113 <> src:148
+R12163:12166 Corelib.Init.Datatypes <> list ind
+R12168:12168 Corelib.Numbers.BinNums <> Z ind
+binder 12141:12147 <> offsets:149
+binder 12149:12153 <> sizes:150
+binder 12155:12159 <> steps:151
+R12173:12189 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R12191:12207 Kcert.Spec.machine.Memref <> memref_descriptor rec
+R12246:12249 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R12217:12238 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R12240:12241 Kcert.Spec.machine.Memref <> iw:147 var
+R12243:12245 Kcert.Spec.machine.Memref <> src:148 var
+R12250:12273 Kcert.Spec.machine.Memref <> subview_parameters_check def
+R12275:12276 Kcert.Spec.machine.Memref <> iw:147 var
+R12278:12280 Kcert.Spec.machine.Memref <> src:148 var
+R12282:12288 Kcert.Spec.machine.Memref <> offsets:149 var
+R12290:12294 Kcert.Spec.machine.Memref <> sizes:150 var
+R12296:12300 Kcert.Spec.machine.Memref <> steps:151 var
+R12603:12613 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R12314:12333 Kcert.Spec.machine.Memref <> subview_ranges_check def
+R12335:12336 Kcert.Spec.machine.Memref <> iw:147 var
+R12339:12350 Kcert.Spec.machine.Memref <> view_extents proj
+R12352:12354 Kcert.Spec.machine.Memref <> src:148 var
+R12357:12363 Kcert.Spec.machine.Memref <> offsets:149 var
+R12365:12369 Kcert.Spec.machine.Memref <> sizes:150 var
+R12371:12375 Kcert.Spec.machine.Memref <> steps:151 var
+R12562:12570 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R12399:12416 Kcert.Spec.machine.Memref <> subview_descriptor def
+R12418:12420 Kcert.Spec.machine.Memref <> src:148 var
+R12422:12428 Kcert.Spec.machine.Memref <> offsets:149 var
+R12430:12434 Kcert.Spec.machine.Memref <> sizes:150 var
+R12436:12440 Kcert.Spec.machine.Memref <> steps:151 var
+binder 12392:12394 <> dst:152
+R12454:12475 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R12477:12478 Kcert.Spec.machine.Memref <> iw:147 var
+R12480:12482 Kcert.Spec.machine.Memref <> dst:152 var
+R12513:12521 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R12489:12496 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R12498:12500 Kcert.Spec.machine.Memref <> dst:152 var
+prf 12655:12678 <> subview_keeps_allocation
+binder 12689:12690 <> iw:153
+binder 12692:12694 <> src:154
+binder 12696:12702 <> offsets:155
+binder 12704:12708 <> sizes:156
+binder 12710:12714 <> steps:157
+binder 12716:12718 <> dst:158
+R12784:12789 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R12769:12771 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12723:12741 Kcert.Spec.machine.Memref <> eval_memref_subview def
+R12743:12744 Kcert.Spec.machine.Memref <> iw:153 var
+R12746:12748 Kcert.Spec.machine.Memref <> src:154 var
+R12750:12756 Kcert.Spec.machine.Memref <> offsets:155 var
+R12758:12762 Kcert.Spec.machine.Memref <> sizes:156 var
+R12764:12768 Kcert.Spec.machine.Memref <> steps:157 var
+R12772:12779 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R12781:12783 Kcert.Spec.machine.Memref <> dst:158 var
+R12831:12834 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R12809:12811 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12790:12804 Kcert.Spec.machine.Memref <> view_allocation proj
+R12806:12808 Kcert.Spec.machine.Memref <> dst:158 var
+R12812:12826 Kcert.Spec.machine.Memref <> view_allocation proj
+R12828:12830 Kcert.Spec.machine.Memref <> src:154 var
+R12870:12875 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R12851:12853 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12835:12846 Kcert.Spec.machine.Memref <> view_element proj
+R12848:12850 Kcert.Spec.machine.Memref <> dst:158 var
+R12854:12865 Kcert.Spec.machine.Memref <> view_element proj
+R12867:12869 Kcert.Spec.machine.Memref <> src:154 var
+R12907:12910 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R12890:12892 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R12876:12885 Kcert.Spec.machine.Memref <> view_space proj
+R12887:12889 Kcert.Spec.machine.Memref <> dst:158 var
+R12893:12902 Kcert.Spec.machine.Memref <> view_space proj
+R12904:12906 Kcert.Spec.machine.Memref <> src:154 var
+R12911:12926 Kcert.Spec.machine.Memref <> descriptor_shape def
+R12928:12929 Kcert.Spec.machine.Memref <> iw:153 var
+R12931:12933 Kcert.Spec.machine.Memref <> dst:158 var
+R12993:13011 Kcert.Spec.machine.Memref <> eval_memref_subview def
+R13060:13063 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R13031:13052 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R13064:13087 Kcert.Spec.machine.Memref <> subview_parameters_check def
+R13060:13063 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R13031:13052 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R13064:13087 Kcert.Spec.machine.Memref <> subview_parameters_check def
+R13147:13166 Kcert.Spec.machine.Memref <> subview_ranges_check def
+R13172:13183 Kcert.Spec.machine.Memref <> view_extents proj
+R13147:13166 Kcert.Spec.machine.Memref <> subview_ranges_check def
+R13172:13183 Kcert.Spec.machine.Memref <> view_extents proj
+R13241:13262 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R13268:13285 Kcert.Spec.machine.Memref <> subview_descriptor def
+R13241:13262 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R13268:13285 Kcert.Spec.machine.Memref <> subview_descriptor def
+R13436:13463 Kcert.Spec.machine.Memref <> descriptor_shape_check_sound thm
+R13436:13463 Kcert.Spec.machine.Memref <> descriptor_shape_check_sound thm
+prf 13487:13508 <> dot_subview_projection
+binder 13519:13525 <> strides:159
+binder 13527:13533 <> offsets:160
+binder 13535:13539 <> steps:161
+binder 13541:13547 <> indices:162
+R13583:13586 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13566:13568 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13552:13557 Stdlib.Lists.List <> length abbrev
+R13559:13565 Kcert.Spec.machine.Memref <> offsets:160 var
+R13569:13574 Stdlib.Lists.List <> length abbrev
+R13576:13582 Kcert.Spec.machine.Memref <> strides:159 var
+R13616:13619 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13599:13601 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13587:13592 Stdlib.Lists.List <> length abbrev
+R13594:13598 Kcert.Spec.machine.Memref <> steps:161 var
+R13602:13607 Stdlib.Lists.List <> length abbrev
+R13609:13615 Kcert.Spec.machine.Memref <> strides:159 var
+R13651:13656 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R13634:13636 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13620:13625 Stdlib.Lists.List <> length abbrev
+R13627:13633 Kcert.Spec.machine.Memref <> indices:162 var
+R13637:13642 Stdlib.Lists.List <> length abbrev
+R13644:13650 Kcert.Spec.machine.Memref <> strides:159 var
+R13716:13722 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R13657:13667 Kcert.Spec.machine.Memref <> dot_indices def
+R13670:13684 Kcert.Spec.machine.Memref <> project_indices def
+R13686:13692 Kcert.Spec.machine.Memref <> offsets:160 var
+R13694:13698 Kcert.Spec.machine.Memref <> steps:161 var
+R13700:13706 Kcert.Spec.machine.Memref <> indices:162 var
+R13709:13715 Kcert.Spec.machine.Memref <> strides:159 var
+R13750:13752 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R13723:13733 Kcert.Spec.machine.Memref <> dot_indices def
+R13735:13741 Kcert.Spec.machine.Memref <> offsets:160 var
+R13743:13749 Kcert.Spec.machine.Memref <> strides:159 var
+R13753:13763 Kcert.Spec.machine.Memref <> dot_indices def
+R13765:13771 Kcert.Spec.machine.Memref <> indices:162 var
+R13774:13789 Kcert.Spec.machine.Memref <> multiply_strides def
+R13791:13795 Kcert.Spec.machine.Memref <> steps:161 var
+R13797:13803 Kcert.Spec.machine.Memref <> strides:159 var
+prf 14069:14088 <> subview_byte_address
+binder 14099:14101 <> src:163
+binder 14103:14109 <> offsets:164
+binder 14111:14115 <> sizes:165
+binder 14117:14121 <> steps:166
+binder 14123:14129 <> indices:167
+R14176:14179 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14148:14150 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14134:14139 Stdlib.Lists.List <> length abbrev
+R14141:14147 Kcert.Spec.machine.Memref <> offsets:164 var
+R14151:14156 Stdlib.Lists.List <> length abbrev
+R14159:14170 Kcert.Spec.machine.Memref <> view_strides proj
+R14172:14174 Kcert.Spec.machine.Memref <> src:163 var
+R14220:14225 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14192:14194 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14180:14185 Stdlib.Lists.List <> length abbrev
+R14187:14191 Kcert.Spec.machine.Memref <> steps:166 var
+R14195:14200 Stdlib.Lists.List <> length abbrev
+R14203:14214 Kcert.Spec.machine.Memref <> view_strides proj
+R14216:14218 Kcert.Spec.machine.Memref <> src:163 var
+R14268:14273 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R14240:14242 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14226:14231 Stdlib.Lists.List <> length abbrev
+R14233:14239 Kcert.Spec.machine.Memref <> indices:167 var
+R14243:14248 Stdlib.Lists.List <> length abbrev
+R14251:14262 Kcert.Spec.machine.Memref <> view_strides proj
+R14264:14266 Kcert.Spec.machine.Memref <> src:163 var
+R14345:14351 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R14274:14291 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R14294:14311 Kcert.Spec.machine.Memref <> subview_descriptor def
+R14313:14315 Kcert.Spec.machine.Memref <> src:163 var
+R14317:14323 Kcert.Spec.machine.Memref <> offsets:164 var
+R14325:14329 Kcert.Spec.machine.Memref <> sizes:165 var
+R14331:14335 Kcert.Spec.machine.Memref <> steps:166 var
+R14338:14344 Kcert.Spec.machine.Memref <> indices:167 var
+R14352:14369 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R14371:14373 Kcert.Spec.machine.Memref <> src:163 var
+R14376:14390 Kcert.Spec.machine.Memref <> project_indices def
+R14392:14398 Kcert.Spec.machine.Memref <> offsets:164 var
+R14400:14404 Kcert.Spec.machine.Memref <> steps:166 var
+R14406:14412 Kcert.Spec.machine.Memref <> indices:167 var
+R14440:14457 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R14460:14477 Kcert.Spec.machine.Memref <> subview_descriptor def
+R14495:14516 Kcert.Spec.machine.Memref <> dot_subview_projection thm
+R14495:14516 Kcert.Spec.machine.Memref <> dot_subview_projection thm
+R14495:14516 Kcert.Spec.machine.Memref <> dot_subview_projection thm
+rec 14552:14569 <> memref_constraints
+proj 14578:14595 <> constraint_element
+proj 14616:14631 <> constraint_space
+proj 14652:14668 <> constraint_offset
+proj 14684:14701 <> constraint_extents
+proj 14724:14741 <> constraint_strides
+proj 14764:14782 <> constraint_identity
+R14599:14611 Kcert.Spec.machine.ByteEncoding <> storage_width ind
+R14635:14647 Kcert.Spec.machine.Memref <> address_space ind
+R14672:14677 Corelib.Init.Datatypes <> option ind
+R14679:14679 Corelib.Numbers.BinNums <> Z ind
+R14705:14708 Corelib.Init.Datatypes <> list ind
+R14711:14716 Corelib.Init.Datatypes <> option ind
+R14718:14718 Corelib.Numbers.BinNums <> Z ind
+R14745:14748 Corelib.Init.Datatypes <> list ind
+R14751:14756 Corelib.Init.Datatypes <> option ind
+R14758:14758 Corelib.Numbers.BinNums <> Z ind
+R14786:14789 Corelib.Init.Datatypes <> bool ind
+def 14807:14824 <> matches_constraint
+R14836:14836 Corelib.Numbers.BinNums <> Z ind
+binder 14827:14832 <> actual:175
+R14851:14856 Corelib.Init.Datatypes <> option ind
+R14858:14858 Corelib.Numbers.BinNums <> Z ind
+binder 14840:14847 <> expected:176
+R14863:14866 Corelib.Init.Datatypes <> bool ind
+R14879:14886 Kcert.Spec.machine.Memref <> expected:176 var
+R14893:14896 Corelib.Init.Datatypes <> None constr
+R14901:14904 Corelib.Init.Datatypes <> true constr
+R14908:14911 Corelib.Init.Datatypes <> Some constr
+R14924:14927 Stdlib.ZArith.BinInt <> ::Z_scope:x_'=?'_x not
+R14918:14923 Kcert.Spec.machine.Memref <> actual:175 var
+def 14945:14963 <> matches_constraints
+R14975:14978 Corelib.Init.Datatypes <> list ind
+R14980:14980 Corelib.Numbers.BinNums <> Z ind
+binder 14966:14971 <> actual:178
+R14995:14998 Corelib.Init.Datatypes <> list ind
+R15001:15006 Corelib.Init.Datatypes <> option ind
+R15008:15008 Corelib.Numbers.BinNums <> Z ind
+binder 14984:14991 <> expected:179
+R15014:15017 Corelib.Init.Datatypes <> bool ind
+R15038:15045 Kcert.Spec.machine.Memref <> expected:179 var
+R15030:15035 Kcert.Spec.machine.Memref <> actual:178 var
+R15056:15057 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R15060:15061 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R15066:15069 Corelib.Init.Datatypes <> true constr
+R15076:15079 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15085:15088 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R15117:15120 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15095:15112 Kcert.Spec.machine.Memref <> matches_constraint def
+R15121:15139 Kcert.Spec.machine.Memref <> matches_constraints:180 def
+R15159:15163 Corelib.Init.Datatypes <> false constr
+def 15184:15206 <> descriptor_layout_check
+R15211:15227 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 15209:15209 <> d:183
+R15234:15251 Kcert.Spec.machine.Memref <> memref_constraints rec
+binder 15231:15232 <> ty:184
+R15256:15259 Corelib.Init.Datatypes <> bool ind
+R15269:15287 Kcert.Spec.machine.Memref <> constraint_identity proj
+R15289:15290 Kcert.Spec.machine.Memref <> ty:184 var
+R15375:15378 Corelib.Init.Datatypes <> true constr
+R15297:15318 Kcert.Spec.machine.RankedLayout <> row_major_layout_check def
+R15321:15331 Kcert.Spec.machine.Memref <> view_offset proj
+R15333:15333 Kcert.Spec.machine.Memref <> d:183 var
+R15337:15348 Kcert.Spec.machine.Memref <> view_extents proj
+R15350:15350 Kcert.Spec.machine.Memref <> d:183 var
+R15354:15365 Kcert.Spec.machine.Memref <> view_strides proj
+R15367:15367 Kcert.Spec.machine.Memref <> d:183 var
+def 15393:15408 <> eval_memref_cast
+R15416:15426 Kcert.Spec.ir.Scalar <> index_width ind
+binder 15411:15412 <> iw:185
+R15434:15450 Kcert.Spec.machine.Memref <> memref_descriptor rec
+binder 15430:15430 <> d:186
+R15459:15476 Kcert.Spec.machine.Memref <> memref_constraints rec
+binder 15454:15455 <> ty:187
+R15485:15501 Kcert.Spec.ir.ExecutionOutcome <> execution_outcome ind
+R15503:15519 Kcert.Spec.machine.Memref <> memref_descriptor rec
+R15742:15750 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15667:15675 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15612:15620 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15556:15559 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15529:15550 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R15552:15553 Kcert.Spec.machine.Memref <> iw:185 var
+R15555:15555 Kcert.Spec.machine.Memref <> d:186 var
+R15560:15570 Kcert.Spec.machine.Memref <> storage_eqb def
+R15573:15584 Kcert.Spec.machine.Memref <> view_element proj
+R15586:15586 Kcert.Spec.machine.Memref <> d:186 var
+R15590:15607 Kcert.Spec.machine.Memref <> constraint_element proj
+R15609:15610 Kcert.Spec.machine.Memref <> ty:187 var
+R15621:15629 Kcert.Spec.machine.Memref <> space_eqb def
+R15632:15641 Kcert.Spec.machine.Memref <> view_space proj
+R15643:15643 Kcert.Spec.machine.Memref <> d:186 var
+R15647:15662 Kcert.Spec.machine.Memref <> constraint_space proj
+R15664:15665 Kcert.Spec.machine.Memref <> ty:187 var
+R15676:15682 Stdlib.Arith.PeanoNat Nat eqb def
+R15685:15690 Stdlib.Lists.List <> length abbrev
+R15693:15704 Kcert.Spec.machine.Memref <> view_extents proj
+R15706:15706 Kcert.Spec.machine.Memref <> d:186 var
+R15711:15716 Stdlib.Lists.List <> length abbrev
+R15719:15736 Kcert.Spec.machine.Memref <> constraint_extents proj
+R15738:15739 Kcert.Spec.machine.Memref <> ty:187 var
+R15751:15757 Stdlib.Arith.PeanoNat Nat eqb def
+R15760:15765 Stdlib.Lists.List <> length abbrev
+R15768:15779 Kcert.Spec.machine.Memref <> view_strides proj
+R15781:15781 Kcert.Spec.machine.Memref <> d:186 var
+R15786:15791 Stdlib.Lists.List <> length abbrev
+R15794:15811 Kcert.Spec.machine.Memref <> constraint_strides proj
+R15813:15814 Kcert.Spec.machine.Memref <> ty:187 var
+R16135:16145 Kcert.Spec.ir.ExecutionOutcome <> Unsupported constr
+R16029:16032 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15958:15968 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15887:15897 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R15830:15847 Kcert.Spec.machine.Memref <> matches_constraint def
+R15850:15860 Kcert.Spec.machine.Memref <> view_offset proj
+R15862:15862 Kcert.Spec.machine.Memref <> d:186 var
+R15866:15882 Kcert.Spec.machine.Memref <> constraint_offset proj
+R15884:15885 Kcert.Spec.machine.Memref <> ty:187 var
+R15898:15916 Kcert.Spec.machine.Memref <> matches_constraints def
+R15919:15930 Kcert.Spec.machine.Memref <> view_extents proj
+R15932:15932 Kcert.Spec.machine.Memref <> d:186 var
+R15936:15953 Kcert.Spec.machine.Memref <> constraint_extents proj
+R15955:15956 Kcert.Spec.machine.Memref <> ty:187 var
+R15969:15987 Kcert.Spec.machine.Memref <> matches_constraints def
+R15990:16001 Kcert.Spec.machine.Memref <> view_strides proj
+R16003:16003 Kcert.Spec.machine.Memref <> d:186 var
+R16007:16024 Kcert.Spec.machine.Memref <> constraint_strides proj
+R16026:16027 Kcert.Spec.machine.Memref <> ty:187 var
+R16033:16055 Kcert.Spec.machine.Memref <> descriptor_layout_check def
+R16057:16057 Kcert.Spec.machine.Memref <> d:186 var
+R16059:16060 Kcert.Spec.machine.Memref <> ty:187 var
+R16087:16095 Kcert.Spec.ir.ExecutionOutcome <> Undefined constr
+R16067:16074 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R16076:16076 Kcert.Spec.machine.Memref <> d:186 var
+prf 16185:16212 <> memref_cast_keeps_descriptor
+binder 16223:16224 <> iw:188
+binder 16226:16228 <> src:189
+binder 16230:16231 <> ty:190
+binder 16233:16235 <> dst:191
+R16281:16284 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R16266:16268 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16240:16255 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R16257:16258 Kcert.Spec.machine.Memref <> iw:188 var
+R16260:16262 Kcert.Spec.machine.Memref <> src:189 var
+R16264:16265 Kcert.Spec.machine.Memref <> ty:190 var
+R16269:16276 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R16278:16280 Kcert.Spec.machine.Memref <> dst:191 var
+R16288:16290 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R16285:16287 Kcert.Spec.machine.Memref <> dst:191 var
+R16291:16293 Kcert.Spec.machine.Memref <> src:189 var
+R16336:16351 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R16590:16597 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16514:16521 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16458:16465 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16400:16403 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16371:16392 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R16404:16414 Kcert.Spec.machine.Memref <> storage_eqb def
+R16417:16428 Kcert.Spec.machine.Memref <> view_element proj
+R16436:16453 Kcert.Spec.machine.Memref <> constraint_element proj
+R16466:16474 Kcert.Spec.machine.Memref <> space_eqb def
+R16477:16486 Kcert.Spec.machine.Memref <> view_space proj
+R16494:16509 Kcert.Spec.machine.Memref <> constraint_space proj
+R16522:16528 Stdlib.Arith.PeanoNat Nat eqb def
+R16531:16536 Stdlib.Lists.List <> length abbrev
+R16539:16550 Kcert.Spec.machine.Memref <> view_extents proj
+R16559:16564 Stdlib.Lists.List <> length abbrev
+R16567:16584 Kcert.Spec.machine.Memref <> constraint_extents proj
+R16598:16604 Stdlib.Arith.PeanoNat Nat eqb def
+R16607:16612 Stdlib.Lists.List <> length abbrev
+R16615:16626 Kcert.Spec.machine.Memref <> view_strides proj
+R16635:16640 Stdlib.Lists.List <> length abbrev
+R16643:16660 Kcert.Spec.machine.Memref <> constraint_strides proj
+R16590:16597 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16514:16521 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16458:16465 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16400:16403 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16371:16392 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R16404:16414 Kcert.Spec.machine.Memref <> storage_eqb def
+R16417:16428 Kcert.Spec.machine.Memref <> view_element proj
+R16436:16453 Kcert.Spec.machine.Memref <> constraint_element proj
+R16466:16474 Kcert.Spec.machine.Memref <> space_eqb def
+R16477:16486 Kcert.Spec.machine.Memref <> view_space proj
+R16494:16509 Kcert.Spec.machine.Memref <> constraint_space proj
+R16522:16528 Stdlib.Arith.PeanoNat Nat eqb def
+R16531:16536 Stdlib.Lists.List <> length abbrev
+R16539:16550 Kcert.Spec.machine.Memref <> view_extents proj
+R16559:16564 Stdlib.Lists.List <> length abbrev
+R16567:16584 Kcert.Spec.machine.Memref <> constraint_extents proj
+R16598:16604 Stdlib.Arith.PeanoNat Nat eqb def
+R16607:16612 Stdlib.Lists.List <> length abbrev
+R16615:16626 Kcert.Spec.machine.Memref <> view_strides proj
+R16635:16640 Stdlib.Lists.List <> length abbrev
+R16643:16660 Kcert.Spec.machine.Memref <> constraint_strides proj
+R16897:16900 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16827:16834 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16757:16764 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16698:16715 Kcert.Spec.machine.Memref <> matches_constraint def
+R16718:16728 Kcert.Spec.machine.Memref <> view_offset proj
+R16736:16752 Kcert.Spec.machine.Memref <> constraint_offset proj
+R16765:16783 Kcert.Spec.machine.Memref <> matches_constraints def
+R16786:16797 Kcert.Spec.machine.Memref <> view_extents proj
+R16805:16822 Kcert.Spec.machine.Memref <> constraint_extents proj
+R16835:16853 Kcert.Spec.machine.Memref <> matches_constraints def
+R16856:16867 Kcert.Spec.machine.Memref <> view_strides proj
+R16875:16892 Kcert.Spec.machine.Memref <> constraint_strides proj
+R16901:16923 Kcert.Spec.machine.Memref <> descriptor_layout_check def
+R16897:16900 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16827:16834 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16757:16764 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R16698:16715 Kcert.Spec.machine.Memref <> matches_constraint def
+R16718:16728 Kcert.Spec.machine.Memref <> view_offset proj
+R16736:16752 Kcert.Spec.machine.Memref <> constraint_offset proj
+R16765:16783 Kcert.Spec.machine.Memref <> matches_constraints def
+R16786:16797 Kcert.Spec.machine.Memref <> view_extents proj
+R16805:16822 Kcert.Spec.machine.Memref <> constraint_extents proj
+R16835:16853 Kcert.Spec.machine.Memref <> matches_constraints def
+R16856:16867 Kcert.Spec.machine.Memref <> view_strides proj
+R16875:16892 Kcert.Spec.machine.Memref <> constraint_strides proj
+R16901:16923 Kcert.Spec.machine.Memref <> descriptor_layout_check def
+prf 16991:17013 <> matches_constraint_spec
+binder 17024:17029 <> actual:192
+binder 17031:17038 <> expected:193
+R17082:17086 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R17077:17077 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17043:17060 Kcert.Spec.machine.Memref <> matches_constraint def
+R17062:17067 Kcert.Spec.machine.Memref <> actual:192 var
+R17069:17076 Kcert.Spec.machine.Memref <> expected:193 var
+R17078:17081 Corelib.Init.Datatypes <> true constr
+R17087:17101 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R17103:17108 Kcert.Spec.machine.Memref <> actual:192 var
+R17110:17117 Kcert.Spec.machine.Memref <> expected:193 var
+R17164:17171 Stdlib.ZArith.BinInt Z eqb_eq thm
+R17164:17171 Stdlib.ZArith.BinInt Z eqb_eq thm
+prf 17192:17215 <> matches_constraints_spec
+binder 17226:17231 <> actual:194
+binder 17233:17240 <> expected:195
+R17285:17289 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R17280:17280 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17245:17263 Kcert.Spec.machine.Memref <> matches_constraints def
+R17265:17270 Kcert.Spec.machine.Memref <> actual:194 var
+R17272:17279 Kcert.Spec.machine.Memref <> expected:195 var
+R17281:17284 Corelib.Init.Datatypes <> true constr
+R17290:17296 Stdlib.Lists.List <> Forall2 ind
+R17321:17328 Kcert.Spec.machine.Memref <> expected:195 var
+R17314:17319 Kcert.Spec.machine.Memref <> actual:194 var
+R17298:17312 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R17481:17498 Stdlib.Bool.Bool <> andb_true_iff thm
+R17500:17522 Kcert.Spec.machine.Memref <> matches_constraint_spec thm
+R17481:17498 Stdlib.Bool.Bool <> andb_true_iff thm
+R17481:17498 Stdlib.Bool.Bool <> andb_true_iff thm
+R17500:17522 Kcert.Spec.machine.Memref <> matches_constraint_spec thm
+R17500:17522 Kcert.Spec.machine.Memref <> matches_constraint_spec thm
+prf 17613:17638 <> memref_cast_type_guarantee
+binder 17649:17650 <> iw:196
+binder 17652:17657 <> source:197
+binder 17659:17660 <> ty:198
+binder 17662:17667 <> result:199
+R17717:17720 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R17701:17701 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17672:17687 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R17689:17690 Kcert.Spec.machine.Memref <> iw:196 var
+R17692:17697 Kcert.Spec.machine.Memref <> source:197 var
+R17699:17700 Kcert.Spec.machine.Memref <> ty:198 var
+R17702:17709 Kcert.Spec.ir.ExecutionOutcome <> Returned constr
+R17711:17716 Kcert.Spec.machine.Memref <> result:199 var
+R17734:17737 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17727:17727 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17721:17726 Kcert.Spec.machine.Memref <> result:199 var
+R17728:17733 Kcert.Spec.machine.Memref <> source:197 var
+R17764:17769 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17738:17753 Kcert.Spec.machine.Memref <> descriptor_shape def
+R17755:17756 Kcert.Spec.machine.Memref <> iw:196 var
+R17758:17763 Kcert.Spec.machine.Memref <> result:199 var
+R17811:17814 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17789:17789 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17770:17781 Kcert.Spec.machine.Memref <> view_element proj
+R17783:17788 Kcert.Spec.machine.Memref <> result:199 var
+R17790:17807 Kcert.Spec.machine.Memref <> constraint_element proj
+R17809:17810 Kcert.Spec.machine.Memref <> ty:198 var
+R17852:17857 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17832:17832 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R17815:17824 Kcert.Spec.machine.Memref <> view_space proj
+R17826:17831 Kcert.Spec.machine.Memref <> result:199 var
+R17833:17848 Kcert.Spec.machine.Memref <> constraint_space proj
+R17850:17851 Kcert.Spec.machine.Memref <> ty:198 var
+R17917:17922 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17858:17872 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R17875:17885 Kcert.Spec.machine.Memref <> view_offset proj
+R17887:17892 Kcert.Spec.machine.Memref <> result:199 var
+R17896:17912 Kcert.Spec.machine.Memref <> constraint_offset proj
+R17914:17915 Kcert.Spec.machine.Memref <> ty:198 var
+R17992:17997 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17923:17929 Stdlib.Lists.List <> Forall2 ind
+R17970:17987 Kcert.Spec.machine.Memref <> constraint_extents proj
+R17989:17990 Kcert.Spec.machine.Memref <> ty:198 var
+R17948:17959 Kcert.Spec.machine.Memref <> view_extents proj
+R17961:17966 Kcert.Spec.machine.Memref <> result:199 var
+R17931:17945 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R18067:18073 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R18186:18186 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R17998:18004 Stdlib.Lists.List <> Forall2 ind
+R18045:18062 Kcert.Spec.machine.Memref <> constraint_strides proj
+R18064:18065 Kcert.Spec.machine.Memref <> ty:198 var
+R18023:18034 Kcert.Spec.machine.Memref <> view_strides proj
+R18036:18041 Kcert.Spec.machine.Memref <> result:199 var
+R18006:18020 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R18101:18104 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R18096:18096 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R18074:18092 Kcert.Spec.machine.Memref <> constraint_identity proj
+R18094:18095 Kcert.Spec.machine.Memref <> ty:198 var
+R18097:18100 Corelib.Init.Datatypes <> true constr
+R18105:18120 Kcert.Spec.machine.RankedLayout <> row_major_layout def
+R18123:18133 Kcert.Spec.machine.Memref <> view_offset proj
+R18135:18140 Kcert.Spec.machine.Memref <> result:199 var
+R18144:18155 Kcert.Spec.machine.Memref <> view_extents proj
+R18157:18162 Kcert.Spec.machine.Memref <> result:199 var
+R18166:18177 Kcert.Spec.machine.Memref <> view_strides proj
+R18179:18184 Kcert.Spec.machine.Memref <> result:199 var
+R18234:18249 Kcert.Spec.machine.Memref <> eval_memref_cast def
+R18500:18507 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18421:18428 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18362:18369 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18301:18304 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18269:18290 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R18305:18315 Kcert.Spec.machine.Memref <> storage_eqb def
+R18318:18329 Kcert.Spec.machine.Memref <> view_element proj
+R18340:18357 Kcert.Spec.machine.Memref <> constraint_element proj
+R18370:18378 Kcert.Spec.machine.Memref <> space_eqb def
+R18381:18390 Kcert.Spec.machine.Memref <> view_space proj
+R18401:18416 Kcert.Spec.machine.Memref <> constraint_space proj
+R18429:18435 Stdlib.Arith.PeanoNat Nat eqb def
+R18438:18443 Stdlib.Lists.List <> length abbrev
+R18446:18457 Kcert.Spec.machine.Memref <> view_extents proj
+R18469:18474 Stdlib.Lists.List <> length abbrev
+R18477:18494 Kcert.Spec.machine.Memref <> constraint_extents proj
+R18508:18514 Stdlib.Arith.PeanoNat Nat eqb def
+R18517:18522 Stdlib.Lists.List <> length abbrev
+R18525:18536 Kcert.Spec.machine.Memref <> view_strides proj
+R18548:18553 Stdlib.Lists.List <> length abbrev
+R18556:18573 Kcert.Spec.machine.Memref <> constraint_strides proj
+R18500:18507 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18421:18428 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18362:18369 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18301:18304 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18269:18290 Kcert.Spec.machine.Memref <> descriptor_shape_check def
+R18305:18315 Kcert.Spec.machine.Memref <> storage_eqb def
+R18318:18329 Kcert.Spec.machine.Memref <> view_element proj
+R18340:18357 Kcert.Spec.machine.Memref <> constraint_element proj
+R18370:18378 Kcert.Spec.machine.Memref <> space_eqb def
+R18381:18390 Kcert.Spec.machine.Memref <> view_space proj
+R18401:18416 Kcert.Spec.machine.Memref <> constraint_space proj
+R18429:18435 Stdlib.Arith.PeanoNat Nat eqb def
+R18438:18443 Stdlib.Lists.List <> length abbrev
+R18446:18457 Kcert.Spec.machine.Memref <> view_extents proj
+R18469:18474 Stdlib.Lists.List <> length abbrev
+R18477:18494 Kcert.Spec.machine.Memref <> constraint_extents proj
+R18508:18514 Stdlib.Arith.PeanoNat Nat eqb def
+R18517:18522 Stdlib.Lists.List <> length abbrev
+R18525:18536 Kcert.Spec.machine.Memref <> view_strides proj
+R18548:18553 Stdlib.Lists.List <> length abbrev
+R18556:18573 Kcert.Spec.machine.Memref <> constraint_strides proj
+R18829:18832 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18756:18763 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18683:18690 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18621:18638 Kcert.Spec.machine.Memref <> matches_constraint def
+R18641:18651 Kcert.Spec.machine.Memref <> view_offset proj
+R18662:18678 Kcert.Spec.machine.Memref <> constraint_offset proj
+R18691:18709 Kcert.Spec.machine.Memref <> matches_constraints def
+R18712:18723 Kcert.Spec.machine.Memref <> view_extents proj
+R18734:18751 Kcert.Spec.machine.Memref <> constraint_extents proj
+R18764:18782 Kcert.Spec.machine.Memref <> matches_constraints def
+R18785:18796 Kcert.Spec.machine.Memref <> view_strides proj
+R18807:18824 Kcert.Spec.machine.Memref <> constraint_strides proj
+R18833:18855 Kcert.Spec.machine.Memref <> descriptor_layout_check def
+R18829:18832 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18756:18763 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18683:18690 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R18621:18638 Kcert.Spec.machine.Memref <> matches_constraint def
+R18641:18651 Kcert.Spec.machine.Memref <> view_offset proj
+R18662:18678 Kcert.Spec.machine.Memref <> constraint_offset proj
+R18691:18709 Kcert.Spec.machine.Memref <> matches_constraints def
+R18712:18723 Kcert.Spec.machine.Memref <> view_extents proj
+R18734:18751 Kcert.Spec.machine.Memref <> constraint_extents proj
+R18764:18782 Kcert.Spec.machine.Memref <> matches_constraints def
+R18785:18796 Kcert.Spec.machine.Memref <> view_strides proj
+R18807:18824 Kcert.Spec.machine.Memref <> constraint_strides proj
+R18833:18855 Kcert.Spec.machine.Memref <> descriptor_layout_check def
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18948:18965 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R18992:19009 Stdlib.Bool.Bool <> andb_true_iff thm
+R19158:19158 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19139:19150 Kcert.Spec.machine.Memref <> view_element proj
+R19159:19176 Kcert.Spec.machine.Memref <> constraint_element proj
+R19158:19158 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19139:19150 Kcert.Spec.machine.Memref <> view_element proj
+R19159:19176 Kcert.Spec.machine.Memref <> constraint_element proj
+R19197:19208 Kcert.Spec.machine.Memref <> view_element proj
+R19219:19236 Kcert.Spec.machine.Memref <> constraint_element proj
+R19197:19208 Kcert.Spec.machine.Memref <> view_element proj
+R19219:19236 Kcert.Spec.machine.Memref <> constraint_element proj
+R19219:19236 Kcert.Spec.machine.Memref <> constraint_element proj
+R19219:19236 Kcert.Spec.machine.Memref <> constraint_element proj
+R19219:19236 Kcert.Spec.machine.Memref <> constraint_element proj
+R19274:19287 Kcert.Spec.machine.Memref <> space_eqb_spec thm
+R19274:19287 Kcert.Spec.machine.Memref <> space_eqb_spec thm
+R19335:19362 Kcert.Spec.machine.Memref <> descriptor_shape_check_sound thm
+R19335:19362 Kcert.Spec.machine.Memref <> descriptor_shape_check_sound thm
+R19439:19461 Kcert.Spec.machine.Memref <> matches_constraint_spec thm
+R19439:19461 Kcert.Spec.machine.Memref <> matches_constraint_spec thm
+R19490:19513 Kcert.Spec.machine.Memref <> matches_constraints_spec thm
+R19490:19513 Kcert.Spec.machine.Memref <> matches_constraints_spec thm
+R19542:19565 Kcert.Spec.machine.Memref <> matches_constraints_spec thm
+R19542:19565 Kcert.Spec.machine.Memref <> matches_constraints_spec thm
+R19601:19623 Kcert.Spec.machine.Memref <> descriptor_layout_check def
+R19655:19681 Kcert.Spec.machine.RankedLayout <> row_major_layout_check_spec thm
+R19655:19681 Kcert.Spec.machine.RankedLayout <> row_major_layout_check_spec thm
+prf 19706:19725 <> dot_row_major_offset
+binder 19736:19742 <> indices:200
+binder 19744:19750 <> extents:201
+R19784:19787 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R19769:19769 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19755:19760 Stdlib.Lists.List <> length abbrev
+R19762:19768 Kcert.Spec.machine.Memref <> indices:200 var
+R19770:19775 Stdlib.Lists.List <> length abbrev
+R19777:19783 Kcert.Spec.machine.Memref <> extents:201 var
+R19835:19835 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R19788:19798 Kcert.Spec.machine.Memref <> dot_indices def
+R19800:19806 Kcert.Spec.machine.Memref <> indices:200 var
+R19809:19825 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R19827:19833 Kcert.Spec.machine.Memref <> extents:201 var
+R19836:19851 Kcert.Spec.machine.RankedLayout <> row_major_offset def
+R19853:19859 Kcert.Spec.machine.Memref <> indices:200 var
+R19861:19867 Kcert.Spec.machine.Memref <> extents:201 var
+prf 20042:20074 <> identity_memref_indices_injective
+binder 20085:20088 <> view:202
+binder 20090:20096 <> indices:203
+binder 20098:20102 <> other:204
+R20182:20187 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20107:20122 Kcert.Spec.machine.RankedLayout <> row_major_layout def
+R20125:20135 Kcert.Spec.machine.Memref <> view_offset proj
+R20137:20140 Kcert.Spec.machine.Memref <> view:202 var
+R20144:20155 Kcert.Spec.machine.Memref <> view_extents proj
+R20157:20160 Kcert.Spec.machine.Memref <> view:202 var
+R20164:20175 Kcert.Spec.machine.Memref <> view_strides proj
+R20177:20180 Kcert.Spec.machine.Memref <> view:202 var
+R20234:20237 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20229:20229 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20188:20200 Kcert.Spec.machine.Memref <> indices_check def
+R20203:20214 Kcert.Spec.machine.Memref <> view_extents proj
+R20216:20219 Kcert.Spec.machine.Memref <> view:202 var
+R20222:20228 Kcert.Spec.machine.Memref <> indices:203 var
+R20230:20233 Corelib.Init.Datatypes <> true constr
+R20282:20287 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20277:20277 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20238:20250 Kcert.Spec.machine.Memref <> indices_check def
+R20253:20264 Kcert.Spec.machine.Memref <> view_extents proj
+R20266:20269 Kcert.Spec.machine.Memref <> view:202 var
+R20272:20276 Kcert.Spec.machine.Memref <> other:204 var
+R20278:20281 Corelib.Init.Datatypes <> true constr
+R20349:20352 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R20319:20319 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20288:20305 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R20307:20310 Kcert.Spec.machine.Memref <> view:202 var
+R20312:20318 Kcert.Spec.machine.Memref <> indices:203 var
+R20320:20337 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R20339:20342 Kcert.Spec.machine.Memref <> view:202 var
+R20344:20348 Kcert.Spec.machine.Memref <> other:204 var
+R20360:20360 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R20353:20359 Kcert.Spec.machine.Memref <> indices:203 var
+R20361:20365 Kcert.Spec.machine.Memref <> other:204 var
+R20438:20456 Kcert.Spec.machine.Memref <> indices_check_sound thm
+R20470:20488 Kcert.Spec.machine.Memref <> indices_check_sound thm
+R20438:20456 Kcert.Spec.machine.Memref <> indices_check_sound thm
+R20470:20488 Kcert.Spec.machine.Memref <> indices_check_sound thm
+R20514:20519 Corelib.Lists.ListDef <> Forall ind
+R20545:20556 Kcert.Spec.machine.Memref <> view_extents proj
+binder 20526:20531 <> extent:205
+R20535:20535 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R20536:20541 Kcert.Spec.machine.Memref <> extent:205 var
+R20514:20519 Corelib.Lists.ListDef <> Forall ind
+R20545:20556 Kcert.Spec.machine.Memref <> view_extents proj
+binder 20526:20531 <> extent:206
+R20535:20535 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R20536:20541 Kcert.Spec.machine.Memref <> extent:206 var
+R20662:20668 Stdlib.Lists.List <> Forall2 ind
+R20715:20726 Kcert.Spec.machine.Memref <> view_extents proj
+binder 20675:20679 <> index:207
+binder 20681:20686 <> extent:208
+R20690:20691 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20697:20697 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20692:20696 Kcert.Spec.machine.Memref <> index:207 var
+R20692:20696 Kcert.Spec.machine.Memref <> index:207 var
+R20698:20703 Kcert.Spec.machine.Memref <> extent:208 var
+R20662:20668 Stdlib.Lists.List <> Forall2 ind
+R20715:20726 Kcert.Spec.machine.Memref <> view_extents proj
+binder 20675:20679 <> index:209
+binder 20681:20686 <> extent:210
+R20690:20691 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20697:20697 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20692:20696 Kcert.Spec.machine.Memref <> index:209 var
+R20692:20696 Kcert.Spec.machine.Memref <> index:209 var
+R20698:20703 Kcert.Spec.machine.Memref <> extent:210 var
+R20834:20840 Stdlib.Lists.List <> Forall2 ind
+R20885:20896 Kcert.Spec.machine.Memref <> view_extents proj
+binder 20847:20851 <> index:211
+binder 20853:20858 <> extent:212
+R20862:20863 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20869:20869 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20864:20868 Kcert.Spec.machine.Memref <> index:211 var
+R20864:20868 Kcert.Spec.machine.Memref <> index:211 var
+R20870:20875 Kcert.Spec.machine.Memref <> extent:212 var
+R20834:20840 Stdlib.Lists.List <> Forall2 ind
+R20885:20896 Kcert.Spec.machine.Memref <> view_extents proj
+binder 20847:20851 <> index:213
+binder 20853:20858 <> extent:214
+R20862:20863 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20869:20869 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R20864:20868 Kcert.Spec.machine.Memref <> index:213 var
+R20864:20868 Kcert.Spec.machine.Memref <> index:213 var
+R20870:20875 Kcert.Spec.machine.Memref <> extent:214 var
+R20998:21015 Kcert.Spec.machine.Memref <> memref_byte_offset def
+R21102:21115 Stdlib.Lists.List <> Forall2_length thm
+R21056:21075 Kcert.Spec.machine.Memref <> dot_row_major_offset thm
+R21056:21075 Kcert.Spec.machine.Memref <> dot_row_major_offset thm
+R21102:21115 Stdlib.Lists.List <> Forall2_length thm
+R21056:21075 Kcert.Spec.machine.Memref <> dot_row_major_offset thm
+R21102:21115 Stdlib.Lists.List <> Forall2_length thm
+R21056:21075 Kcert.Spec.machine.Memref <> dot_row_major_offset thm
+R21056:21075 Kcert.Spec.machine.Memref <> dot_row_major_offset thm
+R21149:21149 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R21150:21157 Stdlib.ZArith.BinInt Z of_nat def
+R21160:21172 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R21175:21186 Kcert.Spec.machine.Memref <> view_element proj
+R21149:21149 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R21150:21157 Stdlib.ZArith.BinInt Z of_nat def
+R21160:21172 Kcert.Spec.machine.ByteEncoding <> storage_bytes def
+R21175:21186 Kcert.Spec.machine.Memref <> view_element proj
+R21211:21222 Kcert.Spec.machine.Memref <> view_element proj
+R21211:21222 Kcert.Spec.machine.Memref <> view_element proj
+R21250:21275 Kcert.Spec.machine.RankedLayout <> row_major_offset_injective thm
+R21250:21275 Kcert.Spec.machine.RankedLayout <> row_major_offset_injective thm

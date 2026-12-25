@@ -1,0 +1,371 @@
+DIGEST 6099c5e355a14fc7a1c47d76f2bcc40e
+FKcert.Spec.machine.RankedLayout
+R144:153 Stdlib.Lists.List <> <> lib
+R155:167 Stdlib.ZArith.ZArith <> <> lib
+R169:177 Stdlib.Bool.Bool <> <> lib
+R179:181 Stdlib.micromega.Lia <> <> lib
+R191:203 Stdlib.Lists.List ListNotations <> mod
+def 235:248 <> extent_product
+R259:262 Corelib.Init.Datatypes <> list ind
+R264:264 Corelib.Numbers.BinNums <> Z ind
+binder 251:257 <> extents:1
+R269:269 Corelib.Numbers.BinNums <> Z ind
+R282:288 Kcert.Spec.machine.RankedLayout <> extents:1 var
+R295:296 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R309:310 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R323:323 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R324:337 Kcert.Spec.machine.RankedLayout <> extent_product:2 def
+def 358:374 <> row_major_strides
+R385:388 Corelib.Init.Datatypes <> list ind
+R390:390 Corelib.Numbers.BinNums <> Z ind
+binder 377:383 <> extents:4
+R395:398 Corelib.Init.Datatypes <> list ind
+R400:400 Corelib.Numbers.BinNums <> Z ind
+R413:419 Kcert.Spec.machine.RankedLayout <> extents:4 var
+R426:427 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R430:431 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R436:437 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R463:464 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R444:457 Kcert.Spec.machine.RankedLayout <> extent_product def
+R465:481 Kcert.Spec.machine.RankedLayout <> row_major_strides:5 def
+def 502:511 <> z_list_eqb
+R518:521 Corelib.Init.Datatypes <> list ind
+R523:523 Corelib.Numbers.BinNums <> Z ind
+binder 514:514 <> a:7
+binder 516:516 <> b:8
+R528:531 Corelib.Init.Datatypes <> bool ind
+R546:546 Kcert.Spec.machine.RankedLayout <> b:8 var
+R544:544 Kcert.Spec.machine.RankedLayout <> a:7 var
+R553:554 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R556:557 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R560:563 Corelib.Init.Datatypes <> true constr
+R568:569 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R574:575 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R589:592 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R580:584 Stdlib.ZArith.BinInt Z eqb def
+R593:602 Kcert.Spec.machine.RankedLayout <> z_list_eqb:9 def
+R617:621 Corelib.Init.Datatypes <> false constr
+prf 634:648 <> z_list_eqb_spec
+binder 659:659 <> a:12
+binder 661:661 <> b:13
+R682:686 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R677:677 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R663:672 Kcert.Spec.machine.RankedLayout <> z_list_eqb def
+R674:674 Kcert.Spec.machine.RankedLayout <> a:12 var
+R676:676 Kcert.Spec.machine.RankedLayout <> b:13 var
+R678:681 Corelib.Init.Datatypes <> true constr
+R688:688 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R687:687 Kcert.Spec.machine.RankedLayout <> a:12 var
+R689:689 Kcert.Spec.machine.RankedLayout <> b:13 var
+R804:821 Stdlib.Bool.Bool <> andb_true_iff thm
+R823:830 Stdlib.ZArith.BinInt Z eqb_eq thm
+R804:821 Stdlib.Bool.Bool <> andb_true_iff thm
+R804:821 Stdlib.Bool.Bool <> andb_true_iff thm
+R823:830 Stdlib.ZArith.BinInt Z eqb_eq thm
+R823:830 Stdlib.ZArith.BinInt Z eqb_eq thm
+def 914:929 <> row_major_layout
+binder 931:936 <> offset:14
+binder 938:944 <> extents:15
+binder 946:952 <> strides:16
+R972:975 Corelib.Init.Logic <> ::type_scope:x_'/\'_x not
+R970:970 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R964:969 Kcert.Spec.machine.RankedLayout <> offset:14 var
+R983:983 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R976:982 Kcert.Spec.machine.RankedLayout <> strides:16 var
+R984:1000 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R1002:1008 Kcert.Spec.machine.RankedLayout <> extents:15 var
+def 1022:1043 <> row_major_layout_check
+binder 1045:1050 <> offset:17
+binder 1052:1058 <> extents:18
+binder 1060:1066 <> strides:19
+R1070:1073 Corelib.Init.Datatypes <> bool ind
+R1092:1095 Corelib.Init.Datatypes <> ::bool_scope:x_'&&'_x not
+R1078:1082 Stdlib.ZArith.BinInt Z eqb def
+R1084:1089 Kcert.Spec.machine.RankedLayout <> offset:17 var
+R1096:1105 Kcert.Spec.machine.RankedLayout <> z_list_eqb def
+R1107:1113 Kcert.Spec.machine.RankedLayout <> strides:19 var
+R1116:1132 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R1134:1140 Kcert.Spec.machine.RankedLayout <> extents:18 var
+prf 1150:1176 <> row_major_layout_check_spec
+binder 1187:1192 <> offset:20
+binder 1194:1200 <> extents:21
+binder 1202:1208 <> strides:22
+R1263:1267 Corelib.Init.Logic <> ::type_scope:x_'<->'_x not
+R1258:1258 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1213:1234 Kcert.Spec.machine.RankedLayout <> row_major_layout_check def
+R1236:1241 Kcert.Spec.machine.RankedLayout <> offset:20 var
+R1243:1249 Kcert.Spec.machine.RankedLayout <> extents:21 var
+R1251:1257 Kcert.Spec.machine.RankedLayout <> strides:22 var
+R1259:1262 Corelib.Init.Datatypes <> true constr
+R1268:1283 Kcert.Spec.machine.RankedLayout <> row_major_layout def
+R1285:1290 Kcert.Spec.machine.RankedLayout <> offset:20 var
+R1292:1298 Kcert.Spec.machine.RankedLayout <> extents:21 var
+R1300:1306 Kcert.Spec.machine.RankedLayout <> strides:22 var
+R1330:1351 Kcert.Spec.machine.RankedLayout <> row_major_layout_check def
+R1353:1368 Kcert.Spec.machine.RankedLayout <> row_major_layout def
+R1378:1395 Stdlib.Bool.Bool <> andb_true_iff thm
+R1397:1404 Stdlib.ZArith.BinInt Z eqb_eq thm
+R1406:1420 Kcert.Spec.machine.RankedLayout <> z_list_eqb_spec thm
+R1378:1395 Stdlib.Bool.Bool <> andb_true_iff thm
+R1378:1395 Stdlib.Bool.Bool <> andb_true_iff thm
+R1397:1404 Stdlib.ZArith.BinInt Z eqb_eq thm
+R1397:1404 Stdlib.ZArith.BinInt Z eqb_eq thm
+R1406:1420 Kcert.Spec.machine.RankedLayout <> z_list_eqb_spec thm
+R1406:1420 Kcert.Spec.machine.RankedLayout <> z_list_eqb_spec thm
+prf 1440:1463 <> row_major_strides_length
+binder 1474:1480 <> extents:23
+R1516:1516 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R1482:1487 Corelib.Init.Datatypes <> length def
+R1490:1506 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R1508:1514 Kcert.Spec.machine.RankedLayout <> extents:23 var
+R1517:1522 Corelib.Init.Datatypes <> length def
+R1524:1530 Kcert.Spec.machine.RankedLayout <> extents:23 var
+prf 1585:1607 <> extent_product_positive
+binder 1618:1624 <> extents:24
+R1663:1666 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1626:1631 Corelib.Lists.ListDef <> Forall ind
+R1656:1662 Kcert.Spec.machine.RankedLayout <> extents:24 var
+binder 1638:1643 <> extent:25
+R1647:1647 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1648:1653 Kcert.Spec.machine.RankedLayout <> extent:25 var
+R1668:1668 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1669:1682 Kcert.Spec.machine.RankedLayout <> extent_product def
+R1684:1690 Kcert.Spec.machine.RankedLayout <> extents:24 var
+prf 1749:1774 <> row_major_strides_positive
+binder 1785:1791 <> extents:26
+R1830:1833 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1793:1798 Corelib.Lists.ListDef <> Forall ind
+R1823:1829 Kcert.Spec.machine.RankedLayout <> extents:26 var
+binder 1805:1810 <> extent:27
+R1814:1814 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1815:1820 Kcert.Spec.machine.RankedLayout <> extent:27 var
+R1834:1839 Corelib.Lists.ListDef <> Forall ind
+R1865:1881 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R1883:1889 Kcert.Spec.machine.RankedLayout <> extents:26 var
+binder 1846:1851 <> stride:28
+R1855:1855 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1856:1861 Kcert.Spec.machine.RankedLayout <> stride:28 var
+R1952:1974 Kcert.Spec.machine.RankedLayout <> extent_product_positive thm
+R1952:1974 Kcert.Spec.machine.RankedLayout <> extent_product_positive thm
+def 2014:2029 <> row_major_offset
+binder 2031:2037 <> indices:29
+binder 2039:2045 <> extents:30
+R2049:2049 Corelib.Numbers.BinNums <> Z ind
+R2070:2076 Kcert.Spec.machine.RankedLayout <> extents:30 var
+R2062:2068 Kcert.Spec.machine.RankedLayout <> indices:29 var
+R2084:2085 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2090:2091 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R2115:2115 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2097:2097 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2098:2111 Kcert.Spec.machine.RankedLayout <> extent_product def
+R2116:2131 Kcert.Spec.machine.RankedLayout <> row_major_offset:31 def
+prf 2161:2183 <> row_major_offset_bounds
+binder 2194:2200 <> indices:34
+binder 2202:2208 <> extents:35
+R2250:2253 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2213:2218 Corelib.Lists.ListDef <> Forall ind
+R2243:2249 Kcert.Spec.machine.RankedLayout <> extents:35 var
+binder 2225:2230 <> extent:36
+R2234:2234 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2235:2240 Kcert.Spec.machine.RankedLayout <> extent:36 var
+R2313:2318 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2254:2260 Stdlib.Lists.List <> Forall2 ind
+R2306:2312 Kcert.Spec.machine.RankedLayout <> extents:35 var
+R2298:2304 Kcert.Spec.machine.RankedLayout <> indices:34 var
+binder 2267:2271 <> index:37
+binder 2273:2278 <> extent:38
+R2282:2283 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2289:2289 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2284:2288 Kcert.Spec.machine.RankedLayout <> index:37 var
+R2284:2288 Kcert.Spec.machine.RankedLayout <> index:37 var
+R2290:2295 Kcert.Spec.machine.RankedLayout <> extent:38 var
+R2320:2321 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2354:2354 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2322:2337 Kcert.Spec.machine.RankedLayout <> row_major_offset def
+R2339:2345 Kcert.Spec.machine.RankedLayout <> indices:34 var
+R2347:2353 Kcert.Spec.machine.RankedLayout <> extents:35 var
+R2322:2337 Kcert.Spec.machine.RankedLayout <> row_major_offset def
+R2339:2345 Kcert.Spec.machine.RankedLayout <> indices:34 var
+R2347:2353 Kcert.Spec.machine.RankedLayout <> extents:35 var
+R2355:2368 Kcert.Spec.machine.RankedLayout <> extent_product def
+R2370:2376 Kcert.Spec.machine.RankedLayout <> extents:35 var
+R2480:2502 Kcert.Spec.machine.RankedLayout <> extent_product_positive thm
+R2480:2502 Kcert.Spec.machine.RankedLayout <> extent_product_positive thm
+prf 2564:2589 <> row_major_offset_injective
+binder 2600:2606 <> indices:39
+binder 2608:2612 <> other:40
+binder 2614:2620 <> extents:41
+R2662:2667 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2625:2630 Corelib.Lists.ListDef <> Forall ind
+R2655:2661 Kcert.Spec.machine.RankedLayout <> extents:41 var
+binder 2637:2642 <> extent:42
+R2646:2646 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2647:2652 Kcert.Spec.machine.RankedLayout <> extent:42 var
+R2727:2732 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2668:2674 Stdlib.Lists.List <> Forall2 ind
+R2720:2726 Kcert.Spec.machine.RankedLayout <> extents:41 var
+R2712:2718 Kcert.Spec.machine.RankedLayout <> indices:39 var
+binder 2681:2685 <> index:43
+binder 2687:2692 <> extent:44
+R2696:2697 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2703:2703 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2698:2702 Kcert.Spec.machine.RankedLayout <> index:43 var
+R2698:2702 Kcert.Spec.machine.RankedLayout <> index:43 var
+R2704:2709 Kcert.Spec.machine.RankedLayout <> extent:44 var
+R2790:2795 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2733:2739 Stdlib.Lists.List <> Forall2 ind
+R2783:2789 Kcert.Spec.machine.RankedLayout <> extents:41 var
+R2777:2781 Kcert.Spec.machine.RankedLayout <> other:40 var
+binder 2746:2750 <> index:45
+binder 2752:2757 <> extent:46
+R2761:2762 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2768:2768 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x_'<'_x not
+R2763:2767 Kcert.Spec.machine.RankedLayout <> index:45 var
+R2763:2767 Kcert.Spec.machine.RankedLayout <> index:45 var
+R2769:2774 Kcert.Spec.machine.RankedLayout <> extent:46 var
+R2859:2862 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2828:2828 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2796:2811 Kcert.Spec.machine.RankedLayout <> row_major_offset def
+R2813:2819 Kcert.Spec.machine.RankedLayout <> indices:39 var
+R2821:2827 Kcert.Spec.machine.RankedLayout <> extents:41 var
+R2829:2844 Kcert.Spec.machine.RankedLayout <> row_major_offset def
+R2846:2850 Kcert.Spec.machine.RankedLayout <> other:40 var
+R2852:2858 Kcert.Spec.machine.RankedLayout <> extents:41 var
+R2870:2870 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R2863:2869 Kcert.Spec.machine.RankedLayout <> indices:39 var
+R2871:2875 Kcert.Spec.machine.RankedLayout <> other:40 var
+R3082:3104 Kcert.Spec.machine.RankedLayout <> extent_product_positive thm
+R3082:3104 Kcert.Spec.machine.RankedLayout <> extent_product_positive thm
+R3138:3160 Kcert.Spec.machine.RankedLayout <> row_major_offset_bounds thm
+R3138:3160 Kcert.Spec.machine.RankedLayout <> row_major_offset_bounds thm
+R3196:3218 Kcert.Spec.machine.RankedLayout <> row_major_offset_bounds thm
+R3196:3218 Kcert.Spec.machine.RankedLayout <> row_major_offset_bounds thm
+R3254:3254 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3254:3254 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+def 3340:3362 <> optional_extent_product
+R3373:3376 Corelib.Init.Datatypes <> list ind
+R3379:3384 Corelib.Init.Datatypes <> option ind
+R3386:3386 Corelib.Numbers.BinNums <> Z ind
+binder 3365:3371 <> extents:47
+R3392:3397 Corelib.Init.Datatypes <> option ind
+R3399:3399 Corelib.Numbers.BinNums <> Z ind
+R3412:3418 Kcert.Spec.machine.RankedLayout <> extents:47 var
+R3425:3426 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3429:3432 Corelib.Init.Datatypes <> Some constr
+R3444:3445 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3438:3441 Corelib.Init.Datatypes <> Some constr
+R3458:3480 Kcert.Spec.machine.RankedLayout <> optional_extent_product:48 def
+R3492:3495 Corelib.Init.Datatypes <> Some constr
+R3500:3503 Corelib.Init.Datatypes <> Some constr
+R3507:3507 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3513:3516 Corelib.Init.Datatypes <> None constr
+R3519:3522 Corelib.Init.Datatypes <> None constr
+R3534:3535 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3530:3533 Corelib.Init.Datatypes <> None constr
+R3539:3542 Corelib.Init.Datatypes <> None constr
+def 3558:3582 <> partial_row_major_strides
+R3593:3596 Corelib.Init.Datatypes <> list ind
+R3599:3604 Corelib.Init.Datatypes <> option ind
+R3606:3606 Corelib.Numbers.BinNums <> Z ind
+binder 3585:3591 <> extents:50
+R3612:3615 Corelib.Init.Datatypes <> list ind
+R3618:3623 Corelib.Init.Datatypes <> option ind
+R3625:3625 Corelib.Numbers.BinNums <> Z ind
+R3639:3645 Kcert.Spec.machine.RankedLayout <> extents:50 var
+R3652:3653 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3656:3657 Stdlib.Lists.List ListNotations ::list_scope:'['_']' not
+R3662:3663 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3698:3699 Corelib.Init.Datatypes <> ::list_scope:x_'::'_x not
+R3670:3692 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R3700:3724 Kcert.Spec.machine.RankedLayout <> partial_row_major_strides:51 def
+prf 3742:3773 <> partial_row_major_strides_length
+binder 3784:3790 <> extents:53
+R3834:3834 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3792:3797 Corelib.Init.Datatypes <> length def
+R3800:3824 Kcert.Spec.machine.RankedLayout <> partial_row_major_strides def
+R3826:3832 Kcert.Spec.machine.RankedLayout <> extents:53 var
+R3835:3840 Corelib.Init.Datatypes <> length def
+R3842:3848 Kcert.Spec.machine.RankedLayout <> extents:53 var
+prf 3903:3931 <> optional_extent_product_exact
+binder 3942:3948 <> extents:54
+R4000:4000 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R3953:3975 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R3978:3980 Corelib.Lists.ListDef <> map def
+R3992:3998 Kcert.Spec.machine.RankedLayout <> extents:54 var
+R3984:3987 Corelib.Init.Datatypes <> Some constr
+R3989:3989 Corelib.Numbers.BinNums <> Z ind
+R4001:4004 Corelib.Init.Datatypes <> Some constr
+R4007:4020 Kcert.Spec.machine.RankedLayout <> extent_product def
+R4022:4028 Kcert.Spec.machine.RankedLayout <> extents:54 var
+prf 4117:4147 <> partial_row_major_strides_exact
+binder 4158:4164 <> extents:55
+R4218:4218 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4169:4193 Kcert.Spec.machine.RankedLayout <> partial_row_major_strides def
+R4196:4198 Corelib.Lists.ListDef <> map def
+R4210:4216 Kcert.Spec.machine.RankedLayout <> extents:55 var
+R4202:4205 Corelib.Init.Datatypes <> Some constr
+R4207:4207 Corelib.Numbers.BinNums <> Z ind
+R4219:4221 Corelib.Lists.ListDef <> map def
+R4234:4250 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R4252:4258 Kcert.Spec.machine.RankedLayout <> extents:55 var
+R4225:4228 Corelib.Init.Datatypes <> Some constr
+R4230:4230 Corelib.Numbers.BinNums <> Z ind
+R4312:4340 Kcert.Spec.machine.RankedLayout <> optional_extent_product_exact thm
+R4312:4340 Kcert.Spec.machine.RankedLayout <> optional_extent_product_exact thm
+R4312:4340 Kcert.Spec.machine.RankedLayout <> optional_extent_product_exact thm
+def 4382:4396 <> known_dimension
+R4406:4406 Corelib.Numbers.BinNums <> Z ind
+binder 4399:4404 <> actual:56
+R4421:4426 Corelib.Init.Datatypes <> option ind
+R4428:4428 Corelib.Numbers.BinNums <> Z ind
+binder 4410:4419 <> constraint:57
+R4449:4458 Kcert.Spec.machine.RankedLayout <> constraint:57 var
+R4465:4468 Corelib.Init.Datatypes <> None constr
+R4471:4474 Corelib.Init.Logic <> True ind
+R4478:4481 Corelib.Init.Datatypes <> Some constr
+R4496:4496 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4490:4495 Kcert.Spec.machine.RankedLayout <> actual:56 var
+prf 4514:4542 <> optional_extent_product_sound
+binder 4553:4559 <> extents:59
+binder 4561:4571 <> constraints:60
+R4619:4622 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4576:4582 Stdlib.Lists.List <> Forall2 ind
+R4608:4618 Kcert.Spec.machine.RankedLayout <> constraints:60 var
+R4600:4606 Kcert.Spec.machine.RankedLayout <> extents:59 var
+R4584:4598 Kcert.Spec.machine.RankedLayout <> known_dimension def
+binder 4630:4636 <> product:61
+R4689:4692 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4676:4676 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4641:4663 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R4665:4675 Kcert.Spec.machine.RankedLayout <> constraints:60 var
+R4677:4680 Corelib.Init.Datatypes <> Some constr
+R4682:4688 Kcert.Spec.machine.RankedLayout <> product:61 var
+R4715:4715 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R4693:4706 Kcert.Spec.machine.RankedLayout <> extent_product def
+R4708:4714 Kcert.Spec.machine.RankedLayout <> extents:59 var
+R4716:4722 Kcert.Spec.machine.RankedLayout <> product:61 var
+R4915:4937 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R4915:4937 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R5029:5035 Corelib.Init.Logic <> eq_refl constr
+R5029:5035 Corelib.Init.Logic <> eq_refl constr
+R5029:5035 Corelib.Init.Logic <> eq_refl constr
+prf 5064:5094 <> partial_row_major_strides_sound
+binder 5105:5111 <> extents:62
+binder 5113:5123 <> constraints:63
+R5171:5176 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R5128:5134 Stdlib.Lists.List <> Forall2 ind
+R5160:5170 Kcert.Spec.machine.RankedLayout <> constraints:63 var
+R5152:5158 Kcert.Spec.machine.RankedLayout <> extents:62 var
+R5136:5150 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R5177:5183 Stdlib.Lists.List <> Forall2 ind
+R5230:5254 Kcert.Spec.machine.RankedLayout <> partial_row_major_strides def
+R5256:5266 Kcert.Spec.machine.RankedLayout <> constraints:63 var
+R5202:5218 Kcert.Spec.machine.RankedLayout <> row_major_strides def
+R5220:5226 Kcert.Spec.machine.RankedLayout <> extents:62 var
+R5185:5199 Kcert.Spec.machine.RankedLayout <> known_dimension def
+R5363:5385 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R5423:5451 Kcert.Spec.machine.RankedLayout <> optional_extent_product_sound thm
+R5471:5471 Corelib.Init.Logic <> I constr
+R5363:5385 Kcert.Spec.machine.RankedLayout <> optional_extent_product def
+R5423:5451 Kcert.Spec.machine.RankedLayout <> optional_extent_product_sound thm
+R5471:5471 Corelib.Init.Logic <> I constr

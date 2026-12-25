@@ -1,0 +1,663 @@
+DIGEST de67c56072f7f11b6b9565b4214f495e
+FKcert.Spec.ir.AccumulationBudget
+R244:256 Stdlib.ZArith.ZArith <> <> lib
+R258:260 Stdlib.micromega.Lia <> <> lib
+def 295:305 <> budget_ceil
+binder 307:315 <> numerator:1
+binder 317:327 <> denominator:2
+R332:332 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R356:357 Stdlib.ZArith.BinInt <> ::Z_scope:x_'/'_x not
+R354:354 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R342:342 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R333:341 Kcert.Spec.ir.AccumulationBudget <> numerator:1 var
+R343:353 Kcert.Spec.ir.AccumulationBudget <> denominator:2 var
+R358:368 Kcert.Spec.ir.AccumulationBudget <> denominator:2 var
+prf 377:393 <> budget_ceil_upper
+binder 404:412 <> numerator:3
+binder 414:424 <> denominator:4
+R442:445 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R430:430 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R431:441 Kcert.Spec.ir.AccumulationBudget <> denominator:4 var
+R455:456 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R446:454 Kcert.Spec.ir.AccumulationBudget <> numerator:3 var
+R468:468 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R457:467 Kcert.Spec.ir.AccumulationBudget <> denominator:4 var
+R469:479 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R481:489 Kcert.Spec.ir.AccumulationBudget <> numerator:3 var
+R491:501 Kcert.Spec.ir.AccumulationBudget <> denominator:4 var
+R552:562 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R579:587 Stdlib.ZArith.BinInt Z div_mod thm
+R611:611 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R599:599 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R579:587 Stdlib.ZArith.BinInt Z div_mod thm
+R611:611 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R599:599 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R654:668 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R692:692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R680:680 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R654:668 Stdlib.ZArith.BinInt Z mod_pos_bound thm
+R692:692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R680:680 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 728:750 <> budget_ceil_nonnegative
+binder 761:769 <> numerator:5
+binder 771:781 <> denominator:6
+R798:801 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R787:788 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R789:797 Kcert.Spec.ir.AccumulationBudget <> numerator:5 var
+R815:818 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R803:803 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R804:814 Kcert.Spec.ir.AccumulationBudget <> denominator:6 var
+R820:821 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R822:832 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R834:842 Kcert.Spec.ir.AccumulationBudget <> numerator:5 var
+R844:854 Kcert.Spec.ir.AccumulationBudget <> denominator:6 var
+R878:888 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R896:904 Stdlib.ZArith.BinInt Z div_pos thm
+R896:904 Stdlib.ZArith.BinInt Z div_pos thm
+prf 922:937 <> budget_ceil_mono
+binder 948:948 <> x:7
+binder 950:950 <> y:8
+binder 952:962 <> denominator:9
+R971:974 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R968:969 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R967:967 Kcert.Spec.ir.AccumulationBudget <> x:7 var
+R970:970 Kcert.Spec.ir.AccumulationBudget <> y:8 var
+R988:991 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R976:976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R977:987 Kcert.Spec.ir.AccumulationBudget <> denominator:9 var
+R1017:1018 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R992:1002 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R1004:1004 Kcert.Spec.ir.AccumulationBudget <> x:7 var
+R1006:1016 Kcert.Spec.ir.AccumulationBudget <> denominator:9 var
+R1019:1029 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R1031:1031 Kcert.Spec.ir.AccumulationBudget <> y:8 var
+R1033:1043 Kcert.Spec.ir.AccumulationBudget <> denominator:9 var
+R1067:1077 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R1085:1097 Stdlib.ZArith.BinInt Z div_le_mono thm
+R1085:1097 Stdlib.ZArith.BinInt Z div_le_mono thm
+def 1119:1143 <> accumulation_error_budget
+binder 1145:1149 <> steps:10
+binder 1151:1161 <> denominator:11
+binder 1163:1167 <> noise:12
+binder 1169:1172 <> norm:13
+R1176:1176 Corelib.Numbers.BinNums <> Z ind
+R1189:1193 Kcert.Spec.ir.AccumulationBudget <> steps:10 var
+R1204:1204 Corelib.Init.Datatypes <> O constr
+R1213:1213 Corelib.Init.Datatypes <> S constr
+R1235:1259 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget:14 def
+R1284:1287 Kcert.Spec.ir.AccumulationBudget <> norm:13 var
+R1278:1282 Kcert.Spec.ir.AccumulationBudget <> noise:12 var
+R1266:1276 Kcert.Spec.ir.AccumulationBudget <> denominator:11 var
+binder 1225:1232 <> previous:16
+R1344:1344 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1304:1304 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1296:1303 Kcert.Spec.ir.AccumulationBudget <> previous:16 var
+R1305:1315 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R1322:1322 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1318:1321 Kcert.Spec.ir.AccumulationBudget <> norm:13 var
+R1323:1330 Kcert.Spec.ir.AccumulationBudget <> previous:16 var
+R1333:1343 Kcert.Spec.ir.AccumulationBudget <> denominator:11 var
+R1345:1349 Kcert.Spec.ir.AccumulationBudget <> noise:12 var
+prf 1364:1393 <> accumulation_error_nonnegative
+binder 1404:1408 <> steps:17
+binder 1410:1420 <> denominator:18
+binder 1422:1426 <> noise:19
+binder 1428:1431 <> norm:20
+R1449:1452 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1437:1437 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R1438:1448 Kcert.Spec.ir.AccumulationBudget <> denominator:18 var
+R1461:1464 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1454:1455 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1456:1460 Kcert.Spec.ir.AccumulationBudget <> noise:19 var
+R1472:1477 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1466:1467 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1468:1471 Kcert.Spec.ir.AccumulationBudget <> norm:20 var
+R1479:1480 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R1481:1505 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1507:1511 Kcert.Spec.ir.AccumulationBudget <> steps:17 var
+R1513:1523 Kcert.Spec.ir.AccumulationBudget <> denominator:18 var
+R1525:1529 Kcert.Spec.ir.AccumulationBudget <> noise:19 var
+R1531:1534 Kcert.Spec.ir.AccumulationBudget <> norm:20 var
+R1650:1672 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R1679:1679 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1680:1704 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R1650:1672 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_nonnegative thm
+R1679:1679 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R1680:1704 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+ind 1787:1806 <> rounded_accumulation
+constr 1860:1882 <> RoundedAccumulationZero
+constr 1938:1960 <> RoundedAccumulationStep
+binder 1808:1818 <> denominator:21
+binder 1820:1824 <> noise:22
+binder 1826:1829 <> norm:23
+R1836:1839 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1833:1835 Corelib.Init.Datatypes <> nat ind
+R1841:1844 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1840:1840 Corelib.Numbers.BinNums <> Z ind
+R1846:1849 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R1845:1845 Corelib.Numbers.BinNums <> Z ind
+R1886:1905 Kcert.Spec.ir.AccumulationBudget <> rounded_accumulation:24 ind
+R1930:1930 Corelib.Init.Datatypes <> O constr
+R1925:1928 Kcert.Spec.ir.AccumulationBudget <> norm:23 var
+R1919:1923 Kcert.Spec.ir.AccumulationBudget <> noise:22 var
+R1907:1917 Kcert.Spec.ir.AccumulationBudget <> denominator:21 var
+binder 1971:1975 <> count:26
+binder 1977:1981 <> ideal:27
+binder 1983:1988 <> actual:28
+binder 1990:1993 <> term:29
+binder 1995:1998 <> next:30
+R2067:2074 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2005:2024 Kcert.Spec.ir.AccumulationBudget <> rounded_accumulation:24 ind
+R2061:2066 Kcert.Spec.ir.AccumulationBudget <> actual:28 var
+R2055:2059 Kcert.Spec.ir.AccumulationBudget <> ideal:27 var
+R2049:2053 Kcert.Spec.ir.AccumulationBudget <> count:26 var
+R2044:2047 Kcert.Spec.ir.AccumulationBudget <> norm:23 var
+R2038:2042 Kcert.Spec.ir.AccumulationBudget <> noise:22 var
+R2026:2036 Kcert.Spec.ir.AccumulationBudget <> denominator:21 var
+R2099:2106 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2093:2094 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2075:2079 Stdlib.ZArith.BinInt Z abs def
+R2087:2087 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2082:2086 Kcert.Spec.ir.AccumulationBudget <> ideal:27 var
+R2088:2091 Kcert.Spec.ir.AccumulationBudget <> term:29 var
+R2095:2098 Kcert.Spec.ir.AccumulationBudget <> norm:23 var
+R2184:2191 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2145:2146 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2118:2118 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2107:2117 Kcert.Spec.ir.AccumulationBudget <> denominator:21 var
+R2119:2123 Stdlib.ZArith.BinInt Z abs def
+R2130:2131 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2143:2143 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2126:2129 Kcert.Spec.ir.AccumulationBudget <> next:30 var
+R2138:2138 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2132:2137 Kcert.Spec.ir.AccumulationBudget <> actual:28 var
+R2139:2142 Kcert.Spec.ir.AccumulationBudget <> term:29 var
+R2166:2166 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2147:2151 Stdlib.ZArith.BinInt Z abs def
+R2160:2160 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2154:2159 Kcert.Spec.ir.AccumulationBudget <> actual:28 var
+R2161:2164 Kcert.Spec.ir.AccumulationBudget <> term:29 var
+R2178:2178 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R2167:2177 Kcert.Spec.ir.AccumulationBudget <> denominator:21 var
+R2179:2183 Kcert.Spec.ir.AccumulationBudget <> noise:22 var
+R2192:2211 Kcert.Spec.ir.AccumulationBudget <> rounded_accumulation:24 ind
+R2259:2262 Kcert.Spec.ir.AccumulationBudget <> next:30 var
+R2252:2252 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2247:2251 Kcert.Spec.ir.AccumulationBudget <> ideal:27 var
+R2253:2256 Kcert.Spec.ir.AccumulationBudget <> term:29 var
+R2237:2237 Corelib.Init.Datatypes <> S constr
+R2239:2243 Kcert.Spec.ir.AccumulationBudget <> count:26 var
+R2231:2234 Kcert.Spec.ir.AccumulationBudget <> norm:23 var
+R2225:2229 Kcert.Spec.ir.AccumulationBudget <> noise:22 var
+R2213:2223 Kcert.Spec.ir.AccumulationBudget <> denominator:21 var
+scheme 1787:1806 <> rounded_accumulation_ind
+scheme 1787:1806 <> rounded_accumulation_sind
+prf 2274:2299 <> rounded_accumulation_error
+binder 2310:2320 <> denominator:31
+binder 2322:2326 <> noise:32
+binder 2328:2331 <> norm:33
+binder 2333:2337 <> count:34
+binder 2339:2343 <> ideal:35
+binder 2345:2350 <> actual:36
+R2368:2371 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2356:2356 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R2357:2367 Kcert.Spec.ir.AccumulationBudget <> denominator:31 var
+R2380:2383 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2373:2374 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2375:2379 Kcert.Spec.ir.AccumulationBudget <> noise:32 var
+R2391:2396 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2385:2386 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2387:2390 Kcert.Spec.ir.AccumulationBudget <> norm:33 var
+R2459:2464 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R2397:2416 Kcert.Spec.ir.AccumulationBudget <> rounded_accumulation ind
+R2418:2428 Kcert.Spec.ir.AccumulationBudget <> denominator:31 var
+R2430:2434 Kcert.Spec.ir.AccumulationBudget <> noise:32 var
+R2436:2439 Kcert.Spec.ir.AccumulationBudget <> norm:33 var
+R2441:2445 Kcert.Spec.ir.AccumulationBudget <> count:34 var
+R2447:2451 Kcert.Spec.ir.AccumulationBudget <> ideal:35 var
+R2453:2458 Kcert.Spec.ir.AccumulationBudget <> actual:36 var
+R2485:2486 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2465:2469 Stdlib.ZArith.BinInt Z abs def
+R2478:2478 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2472:2477 Kcert.Spec.ir.AccumulationBudget <> actual:36 var
+R2479:2483 Kcert.Spec.ir.AccumulationBudget <> ideal:35 var
+R2487:2511 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2513:2517 Kcert.Spec.ir.AccumulationBudget <> count:34 var
+R2519:2529 Kcert.Spec.ir.AccumulationBudget <> denominator:31 var
+R2531:2535 Kcert.Spec.ir.AccumulationBudget <> noise:32 var
+R2537:2540 Kcert.Spec.ir.AccumulationBudget <> norm:33 var
+R2724:2748 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2771:2795 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2771:2795 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R2866:2867 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2848:2852 Stdlib.ZArith.BinInt Z abs def
+R2860:2860 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2872:2872 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2866:2867 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R2848:2852 Stdlib.ZArith.BinInt Z abs def
+R2860:2860 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2872:2872 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2905:2905 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2918:2918 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2931:2933 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2944:2944 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2925:2925 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2939:2939 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2905:2905 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2918:2918 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2931:2933 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2944:2944 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2925:2925 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R2939:2939 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2974:2987 Stdlib.ZArith.BinInt Z abs_triangle thm
+R2996:2996 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3010:3010 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R2974:2987 Stdlib.ZArith.BinInt Z abs_triangle thm
+R2996:2996 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3010:3010 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3065:3066 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3040:3044 Stdlib.ZArith.BinInt Z abs def
+R3050:3051 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3063:3063 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3058:3058 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3106:3106 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3067:3077 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R3084:3084 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3065:3066 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3040:3044 Stdlib.ZArith.BinInt Z abs def
+R3050:3051 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3063:3063 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3058:3058 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3106:3106 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3067:3077 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R3084:3084 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3133:3149 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R3156:3156 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3133:3149 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R3156:3156 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3207:3208 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3219:3219 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3214:3214 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3228:3228 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3247:3249 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3262:3262 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3233:3234 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3246:3246 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3241:3241 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3256:3256 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3207:3208 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3219:3219 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3214:3214 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3228:3228 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3247:3249 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3262:3262 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3233:3234 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3246:3246 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3241:3241 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3256:3256 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3290:3303 Stdlib.ZArith.BinInt Z abs_triangle thm
+R3310:3311 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3323:3323 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3318:3318 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3333:3333 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3290:3303 Stdlib.ZArith.BinInt Z abs_triangle thm
+R3310:3311 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3323:3323 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3318:3318 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3333:3333 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+def 3364:3384 <> final_rounding_budget
+binder 3386:3396 <> denominator:37
+binder 3398:3402 <> noise:38
+binder 3404:3407 <> norm:39
+binder 3409:3419 <> accumulated:40
+R3480:3480 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3437:3437 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3426:3436 Kcert.Spec.ir.AccumulationBudget <> accumulated:40 var
+R3438:3448 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R3455:3455 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3451:3454 Kcert.Spec.ir.AccumulationBudget <> norm:39 var
+R3456:3466 Kcert.Spec.ir.AccumulationBudget <> accumulated:40 var
+R3469:3479 Kcert.Spec.ir.AccumulationBudget <> denominator:37 var
+R3481:3485 Kcert.Spec.ir.AccumulationBudget <> noise:38 var
+prf 3496:3515 <> final_rounding_error
+binder 3526:3536 <> denominator:41
+binder 3538:3542 <> noise:42
+binder 3544:3547 <> norm:43
+binder 3549:3559 <> accumulated:44
+binder 3561:3565 <> ideal:45
+binder 3567:3571 <> value:46
+binder 3573:3579 <> rounded:47
+R3597:3600 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3585:3585 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R3586:3596 Kcert.Spec.ir.AccumulationBudget <> denominator:41 var
+R3618:3621 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3612:3613 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3601:3605 Stdlib.ZArith.BinInt Z abs def
+R3607:3611 Kcert.Spec.ir.AccumulationBudget <> ideal:45 var
+R3614:3617 Kcert.Spec.ir.AccumulationBudget <> norm:43 var
+R3653:3658 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3640:3641 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3622:3626 Stdlib.ZArith.BinInt Z abs def
+R3633:3633 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3628:3632 Kcert.Spec.ir.AccumulationBudget <> value:46 var
+R3634:3638 Kcert.Spec.ir.AccumulationBudget <> ideal:45 var
+R3642:3652 Kcert.Spec.ir.AccumulationBudget <> accumulated:44 var
+R3722:3727 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R3691:3692 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3670:3670 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3659:3669 Kcert.Spec.ir.AccumulationBudget <> denominator:41 var
+R3671:3675 Stdlib.ZArith.BinInt Z abs def
+R3684:3684 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3677:3683 Kcert.Spec.ir.AccumulationBudget <> rounded:47 var
+R3685:3689 Kcert.Spec.ir.AccumulationBudget <> value:46 var
+R3704:3704 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3693:3697 Stdlib.ZArith.BinInt Z abs def
+R3699:3703 Kcert.Spec.ir.AccumulationBudget <> value:46 var
+R3716:3716 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R3705:3715 Kcert.Spec.ir.AccumulationBudget <> denominator:41 var
+R3717:3721 Kcert.Spec.ir.AccumulationBudget <> noise:42 var
+R3748:3749 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3728:3732 Stdlib.ZArith.BinInt Z abs def
+R3741:3741 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3734:3740 Kcert.Spec.ir.AccumulationBudget <> rounded:47 var
+R3742:3746 Kcert.Spec.ir.AccumulationBudget <> ideal:45 var
+R3750:3770 Kcert.Spec.ir.AccumulationBudget <> final_rounding_budget def
+R3772:3782 Kcert.Spec.ir.AccumulationBudget <> denominator:41 var
+R3784:3788 Kcert.Spec.ir.AccumulationBudget <> noise:42 var
+R3790:3793 Kcert.Spec.ir.AccumulationBudget <> norm:43 var
+R3795:3805 Kcert.Spec.ir.AccumulationBudget <> accumulated:44 var
+R3925:3926 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3914:3918 Stdlib.ZArith.BinInt Z abs def
+R3931:3931 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3925:3926 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R3914:3918 Stdlib.ZArith.BinInt Z abs def
+R3931:3931 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3970:3970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3982:3983 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3976:3976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R3970:3970 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3982:3983 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R3976:3976 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4016:4029 Stdlib.ZArith.BinInt Z abs_triangle thm
+R4037:4037 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4016:4029 Stdlib.ZArith.BinInt Z abs_triangle thm
+R4037:4037 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4073:4089 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R4096:4096 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4073:4089 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R4096:4096 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4160:4161 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4140:4144 Stdlib.ZArith.BinInt Z abs def
+R4153:4153 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4204:4204 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4162:4172 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R4179:4179 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4160:4161 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4140:4144 Stdlib.ZArith.BinInt Z abs def
+R4153:4153 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4204:4204 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4162:4172 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R4179:4179 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4229:4249 Kcert.Spec.ir.AccumulationBudget <> final_rounding_budget def
+R4267:4267 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4281:4281 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4295:4297 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4309:4309 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4289:4289 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4303:4303 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4267:4267 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4281:4281 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4295:4297 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4309:4309 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4289:4289 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4303:4303 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4335:4348 Stdlib.ZArith.BinInt Z abs_triangle thm
+R4358:4358 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4372:4372 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4335:4348 Stdlib.ZArith.BinInt Z abs_triangle thm
+R4358:4358 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4372:4372 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+prf 4399:4419 <> finite_outputs_budget
+binder 4430:4433 <> unit:48
+binder 4435:4446 <> first_budget:49
+binder 4448:4460 <> second_budget:50
+binder 4462:4466 <> ideal:51
+binder 4468:4472 <> first:52
+binder 4474:4479 <> second:53
+R4490:4493 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4485:4485 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R4486:4489 Kcert.Spec.ir.AccumulationBudget <> unit:48 var
+R4531:4536 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4517:4518 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4494:4498 Stdlib.ZArith.BinInt Z abs def
+R4510:4510 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4504:4504 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4500:4503 Kcert.Spec.ir.AccumulationBudget <> unit:48 var
+R4505:4509 Kcert.Spec.ir.AccumulationBudget <> first:52 var
+R4511:4515 Kcert.Spec.ir.AccumulationBudget <> ideal:51 var
+R4519:4530 Kcert.Spec.ir.AccumulationBudget <> first_budget:49 var
+R4576:4581 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R4561:4562 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4537:4541 Stdlib.ZArith.BinInt Z abs def
+R4554:4554 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4547:4547 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4543:4546 Kcert.Spec.ir.AccumulationBudget <> unit:48 var
+R4548:4553 Kcert.Spec.ir.AccumulationBudget <> second:53 var
+R4555:4559 Kcert.Spec.ir.AccumulationBudget <> ideal:51 var
+R4563:4575 Kcert.Spec.ir.AccumulationBudget <> second_budget:50 var
+R4601:4602 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R4582:4586 Stdlib.ZArith.BinInt Z abs def
+R4593:4593 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4588:4592 Kcert.Spec.ir.AccumulationBudget <> first:52 var
+R4594:4599 Kcert.Spec.ir.AccumulationBudget <> second:53 var
+R4603:4613 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R4628:4628 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4616:4627 Kcert.Spec.ir.AccumulationBudget <> first_budget:49 var
+R4629:4641 Kcert.Spec.ir.AccumulationBudget <> second_budget:50 var
+R4644:4647 Kcert.Spec.ir.AccumulationBudget <> unit:48 var
+R4750:4763 Stdlib.ZArith.BinInt Z abs_triangle thm
+R4776:4776 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4770:4770 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4785:4786 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4804:4804 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4798:4798 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4791:4791 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4750:4763 Stdlib.ZArith.BinInt Z abs_triangle thm
+R4776:4776 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4770:4770 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4785:4786 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4804:4804 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4798:4798 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4791:4791 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4832:4840 Stdlib.ZArith.BinInt Z abs_opp thm
+R4832:4840 Stdlib.ZArith.BinInt Z abs_opp thm
+R4832:4840 Stdlib.ZArith.BinInt Z abs_opp thm
+R4883:4883 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4877:4877 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4871:4871 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4884:4885 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4903:4903 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4897:4897 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4890:4890 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4916:4917 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4930:4930 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4923:4923 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4883:4883 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R4877:4877 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4871:4871 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4884:4885 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4903:4903 Stdlib.ZArith.BinInt <> ::Z_scope:'-'_x not
+R4897:4897 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4890:4890 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4916:4917 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4930:4930 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R4923:4923 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R4965:4973 Stdlib.ZArith.BinInt Z abs_mul thm
+R4976:4983 Stdlib.ZArith.BinInt Z abs_eq thm
+R4965:4973 Stdlib.ZArith.BinInt Z abs_mul thm
+R4965:4973 Stdlib.ZArith.BinInt Z abs_mul thm
+R4976:4983 Stdlib.ZArith.BinInt Z abs_eq thm
+R4976:4983 Stdlib.ZArith.BinInt Z abs_eq thm
+R5030:5046 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R5061:5061 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5030:5046 Kcert.Spec.ir.AccumulationBudget <> budget_ceil_upper thm
+R5061:5061 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+prf 5105:5136 <> accumulation_error_budget_chunks
+binder 5147:5151 <> count:54
+binder 5153:5157 <> extra:55
+binder 5159:5169 <> denominator:56
+binder 5171:5175 <> noise:57
+binder 5177:5180 <> norm:58
+R5250:5252 Corelib.Init.Logic <> ::type_scope:x_'='_x not
+R5184:5208 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5216:5216 Corelib.Init.Peano <> ::nat_scope:x_'+'_x not
+R5211:5215 Kcert.Spec.ir.AccumulationBudget <> count:54 var
+R5217:5221 Kcert.Spec.ir.AccumulationBudget <> extra:55 var
+R5228:5238 Kcert.Spec.ir.AccumulationBudget <> denominator:56 var
+R5240:5244 Kcert.Spec.ir.AccumulationBudget <> noise:57 var
+R5246:5249 Kcert.Spec.ir.AccumulationBudget <> norm:58 var
+R5307:5309 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5253:5277 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5279:5283 Kcert.Spec.ir.AccumulationBudget <> count:54 var
+R5285:5295 Kcert.Spec.ir.AccumulationBudget <> denominator:56 var
+R5297:5301 Kcert.Spec.ir.AccumulationBudget <> noise:57 var
+R5303:5306 Kcert.Spec.ir.AccumulationBudget <> norm:58 var
+R5310:5334 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5336:5340 Kcert.Spec.ir.AccumulationBudget <> extra:55 var
+R5342:5352 Kcert.Spec.ir.AccumulationBudget <> denominator:56 var
+R5354:5358 Kcert.Spec.ir.AccumulationBudget <> noise:57 var
+R5368:5368 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5364:5367 Kcert.Spec.ir.AccumulationBudget <> norm:58 var
+R5369:5393 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5395:5399 Kcert.Spec.ir.AccumulationBudget <> count:54 var
+R5401:5411 Kcert.Spec.ir.AccumulationBudget <> denominator:56 var
+R5413:5417 Kcert.Spec.ir.AccumulationBudget <> noise:57 var
+R5419:5422 Kcert.Spec.ir.AccumulationBudget <> norm:58 var
+R5526:5536 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R5526:5536 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R5526:5536 Stdlib.Arith.PeanoNat Nat add_0_r thm
+R5558:5571 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R5578:5602 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5558:5571 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R5558:5571 Stdlib.Arith.PeanoNat Nat add_succ_r thm
+R5633:5634 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5807:5807 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5689:5695 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5635:5659 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5696:5720 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5751:5751 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5752:5776 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5880:5888 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5825:5825 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5826:5850 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5889:5913 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5944:5944 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5945:5969 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5633:5634 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5807:5807 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5689:5695 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5635:5659 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5696:5720 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5751:5751 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5752:5776 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5880:5888 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5825:5825 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5826:5850 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5889:5913 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+R5944:5944 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R5945:5969 Kcert.Spec.ir.AccumulationBudget <> accumulation_error_budget def
+prf 6034:6067 <> finite_outputs_three_errors_budget
+binder 6078:6081 <> unit:59
+binder 6083:6087 <> ideal:60
+binder 6089:6094 <> source:61
+binder 6096:6101 <> output:62
+binder 6103:6108 <> actual:63
+binder 6110:6121 <> source_error:64
+binder 6123:6137 <> candidate_error:65
+binder 6139:6152 <> rounding_error:66
+R6162:6164 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6157:6157 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<'_x not
+R6158:6161 Kcert.Spec.ir.AccumulationBudget <> unit:59 var
+R6203:6205 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6189:6190 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6165:6169 Stdlib.ZArith.BinInt Z abs def
+R6182:6182 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6175:6175 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6171:6174 Kcert.Spec.ir.AccumulationBudget <> unit:59 var
+R6176:6181 Kcert.Spec.ir.AccumulationBudget <> source:61 var
+R6183:6187 Kcert.Spec.ir.AccumulationBudget <> ideal:60 var
+R6191:6202 Kcert.Spec.ir.AccumulationBudget <> source_error:64 var
+R6242:6246 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6225:6226 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6206:6210 Stdlib.ZArith.BinInt Z abs def
+R6218:6218 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6212:6217 Kcert.Spec.ir.AccumulationBudget <> actual:63 var
+R6219:6223 Kcert.Spec.ir.AccumulationBudget <> ideal:60 var
+R6227:6241 Kcert.Spec.ir.AccumulationBudget <> candidate_error:65 var
+R6288:6292 Corelib.Init.Logic <> ::type_scope:x_'->'_x not
+R6272:6273 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6247:6251 Stdlib.ZArith.BinInt Z abs def
+R6264:6264 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6257:6257 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6253:6256 Kcert.Spec.ir.AccumulationBudget <> unit:59 var
+R6258:6263 Kcert.Spec.ir.AccumulationBudget <> output:62 var
+R6265:6270 Kcert.Spec.ir.AccumulationBudget <> actual:63 var
+R6274:6287 Kcert.Spec.ir.AccumulationBudget <> rounding_error:66 var
+R6313:6314 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6293:6297 Stdlib.ZArith.BinInt Z abs def
+R6305:6305 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6299:6304 Kcert.Spec.ir.AccumulationBudget <> source:61 var
+R6306:6311 Kcert.Spec.ir.AccumulationBudget <> output:62 var
+R6315:6325 Kcert.Spec.ir.AccumulationBudget <> budget_ceil def
+R6355:6355 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6339:6339 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6327:6338 Kcert.Spec.ir.AccumulationBudget <> source_error:64 var
+R6340:6354 Kcert.Spec.ir.AccumulationBudget <> candidate_error:65 var
+R6356:6369 Kcert.Spec.ir.AccumulationBudget <> rounding_error:66 var
+R6371:6374 Kcert.Spec.ir.AccumulationBudget <> unit:59 var
+R6518:6519 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6494:6498 Stdlib.ZArith.BinInt Z abs def
+R6511:6511 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6504:6504 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6535:6535 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6518:6519 Stdlib.ZArith.BinInt <> ::Z_scope:x_'<='_x not
+R6494:6498 Stdlib.ZArith.BinInt Z abs def
+R6511:6511 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6504:6504 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6535:6535 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6575:6575 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6568:6568 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6587:6587 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6606:6608 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6621:6621 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6599:6599 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6592:6592 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6615:6615 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6575:6575 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6568:6568 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6587:6587 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6606:6608 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6621:6621 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6599:6599 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6592:6592 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6615:6615 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6646:6659 Stdlib.ZArith.BinInt Z abs_triangle thm
+R6672:6672 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6665:6665 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6687:6687 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6646:6659 Stdlib.ZArith.BinInt Z abs_triangle thm
+R6672:6672 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6665:6665 Stdlib.ZArith.BinInt <> ::Z_scope:x_'*'_x not
+R6687:6687 Stdlib.ZArith.BinInt <> ::Z_scope:x_'-'_x not
+R6740:6740 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6724:6724 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6773:6774 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6805:6805 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6790:6790 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6740:6740 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6724:6724 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6773:6774 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6805:6805 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6790:6790 Stdlib.ZArith.BinInt <> ::Z_scope:x_'+'_x not
+R6824:6844 Kcert.Spec.ir.AccumulationBudget <> finite_outputs_budget thm
+R6824:6844 Kcert.Spec.ir.AccumulationBudget <> finite_outputs_budget thm
